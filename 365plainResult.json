@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795899671819,
+  "timestamp": 1795899736322,
   "matches": [
     {
       "matchId": 4886690,
@@ -289,8 +289,8 @@
       "matchEn": "Paris Saint-Germain v Lorient",
       "matchAr": "باريس سان جيرمان × لوريان",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "1 - 0 (58')",
-      "rawMinute": 58,
+      "time": "1 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "OGC Nice v Troyes",
       "matchAr": "نيس × تروا",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "2 - 1 (59')",
-      "rawMinute": 59,
+      "time": "2 - 1 (60')",
+      "rawMinute": 60,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Le Mans v Lille",
       "matchAr": "لو مان × ليل",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "1 - 0 (58')",
-      "rawMinute": 58,
+      "time": "1 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Le Havre v Strasbourg",
       "matchAr": "لو هافر × ستراسبورغ",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 1 (50')",
-      "rawMinute": 50,
+      "time": "0 - 1 (51')",
+      "rawMinute": 51,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -373,9 +373,9 @@
       "matchEn": "Inter Milan v Genoa",
       "matchAr": "إنتر ميلان × جنوى",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "3 - 0 (54')",
-      "rawMinute": 54,
-      "homeGoals": 3,
+      "time": "4 - 0 (55')",
+      "rawMinute": 56,
+      "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
     },
@@ -430,7 +430,7 @@
       "matchAr": "غيمارايش × إستريلا أمادورا",
       "rawIsoTime": "2026-11-28T20:30:00+00:00",
       "time": "1 - 0 (28')",
-      "rawMinute": 28,
+      "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -2081,8 +2081,8 @@
       "matchEn": "Wisla Krakow v Motor Lublin",
       "matchAr": "فيسوا كراكوف × موتور لوبلين",
       "rawIsoTime": "2026-11-28T19:15:00+00:00",
-      "time": "1 - 1 (86')",
-      "rawMinute": 86,
+      "time": "1 - 1 (87')",
+      "rawMinute": 87,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -2095,8 +2095,8 @@
       "matchEn": "Servette v Lausanne-Sport",
       "matchAr": "سيرفيت × لوزان سبورت",
       "rawIsoTime": "2026-11-28T19:30:00+00:00",
-      "time": "0 - 0 (75')",
-      "rawMinute": 75,
+      "time": "0 - 0 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -2109,8 +2109,8 @@
       "matchEn": "Lommel United v Zulte Waregem",
       "matchAr": "لوميل يونايتد × زولته فاريغيم",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 1 (60')",
-      "rawMinute": 60,
+      "time": "0 - 1 (61')",
+      "rawMinute": 61,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -2123,8 +2123,8 @@
       "matchEn": "Charleroi v SK Beveren",
       "matchAr": "شارلروا × إس كي بيفيرين",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 0 (58')",
-      "rawMinute": 58,
+      "time": "0 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -2155,20 +2155,6 @@
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4894632,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Biesheim v Besancon RC",
-      "matchAr": "بيشهايم × بيزانسون آر سي",
-      "rawIsoTime": "2026-11-29T14:00:00+00:00",
-      "time": "14:00 (cancelled)",
-      "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
       "isLive": false
     }
   ]
