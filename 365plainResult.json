@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795904534989,
+  "timestamp": 1795904591188,
   "matches": [
     {
       "matchId": 4886690,
@@ -429,8 +429,8 @@
       "matchEn": "Guimarães v Estrela da Amadora",
       "matchAr": "غيمارايش × إستريلا أمادورا",
       "rawIsoTime": "2026-11-28T20:30:00+00:00",
-      "time": "1 - 1 (85')",
-      "rawMinute": 85,
+      "time": "1 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1031,10 +1031,10 @@
       "matchEn": "Etoile Matoury v Fleury",
       "matchAr": "إتوال ماتوري × فلوري",
       "rawIsoTime": "2026-11-28T14:30:00+00:00",
-      "time": "14:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "time": "2 - 6 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 6,
       "isLive": false
     },
     {
@@ -1773,10 +1773,10 @@
       "matchEn": "Stade Sottevillais Cheminot v Quevilly Rouen",
       "matchAr": "ستاد سوتفيلواز شومينو × كويفيي روان",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "17:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "isLive": false
     },
     {
