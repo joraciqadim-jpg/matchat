@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795884636761,
+  "timestamp": 1795884672955,
   "matches": [
     {
       "matchId": 4886690,
@@ -100,20 +100,6 @@
       "isLive": false
     },
     {
-      "matchId": 4741984,
-      "competitionId": "7",
-      "tournamentEn": "🇬🇧 English Premier League",
-      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
-      "matchEn": "Manchester United v Brentford",
-      "matchAr": "مانشستر يونايتد × برينتفورد",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "0 - 4 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 0,
-      "awayGoals": 4,
-      "isLive": true
-    },
-    {
       "matchId": 4741985,
       "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
@@ -121,10 +107,24 @@
       "matchEn": "Leeds United v Coventry",
       "matchAr": "ليدز يونايتد × كوفنتري",
       "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4741984,
+      "competitionId": "7",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
+      "matchEn": "Manchester United v Brentford",
+      "matchAr": "مانشستر يونايتد × برينتفورد",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "0 - 4 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 0,
+      "awayGoals": 4,
       "isLive": true
     },
     {
@@ -163,8 +163,8 @@
       "matchEn": "Malaga v Athletic Bilbao",
       "matchAr": "مالقا × أتلتيك بلباو",
       "rawIsoTime": "2026-11-28T15:15:00+00:00",
-      "time": "2 - 4 (74')",
-      "rawMinute": 74,
+      "time": "2 - 4 (75')",
+      "rawMinute": 75,
       "homeGoals": 2,
       "awayGoals": 4,
       "isLive": true
@@ -1052,6 +1052,34 @@
       "isLive": false
     },
     {
+      "matchId": 4741602,
+      "competitionId": "61",
+      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
+      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
+      "matchEn": "St. Mirren v Kilmarnock",
+      "matchAr": "سانت ميرين × كيلمارنوك",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "1 - 4 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "isLive": false
+    },
+    {
+      "matchId": 4741607,
+      "competitionId": "61",
+      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
+      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
+      "matchEn": "Dundee United v St. Johnstone",
+      "matchAr": "دندي يونايتد × سانت جونستون",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "2 - 7 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 7,
+      "isLive": false
+    },
+    {
       "matchId": 4885181,
       "competitionId": "63",
       "tournamentEn": "🏆 Scotland FA Cup",
@@ -1136,6 +1164,20 @@
       "isLive": false
     },
     {
+      "matchId": 4885190,
+      "competitionId": "63",
+      "tournamentEn": "🏆 Scotland FA Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
+      "matchEn": "Stranraer v Clachnacuddin",
+      "matchAr": "سترانرير × كلاشناكدين",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4885192,
       "competitionId": "63",
       "tournamentEn": "🏆 Scotland FA Cup",
@@ -1147,6 +1189,34 @@
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 5,
+      "isLive": false
+    },
+    {
+      "matchId": 4885193,
+      "competitionId": "63",
+      "tournamentEn": "🏆 Scotland FA Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
+      "matchEn": "Montrose v Hamilton",
+      "matchAr": "مونتروز × هاميلتون",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
+      "matchId": 4886374,
+      "competitionId": "63",
+      "tournamentEn": "🏆 Scotland FA Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
+      "matchEn": "East Kilbride v Clyde",
+      "matchAr": "إيست كيلبرايد × كلايد",
+      "rawIsoTime": "2026-11-28T15:00:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
       "isLive": false
     },
     {
@@ -1241,24 +1311,10 @@
       "matchEn": "KVC Westerlo v La Louvière Centre",
       "matchAr": "فيسترلو × لوفيير سنتر",
       "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "0 - 2 (90')",
-      "rawMinute": 90,
+      "time": "0 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4741602,
-      "competitionId": "61",
-      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
-      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
-      "matchEn": "St. Mirren v Kilmarnock",
-      "matchAr": "سانت ميرين × كيلمارنوك",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "1 - 4 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 1,
-      "awayGoals": 4,
       "isLive": true
     },
     {
@@ -1269,8 +1325,8 @@
       "matchEn": "Rangers v Falkirk",
       "matchAr": "رينجرز × فالكرِك",
       "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1290,20 +1346,6 @@
       "isLive": true
     },
     {
-      "matchId": 4741607,
-      "competitionId": "61",
-      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
-      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
-      "matchEn": "Dundee United v St. Johnstone",
-      "matchAr": "دندي يونايتد × سانت جونستون",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "2 - 6 (90+2')",
-      "rawMinute": 93,
-      "homeGoals": 2,
-      "awayGoals": 6,
-      "isLive": true
-    },
-    {
       "matchId": 4884284,
       "competitionId": "5479",
       "tournamentEn": "🇧🇭 Bahraini Premier League",
@@ -1311,8 +1353,8 @@
       "matchEn": "Sitra v Al Ahli Manama",
       "matchAr": "سترة × الأهلي المنامة",
       "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "2 - 1 (89')",
-      "rawMinute": 89,
+      "time": "2 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1374,20 +1416,6 @@
       "isLive": true
     },
     {
-      "matchId": 4885190,
-      "competitionId": "63",
-      "tournamentEn": "🏆 Scotland FA Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
-      "matchEn": "Stranraer v Clachnacuddin",
-      "matchAr": "سترانرير × كلاشناكدين",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "0 - 2 (90')",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4885191,
       "competitionId": "63",
       "tournamentEn": "🏆 Scotland FA Cup",
@@ -1399,34 +1427,6 @@
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4885193,
-      "competitionId": "63",
-      "tournamentEn": "🏆 Scotland FA Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
-      "matchEn": "Montrose v Hamilton",
-      "matchAr": "مونتروز × هاميلتون",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "2 - 3 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
-      "matchId": 4886374,
-      "competitionId": "63",
-      "tournamentEn": "🏆 Scotland FA Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الاسكتلندي",
-      "matchEn": "East Kilbride v Clyde",
-      "matchAr": "إيست كيلبرايد × كلايد",
-      "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "4 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 4,
-      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -1451,8 +1451,8 @@
       "matchEn": "Bayonne v Franciscain",
       "matchAr": "بايون × فرانسيسكان",
       "rawIsoTime": "2026-11-28T15:00:00+00:00",
-      "time": "2 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1494,7 +1494,7 @@
       "matchAr": "الأهلي × الدحيل",
       "rawIsoTime": "2026-11-28T15:30:00+00:00",
       "time": "1 - 1 (62')",
-      "rawMinute": 62,
+      "rawMinute": 63,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1563,8 +1563,8 @@
       "matchEn": "Loon Plage v Racing De France",
       "matchAr": "لون بلاج × راسينغ دو فرانس",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "0 - 3 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 3 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -1577,8 +1577,8 @@
       "matchEn": "Biesheim v Besancon RC",
       "matchAr": "بيشهايم × بيزانسون آر سي",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1591,8 +1591,8 @@
       "matchEn": "Vendee La Roche sur Yon v Chateaubriant",
       "matchAr": "فانديه لا روش سور يون × شاتوبريان",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "0 - 0 (45+8')",
-      "rawMinute": 53,
+      "time": "0 - 0 (45+9')",
+      "rawMinute": 54,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1605,8 +1605,8 @@
       "matchEn": "Cosne v Sedan",
       "matchAr": "كون × سيدان",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "1 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "1 - 0 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1633,8 +1633,8 @@
       "matchEn": "Reipertswiller v Sundhoffen",
       "matchAr": "رايبرتسويلر × سوندهوفن",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "4 - 0 (45+5')",
-      "rawMinute": 50,
+      "time": "4 - 0 (45+6')",
+      "rawMinute": 51,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -1661,8 +1661,8 @@
       "matchEn": "CODM Meknes v CR Khemis Zemamra",
       "matchAr": "النادي المكناسي × نهضة الزمامرة",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "1 - 0 (45+7')",
-      "rawMinute": 52,
+      "time": "1 - 0 (45+8')",
+      "rawMinute": 53,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1675,8 +1675,8 @@
       "matchEn": "Slask Wroclaw v GKS Katowice",
       "matchAr": "شلاسْك فروتسواف × جي كي إس كاتوفيتسه",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 1 (20')",
-      "rawMinute": 20,
+      "time": "0 - 1 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1689,8 +1689,8 @@
       "matchEn": "Newroz v Al Kahrabaa",
       "matchAr": "نوروز × الكهرباء",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1703,8 +1703,8 @@
       "matchEn": "Al Ramtha v Al Hussein",
       "matchAr": "الرمثا × الحسين",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 2 (21')",
-      "rawMinute": 21,
+      "time": "0 - 2 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
