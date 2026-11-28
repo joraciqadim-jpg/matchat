@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795902854928,
+  "timestamp": 1795902923947,
   "matches": [
     {
       "matchId": 4886690,
@@ -191,11 +191,11 @@
       "matchEn": "Real Madrid v Alaves",
       "matchAr": "ريال مدريد × ألافيس",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "1 - 2 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4755328,
@@ -429,8 +429,8 @@
       "matchEn": "Guimarães v Estrela da Amadora",
       "matchAr": "غيمارايش × إستريلا أمادورا",
       "rawIsoTime": "2026-11-28T20:30:00+00:00",
-      "time": "1 - 1 (57')",
-      "rawMinute": 57,
+      "time": "1 - 1 (58')",
+      "rawMinute": 58,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -2137,8 +2137,8 @@
       "matchEn": "Palmeiras (Brazil) v Estudiantes La Plata (Argentina)",
       "matchAr": "بالميراس (البرازيل) × إستوديانتس لا بلاتا (الأرجنتين)",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "1 - 0 (88')",
-      "rawMinute": 88,
+      "time": "1 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
