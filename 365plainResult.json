@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795903455455,
+  "timestamp": 1795903524700,
   "matches": [
     {
       "matchId": 4886690,
@@ -429,8 +429,8 @@
       "matchEn": "Guimarães v Estrela da Amadora",
       "matchAr": "غيمارايش × إستريلا أمادورا",
       "rawIsoTime": "2026-11-28T20:30:00+00:00",
-      "time": "1 - 1 (67')",
-      "rawMinute": 67,
+      "time": "1 - 1 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -2137,11 +2137,11 @@
       "matchEn": "Palmeiras (Brazil) v Estudiantes La Plata (Argentina)",
       "matchAr": "بالميراس (البرازيل) × إستوديانتس لا بلاتا (الأرجنتين)",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "1 - 0 (90+8')",
-      "rawMinute": 98,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4898845,
