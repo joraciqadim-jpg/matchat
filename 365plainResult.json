@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795902135418,
+  "timestamp": 1795902191487,
   "matches": [
     {
       "matchId": 4886690,
@@ -191,8 +191,8 @@
       "matchEn": "Real Madrid v Alaves",
       "matchAr": "ريال مدريد × ألافيس",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "1 - 2 (83')",
-      "rawMinute": 83,
+      "time": "1 - 2 (84')",
+      "rawMinute": 84,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Le Havre v Strasbourg",
       "matchAr": "لو هافر × ستراسبورغ",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "1 - 3 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 3 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Guimarães v Estrela da Amadora",
       "matchAr": "غيمارايش × إستريلا أمادورا",
       "rawIsoTime": "2026-11-28T20:30:00+00:00",
-      "time": "1 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "1 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Cambuur v Sparta Rotterdam",
       "matchAr": "كامبور × سبارتا روتردام",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "2 - 2 (83')",
-      "rawMinute": 83,
+      "time": "2 - 2 (84')",
+      "rawMinute": 84,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -2138,7 +2138,7 @@
       "matchAr": "بالميراس (البرازيل) × إستوديانتس لا بلاتا (الأرجنتين)",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
       "time": "1 - 0 (76')",
-      "rawMinute": 76,
+      "rawMinute": 77,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
