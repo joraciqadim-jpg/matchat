@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795896935969,
+  "timestamp": 1795896975087,
   "matches": [
     {
       "matchId": 4886690,
@@ -65,7 +65,7 @@
       "matchEn": "RSB Berkane (Morocco) v Colombe (Cameroon)",
       "matchAr": "نهضة بركان (المغرب) × كولومب (الكاميرون)",
       "rawIsoTime": "2026-11-28T19:00:00+00:00",
-      "time": "1 - 0 (55')",
+      "time": "1 - 0 (56')",
       "rawMinute": 56,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -80,7 +80,7 @@
       "matchAr": "الجيش الملكي (المغرب) × ديربان سيتي (جنوب أفريقيا)",
       "rawIsoTime": "2026-11-28T19:00:00+00:00",
       "time": "2 - 1 (57')",
-      "rawMinute": 57,
+      "rawMinute": 58,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -94,7 +94,7 @@
       "matchAr": "الرجاء الرياضي (المغرب) × أسكو كارا (توغو)",
       "rawIsoTime": "2026-11-28T19:00:00+00:00",
       "time": "0 - 0 (56')",
-      "rawMinute": 56,
+      "rawMinute": 57,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Paris Saint-Germain v Lorient",
       "matchAr": "باريس سان جيرمان × لوريان",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 0 (30')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -304,7 +304,7 @@
       "matchAr": "نيس × تروا",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
       "time": "1 - 1 (31')",
-      "rawMinute": 31,
+      "rawMinute": 32,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Le Mans v Lille",
       "matchAr": "لو مان × ليل",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "time": "0 - 0 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Le Havre v Strasbourg",
       "matchAr": "لو هافر × ستراسبورغ",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 1 (27')",
-      "rawMinute": 27,
+      "time": "0 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -374,7 +374,7 @@
       "matchAr": "إنتر ميلان × جنوى",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
       "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -2018,6 +2018,20 @@
       "isLive": false
     },
     {
+      "matchId": 4894668,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Puissalicon v Rivieres",
+      "matchAr": "بويساليكون × ريفيير",
+      "rawIsoTime": "2026-11-28T18:00:00+00:00",
+      "time": "1 - 4 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "isLive": false
+    },
+    {
       "matchId": 4894673,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -2046,20 +2060,6 @@
       "isLive": false
     },
     {
-      "matchId": 4894668,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Puissalicon v Rivieres",
-      "matchAr": "بويساليكون × ريفيير",
-      "rawIsoTime": "2026-11-28T18:00:00+00:00",
-      "time": "1 - 4 (90+9')",
-      "rawMinute": 99,
-      "homeGoals": 1,
-      "awayGoals": 4,
-      "isLive": true
-    },
-    {
       "matchId": 4747920,
       "competitionId": "111",
       "tournamentEn": "🇦🇹 Austrian Bundesliga",
@@ -2067,8 +2067,8 @@
       "matchEn": "Austria Lustenau v Rapid Vienna",
       "matchAr": "أوستريا لوستناو × رابيد فيينا",
       "rawIsoTime": "2026-11-28T18:30:00+00:00",
-      "time": "2 - 3 (87')",
-      "rawMinute": 87,
+      "time": "2 - 3 (88')",
+      "rawMinute": 88,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -2081,8 +2081,8 @@
       "matchEn": "Vannes v Concarneau",
       "matchAr": "فان × كونكارنو",
       "rawIsoTime": "2026-11-28T19:00:00+00:00",
-      "time": "0 - 4 (56')",
-      "rawMinute": 56,
+      "time": "0 - 4 (57')",
+      "rawMinute": 57,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -2137,7 +2137,7 @@
       "matchEn": "Charleroi v SK Beveren",
       "matchAr": "شارلروا × إس كي بيفيرين",
       "rawIsoTime": "2026-11-28T19:45:00+00:00",
-      "time": "0 - 0 (29')",
+      "time": "0 - 0 (30')",
       "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -2151,8 +2151,8 @@
       "matchEn": "Palmeiras (Brazil) v Estudiantes La Plata (Argentina)",
       "matchAr": "بالميراس (البرازيل) × إستوديانتس لا بلاتا (الأرجنتين)",
       "rawIsoTime": "2026-11-28T20:00:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
