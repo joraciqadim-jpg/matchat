@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795891836000,
+  "timestamp": 1795891874345,
   "matches": [
     {
       "matchId": 4886690,
@@ -135,8 +135,8 @@
       "matchEn": "Ipswich v Aston Villa",
       "matchAr": "إيبسويتش × أستون فيلا",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "2 - 2 (62')",
-      "rawMinute": 62,
+      "time": "2 - 2 (63')",
+      "rawMinute": 63,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Torino v Lazio",
       "matchAr": "تورينو × لاتسيو",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "1 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Viseu v Alverca",
       "matchAr": "فيزيو × ألفيركا",
       "rawIsoTime": "2026-11-28T18:00:00+00:00",
-      "time": "0 - 1 (45+1')",
-      "rawMinute": 46,
+      "time": "0 - 1 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "PSV Eindhoven v Go Ahead Eagles",
       "matchAr": "أيندهوفن × غو أهد إيغلز",
       "rawIsoTime": "2026-11-28T17:45:00+00:00",
-      "time": "2 - 0 (48')",
-      "rawMinute": 48,
+      "time": "2 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1696,6 +1696,20 @@
       "isLive": false
     },
     {
+      "matchId": 4894675,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Bourg-Péronnas v Thionville",
+      "matchAr": "بورغ بيرونا × تيونفيل",
+      "rawIsoTime": "2026-11-28T17:00:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4894632,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -1717,8 +1731,8 @@
       "matchEn": "Rosenborg v Molde",
       "matchAr": "روزنبورغ × مولده",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "2 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1731,8 +1745,8 @@
       "matchEn": "Vaduz v Zürich",
       "matchAr": "فادوز × زيورخ",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "2 - 2 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 2 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1746,7 +1760,7 @@
       "matchAr": "غراسهوبر × بازل",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
       "time": "2 - 1 (90+3')",
-      "rawMinute": 93,
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1773,8 +1787,8 @@
       "matchEn": "St Ouen Aumone v Calais",
       "matchAr": "سان أوين لومون × كاليه",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "1 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1787,8 +1801,8 @@
       "matchEn": "Chambly v Avranches",
       "matchAr": "شامبلي × أفرانش",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "1 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 0 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1801,8 +1815,8 @@
       "matchEn": "Vermelles v Thaon",
       "matchAr": "فيرميل × تاون",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "0 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1815,8 +1829,8 @@
       "matchEn": "Saint-Pierre Milizac v Pontivy",
       "matchAr": "سان بيير ميليزاك × بونتيفي",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "3 - 2 (90')",
-      "rawMinute": 90,
+      "time": "3 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -1844,21 +1858,7 @@
       "matchAr": "سان بريفيه × سلونجي",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
       "time": "3 - 0 (90+1')",
-      "rawMinute": 91,
-      "homeGoals": 3,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4894675,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Bourg-Péronnas v Thionville",
-      "matchAr": "بورغ بيرونا × تيونفيل",
-      "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "3 - 0 (90+4')",
-      "rawMinute": 94,
+      "rawMinute": 92,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1913,8 +1913,8 @@
       "matchEn": "Us Castanet v Pau",
       "matchAr": "يو إس كاستانيه × بو",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "0 - 0 (64')",
-      "rawMinute": 64,
+      "time": "0 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1942,7 +1942,7 @@
       "matchAr": "ماذرويل × هيبرنيان",
       "rawIsoTime": "2026-11-28T17:45:00+00:00",
       "time": "2 - 0 (48')",
-      "rawMinute": 48,
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1983,8 +1983,8 @@
       "matchEn": "Ta Rennes v Rouen",
       "matchAr": "تا رين × روان",
       "rawIsoTime": "2026-11-28T18:00:00+00:00",
-      "time": "0 - 2 (43')",
-      "rawMinute": 43,
+      "time": "0 - 2 (44')",
+      "rawMinute": 44,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -2025,8 +2025,8 @@
       "matchEn": "Massay v US Orléans",
       "matchAr": "ماسي × أورليان",
       "rawIsoTime": "2026-11-28T18:00:00+00:00",
-      "time": "0 - 1 (45+5')",
-      "rawMinute": 50,
+      "time": "0 - 1 (45+6')",
+      "rawMinute": 51,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -2053,10 +2053,10 @@
       "matchEn": "Austria Lustenau v Rapid Vienna",
       "matchAr": "أوستريا لوستناو × رابيد فيينا",
       "rawIsoTime": "2026-11-28T18:30:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 1 (20')",
+      "rawMinute": 20,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
