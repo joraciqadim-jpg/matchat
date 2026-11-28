@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795888576627,
+  "timestamp": 1795888632269,
   "matches": [
     {
       "matchId": 4886690,
@@ -37,11 +37,11 @@
       "matchEn": "Zamalek (Egypt) v Club Africain (Tunisia)",
       "matchAr": "الزمالك (مصر) × النادي الإفريقي (تونس)",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "1 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4886693,
@@ -52,7 +52,7 @@
       "matchAr": "الترجي الرياضي (تونس) × ويليتي (أنغولا)",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
       "time": "3 - 0 (90+5')",
-      "rawMinute": 95,
+      "rawMinute": 96,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -135,10 +135,10 @@
       "matchEn": "Ipswich v Aston Villa",
       "matchAr": "إيبسويتش × أستون فيلا",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "1 - 1 (26')",
-      "rawMinute": 26,
+      "time": "1 - 2 (27')",
+      "rawMinute": 27,
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -177,8 +177,8 @@
       "matchEn": "Elche v Atletico Madrid",
       "matchAr": "إلتشي × أتلتيكو مدريد",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "0 - 2 (26')",
-      "rawMinute": 26,
+      "time": "0 - 2 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Stuttgart v Eintracht Frankfurt",
       "matchAr": "شتوتغارت × أينتراخت فرانكفورت",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Angers v Lens",
       "matchAr": "أنجيه × لانس",
       "rawIsoTime": "2026-11-28T16:15:00+00:00",
-      "time": "2 - 5 (81')",
-      "rawMinute": 81,
+      "time": "2 - 5 (82')",
+      "rawMinute": 82,
       "homeGoals": 2,
       "awayGoals": 5,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "PSV Eindhoven v Go Ahead Eagles",
       "matchAr": "أيندهوفن × غو أهد إيغلز",
       "rawIsoTime": "2026-11-28T17:45:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1591,7 +1591,7 @@
       "matchEn": "Loon Plage v Racing De France",
       "matchAr": "لون بلاج × راسينغ دو فرانس",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "1 - 4 (90+1')",
+      "time": "1 - 4 (90+2')",
       "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 4,
@@ -1619,8 +1619,8 @@
       "matchEn": "Vendee La Roche sur Yon v Chateaubriant",
       "matchAr": "فانديه لا روش سور يون × شاتوبريان",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "0 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1633,8 +1633,8 @@
       "matchEn": "Cosne v Sedan",
       "matchAr": "كون × سيدان",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "3 - 0 (90+10')",
-      "rawMinute": 100,
+      "time": "3 - 0 (90+11')",
+      "rawMinute": 101,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1647,8 +1647,8 @@
       "matchEn": "Reipertswiller v Sundhoffen",
       "matchAr": "رايبرتسويلر × سوندهوفن",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "5 - 1 (90+10')",
-      "rawMinute": 100,
+      "time": "5 - 1 (90+11')",
+      "rawMinute": 101,
       "homeGoals": 5,
       "awayGoals": 1,
       "isLive": true
@@ -1661,8 +1661,8 @@
       "matchEn": "Al Wahda v Al Taliya Hama",
       "matchAr": "الوحدة × الطليعة حماة",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1676,7 +1676,7 @@
       "matchAr": "النادي المكناسي × نهضة الزمامرة",
       "rawIsoTime": "2026-11-28T16:00:00+00:00",
       "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1689,10 +1689,10 @@
       "matchEn": "Slask Wroclaw v GKS Katowice",
       "matchAr": "شلاسْك فروتسواف × جي كي إس كاتوفيتسه",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 2 (68')",
-      "rawMinute": 68,
+      "time": "0 - 3 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
-      "awayGoals": 2,
+      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -1703,8 +1703,8 @@
       "matchEn": "Newroz v Al Kahrabaa",
       "matchAr": "نوروز × الكهرباء",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 1 (61')",
-      "rawMinute": 61,
+      "time": "0 - 1 (62')",
+      "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1717,8 +1717,8 @@
       "matchEn": "Al Ramtha v Al Hussein",
       "matchAr": "الرمثا × الحسين",
       "rawIsoTime": "2026-11-28T16:30:00+00:00",
-      "time": "0 - 3 (63')",
-      "rawMinute": 63,
+      "time": "0 - 3 (64')",
+      "rawMinute": 64,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -1829,8 +1829,8 @@
       "matchEn": "Saint-Pierre Milizac v Pontivy",
       "matchAr": "سان بيير ميليزاك × بونتيفي",
       "rawIsoTime": "2026-11-28T17:00:00+00:00",
-      "time": "3 - 2 (45+9')",
-      "rawMinute": 54,
+      "time": "3 - 2 (45+10')",
+      "rawMinute": 55,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -1913,8 +1913,8 @@
       "matchEn": "Cercle Brugge v KV Mechelen",
       "matchAr": "سيركل بروج × ميخيلين",
       "rawIsoTime": "2026-11-28T17:15:00+00:00",
-      "time": "2 - 1 (38')",
-      "rawMinute": 38,
+      "time": "2 - 1 (39')",
+      "rawMinute": 39,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1927,8 +1927,8 @@
       "matchEn": "Us Castanet v Pau",
       "matchAr": "يو إس كاستانيه × بو",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1941,8 +1941,8 @@
       "matchEn": "Avenir Lozere v Montpellier",
       "matchAr": "أفنير لوزير × مونبلييه",
       "rawIsoTime": "2026-11-28T17:30:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1955,8 +1955,8 @@
       "matchEn": "Motherwell v Hibernian",
       "matchAr": "ماذرويل × هيبرنيان",
       "rawIsoTime": "2026-11-28T17:45:00+00:00",
-      "time": "0 - 0 (11')",
-      "rawMinute": 11,
+      "time": "0 - 0 (12')",
+      "rawMinute": 12,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
