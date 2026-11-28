@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795881072608,
+  "timestamp": 1795881135193,
   "matches": [
     {
       "matchId": 4886690,
@@ -163,9 +163,9 @@
       "matchEn": "Malaga v Athletic Bilbao",
       "matchAr": "مالقا × أتلتيك بلباو",
       "rawIsoTime": "2026-11-28T15:15:00+00:00",
-      "time": "0 - 2 (36')",
-      "rawMinute": 36,
-      "homeGoals": 0,
+      "time": "1 - 2 (37')",
+      "rawMinute": 37,
+      "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
     },
@@ -205,8 +205,8 @@
       "matchEn": "Paderborn 07 v Schalke 04",
       "matchAr": "بادربورن 07 × شالكه 04",
       "rawIsoTime": "2026-11-28T14:30:00+00:00",
-      "time": "5 - 1 (61')",
-      "rawMinute": 61,
+      "time": "5 - 1 (62')",
+      "rawMinute": 62,
       "homeGoals": 5,
       "awayGoals": 1,
       "isLive": true
@@ -219,9 +219,9 @@
       "matchEn": "Köln v Elversberg",
       "matchAr": "كولن × إلفرسبرغ",
       "rawIsoTime": "2026-11-28T14:30:00+00:00",
-      "time": "3 - 0 (63')",
-      "rawMinute": 63,
-      "homeGoals": 3,
+      "time": "4 - 0 (64')",
+      "rawMinute": 64,
+      "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
     },
@@ -233,8 +233,8 @@
       "matchEn": "Hamburger SV v Bayern Munich",
       "matchAr": "هامبورغ × بايرن ميونخ",
       "rawIsoTime": "2026-11-28T14:30:00+00:00",
-      "time": "0 - 0 (63')",
-      "rawMinute": 63,
+      "time": "0 - 0 (64')",
+      "rawMinute": 64,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Mainz 05 v Union Berlin",
       "matchAr": "ماينتس 05 × يونيون برلين",
       "rawIsoTime": "2026-11-28T14:30:00+00:00",
-      "time": "0 - 1 (62')",
-      "rawMinute": 62,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -345,8 +345,8 @@
       "matchEn": "Frosinone v Parma",
       "matchAr": "فروزينوني × بارما",
       "rawIsoTime": "2026-11-28T14:00:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Arouca v Rio Ave",
       "matchAr": "أروكا × ريو آفي",
       "rawIsoTime": "2026-11-28T15:30:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Moreirense v Santa Clara",
       "matchAr": "موريرينسي × سانتا كلارا",
       "rawIsoTime": "2026-11-28T15:30:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Excelsior v Telstar",
       "matchAr": "إكسلسيور × تيلستار",
       "rawIsoTime": "2026-11-28T15:30:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Al Ettifaq v Al Hilal",
       "matchAr": "الاتفاق × الهلال",
       "rawIsoTime": "2026-11-28T14:20:00+00:00",
-      "time": "1 - 2 (72')",
-      "rawMinute": 72,
+      "time": "1 - 2 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -926,6 +926,20 @@
       "isLive": false
     },
     {
+      "matchId": 4743838,
+      "competitionId": "117",
+      "tournamentEn": "🇨🇿 Czech League",
+      "tournamentAr": "🇨🇿 الدوري التشيكي",
+      "matchEn": "Mlada Boleslav v Sigma Olomouc",
+      "matchAr": "ملادا بوليسلاف × سيغما أولوموتس",
+      "rawIsoTime": "2026-11-28T14:00:00+00:00",
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4743844,
       "competitionId": "117",
       "tournamentEn": "🇨🇿 Czech League",
@@ -996,20 +1010,6 @@
       "isLive": false
     },
     {
-      "matchId": 4743838,
-      "competitionId": "117",
-      "tournamentEn": "🇨🇿 Czech League",
-      "tournamentAr": "🇨🇿 الدوري التشيكي",
-      "matchEn": "Mlada Boleslav v Sigma Olomouc",
-      "matchAr": "ملادا بوليسلاف × سيغما أولوموتس",
-      "rawIsoTime": "2026-11-28T14:00:00+00:00",
-      "time": "3 - 2 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 3,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4867903,
       "competitionId": "565",
       "tournamentEn": "🇯🇴 Jordanian Pro League",
@@ -1031,8 +1031,8 @@
       "matchEn": "Epinal v Amiens",
       "matchAr": "إبينال × أميان",
       "rawIsoTime": "2026-11-28T14:00:00+00:00",
-      "time": "0 - 0 (57')",
-      "rawMinute": 57,
+      "time": "0 - 0 (58')",
+      "rawMinute": 58,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1045,8 +1045,8 @@
       "matchEn": "CA Pontarlier v Siroco",
       "matchAr": "سي إيه بونتارلييه × سيروكو",
       "rawIsoTime": "2026-11-28T14:00:00+00:00",
-      "time": "4 - 1 (89')",
-      "rawMinute": 89,
+      "time": "4 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
@@ -1059,8 +1059,8 @@
       "matchEn": "Chennaiyin v Mumbai City",
       "matchAr": "تشينايين × مومباي سيتي",
       "rawIsoTime": "2026-11-28T14:00:00+00:00",
-      "time": "2 - 0 (90+2')",
-      "rawMinute": 93,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1073,8 +1073,8 @@
       "matchEn": "Al Wasl v Al Dhafra",
       "matchAr": "الوصل × الظفرة",
       "rawIsoTime": "2026-11-28T14:15:00+00:00",
-      "time": "4 - 1 (77')",
-      "rawMinute": 77,
+      "time": "4 - 1 (78')",
+      "rawMinute": 78,
       "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
@@ -1465,8 +1465,8 @@
       "matchEn": "Al-Ahli v Al Duhail",
       "matchAr": "الأهلي × الدحيل",
       "rawIsoTime": "2026-11-28T15:30:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1493,8 +1493,8 @@
       "matchEn": "Al-Nasr Salalah v Mussanah",
       "matchAr": "النصر صلالة × المصنعة",
       "rawIsoTime": "2026-11-28T15:40:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
