@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795988734383,
+  "timestamp": 1795988775517,
   "matches": [
     {
       "matchId": 4886688,
@@ -233,10 +233,10 @@
       "matchEn": "Real Sociedad v Sevilla",
       "matchAr": "ريال سوسيداد × إشبيلية",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "1 - 2 (84')",
-      "rawMinute": 84,
+      "time": "1 - 3 (84')",
+      "rawMinute": 85,
       "homeGoals": 1,
-      "awayGoals": 2,
+      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -317,11 +317,11 @@
       "matchEn": "Lyon v Monaco",
       "matchAr": "ليون × موناكو",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
-      "time": "1 - 3 (90+10')",
-      "rawMinute": 101,
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4732612,
@@ -527,7 +527,7 @@
       "matchEn": "Internacional v RB Bragantino",
       "matchAr": "إنترناسيونال × براغانتينو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "1 - 0 (14')",
+      "time": "1 - 0 (15')",
       "rawMinute": 15,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -542,7 +542,7 @@
       "matchAr": "ميراسول × أتلتيكو باراناينسي",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
       "time": "1 - 0 (16')",
-      "rawMinute": 16,
+      "rawMinute": 17,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -555,8 +555,8 @@
       "matchEn": "Corinthians v Gremio",
       "matchAr": "كورينثيانز × غريميو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "1 - 0 (13')",
-      "rawMinute": 13,
+      "time": "1 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1899,8 +1899,8 @@
       "matchEn": "Rosario Central v Barracas Central",
       "matchAr": "روزاريو سنترال × باراكاس سنترال",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "2 - 1 (83')",
-      "rawMinute": 83,
+      "time": "2 - 1 (84')",
+      "rawMinute": 84,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1913,8 +1913,8 @@
       "matchEn": "US Touarga v Kawkab Marrakech",
       "matchAr": "اتحاد تواركة × الكوكب المراكشي",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "2 - 0 (86')",
-      "rawMinute": 86,
+      "time": "2 - 0 (87')",
+      "rawMinute": 87,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
