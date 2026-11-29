@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795910832810,
+  "timestamp": 1795910895574,
   "matches": [
     {
       "matchId": 4886688,
@@ -485,10 +485,10 @@
       "matchEn": "Botafogo v Bahia",
       "matchAr": "بوتافوغو × باهيا",
       "rawIsoTime": "2026-11-29T00:00:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 1 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -583,8 +583,8 @@
       "matchEn": "Velez Sarsfield v Independiente",
       "matchAr": "فيليز سارسفيلد × إنديبندينتي",
       "rawIsoTime": "2026-11-28T23:00:00+00:00",
-      "time": "0 - 0 (49')",
-      "rawMinute": 49,
+      "time": "0 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
