@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795984335153,
+  "timestamp": 1795984392112,
   "matches": [
     {
       "matchId": 4886688,
@@ -37,8 +37,8 @@
       "matchEn": "Al Hilal Omdurman (Sudan) v Horoya (Guinea)",
       "matchAr": "الهلال أم درمان (السودان) × حوريا (غينيا)",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 0 (77')",
-      "rawMinute": 77,
+      "time": "0 - 0 (78')",
+      "rawMinute": 78,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "USM Alger (Algeria) v Real Bamako (Mali)",
       "matchAr": "اتحاد الجزائر (الجزائر) × ريال باماكو (مالي)",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 0 (72')",
-      "rawMinute": 72,
+      "time": "0 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Real Sociedad v Sevilla",
       "matchAr": "ريال سوسيداد × إشبيلية",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 1 (29')",
-      "rawMinute": 29,
+      "time": "0 - 1 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -318,7 +318,7 @@
       "matchAr": "ليون × موناكو",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
       "time": "1 - 1 (45+3')",
-      "rawMinute": 48,
+      "rawMinute": 49,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -373,9 +373,9 @@
       "matchEn": "Como v Juventus",
       "matchAr": "كومو × يوفنتوس",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
-      "time": "0 - 0 (45+1')",
-      "rawMinute": 46,
-      "homeGoals": 0,
+      "time": "1 - 0 (45+1')",
+      "rawMinute": 47,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -401,11 +401,11 @@
       "matchEn": "Porto v Sporting CP",
       "matchAr": "بورتو × سبورتينغ لشبونة",
       "rawIsoTime": "2026-11-29T20:30:00+00:00",
-      "time": "20:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4734518,
@@ -471,8 +471,8 @@
       "matchEn": "Nijmegen v Twente",
       "matchAr": "نيميخن × تفنتي",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 1 (71')",
-      "rawMinute": 71,
+      "time": "0 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Vitoria v Santos",
       "matchAr": "فيتوريا × سانتوس",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "1 - 2 (68')",
-      "rawMinute": 68,
+      "time": "1 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Coritiba v Flamengo",
       "matchAr": "كوريتيبا × فلامنغو",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "2 - 2 (65')",
-      "rawMinute": 65,
+      "time": "2 - 2 (66')",
+      "rawMinute": 66,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1885,8 +1885,8 @@
       "matchEn": "Jagiellonia v Radomiak Radom",
       "matchAr": "ياغيلونيا × رادومياك رادوم",
       "rawIsoTime": "2026-11-29T19:15:00+00:00",
-      "time": "1 - 1 (58')",
-      "rawMinute": 58,
+      "time": "1 - 1 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1899,8 +1899,8 @@
       "matchEn": "Rosario Central v Barracas Central",
       "matchAr": "روزاريو سنترال × باراكاس سنترال",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 1 (31')",
-      "rawMinute": 31,
+      "time": "0 - 1 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1913,9 +1913,9 @@
       "matchEn": "US Touarga v Kawkab Marrakech",
       "matchAr": "اتحاد تواركة × الكوكب المراكشي",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 32,
-      "homeGoals": 0,
+      "time": "1 - 0 (32')",
+      "rawMinute": 33,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
