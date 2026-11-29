@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795920855053,
+  "timestamp": 1795920923181,
   "matches": [
     {
       "matchId": 4886688,
@@ -599,8 +599,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -611,8 +611,8 @@
       "matchEn": "Atlas Guadalajara v Toluca",
       "matchAr": "أطلس غوادالاخارا × تولوكا",
       "rawIsoTime": "2026-11-29T01:00:00+00:00",
-      "time": "2 - 1 (90')",
-      "rawMinute": 91,
+      "time": "2 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
