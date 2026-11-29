@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795942935143,
+  "timestamp": 1795942992206,
   "matches": [
     {
       "matchId": 4886688,
@@ -711,8 +711,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -723,8 +723,8 @@
       "matchEn": "Incheon United v Gangwon",
       "matchAr": "إنتشون يونايتد × غانغوون",
       "rawIsoTime": "2026-11-29T07:30:00+00:00",
-      "time": "0 - 3 (72')",
-      "rawMinute": 72,
+      "time": "0 - 3 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
