@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795994535117,
+  "timestamp": 1795994591917,
   "matches": [
     {
       "matchId": 4886688,
@@ -520,20 +520,6 @@
       "isLive": false
     },
     {
-      "matchId": 4632580,
-      "competitionId": "113",
-      "tournamentEn": "🇧🇷 Brazilian Série A",
-      "tournamentAr": "🇧🇷 الدوري البرازيلي",
-      "matchEn": "Internacional v RB Bragantino",
-      "matchAr": "إنترناسيونال × براغانتينو",
-      "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "1 - 0 (88')",
-      "rawMinute": 88,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4632582,
       "competitionId": "113",
       "tournamentEn": "🇧🇷 Brazilian Série A",
@@ -541,9 +527,23 @@
       "matchEn": "Mirassol v Athletico Paranaense",
       "matchAr": "ميراسول × أتلتيكو باراناينسي",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4632580,
+      "competitionId": "113",
+      "tournamentEn": "🇧🇷 Brazilian Série A",
+      "tournamentAr": "🇧🇷 الدوري البرازيلي",
+      "matchEn": "Internacional v RB Bragantino",
+      "matchAr": "إنترناسيونال × براغانتينو",
+      "rawIsoTime": "2026-11-29T21:30:00+00:00",
+      "time": "1 - 0 (89')",
+      "rawMinute": 89,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -555,8 +555,8 @@
       "matchEn": "Corinthians v Gremio",
       "matchAr": "كورينثيانز × غريميو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "3 - 1 (84')",
-      "rawMinute": 85,
+      "time": "3 - 1 (85')",
+      "rawMinute": 86,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
