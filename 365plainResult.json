@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795969854284,
+  "timestamp": 1795969872809,
   "matches": [
     {
       "matchId": 4886688,
@@ -66,7 +66,7 @@
       "matchAr": "النادي الصفاقسي (تونس) × بلاك بولز مابوتو (موزمبيق)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -80,7 +80,7 @@
       "matchAr": "الأهلي (مصر) × أول أغسطس (أنغولا)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "1 - 0 (31')",
-      "rawMinute": 31,
+      "rawMinute": 32,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Hoffenheim v Augsburg",
       "matchAr": "هوفنهايم × أوغسبورغ",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -304,7 +304,7 @@
       "matchAr": "تولوز × رين",
       "rawIsoTime": "2026-11-29T16:15:00+00:00",
       "time": "1 - 0 (16')",
-      "rawMinute": 16,
+      "rawMinute": 17,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1438,7 +1438,7 @@
       "matchAr": "الصقر × العروبة",
       "rawIsoTime": "2026-11-29T14:50:00+00:00",
       "time": "0 - 1 (85')",
-      "rawMinute": 85,
+      "rawMinute": 86,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1451,8 +1451,8 @@
       "matchEn": "Copenhagen v Midtjylland",
       "matchAr": "كوبنهاغن × ميتييلاند",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "0 - 0 (71')",
-      "rawMinute": 71,
+      "time": "0 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1479,9 +1479,9 @@
       "matchEn": "Hearts v Celtic",
       "matchAr": "هارتس × سلتيك",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "2 - 1 (75')",
+      "time": "3 - 1 (75')",
       "rawMinute": 75,
-      "homeGoals": 2,
+      "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
     },
@@ -1494,7 +1494,7 @@
       "matchAr": "الحد × الخالدية",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
       "time": "1 - 5 (70')",
-      "rawMinute": 70,
+      "rawMinute": 71,
       "homeGoals": 1,
       "awayGoals": 5,
       "isLive": true
@@ -1508,7 +1508,7 @@
       "matchAr": "النجمة × المحرق",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
       "time": "1 - 3 (69')",
-      "rawMinute": 69,
+      "rawMinute": 70,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -1536,7 +1536,7 @@
       "matchAr": "اتحاد يعقوب المنصور × اتحاد الخميسات",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
       "time": "1 - 1 (75')",
-      "rawMinute": 75,
+      "rawMinute": 76,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1620,7 +1620,7 @@
       "matchAr": "العين × شباب الأهلي",
       "rawIsoTime": "2026-11-29T15:45:00+00:00",
       "time": "1 - 1 (37')",
-      "rawMinute": 37,
+      "rawMinute": 38,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1662,7 +1662,7 @@
       "matchAr": "ستارت × ساربسبورغ 08",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "1 - 0 (31')",
-      "rawMinute": 31,
+      "rawMinute": 32,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1676,7 +1676,7 @@
       "matchAr": "ريد بول سالزبورغ × لاسْك لينتس",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "0 - 1 (30')",
-      "rawMinute": 30,
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1704,7 +1704,7 @@
       "matchAr": "فنربخشة × أرضروم سبور",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1717,8 +1717,8 @@
       "matchEn": "Legia Warszawa v Wieczysta Krakow",
       "matchAr": "ليغيا وارسو × فييتشستا كراكوف",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
