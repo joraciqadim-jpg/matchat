@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795935431760,
+  "timestamp": 1795935494723,
   "matches": [
     {
       "matchId": 4886688,
@@ -632,6 +632,20 @@
       "isLive": false
     },
     {
+      "matchId": 4885461,
+      "competitionId": "618",
+      "tournamentEn": "🇰🇷 South Korean League",
+      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
+      "matchEn": "Ulsan HD v Jeonbuk Hyundai Motors",
+      "matchAr": "أولسان × جيونبوك هيونداي موتورز",
+      "rawIsoTime": "2026-11-29T05:00:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4894632,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -641,8 +655,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -653,24 +667,10 @@
       "matchEn": "Yokohama Marinos v Tokyo",
       "matchAr": "يوكوهاما مارينوس × طوكيو",
       "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4885461,
-      "competitionId": "618",
-      "tournamentEn": "🇰🇷 South Korean League",
-      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
-      "matchEn": "Ulsan HD v Jeonbuk Hyundai Motors",
-      "matchAr": "أولسان × جيونبوك هيونداي موتورز",
-      "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "1 - 2 (90+8')",
-      "rawMinute": 99,
-      "homeGoals": 1,
-      "awayGoals": 2,
       "isLive": true
     },
     {
