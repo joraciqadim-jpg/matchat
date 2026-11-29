@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795983135852,
+  "timestamp": 1795983191899,
   "matches": [
     {
       "matchId": 4886688,
@@ -37,8 +37,8 @@
       "matchEn": "Al Hilal Omdurman (Sudan) v Horoya (Guinea)",
       "matchAr": "الهلال أم درمان (السودان) × حوريا (غينيا)",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 0 (57')",
-      "rawMinute": 57,
+      "time": "0 - 0 (58')",
+      "rawMinute": 58,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "USM Alger (Algeria) v Real Bamako (Mali)",
       "matchAr": "اتحاد الجزائر (الجزائر) × ريال باماكو (مالي)",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 0 (52')",
-      "rawMinute": 52,
+      "time": "0 - 0 (53')",
+      "rawMinute": 53,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Real Sociedad v Sevilla",
       "matchAr": "ريال سوسيداد × إشبيلية",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 1 (9')",
-      "rawMinute": 9,
+      "time": "0 - 1 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Borussia Dortmund v Bayer Leverkusen",
       "matchAr": "بوروسيا دورتموند × باير ليفركوزن",
       "rawIsoTime": "2026-11-29T18:30:00+00:00",
-      "time": "1 - 2 (81')",
-      "rawMinute": 82,
+      "time": "1 - 2 (82')",
+      "rawMinute": 83,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Lyon v Monaco",
       "matchAr": "ليون × موناكو",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
-      "time": "1 - 1 (27')",
-      "rawMinute": 28,
+      "time": "1 - 1 (28')",
+      "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -374,7 +374,7 @@
       "matchAr": "كومو × يوفنتوس",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
       "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Nijmegen v Twente",
       "matchAr": "نيميخن × تفنتي",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "0 - 1 (51')",
-      "rawMinute": 51,
+      "time": "0 - 1 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Vitoria v Santos",
       "matchAr": "فيتوريا × سانتوس",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "1 - 1 (48')",
-      "rawMinute": 48,
+      "time": "1 - 1 (49')",
+      "rawMinute": 49,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Coritiba v Flamengo",
       "matchAr": "كوريتيبا × فلامنغو",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "1 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "1 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1850,6 +1850,20 @@
       "isLive": false
     },
     {
+      "matchId": 4637259,
+      "competitionId": "131",
+      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
+      "tournamentAr": "🇳🇴 الدوري النرويجي",
+      "matchEn": "Viking v Valerenga",
+      "matchAr": "فايكينغ × فاليرينغا",
+      "rawIsoTime": "2026-11-29T18:15:00+00:00",
+      "time": "7 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 7,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4740672,
       "competitionId": "98",
       "tournamentEn": "🇧🇪 Belgian Jupiler Pro League",
@@ -1862,20 +1876,6 @@
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": false
-    },
-    {
-      "matchId": 4637259,
-      "competitionId": "131",
-      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
-      "tournamentAr": "🇳🇴 الدوري النرويجي",
-      "matchEn": "Viking v Valerenga",
-      "matchAr": "فايكينغ × فاليرينغا",
-      "rawIsoTime": "2026-11-29T18:15:00+00:00",
-      "time": "7 - 2 (90+6')",
-      "rawMinute": 97,
-      "homeGoals": 7,
-      "awayGoals": 2,
-      "isLive": true
     },
     {
       "matchId": 4736326,
@@ -1899,8 +1899,8 @@
       "matchEn": "Rosario Central v Barracas Central",
       "matchAr": "روزاريو سنترال × باراكاس سنترال",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 0 (11')",
-      "rawMinute": 11,
+      "time": "0 - 0 (12')",
+      "rawMinute": 12,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1913,8 +1913,8 @@
       "matchEn": "US Touarga v Kawkab Marrakech",
       "matchAr": "اتحاد تواركة × الكوكب المراكشي",
       "rawIsoTime": "2026-11-29T20:00:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
