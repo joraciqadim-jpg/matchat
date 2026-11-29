@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795954237224,
+  "timestamp": 1795954272873,
   "matches": [
     {
       "matchId": 4886688,
@@ -108,7 +108,7 @@
       "matchAr": "إيفرتون × ليفربول",
       "rawIsoTime": "2026-11-29T12:00:00+00:00",
       "time": "0 - 1 (10')",
-      "rawMinute": 10,
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -332,7 +332,7 @@
       "matchAr": "أودينيزي × فيورنتينا",
       "rawIsoTime": "2026-11-29T11:30:00+00:00",
       "time": "1 - 0 (40')",
-      "rawMinute": 40,
+      "rawMinute": 41,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -739,8 +739,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -780,7 +780,7 @@
       "matchAr": "إبيسنتر × تشيركاسي",
       "rawIsoTime": "2026-11-29T11:00:00+00:00",
       "time": "0 - 2 (53')",
-      "rawMinute": 53,
+      "rawMinute": 54,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -793,8 +793,8 @@
       "matchEn": "Goa v Kerala Blasters",
       "matchAr": "غوا × كيرالا بلاسترز",
       "rawIsoTime": "2026-11-29T11:30:00+00:00",
-      "time": "0 - 1 (40')",
-      "rawMinute": 40,
+      "time": "0 - 1 (41')",
+      "rawMinute": 41,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
