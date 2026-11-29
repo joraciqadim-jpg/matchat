@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795918094850,
+  "timestamp": 1795918152098,
   "matches": [
     {
       "matchId": 4886688,
@@ -585,8 +585,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
@@ -611,8 +611,8 @@
       "matchEn": "Instituto Cordoba v River Plate",
       "matchAr": "إنستيتوتو كوردوبا × ريفر بليت",
       "rawIsoTime": "2026-11-29T01:00:00+00:00",
-      "time": "0 - 1 (51')",
-      "rawMinute": 51,
+      "time": "0 - 1 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
