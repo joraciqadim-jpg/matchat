@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795935551706,
+  "timestamp": 1795935665452,
   "matches": [
     {
       "matchId": 4886688,
@@ -655,8 +655,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
@@ -667,8 +667,8 @@
       "matchEn": "Yokohama Marinos v Tokyo",
       "matchAr": "يوكوهاما مارينوس × طوكيو",
       "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "1 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 1 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
