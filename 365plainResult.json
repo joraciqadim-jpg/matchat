@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795935792178,
+  "timestamp": 1795935855866,
   "matches": [
     {
       "matchId": 4886688,
@@ -667,8 +667,8 @@
       "matchEn": "Yokohama Marinos v Tokyo",
       "matchAr": "يوكوهاما مارينوس × طوكيو",
       "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "1 - 1 (90+8')",
-      "rawMinute": 98,
+      "time": "1 - 1 (90+9')",
+      "rawMinute": 99,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -709,11 +709,11 @@
       "matchEn": "Machida Zelvia v Tokyo Verdy",
       "matchAr": "ماتشيدا زيلفيا × طوكيو فيردي",
       "rawIsoTime": "2026-11-29T07:00:00+00:00",
-      "time": "07:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4885460,
