@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795956639030,
+  "timestamp": 1795956673955,
   "matches": [
     {
       "matchId": 4886688,
@@ -767,8 +767,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
@@ -835,7 +835,7 @@
       "matchEn": "STVV v KRC Genk",
       "matchAr": "سينت ترويدن × جينك",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (20')",
+      "time": "0 - 0 (21')",
       "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -849,8 +849,8 @@
       "matchEn": "Damac v Al Jeel",
       "matchAr": "ضمك × الجيل",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -863,8 +863,8 @@
       "matchEn": "Talange v Oberlauterbach",
       "matchAr": "تالانج × أوبرلاوتر باخ",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (17')",
-      "rawMinute": 17,
+      "time": "0 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -877,8 +877,8 @@
       "matchEn": "Rochefort v Stade Bordelais",
       "matchAr": "روشوفور × ستاد بوردليه",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (17')",
-      "rawMinute": 17,
+      "time": "0 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -933,8 +933,8 @@
       "matchEn": "Samail v Al Nahda",
       "matchAr": "سمائل × النهضة",
       "rawIsoTime": "2026-11-29T12:40:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
