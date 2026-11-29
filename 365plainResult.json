@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795964295409,
+  "timestamp": 1795964351822,
   "matches": [
     {
       "matchId": 4886688,
@@ -247,7 +247,7 @@
       "matchEn": "Freiburg v RB Leipzig",
       "matchAr": "فرايبورغ × لايبزيغ",
       "rawIsoTime": "2026-11-29T14:30:00+00:00",
-      "time": "1 - 0 (28')",
+      "time": "1 - 0 (29')",
       "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -443,8 +443,8 @@
       "matchEn": "Feyenoord v Ajax",
       "matchAr": "فاينورد × أياكس",
       "rawIsoTime": "2026-11-29T13:30:00+00:00",
-      "time": "1 - 1 (56')",
-      "rawMinute": 56,
+      "time": "1 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -968,6 +968,20 @@
       "isLive": false
     },
     {
+      "matchId": 4798237,
+      "competitionId": "554",
+      "tournamentEn": "🇹🇳 Tunisian League",
+      "tournamentAr": "🇹🇳 الدوري التونسي",
+      "matchEn": "CS Hammam-Lif v Olympique Béja",
+      "matchAr": "حمام الأنف × الأولمبي الباجي",
+      "rawIsoTime": "2026-11-29T13:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4798238,
       "competitionId": "554",
       "tournamentEn": "🇹🇳 Tunisian League",
@@ -979,6 +993,20 @@
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
+      "isLive": false
+    },
+    {
+      "matchId": 4892440,
+      "competitionId": "559",
+      "tournamentEn": "🇱🇾 Libyan Premier League",
+      "tournamentAr": "🇱🇾 الدوري الليبي",
+      "matchEn": "Al Sadaqa v Khaleej Sirte",
+      "matchAr": "الصداقة × خليج سرت",
+      "rawIsoTime": "2026-11-29T13:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -1031,38 +1059,10 @@
       "matchEn": "Al Shamal v Al Rayyan",
       "matchAr": "الشمال × الريان",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "2 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 2 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4798237,
-      "competitionId": "554",
-      "tournamentEn": "🇹🇳 Tunisian League",
-      "tournamentAr": "🇹🇳 الدوري التونسي",
-      "matchEn": "CS Hammam-Lif v Olympique Béja",
-      "matchAr": "حمام الأنف × الأولمبي الباجي",
-      "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "2 - 1 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4892440,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Al Sadaqa v Khaleej Sirte",
-      "matchAr": "الصداقة × خليج سرت",
-      "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "0 - 0 (90')",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -1073,8 +1073,8 @@
       "matchEn": "SR St Dié Kellermann v Sochaux",
       "matchAr": "إس آر سان ديي كيليرمان × سوشو",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "0 - 0 (90+9')",
-      "rawMinute": 100,
+      "time": "0 - 0 (90+10')",
+      "rawMinute": 101,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1087,8 +1087,8 @@
       "matchEn": "Fredrikstad v Aalesund",
       "matchAr": "فريدريكستاد × أليسوند",
       "rawIsoTime": "2026-11-29T13:30:00+00:00",
-      "time": "1 - 2 (69')",
-      "rawMinute": 69,
+      "time": "1 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1101,8 +1101,8 @@
       "matchEn": "Ried v TSV Hartberg",
       "matchAr": "ريد × هارتبرغ",
       "rawIsoTime": "2026-11-29T13:30:00+00:00",
-      "time": "0 - 0 (69')",
-      "rawMinute": 69,
+      "time": "0 - 0 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1115,8 +1115,8 @@
       "matchEn": "Sturm Graz v WSG Tirol",
       "matchAr": "شتورم غراتس × تيرول",
       "rawIsoTime": "2026-11-29T13:30:00+00:00",
-      "time": "0 - 2 (70')",
-      "rawMinute": 70,
+      "time": "0 - 2 (71')",
+      "rawMinute": 71,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1129,8 +1129,8 @@
       "matchEn": "Stabaek v Odd BK",
       "matchAr": "ستابيِك × أود بي كيه",
       "rawIsoTime": "2026-11-29T13:30:00+00:00",
-      "time": "0 - 1 (71')",
-      "rawMinute": 71,
+      "time": "0 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1143,8 +1143,8 @@
       "matchEn": "Lech Poznan v Pogon",
       "matchAr": "ليخ بوزنان × بوغون",
       "rawIsoTime": "2026-11-29T13:45:00+00:00",
-      "time": "0 - 2 (52')",
-      "rawMinute": 52,
+      "time": "0 - 2 (53')",
+      "rawMinute": 53,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1381,8 +1381,8 @@
       "matchEn": "Sahel v Al Shabab",
       "matchAr": "الساحل × الشباب",
       "rawIsoTime": "2026-11-29T14:20:00+00:00",
-      "time": "0 - 1 (37')",
-      "rawMinute": 37,
+      "time": "0 - 1 (38')",
+      "rawMinute": 38,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1395,7 +1395,7 @@
       "matchEn": "Krylya Sovetov Samara v Dynamo Moscow",
       "matchAr": "كريليا سوفيتوف سامارا × دينامو موسكو",
       "rawIsoTime": "2026-11-29T14:30:00+00:00",
-      "time": "0 - 0 (28')",
+      "time": "0 - 0 (29')",
       "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -1423,8 +1423,8 @@
       "matchEn": "Al-Saqer v Al Oruba",
       "matchAr": "الصقر × العروبة",
       "rawIsoTime": "2026-11-29T14:50:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1535,11 +1535,11 @@
       "matchEn": "Union Yacoub El Mansour v Ittihad Khemisset",
       "matchAr": "اتحاد يعقوب المنصور × اتحاد الخميسات",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "15:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4898445,
@@ -1550,7 +1550,7 @@
       "matchAr": "نانت × نويي لو أوبييه",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
       "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
