@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795976774888,
+  "timestamp": 1795976832388,
   "matches": [
     {
       "matchId": 4886688,
@@ -177,8 +177,8 @@
       "matchEn": "Arsenal v Manchester City",
       "matchAr": "أرسنال × مانشستر سيتي",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "2 - 2 (90+7')",
-      "rawMinute": 97,
+      "time": "2 - 2 (90+8')",
+      "rawMinute": 98,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Hoffenheim v Augsburg",
       "matchAr": "هوفنهايم × أوغسبورغ",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 4 (90')",
-      "rawMinute": 90,
+      "time": "0 - 4 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Roma v Monza",
       "matchAr": "روما × مونزا",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "3 - 0 (65')",
-      "rawMinute": 65,
+      "time": "3 - 0 (66')",
+      "rawMinute": 66,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Gil Vicente v Estoril",
       "matchAr": "جيل فيسنتي × إستوريل",
       "rawIsoTime": "2026-11-29T18:00:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1759,7 +1759,7 @@
       "matchEn": "Al Ahli Benghazi v Al Akhdar",
       "matchAr": "الأهلي بنغازي × الأخضر",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "1 - 0 (78')",
+      "time": "1 - 0 (79')",
       "rawMinute": 79,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -1773,8 +1773,8 @@
       "matchEn": "Al Nasr v Jahra",
       "matchAr": "النصر × الجهراء",
       "rawIsoTime": "2026-11-29T16:35:00+00:00",
-      "time": "2 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1787,8 +1787,8 @@
       "matchEn": "Lokomotiv Moscow v Dynamo Makhachkala",
       "matchAr": "لوكوموتيف موسكو × دينامو مخاشكالا",
       "rawIsoTime": "2026-11-29T16:45:00+00:00",
-      "time": "2 - 1 (78')",
-      "rawMinute": 78,
+      "time": "2 - 1 (79')",
+      "rawMinute": 79,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1801,8 +1801,8 @@
       "matchEn": "Silkeborg v Aarhus",
       "matchAr": "سيلكيبورغ × آرهوس",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "0 - 2 (69')",
-      "rawMinute": 69,
+      "time": "0 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1815,8 +1815,8 @@
       "matchEn": "Zlin v Sparta Praha",
       "matchAr": "زلين × سبارتا براغ",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "0 - 2 (69')",
-      "rawMinute": 69,
+      "time": "0 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1829,8 +1829,8 @@
       "matchEn": "Standard de Liège v Brugge",
       "matchAr": "ستاندار دو لييج × بروج",
       "rawIsoTime": "2026-11-29T17:30:00+00:00",
-      "time": "1 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "1 - 0 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1843,8 +1843,8 @@
       "matchEn": "Mouloudia Oujda v Olympique Safi",
       "matchAr": "مولودية وجدة × أولمبيك آسفي",
       "rawIsoTime": "2026-11-29T18:00:00+00:00",
-      "time": "0 - 1 (25')",
-      "rawMinute": 25,
+      "time": "0 - 1 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1857,8 +1857,8 @@
       "matchEn": "Viking v Valerenga",
       "matchAr": "فايكينغ × فاليرينغا",
       "rawIsoTime": "2026-11-29T18:15:00+00:00",
-      "time": "1 - 0 (11')",
-      "rawMinute": 11,
+      "time": "1 - 0 (12')",
+      "rawMinute": 12,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1871,8 +1871,8 @@
       "matchEn": "Union St. Gilloise v KAA Gent",
       "matchAr": "يونيون سان جيلواز × جنت",
       "rawIsoTime": "2026-11-29T18:15:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
