@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795921834104,
+  "timestamp": 1795928464468,
   "matches": [
     {
       "matchId": 4886688,
@@ -625,11 +625,11 @@
       "matchEn": "América v Monterrey",
       "matchAr": "أمريكا × مونتيري",
       "rawIsoTime": "2026-11-29T03:10:00+00:00",
-      "time": "03:10",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 2 (87')",
+      "rawMinute": 87,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "isLive": true
     },
     {
       "matchId": 4739549,
@@ -667,11 +667,11 @@
       "matchEn": "Ulsan HD v Jeonbuk Hyundai Motors",
       "matchAr": "أولسان × جيونبوك هيونداي موتورز",
       "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739546,
