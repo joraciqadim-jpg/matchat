@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795973534847,
+  "timestamp": 1795973592075,
   "matches": [
     {
       "matchId": 4886688,
@@ -23,9 +23,9 @@
       "matchEn": "Petro Luanda (Angola) v Nouadhibou (Mauritania)",
       "matchAr": "بترو لواندا (أنغولا) × نواذيبو (موريتانيا)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "0 - 0 (73')",
-      "rawMinute": 73,
-      "homeGoals": 0,
+      "time": "1 - 0 (74')",
+      "rawMinute": 74,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -65,8 +65,8 @@
       "matchEn": "CS Sfaxien (Tunisia) v Black Bulls Maputo (Mozambique)",
       "matchAr": "النادي الصفاقسي (تونس) × بلاك بولز مابوتو (موزمبيق)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "1 - 0 (70')",
-      "rawMinute": 70,
+      "time": "1 - 0 (71')",
+      "rawMinute": 71,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -80,7 +80,7 @@
       "matchAr": "الأهلي (مصر) × أول أغسطس (أنغولا)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
       "time": "3 - 0 (67')",
-      "rawMinute": 67,
+      "rawMinute": 68,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Celta Vigo v Villarreal",
       "matchAr": "سيلتا فيغو × فياريال",
       "rawIsoTime": "2026-11-29T17:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Toulouse v Rennes",
       "matchAr": "تولوز × رين",
       "rawIsoTime": "2026-11-29T16:15:00+00:00",
-      "time": "2 - 0 (57')",
-      "rawMinute": 57,
+      "time": "2 - 0 (58')",
+      "rawMinute": 58,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Roma v Monza",
       "matchAr": "روما × مونزا",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "2 - 0 (32')",
-      "rawMinute": 32,
+      "time": "2 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -457,7 +457,7 @@
       "matchEn": "PEC Zwolle v AZ Alkmaar",
       "matchAr": "بي إي سي زفوله × ألكمار",
       "rawIsoTime": "2026-11-29T15:45:00+00:00",
-      "time": "1 - 1 (88')",
+      "time": "1 - 1 (89')",
       "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 1,
@@ -1507,10 +1507,10 @@
       "matchEn": "JSM Laayoune v Chabab Ben Guerir",
       "matchAr": "شباب المسيرة العيون × شباب بن جرير",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "0 - 0 (done)",
+      "time": "3 - 2 (done)",
       "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": 3,
+      "awayGoals": 2,
       "isLive": false
     },
     {
@@ -1605,8 +1605,8 @@
       "matchEn": "Al Seeb v Saham",
       "matchAr": "السيب × صحم",
       "rawIsoTime": "2026-11-29T15:40:00+00:00",
-      "time": "2 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1619,8 +1619,8 @@
       "matchEn": "Al Ain v Shabab Al Ahly",
       "matchAr": "العين × شباب الأهلي",
       "rawIsoTime": "2026-11-29T15:45:00+00:00",
-      "time": "2 - 1 (78')",
-      "rawMinute": 78,
+      "time": "2 - 1 (79')",
+      "rawMinute": 79,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1633,8 +1633,8 @@
       "matchEn": "Sandefjord v Tromso",
       "matchAr": "ساندفيورد × ترومسو",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "1 - 2 (73')",
-      "rawMinute": 73,
+      "time": "1 - 2 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1647,8 +1647,8 @@
       "matchEn": "Brann v Kristiansund",
       "matchAr": "بران × كريستيانسوند",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "1 - 0 (75')",
-      "rawMinute": 75,
+      "time": "1 - 0 (76')",
+      "rawMinute": 76,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1661,8 +1661,8 @@
       "matchEn": "Start v Sarpsborg 08",
       "matchAr": "ستارت × ساربسبورغ 08",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "2 - 1 (75')",
-      "rawMinute": 75,
+      "time": "2 - 1 (76')",
+      "rawMinute": 76,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1675,8 +1675,8 @@
       "matchEn": "Red Bull Salzburg v LASK Linz",
       "matchAr": "ريد بول سالزبورغ × لاسْك لينتس",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "1 - 1 (73')",
-      "rawMinute": 73,
+      "time": "1 - 1 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1689,8 +1689,8 @@
       "matchEn": "Karpaty Lviv v Polissya",
       "matchAr": "كارباتي لفيف × بوليسيا",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "0 - 1 (74')",
-      "rawMinute": 74,
+      "time": "0 - 1 (75')",
+      "rawMinute": 75,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1703,8 +1703,8 @@
       "matchEn": "Fenerbahçe SK v Erzurumspor",
       "matchAr": "فنربخشة × أرضروم سبور",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "2 - 0 (68')",
-      "rawMinute": 69,
+      "time": "2 - 0 (69')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1717,8 +1717,8 @@
       "matchEn": "Legia Warszawa v Wieczysta Krakow",
       "matchAr": "ليغيا وارسو × فييتشستا كراكوف",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "2 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "2 - 0 (46')",
+      "rawMinute": 46,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1787,8 +1787,8 @@
       "matchEn": "Lokomotiv Moscow v Dynamo Makhachkala",
       "matchAr": "لوكوموتيف موسكو × دينامو مخاشكالا",
       "rawIsoTime": "2026-11-29T16:45:00+00:00",
-      "time": "1 - 1 (44')",
-      "rawMinute": 44,
+      "time": "1 - 1 (45')",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1802,7 +1802,7 @@
       "matchAr": "سيلكيبورغ × آرهوس",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
       "time": "0 - 1 (33')",
-      "rawMinute": 33,
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1815,10 +1815,10 @@
       "matchEn": "Zlin v Sparta Praha",
       "matchAr": "زلين × سبارتا براغ",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "0 - 1 (33')",
-      "rawMinute": 33,
+      "time": "0 - 2 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
