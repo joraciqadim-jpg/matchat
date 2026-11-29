@@ -544,6 +544,11 @@
     "countryEn": "Singapore",
     "countryAr": "سنغافورة"
   },
+  "5450": {
+    "nameEn": "Orlando Pirates",
+    "countryEn": "South Africa",
+    "countryAr": "جنوب أفريقيا"
+  },
   "5455": {
     "nameEn": "AS Far Rabat",
     "countryEn": "Morocco",
@@ -624,6 +629,11 @@
     "countryEn": "Thailand",
     "countryAr": "تايلاند"
   },
+  "8200": {
+    "nameEn": "Al Ahly SC",
+    "countryEn": "Egypt",
+    "countryAr": "مصر"
+  },
   "8201": {
     "nameEn": "Zamalek SC",
     "countryEn": "Egypt",
@@ -639,10 +649,20 @@
     "countryEn": "Algeria",
     "countryAr": "الجزائر"
   },
+  "8220": {
+    "nameEn": "USM Alger",
+    "countryEn": "Algeria",
+    "countryAr": "الجزائر"
+  },
   "8225": {
     "nameEn": "CR Belouizdad",
     "countryEn": "Algeria",
     "countryAr": "الجزائر"
+  },
+  "8232": {
+    "nameEn": "CS Sfaxien",
+    "countryEn": "Tunisia",
+    "countryAr": "تونس"
   },
   "8235": {
     "nameEn": "Esperance ST",
@@ -809,6 +829,16 @@
     "countryEn": "Uzbekistan",
     "countryAr": "أوزبكستان"
   },
+  "10464": {
+    "nameEn": "Simba SC",
+    "countryEn": "Tanzania",
+    "countryAr": "تنزانيا"
+  },
+  "10476": {
+    "nameEn": "Horoya AC",
+    "countryEn": "Guinea",
+    "countryAr": "غينيا"
+  },
   "10537": {
     "nameEn": "Azam FC",
     "countryEn": "Tanzania",
@@ -829,6 +859,11 @@
     "countryEn": "Iraq",
     "countryAr": "العراق"
   },
+  "11284": {
+    "nameEn": "Petro Luanda",
+    "countryEn": "Angola",
+    "countryAr": "أنغولا"
+  },
   "12181": {
     "nameEn": "Al Seeb SC",
     "countryEn": "Oman",
@@ -838,6 +873,11 @@
     "nameEn": "Al Nahda",
     "countryEn": "Oman",
     "countryAr": "عُمان"
+  },
+  "12778": {
+    "nameEn": "Al Hilal Omdurman",
+    "countryEn": "Sudan",
+    "countryAr": "السودان"
   },
   "14390": {
     "nameEn": "FC Iberia 1999",
@@ -874,10 +914,25 @@
     "countryEn": "Hong Kong",
     "countryAr": "هونغ كونغ"
   },
+  "18408": {
+    "nameEn": "Primeiro De Agosto",
+    "countryEn": "Angola",
+    "countryAr": "أنغولا"
+  },
   "18957": {
     "nameEn": "Young Africans",
     "countryEn": "Tanzania",
     "countryAr": "تنزانيا"
+  },
+  "18960": {
+    "nameEn": "AS Real Bamako",
+    "countryEn": "Mali",
+    "countryAr": "مالي"
+  },
+  "18964": {
+    "nameEn": "FC Nouadhibou",
+    "countryEn": "Mauritania",
+    "countryAr": "موريتانيا"
   },
   "20457": {
     "nameEn": "Svay Rieng",
@@ -929,6 +984,11 @@
     "countryEn": "azerbaijan",
     "countryAr": "أذربيجان"
   },
+  "50818": {
+    "nameEn": "As Maniema Union",
+    "countryEn": "Democratic Republic of the Congo",
+    "countryAr": "جمهورية الكونغو الديمقراطية"
+  },
   "51307": {
     "nameEn": "Kuching City FC",
     "countryEn": "Malaysia",
@@ -949,6 +1009,11 @@
     "countryEn": "Bahrain",
     "countryAr": "البحرين"
   },
+  "71330": {
+    "nameEn": "Black Bulls Maputo",
+    "countryEn": "Mozambique",
+    "countryAr": "موزمبيق"
+  },
   "72909": {
     "nameEn": "Công An Hà Nội",
     "countryEn": "Vietnam",
@@ -968,5 +1033,10 @@
     "nameEn": "Durban City",
     "countryEn": "South Africa",
     "countryAr": "جنوب أفريقيا"
+  },
+  "82536": {
+    "nameEn": "Singida Black Stars SC",
+    "countryEn": "Tanzania",
+    "countryAr": "تنزانيا"
   }
 }
