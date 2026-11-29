@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795958436412,
+  "timestamp": 1795958471858,
   "matches": [
     {
       "matchId": 4886688,
@@ -107,7 +107,7 @@
       "matchEn": "Everton v Liverpool",
       "matchAr": "إيفرتون × ليفربول",
       "rawIsoTime": "2026-11-29T12:00:00+00:00",
-      "time": "1 - 1 (62')",
+      "time": "1 - 1 (63')",
       "rawMinute": 63,
       "homeGoals": 1,
       "awayGoals": 1,
@@ -793,8 +793,8 @@
       "matchEn": "Kryvbas v Veres Rivne",
       "matchAr": "كريفباس × فيريس ريفنه",
       "rawIsoTime": "2026-11-29T11:00:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 8,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -822,7 +822,7 @@
       "matchAr": "سلافيا براغ × بانيك أوسترافا",
       "rawIsoTime": "2026-11-29T12:00:00+00:00",
       "time": "2 - 2 (64')",
-      "rawMinute": 64,
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -878,7 +878,7 @@
       "matchAr": "تالانج × أوبرلاوتر باخ",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
       "time": "0 - 3 (45+2')",
-      "rawMinute": 47,
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -892,7 +892,7 @@
       "matchAr": "روشوفور × ستاد بوردليه",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
       "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -919,8 +919,8 @@
       "matchEn": "St Paul en Jarez v Chassieu Decines",
       "matchAr": "سان بول أون جاريخ × شاسيو ديسين",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -933,8 +933,8 @@
       "matchEn": "Chambery v Anglet Genets",
       "matchAr": "شامبيري × أنغليه جينيه",
       "rawIsoTime": "2026-11-29T12:30:00+00:00",
-      "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -948,7 +948,7 @@
       "matchAr": "سمائل × النهضة",
       "rawIsoTime": "2026-11-29T12:40:00+00:00",
       "time": "0 - 1 (37')",
-      "rawMinute": 37,
+      "rawMinute": 38,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -989,8 +989,8 @@
       "matchEn": "Luzern v Lugano",
       "matchAr": "لوزيرن × لوغانو",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (20')",
+      "rawMinute": 20,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1003,8 +1003,8 @@
       "matchEn": "Eyupspor v Başakşehir",
       "matchAr": "أيوب سبور × باشاك شهير",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "0 - 1 (21')",
-      "rawMinute": 21,
+      "time": "0 - 1 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1045,7 +1045,7 @@
       "matchEn": "Jeunesse Sportive Omrane v US Monastir",
       "matchAr": "الشبيبة الرياضية بالعمران × الاتحاد المنستيري",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
-      "time": "0 - 1 (20')",
+      "time": "0 - 1 (21')",
       "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 1,
@@ -1074,7 +1074,7 @@
       "matchAr": "إس آر سان ديي كيليرمان × سوشو",
       "rawIsoTime": "2026-11-29T13:00:00+00:00",
       "time": "0 - 0 (18')",
-      "rawMinute": 18,
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
