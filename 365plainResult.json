@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795916951393,
+  "timestamp": 1795917035299,
   "matches": [
     {
       "matchId": 4886688,
@@ -485,8 +485,8 @@
       "matchEn": "Botafogo v Bahia",
       "matchAr": "بوتافوغو × باهيا",
       "rawIsoTime": "2026-11-29T00:00:00+00:00",
-      "time": "1 - 2 (89')",
-      "rawMinute": 90,
+      "time": "1 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -576,20 +576,6 @@
       "isLive": false
     },
     {
-      "matchId": 4898845,
-      "competitionId": "72",
-      "tournamentEn": "🇦🇷 Argentinean Liga Profesional",
-      "tournamentAr": "🇦🇷 الدوري الأرجنتيني",
-      "matchEn": "Velez Sarsfield v Independiente",
-      "matchAr": "فيليز سارسفيلد × إنديبندينتي",
-      "rawIsoTime": "2026-11-28T23:00:00+00:00",
-      "time": "1 - 1 (done)",
-      "rawMinute": 128,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": false
-    },
-    {
       "matchId": 4894632,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -611,8 +597,8 @@
       "matchEn": "Atlas Guadalajara v Toluca",
       "matchAr": "أطلس غوادالاخارا × تولوكا",
       "rawIsoTime": "2026-11-29T01:00:00+00:00",
-      "time": "2 - 0 (45+4')",
-      "rawMinute": 49,
+      "time": "2 - 0 (45+5')",
+      "rawMinute": 50,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
