@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795955124620,
+  "timestamp": 1795955175369,
   "matches": [
     {
       "matchId": 4886688,
@@ -107,9 +107,9 @@
       "matchEn": "Everton v Liverpool",
       "matchAr": "إيفرتون × ليفربول",
       "rawIsoTime": "2026-11-29T12:00:00+00:00",
-      "time": "0 - 1 (25')",
-      "rawMinute": 25,
-      "homeGoals": 0,
+      "time": "1 - 1 (25')",
+      "rawMinute": 26,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -415,8 +415,8 @@
       "matchEn": "ADO Den Haag v Utrecht",
       "matchAr": "أدو دن هاغ × أوتريخت",
       "rawIsoTime": "2026-11-29T11:15:00+00:00",
-      "time": "1 - 3 (49')",
-      "rawMinute": 49,
+      "time": "1 - 3 (50')",
+      "rawMinute": 50,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -739,8 +739,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
@@ -751,8 +751,8 @@
       "matchEn": "Corum v Kocaelispor",
       "matchAr": "تشوروم × كوجالي سبور",
       "rawIsoTime": "2026-11-29T10:30:00+00:00",
-      "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -779,8 +779,8 @@
       "matchEn": "Epicentr v LNZ Cherkasy",
       "matchAr": "إبيسنتر × تشيركاسي",
       "rawIsoTime": "2026-11-29T11:00:00+00:00",
-      "time": "0 - 2 (68')",
-      "rawMinute": 68,
+      "time": "0 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -807,7 +807,7 @@
       "matchEn": "Slavia Praha v Banik Ostrava",
       "matchAr": "سلافيا براغ × بانيك أوسترافا",
       "rawIsoTime": "2026-11-29T12:00:00+00:00",
-      "time": "1 - 1 (25')",
+      "time": "1 - 1 (26')",
       "rawMinute": 26,
       "homeGoals": 1,
       "awayGoals": 1,
