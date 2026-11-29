@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795975095420,
+  "timestamp": 1795975152352,
   "matches": [
     {
       "matchId": 4886688,
@@ -23,8 +23,8 @@
       "matchEn": "Petro Luanda (Angola) v Nouadhibou (Mauritania)",
       "matchAr": "بترو لواندا (أنغولا) × نواذيبو (موريتانيا)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "0 - 0 (90+9')",
-      "rawMinute": 99,
+      "time": "0 - 0 (90+10')",
+      "rawMinute": 100,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Al Ahly (Egypt) v Primeiro De Agosto (Angola)",
       "matchAr": "الأهلي (مصر) × أول أغسطس (أنغولا)",
       "rawIsoTime": "2026-11-29T16:00:00+00:00",
-      "time": "4 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "4 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Arsenal v Manchester City",
       "matchAr": "أرسنال × مانشستر سيتي",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "1 - 2 (69')",
-      "rawMinute": 69,
+      "time": "1 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Celta Vigo v Villarreal",
       "matchAr": "سيلتا فيغو × فياريال",
       "rawIsoTime": "2026-11-29T17:30:00+00:00",
-      "time": "0 - 1 (27')",
-      "rawMinute": 27,
+      "time": "0 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Hoffenheim v Augsburg",
       "matchAr": "هوفنهايم × أوغسبورغ",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 4 (62')",
-      "rawMinute": 62,
+      "time": "0 - 4 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Toulouse v Rennes",
       "matchAr": "تولوز × رين",
       "rawIsoTime": "2026-11-29T16:15:00+00:00",
-      "time": "3 - 0 (82')",
-      "rawMinute": 83,
+      "time": "3 - 0 (84')",
+      "rawMinute": 84,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1717,8 +1717,8 @@
       "matchEn": "Legia Warszawa v Wieczysta Krakow",
       "matchAr": "ليغيا وارسو × فييتشستا كراكوف",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "2 - 0 (70')",
-      "rawMinute": 71,
+      "time": "2 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1731,8 +1731,8 @@
       "matchEn": "Naft Maysan v Al Shorta",
       "matchAr": "نفط ميسان × الشرطة",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (62')",
-      "rawMinute": 62,
+      "time": "0 - 0 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1745,9 +1745,9 @@
       "matchEn": "Duhok v Diyala",
       "matchAr": "دهوك × ديالى",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "4 - 1 (70')",
-      "rawMinute": 70,
-      "homeGoals": 4,
+      "time": "3 - 1 (71')",
+      "rawMinute": 71,
+      "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
     },
@@ -1773,8 +1773,8 @@
       "matchEn": "Al Nasr v Jahra",
       "matchAr": "النصر × الجهراء",
       "rawIsoTime": "2026-11-29T16:35:00+00:00",
-      "time": "2 - 0 (64')",
-      "rawMinute": 64,
+      "time": "2 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1787,8 +1787,8 @@
       "matchEn": "Lokomotiv Moscow v Dynamo Makhachkala",
       "matchAr": "لوكوموتيف موسكو × دينامو مخاشكالا",
       "rawIsoTime": "2026-11-29T16:45:00+00:00",
-      "time": "1 - 1 (50')",
-      "rawMinute": 50,
+      "time": "1 - 1 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1829,8 +1829,8 @@
       "matchEn": "Standard de Liège v Brugge",
       "matchAr": "ستاندار دو لييج × بروج",
       "rawIsoTime": "2026-11-29T17:30:00+00:00",
-      "time": "0 - 0 (18')",
-      "rawMinute": 18,
+      "time": "0 - 0 (19')",
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
