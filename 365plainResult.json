@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795935855866,
+  "timestamp": 1795935924438,
   "matches": [
     {
       "matchId": 4886688,
@@ -618,6 +618,20 @@
       "isLive": false
     },
     {
+      "matchId": 4739549,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Yokohama Marinos v Tokyo",
+      "matchAr": "يوكوهاما مارينوس × طوكيو",
+      "rawIsoTime": "2026-11-29T05:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4739552,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -660,20 +674,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739549,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Yokohama Marinos v Tokyo",
-      "matchAr": "يوكوهاما مارينوس × طوكيو",
-      "rawIsoTime": "2026-11-29T05:00:00+00:00",
-      "time": "1 - 1 (90+9')",
-      "rawMinute": 99,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4739546,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -709,8 +709,8 @@
       "matchEn": "Machida Zelvia v Tokyo Verdy",
       "matchAr": "ماتشيدا زيلفيا × طوكيو فيردي",
       "rawIsoTime": "2026-11-29T07:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
