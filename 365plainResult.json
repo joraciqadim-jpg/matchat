@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795971374714,
+  "timestamp": 1795971432702,
   "matches": [
     {
       "matchId": 4886688,
@@ -177,8 +177,8 @@
       "matchEn": "Arsenal v Manchester City",
       "matchAr": "أرسنال × مانشستر سيتي",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Deportivo La Coruña v Barcelona",
       "matchAr": "ديبورتيفو لاكورونيا × برشلونة",
       "rawIsoTime": "2026-11-29T15:15:00+00:00",
-      "time": "1 - 3 (79')",
-      "rawMinute": 79,
+      "time": "1 - 3 (80')",
+      "rawMinute": 80,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Hoffenheim v Augsburg",
       "matchAr": "هوفنهايم × أوغسبورغ",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 2 (27')",
-      "rawMinute": 27,
+      "time": "0 - 2 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -304,7 +304,7 @@
       "matchAr": "تولوز × رين",
       "rawIsoTime": "2026-11-29T16:15:00+00:00",
       "time": "2 - 0 (42')",
-      "rawMinute": 42,
+      "rawMinute": 43,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "PEC Zwolle v AZ Alkmaar",
       "matchAr": "بي إي سي زفوله × ألكمار",
       "rawIsoTime": "2026-11-29T15:45:00+00:00",
-      "time": "1 - 0 (52')",
-      "rawMinute": 53,
+      "time": "1 - 0 (53')",
+      "rawMinute": 54,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1500,6 +1500,20 @@
       "isLive": false
     },
     {
+      "matchId": 4898345,
+      "competitionId": "5651",
+      "tournamentEn": "🇲🇦 Moroccan Botola 2",
+      "tournamentAr": "🇲🇦 البطولة المغربية 2",
+      "matchEn": "Union Yacoub El Mansour v Ittihad Khemisset",
+      "matchAr": "اتحاد يعقوب المنصور × اتحاد الخميسات",
+      "rawIsoTime": "2026-11-29T15:00:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4898445,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -1521,8 +1535,8 @@
       "matchEn": "Najma v Muharraq",
       "matchAr": "النجمة × المحرق",
       "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "1 - 3 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 3 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -1542,20 +1556,6 @@
       "isLive": true
     },
     {
-      "matchId": 4898345,
-      "competitionId": "5651",
-      "tournamentEn": "🇲🇦 Moroccan Botola 2",
-      "tournamentAr": "🇲🇦 البطولة المغربية 2",
-      "matchEn": "Union Yacoub El Mansour v Ittihad Khemisset",
-      "matchAr": "اتحاد يعقوب المنصور × اتحاد الخميسات",
-      "rawIsoTime": "2026-11-29T15:00:00+00:00",
-      "time": "1 - 2 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4738666,
       "competitionId": "95",
       "tournamentEn": "🇨🇭 Swiss Super League",
@@ -1563,8 +1563,8 @@
       "matchEn": "Thun v St. Gallen",
       "matchAr": "تون × سانت غالن",
       "rawIsoTime": "2026-11-29T15:30:00+00:00",
-      "time": "0 - 0 (68')",
-      "rawMinute": 68,
+      "time": "0 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1577,8 +1577,8 @@
       "matchEn": "Sion v Young Boys",
       "matchAr": "سيون × يونغ بويز",
       "rawIsoTime": "2026-11-29T15:30:00+00:00",
-      "time": "0 - 1 (69')",
-      "rawMinute": 69,
+      "time": "0 - 1 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1591,8 +1591,8 @@
       "matchEn": "Qatar v Shahaniya",
       "matchAr": "قطر × الشحانية",
       "rawIsoTime": "2026-11-29T15:30:00+00:00",
-      "time": "2 - 0 (67')",
-      "rawMinute": 67,
+      "time": "2 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1605,8 +1605,8 @@
       "matchEn": "Al Seeb v Saham",
       "matchAr": "السيب × صحم",
       "rawIsoTime": "2026-11-29T15:40:00+00:00",
-      "time": "2 - 0 (55')",
-      "rawMinute": 55,
+      "time": "2 - 0 (56')",
+      "rawMinute": 56,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1717,8 +1717,8 @@
       "matchEn": "Legia Warszawa v Wieczysta Krakow",
       "matchAr": "ليغيا وارسو × فييتشستا كراكوف",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1731,8 +1731,8 @@
       "matchEn": "Naft Maysan v Al Shorta",
       "matchAr": "نفط ميسان × الشرطة",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1745,8 +1745,8 @@
       "matchEn": "Duhok v Diyala",
       "matchAr": "دهوك × ديالى",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 1 (27')",
-      "rawMinute": 27,
+      "time": "0 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1759,8 +1759,8 @@
       "matchEn": "Al Ahli Benghazi v Al Akhdar",
       "matchAr": "الأهلي بنغازي × الأخضر",
       "rawIsoTime": "2026-11-29T16:30:00+00:00",
-      "time": "0 - 0 (18')",
-      "rawMinute": 18,
+      "time": "0 - 0 (19')",
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1773,8 +1773,8 @@
       "matchEn": "Al Nasr v Jahra",
       "matchAr": "النصر × الجهراء",
       "rawIsoTime": "2026-11-29T16:35:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1787,8 +1787,8 @@
       "matchEn": "Lokomotiv Moscow v Dynamo Makhachkala",
       "matchAr": "لوكوموتيف موسكو × دينامو مخاشكالا",
       "rawIsoTime": "2026-11-29T16:45:00+00:00",
-      "time": "0 - 1 (8')",
-      "rawMinute": 8,
+      "time": "0 - 1 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
