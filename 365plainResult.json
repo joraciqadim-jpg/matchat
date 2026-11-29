@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795913232089,
+  "timestamp": 1795913295041,
   "matches": [
     {
       "matchId": 4886688,
@@ -583,8 +583,8 @@
       "matchEn": "Velez Sarsfield v Independiente",
       "matchAr": "فيليز سارسفيلد × إنديبندينتي",
       "rawIsoTime": "2026-11-28T23:00:00+00:00",
-      "time": "0 - 0 (89')",
-      "rawMinute": 89,
+      "time": "0 - 0 (90')",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -599,8 +599,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
