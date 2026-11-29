@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795986072772,
+  "timestamp": 1795986135589,
   "matches": [
     {
       "matchId": 4886688,
@@ -93,8 +93,8 @@
       "matchEn": "USM Alger (Algeria) v Real Bamako (Mali)",
       "matchAr": "اتحاد الجزائر (الجزائر) × ريال باماكو (مالي)",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "1 - 0 (90+11')",
-      "rawMinute": 101,
+      "time": "1 - 0 (90+12')",
+      "rawMinute": 102,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Lyon v Monaco",
       "matchAr": "ليون × موناكو",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
-      "time": "1 - 1 (56')",
-      "rawMinute": 56,
+      "time": "1 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Como v Juventus",
       "matchAr": "كومو × يوفنتوس",
       "rawIsoTime": "2026-11-29T19:45:00+00:00",
-      "time": "1 - 0 (57')",
-      "rawMinute": 57,
+      "time": "1 - 0 (58')",
+      "rawMinute": 58,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Porto v Sporting CP",
       "matchAr": "بورتو × سبورتينغ لشبونة",
       "rawIsoTime": "2026-11-29T20:30:00+00:00",
-      "time": "2 - 0 (29')",
-      "rawMinute": 29,
+      "time": "2 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -499,11 +499,11 @@
       "matchEn": "Vitoria v Santos",
       "matchAr": "فيتوريا × سانتوس",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "2 - 3 (90+7')",
-      "rawMinute": 97,
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4632579,
@@ -513,8 +513,8 @@
       "matchEn": "Coritiba v Flamengo",
       "matchAr": "كوريتيبا × فلامنغو",
       "rawIsoTime": "2026-11-29T19:00:00+00:00",
-      "time": "2 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 2 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1885,8 +1885,8 @@
       "matchEn": "Jagiellonia v Radomiak Radom",
       "matchAr": "ياغيلونيا × رادومياك رادوم",
       "rawIsoTime": "2026-11-29T19:15:00+00:00",
-      "time": "2 - 1 (87')",
-      "rawMinute": 87,
+      "time": "2 - 1 (88')",
+      "rawMinute": 88,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
