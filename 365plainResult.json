@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795990235595,
+  "timestamp": 1795990272598,
   "matches": [
     {
       "matchId": 4886688,
@@ -527,7 +527,7 @@
       "matchEn": "Internacional v RB Bragantino",
       "matchAr": "إنترناسيونال × براغانتينو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "1 - 0 (39')",
+      "time": "1 - 0 (40')",
       "rawMinute": 40,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -542,7 +542,7 @@
       "matchAr": "ميراسول × أتلتيكو باراناينسي",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
       "time": "2 - 0 (41')",
-      "rawMinute": 41,
+      "rawMinute": 42,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -555,8 +555,8 @@
       "matchEn": "Corinthians v Gremio",
       "matchAr": "كورينثيانز × غريميو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "3 - 0 (38')",
-      "rawMinute": 38,
+      "time": "3 - 0 (39')",
+      "rawMinute": 39,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1341,8 +1341,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
