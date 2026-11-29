@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795947974926,
+  "timestamp": 1795948032401,
   "matches": [
     {
       "matchId": 4886688,
@@ -725,8 +725,8 @@
       "rawIsoTime": "2026-11-29T14:00:00+00:00",
       "time": "14:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": false
     },
     {
@@ -737,8 +737,8 @@
       "matchEn": "Orenburg v Rodina Moscow",
       "matchAr": "أورينبورغ × رودينا موسكو",
       "rawIsoTime": "2026-11-29T10:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
