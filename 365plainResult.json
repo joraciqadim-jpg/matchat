@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795995191783,
+  "timestamp": 1795995255167,
   "matches": [
     {
       "matchId": 4886688,
@@ -555,11 +555,11 @@
       "matchEn": "Corinthians v Gremio",
       "matchAr": "كورينثيانز × غريميو",
       "rawIsoTime": "2026-11-29T21:30:00+00:00",
-      "time": "3 - 1 (90+5')",
-      "rawMinute": 96,
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4632581,
@@ -1927,8 +1927,8 @@
       "matchEn": "Boca Juniors v Gimnasia La Plata",
       "matchAr": "بوكا جونيورز × جيمناسيا لا بلاتا",
       "rawIsoTime": "2026-11-29T23:30:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
