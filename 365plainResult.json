@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795940352002,
+  "timestamp": 1795940435249,
   "matches": [
     {
       "matchId": 4886688,
@@ -709,9 +709,9 @@
       "matchEn": "Machida Zelvia v Tokyo Verdy",
       "matchAr": "ماتشيدا زيلفيا × طوكيو فيردي",
       "rawIsoTime": "2026-11-29T07:00:00+00:00",
-      "time": "2 - 1 (59')",
-      "rawMinute": 60,
-      "homeGoals": 2,
+      "time": "3 - 1 (61')",
+      "rawMinute": 61,
+      "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
     },
@@ -723,8 +723,8 @@
       "matchEn": "Incheon United v Gangwon",
       "matchAr": "إنتشون يونايتد × غانغوون",
       "rawIsoTime": "2026-11-29T07:30:00+00:00",
-      "time": "0 - 1 (45+5')",
-      "rawMinute": 50,
+      "time": "0 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
