@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795978272261,
+  "timestamp": 1795978335284,
   "matches": [
     {
       "matchId": 4886688,
@@ -219,8 +219,8 @@
       "matchEn": "Celta Vigo v Villarreal",
       "matchAr": "سيلتا فيغو × فياريال",
       "rawIsoTime": "2026-11-29T17:30:00+00:00",
-      "time": "1 - 2 (61')",
-      "rawMinute": 61,
+      "time": "1 - 2 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Borussia Dortmund v Bayer Leverkusen",
       "matchAr": "بوروسيا دورتموند × باير ليفركوزن",
       "rawIsoTime": "2026-11-29T18:30:00+00:00",
-      "time": "1 - 0 (21')",
-      "rawMinute": 22,
+      "time": "1 - 0 (22')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -359,9 +359,9 @@
       "matchEn": "Roma v Monza",
       "matchAr": "روما × مونزا",
       "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "3 - 0 (90')",
-      "rawMinute": 90,
-      "homeGoals": 3,
+      "time": "4 - 0 (90+1')",
+      "rawMinute": 91,
+      "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
     },
@@ -1794,6 +1794,20 @@
       "isLive": false
     },
     {
+      "matchId": 4731449,
+      "competitionId": "119",
+      "tournamentEn": "🇩🇰 Danish Superliga",
+      "tournamentAr": "🇩🇰 الدوري الدنماركي",
+      "matchEn": "Silkeborg v Aarhus",
+      "matchAr": "سيلكيبورغ × آرهوس",
+      "rawIsoTime": "2026-11-29T17:00:00+00:00",
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4743843,
       "competitionId": "117",
       "tournamentEn": "🇨🇿 Czech League",
@@ -1806,20 +1820,6 @@
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": false
-    },
-    {
-      "matchId": 4731449,
-      "competitionId": "119",
-      "tournamentEn": "🇩🇰 Danish Superliga",
-      "tournamentAr": "🇩🇰 الدوري الدنماركي",
-      "matchEn": "Silkeborg v Aarhus",
-      "matchAr": "سيلكيبورغ × آرهوس",
-      "rawIsoTime": "2026-11-29T17:00:00+00:00",
-      "time": "0 - 3 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 0,
-      "awayGoals": 3,
-      "isLive": true
     },
     {
       "matchId": 4740674,
@@ -1857,8 +1857,8 @@
       "matchEn": "Viking v Valerenga",
       "matchAr": "فايكينغ × فاليرينغا",
       "rawIsoTime": "2026-11-29T18:15:00+00:00",
-      "time": "3 - 0 (36')",
-      "rawMinute": 36,
+      "time": "3 - 0 (37')",
+      "rawMinute": 37,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1871,8 +1871,8 @@
       "matchEn": "Union St. Gilloise v KAA Gent",
       "matchAr": "يونيون سان جيلواز × جنت",
       "rawIsoTime": "2026-11-29T18:15:00+00:00",
-      "time": "1 - 0 (34')",
-      "rawMinute": 34,
+      "time": "1 - 0 (35')",
+      "rawMinute": 35,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
