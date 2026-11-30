@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796064637515,
+  "timestamp": 1796064671935,
   "matches": [
     {
       "matchId": 4750777,
@@ -23,7 +23,7 @@
       "matchEn": "Lecce v Atalanta",
       "matchAr": "ليتشي × أتلانتا",
       "rawIsoTime": "2026-11-30T17:30:00+00:00",
-      "time": "1 - 2 (59')",
+      "time": "1 - 2 (60')",
       "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 2,
@@ -611,8 +611,8 @@
       "matchEn": "Lillestrom v Ham-kam",
       "matchAr": "ليلستروم × هام كام",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "1 - 0 (45+5')",
-      "rawMinute": 50,
+      "time": "1 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
