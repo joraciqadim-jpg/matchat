@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796069656155,
+  "timestamp": 1796069734868,
   "matches": [
     {
       "matchId": 4750777,
@@ -9,8 +9,8 @@
       "matchEn": "Espanyol v Getafe",
       "matchAr": "إسبانيول × خيتافي",
       "rawIsoTime": "2026-11-30T20:00:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Cagliari v Milan",
       "matchAr": "كالياري × ميلان",
       "rawIsoTime": "2026-11-30T19:45:00+00:00",
-      "time": "0 - 1 (29')",
-      "rawMinute": 29,
+      "time": "0 - 1 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -51,11 +51,11 @@
       "matchEn": "Casa Pia v Braga",
       "matchAr": "كازا بيا × براغا",
       "rawIsoTime": "2026-11-30T20:15:00+00:00",
-      "time": "20:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4757212,
@@ -667,8 +667,8 @@
       "matchEn": "Ittihad Tanger v Hassania Agadir",
       "matchAr": "اتحاد طنجة × حسنية أكادير",
       "rawIsoTime": "2026-11-30T20:00:00+00:00",
-      "time": "0 - 0 (16')",
-      "rawMinute": 16,
+      "time": "0 - 0 (17')",
+      "rawMinute": 17,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
