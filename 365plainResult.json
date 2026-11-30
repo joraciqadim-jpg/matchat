@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796054055702,
+  "timestamp": 1796054124961,
   "matches": [
     {
       "matchId": 4750777,
@@ -254,20 +254,6 @@
       "isLive": false
     },
     {
-      "matchId": 4902398,
-      "competitionId": "5582",
-      "tournamentEn": "🛡️ World Cup U17",
-      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
-      "matchEn": "Belgium v Saudi Arabia",
-      "matchAr": "بلجيكا × السعودية",
-      "rawIsoTime": "2026-11-30T13:30:00+00:00",
-      "time": "2 - 0 (done)",
-      "rawMinute": 90,
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "isLive": false
-    },
-    {
       "matchId": 4865220,
       "competitionId": "6172",
       "tournamentEn": "🇮🇳 Indian Super League",
@@ -436,6 +422,20 @@
       "isLive": false
     },
     {
+      "matchId": 4902398,
+      "competitionId": "5582",
+      "tournamentEn": "🛡️ World Cup U17",
+      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
+      "matchEn": "Belgium v Saudi Arabia",
+      "matchAr": "بلجيكا × السعودية",
+      "rawIsoTime": "2026-11-30T13:30:00+00:00",
+      "time": "2 - 0 (90+16')",
+      "rawMinute": 114,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "isLive": true
+    },
+    {
       "matchId": 4884289,
       "competitionId": "5473",
       "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
@@ -443,8 +443,8 @@
       "matchEn": "Sulaibikhat v Qadisiya Kuwait",
       "matchAr": "الصليبخات × القادسية الكويتي",
       "rawIsoTime": "2026-11-30T14:20:00+00:00",
-      "time": "1 - 3 (72')",
-      "rawMinute": 72,
+      "time": "1 - 3 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Ireland v Ivory Coast",
       "matchAr": "أيرلندا × ساحل العاج",
       "rawIsoTime": "2026-11-30T14:30:00+00:00",
-      "time": "0 - 0 (65')",
-      "rawMinute": 65,
+      "time": "0 - 0 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -569,8 +569,8 @@
       "matchEn": "Al Wehda v Al-Najma",
       "matchAr": "الوحدة × النجمة",
       "rawIsoTime": "2026-11-30T15:15:00+00:00",
-      "time": "0 - 1 (38')",
-      "rawMinute": 38,
+      "time": "0 - 1 (39')",
+      "rawMinute": 39,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Chile v Morocco",
       "matchAr": "تشيلي × المغرب",
       "rawIsoTime": "2026-11-30T15:30:00+00:00",
-      "time": "1 - 1 (23')",
-      "rawMinute": 24,
+      "time": "1 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -597,8 +597,8 @@
       "matchEn": "Spain v Uzbekistan",
       "matchAr": "إسبانيا × أوزبكستان",
       "rawIsoTime": "2026-11-30T15:30:00+00:00",
-      "time": "1 - 0 (23')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
