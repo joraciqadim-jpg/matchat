@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795998431156,
+  "timestamp": 1795998494919,
   "matches": [
     {
       "matchId": 4750777,
@@ -79,11 +79,11 @@
       "matchEn": "Atlético Mineiro v Vasco da Gama",
       "matchAr": "أتلتيكو مينيرو × فاسكو دي غاما",
       "rawIsoTime": "2026-11-29T22:30:00+00:00",
-      "time": "0 - 2 (90+6')",
-      "rawMinute": 96,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4901110,
