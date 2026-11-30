@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796056255005,
+  "timestamp": 1796056271983,
   "matches": [
     {
       "matchId": 4750777,
@@ -541,10 +541,10 @@
       "matchEn": "Ireland v Ivory Coast",
       "matchAr": "أيرلندا × ساحل العاج",
       "rawIsoTime": "2026-11-30T14:30:00+00:00",
-      "time": "1 - 0 (120')",
+      "time": "1 - 1 (120')",
       "rawMinute": 120,
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -555,8 +555,8 @@
       "matchEn": "Mexico v Argentina",
       "matchAr": "المكسيك × الأرجنتين",
       "rawIsoTime": "2026-11-30T15:00:00+00:00",
-      "time": "1 - 2 (71')",
-      "rawMinute": 71,
+      "time": "1 - 2 (72')",
+      "rawMinute": 72,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -639,8 +639,8 @@
       "matchEn": "Fakel Voronezh v Spartak Moscow",
       "matchAr": "فاكيل فورونيج × سبارتاك موسكو",
       "rawIsoTime": "2026-11-30T16:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
