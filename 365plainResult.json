@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796068454945,
+  "timestamp": 1796068524647,
   "matches": [
     {
       "matchId": 4750777,
@@ -37,8 +37,8 @@
       "matchEn": "Cagliari v Milan",
       "matchAr": "كالياري × ميلان",
       "rawIsoTime": "2026-11-30T19:45:00+00:00",
-      "time": "0 - 1 (9')",
-      "rawMinute": 9,
+      "time": "0 - 1 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -590,6 +590,20 @@
       "isLive": false
     },
     {
+      "matchId": 4638375,
+      "competitionId": "131",
+      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
+      "tournamentAr": "🇳🇴 الدوري النرويجي",
+      "matchEn": "Lillestrom v Ham-kam",
+      "matchAr": "ليلستروم × هام كام",
+      "rawIsoTime": "2026-11-30T18:00:00+00:00",
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4736332,
       "competitionId": "153",
       "tournamentEn": "🇵🇱 Polish Ekstraklasa",
@@ -618,20 +632,6 @@
       "isLive": false
     },
     {
-      "matchId": 4638375,
-      "competitionId": "131",
-      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
-      "tournamentAr": "🇳🇴 الدوري النرويجي",
-      "matchEn": "Lillestrom v Ham-kam",
-      "matchAr": "ليلستروم × هام كام",
-      "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "2 - 0 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4731455,
       "competitionId": "119",
       "tournamentEn": "🇩🇰 Danish Superliga",
@@ -639,8 +639,8 @@
       "matchEn": "Odense v Nordsjælland",
       "matchAr": "أودنسه × نوردشيلاند",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "2 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 1 (90+7')",
+      "rawMinute": 98,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -653,8 +653,8 @@
       "matchEn": "Besiktas v Galatasaray",
       "matchAr": "بشكتاش × غلطة سراي",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 1 (90+7')",
+      "rawMinute": 97,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
