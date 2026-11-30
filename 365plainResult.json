@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796061374611,
+  "timestamp": 1796061431145,
   "matches": [
     {
       "matchId": 4750777,
@@ -23,8 +23,8 @@
       "matchEn": "Lecce v Atalanta",
       "matchAr": "ليتشي × أتلانتا",
       "rawIsoTime": "2026-11-30T17:30:00+00:00",
-      "time": "1 - 2 (24')",
-      "rawMinute": 24,
+      "time": "1 - 2 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -464,6 +464,20 @@
       "isLive": false
     },
     {
+      "matchId": 4763736,
+      "competitionId": "78",
+      "tournamentEn": "🇹🇷 Turkish Super Lig",
+      "tournamentAr": "🇹🇷 الدوري التركي الممتاز",
+      "matchEn": "Goztepe v Trabzonspor",
+      "matchAr": "غوزتيبه × طرابزون سبور",
+      "rawIsoTime": "2026-11-30T16:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4800251,
       "competitionId": "554",
       "tournamentEn": "🇹🇳 Tunisian League",
@@ -618,20 +632,6 @@
       "isLive": false
     },
     {
-      "matchId": 4763736,
-      "competitionId": "78",
-      "tournamentEn": "🇹🇷 Turkish Super Lig",
-      "tournamentAr": "🇹🇷 الدوري التركي الممتاز",
-      "matchEn": "Goztepe v Trabzonspor",
-      "matchAr": "غوزتيبه × طرابزون سبور",
-      "rawIsoTime": "2026-11-30T16:00:00+00:00",
-      "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4745471,
       "competitionId": "89",
       "tournamentEn": "🇷🇺 Russian Premier Liga",
@@ -639,7 +639,7 @@
       "matchEn": "Fakel Voronezh v Spartak Moscow",
       "matchAr": "فاكيل فورونيج × سبارتاك موسكو",
       "rawIsoTime": "2026-11-30T16:30:00+00:00",
-      "time": "0 - 0 (66')",
+      "time": "0 - 0 (67')",
       "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -653,8 +653,8 @@
       "matchEn": "Kazma v Fahaheel",
       "matchAr": "كاظمة × الفحيحيل",
       "rawIsoTime": "2026-11-30T16:35:00+00:00",
-      "time": "2 - 1 (64')",
-      "rawMinute": 64,
+      "time": "2 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
