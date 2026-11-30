@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796040255106,
+  "timestamp": 1796040324137,
   "matches": [
     {
       "matchId": 4750777,
@@ -303,11 +303,11 @@
       "matchEn": "Al Anwar v Zulfi",
       "matchAr": "الأنوار × الزلفي",
       "rawIsoTime": "2026-11-30T12:05:00+00:00",
-      "time": "12:05",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4902400,
