@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795998735172,
+  "timestamp": 1795998791841,
   "matches": [
     {
       "matchId": 4750777,
@@ -72,20 +72,6 @@
       "isLive": false
     },
     {
-      "matchId": 4632581,
-      "competitionId": "113",
-      "tournamentEn": "🇧🇷 Brazilian Série A",
-      "tournamentAr": "🇧🇷 الدوري البرازيلي",
-      "matchEn": "Atlético Mineiro v Vasco da Gama",
-      "matchAr": "أتلتيكو مينيرو × فاسكو دي غاما",
-      "rawIsoTime": "2026-11-29T22:30:00+00:00",
-      "time": "0 - 2 (done)",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "isLive": false
-    },
-    {
       "matchId": 4901110,
       "competitionId": "72",
       "tournamentEn": "🇦🇷 Argentinean Liga Profesional",
@@ -93,8 +79,8 @@
       "matchEn": "Boca Juniors v Gimnasia La Plata",
       "matchAr": "بوكا جونيورز × جيمناسيا لا بلاتا",
       "rawIsoTime": "2026-11-29T23:30:00+00:00",
-      "time": "0 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 0 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
