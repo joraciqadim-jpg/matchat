@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796062837254,
+  "timestamp": 1796062872012,
   "matches": [
     {
       "matchId": 4750777,
@@ -23,8 +23,8 @@
       "matchEn": "Lecce v Atalanta",
       "matchAr": "ليتشي × أتلانتا",
       "rawIsoTime": "2026-11-30T17:30:00+00:00",
-      "time": "1 - 2 (45+4')",
-      "rawMinute": 49,
+      "time": "1 - 2 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -640,7 +640,7 @@
       "matchAr": "فاكيل فورونيج × سبارتاك موسكو",
       "rawIsoTime": "2026-11-30T16:30:00+00:00",
       "time": "0 - 0 (90+1')",
-      "rawMinute": 91,
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -653,8 +653,8 @@
       "matchEn": "Kazma v Fahaheel",
       "matchAr": "كاظمة × الفحيحيل",
       "rawIsoTime": "2026-11-30T16:35:00+00:00",
-      "time": "4 - 1 (88')",
-      "rawMinute": 88,
+      "time": "4 - 1 (89')",
+      "rawMinute": 89,
       "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "Lillestrom v Ham-kam",
       "matchAr": "ليلستروم × هام كام",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "1 - 0 (20')",
-      "rawMinute": 20,
+      "time": "1 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -681,8 +681,8 @@
       "matchEn": "Odense v Nordsjælland",
       "matchAr": "أودنسه × نوردشيلاند",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "1 - 0 (20')",
-      "rawMinute": 20,
+      "time": "1 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -709,8 +709,8 @@
       "matchEn": "Besiktas v Galatasaray",
       "matchAr": "بشكتاش × غلطة سراي",
       "rawIsoTime": "2026-11-30T18:00:00+00:00",
-      "time": "0 - 1 (20')",
-      "rawMinute": 20,
+      "time": "0 - 1 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
