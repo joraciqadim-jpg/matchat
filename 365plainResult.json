@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796036471608,
+  "timestamp": 1796040070394,
   "matches": [
     {
       "matchId": 4750777,
@@ -275,11 +275,11 @@
       "matchEn": "Kudrivka v Kharkiv",
       "matchAr": "كودريفكا × خاركوف",
       "rawIsoTime": "2026-11-30T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4900249,
