@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796049191801,
+  "timestamp": 1796049256282,
   "matches": [
     {
       "matchId": 4750777,
@@ -345,9 +345,9 @@
       "matchEn": "Croatia v Uruguay",
       "matchAr": "كرواتيا × الأوروغواي",
       "rawIsoTime": "2026-11-30T12:30:00+00:00",
-      "time": "2 - 3 (120')",
+      "time": "3 - 3 (120')",
       "rawMinute": 120,
-      "homeGoals": 2,
+      "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
     },
@@ -359,8 +359,8 @@
       "matchEn": "Us Biskra v MB Rouisset",
       "matchAr": "اتحاد بسكرة × مولودية الرويسات",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "0 - 0 (72')",
-      "rawMinute": 72,
+      "time": "0 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "JS El Biar v ASO Chlef",
       "matchAr": "شبيبة الأبيار × جمعية الشلف",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "2 - 0 (72')",
-      "rawMinute": 73,
+      "time": "2 - 0 (73')",
+      "rawMinute": 74,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Usm Khenchela v ES Setif",
       "matchAr": "اتحاد مدينة خنشلة × وفاق سطيف",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "0 - 1 (73')",
-      "rawMinute": 73,
+      "time": "0 - 1 (74')",
+      "rawMinute": 74,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Brazil v Mozambique",
       "matchAr": "البرازيل × موزمبيق",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "3 - 0 (74')",
-      "rawMinute": 75,
+      "time": "3 - 0 (75')",
+      "rawMinute": 76,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Belgium v Saudi Arabia",
       "matchAr": "بلجيكا × السعودية",
       "rawIsoTime": "2026-11-30T13:30:00+00:00",
-      "time": "1 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "1 - 0 (46')",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Northeast United v Punjab",
       "matchAr": "نورث إيست يونايتد × البنجاب",
       "rawIsoTime": "2026-11-30T14:00:00+00:00",
-      "time": "1 - 0 (33')",
-      "rawMinute": 33,
+      "time": "1 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Ireland v Ivory Coast",
       "matchAr": "أيرلندا × ساحل العاج",
       "rawIsoTime": "2026-11-30T14:30:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
