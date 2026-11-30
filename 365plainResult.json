@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796068695345,
+  "timestamp": 1796068751899,
   "matches": [
     {
       "matchId": 4750777,
@@ -37,8 +37,8 @@
       "matchEn": "Cagliari v Milan",
       "matchAr": "كالياري × ميلان",
       "rawIsoTime": "2026-11-30T19:45:00+00:00",
-      "time": "0 - 1 (13')",
-      "rawMinute": 13,
+      "time": "0 - 1 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -667,11 +667,11 @@
       "matchEn": "Ittihad Tanger v Hassania Agadir",
       "matchAr": "اتحاد طنجة × حسنية أكادير",
       "rawIsoTime": "2026-11-30T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     }
   ]
 }
