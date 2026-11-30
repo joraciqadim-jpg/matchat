@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796049432261,
+  "timestamp": 1796049495862,
   "matches": [
     {
       "matchId": 4750777,
@@ -359,8 +359,8 @@
       "matchEn": "Us Biskra v MB Rouisset",
       "matchAr": "اتحاد بسكرة × مولودية الرويسات",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "0 - 0 (76')",
-      "rawMinute": 76,
+      "time": "0 - 0 (77')",
+      "rawMinute": 77,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -374,7 +374,7 @@
       "matchAr": "شبيبة الأبيار × جمعية الشلف",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
       "time": "2 - 0 (77')",
-      "rawMinute": 77,
+      "rawMinute": 78,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Usm Khenchela v ES Setif",
       "matchAr": "اتحاد مدينة خنشلة × وفاق سطيف",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "0 - 1 (77')",
-      "rawMinute": 77,
+      "time": "0 - 1 (78')",
+      "rawMinute": 78,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Brazil v Mozambique",
       "matchAr": "البرازيل × موزمبيق",
       "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "3 - 0 (78')",
-      "rawMinute": 79,
+      "time": "3 - 0 (80')",
+      "rawMinute": 80,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Belgium v Saudi Arabia",
       "matchAr": "بلجيكا × السعودية",
       "rawIsoTime": "2026-11-30T13:30:00+00:00",
-      "time": "1 - 0 (49')",
-      "rawMinute": 49,
+      "time": "1 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -429,9 +429,23 @@
       "matchEn": "Northeast United v Punjab",
       "matchAr": "نورث إيست يونايتد × البنجاب",
       "rawIsoTime": "2026-11-30T14:00:00+00:00",
-      "time": "1 - 0 (37')",
-      "rawMinute": 37,
+      "time": "1 - 0 (38')",
+      "rawMinute": 38,
       "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
+    },
+    {
+      "matchId": 4884289,
+      "competitionId": "5473",
+      "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
+      "tournamentAr": "🇰🇼 الدوري الكويتي",
+      "matchEn": "Sulaibikhat v Qadisiya Kuwait",
+      "matchAr": "الصليبخات × القادسية الكويتي",
+      "rawIsoTime": "2026-11-30T14:20:00+00:00",
+      "time": "0 - 0 (16')",
+      "rawMinute": 16,
+      "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
     },
@@ -443,8 +457,8 @@
       "matchEn": "Ireland v Ivory Coast",
       "matchAr": "أيرلندا × ساحل العاج",
       "rawIsoTime": "2026-11-30T14:30:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -638,20 +652,6 @@
       "tournamentAr": "🇰🇼 الدوري الكويتي",
       "matchEn": "Kazma v Fahaheel",
       "matchAr": "كاظمة × الفحيحيل",
-      "rawIsoTime": "2026-11-30T16:40:00+00:00",
-      "time": "16:40",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4884289,
-      "competitionId": "5473",
-      "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
-      "tournamentAr": "🇰🇼 الدوري الكويتي",
-      "matchEn": "Sulaibikhat v Qadisiya Kuwait",
-      "matchAr": "الصليبخات × القادسية الكويتي",
       "rawIsoTime": "2026-11-30T16:40:00+00:00",
       "time": "16:40",
       "rawMinute": 1,
