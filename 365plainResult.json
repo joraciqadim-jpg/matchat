@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796050575626,
+  "timestamp": 1796050631855,
   "matches": [
     {
       "matchId": 4750777,
@@ -181,6 +181,48 @@
       "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 2,
+      "isLive": false
+    },
+    {
+      "matchId": 4890786,
+      "competitionId": "560",
+      "tournamentEn": "🇩🇿 Algerian Ligue 1",
+      "tournamentAr": "🇩🇿 الدوري الجزائري",
+      "matchEn": "Us Biskra v MB Rouisset",
+      "matchAr": "اتحاد بسكرة × مولودية الرويسات",
+      "rawIsoTime": "2026-11-30T13:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4890787,
+      "competitionId": "560",
+      "tournamentEn": "🇩🇿 Algerian Ligue 1",
+      "tournamentAr": "🇩🇿 الدوري الجزائري",
+      "matchEn": "JS El Biar v ASO Chlef",
+      "matchAr": "شبيبة الأبيار × جمعية الشلف",
+      "rawIsoTime": "2026-11-30T13:00:00+00:00",
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4890790,
+      "competitionId": "560",
+      "tournamentEn": "🇩🇿 Algerian Ligue 1",
+      "tournamentAr": "🇩🇿 الدوري الجزائري",
+      "matchEn": "Usm Khenchela v ES Setif",
+      "matchAr": "اتحاد مدينة خنشلة × وفاق سطيف",
+      "rawIsoTime": "2026-11-30T13:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "isLive": false
     },
     {
@@ -366,48 +408,6 @@
       "isLive": false
     },
     {
-      "matchId": 4890786,
-      "competitionId": "560",
-      "tournamentEn": "🇩🇿 Algerian Ligue 1",
-      "tournamentAr": "🇩🇿 الدوري الجزائري",
-      "matchEn": "Us Biskra v MB Rouisset",
-      "matchAr": "اتحاد بسكرة × مولودية الرويسات",
-      "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "0 - 0 (90')",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4890787,
-      "competitionId": "560",
-      "tournamentEn": "🇩🇿 Algerian Ligue 1",
-      "tournamentAr": "🇩🇿 الدوري الجزائري",
-      "matchEn": "JS El Biar v ASO Chlef",
-      "matchAr": "شبيبة الأبيار × جمعية الشلف",
-      "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "2 - 0 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4890790,
-      "competitionId": "560",
-      "tournamentEn": "🇩🇿 Algerian Ligue 1",
-      "tournamentAr": "🇩🇿 الدوري الجزائري",
-      "matchEn": "Usm Khenchela v ES Setif",
-      "matchAr": "اتحاد مدينة خنشلة × وفاق سطيف",
-      "rawIsoTime": "2026-11-30T13:00:00+00:00",
-      "time": "1 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4902398,
       "competitionId": "5582",
       "tournamentEn": "🛡️ World Cup U17",
@@ -415,8 +415,8 @@
       "matchEn": "Belgium v Saudi Arabia",
       "matchAr": "بلجيكا × السعودية",
       "rawIsoTime": "2026-11-30T13:30:00+00:00",
-      "time": "2 - 0 (68')",
-      "rawMinute": 68,
+      "time": "2 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Sulaibikhat v Qadisiya Kuwait",
       "matchAr": "الصليبخات × القادسية الكويتي",
       "rawIsoTime": "2026-11-30T14:20:00+00:00",
-      "time": "1 - 0 (34')",
-      "rawMinute": 34,
+      "time": "1 - 0 (35')",
+      "rawMinute": 35,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -458,7 +458,7 @@
       "matchAr": "أيرلندا × ساحل العاج",
       "rawIsoTime": "2026-11-30T14:30:00+00:00",
       "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
