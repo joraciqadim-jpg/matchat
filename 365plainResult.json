@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796000774709,
+  "timestamp": 1796000832056,
   "matches": [
     {
       "matchId": 4750777,
@@ -79,8 +79,8 @@
       "matchEn": "Boca Juniors v Gimnasia La Plata",
       "matchAr": "بوكا جونيورز × جيمناسيا لا بلاتا",
       "rawIsoTime": "2026-11-29T23:30:00+00:00",
-      "time": "0 - 0 (79')",
-      "rawMinute": 79,
+      "time": "0 - 0 (80')",
+      "rawMinute": 80,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -261,11 +261,11 @@
       "matchEn": "Chivas v Pachuca",
       "matchAr": "تشيفاس × باتشوكا",
       "rawIsoTime": "2026-11-30T01:07:00+00:00",
-      "time": "01:07",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4898889,
