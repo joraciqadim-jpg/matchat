@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796142975599,
+  "timestamp": 1796143031897,
   "matches": [
     {
       "matchId": 4818582,
@@ -310,6 +310,20 @@
       "isLive": false
     },
     {
+      "matchId": 4902387,
+      "competitionId": "5582",
+      "tournamentEn": "🛡️ World Cup U17",
+      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
+      "matchEn": "Greece v Ecuador",
+      "matchAr": "اليونان × الإكوادور",
+      "rawIsoTime": "2026-12-01T14:30:00+00:00",
+      "time": "3 - 2 (done)",
+      "rawMinute": 120,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4816637,
       "competitionId": "5831",
       "tournamentEn": "🇶🇦 Qatari Q League",
@@ -352,20 +366,6 @@
       "isLive": false
     },
     {
-      "matchId": 4902387,
-      "competitionId": "5582",
-      "tournamentEn": "🛡️ World Cup U17",
-      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
-      "matchEn": "Greece v Ecuador",
-      "matchAr": "اليونان × الإكوادور",
-      "rawIsoTime": "2026-12-01T14:30:00+00:00",
-      "time": "2 - 2 (120')",
-      "rawMinute": 120,
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4902388,
       "competitionId": "5582",
       "tournamentEn": "🛡️ World Cup U17",
@@ -373,8 +373,8 @@
       "matchEn": "Egypt v Colombia",
       "matchAr": "مصر × كولومبيا",
       "rawIsoTime": "2026-12-01T15:00:00+00:00",
-      "time": "1 - 1 (79')",
-      "rawMinute": 79,
+      "time": "1 - 1 (80')",
+      "rawMinute": 80,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -387,7 +387,7 @@
       "matchEn": "Venezuela v Algeria",
       "matchAr": "فنزويلا × الجزائر",
       "rawIsoTime": "2026-12-01T15:30:00+00:00",
-      "time": "1 - 0 (48')",
+      "time": "1 - 0 (49')",
       "rawMinute": 49,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -401,7 +401,7 @@
       "matchEn": "France v Uganda",
       "matchAr": "فرنسا × أوغندا",
       "rawIsoTime": "2026-12-01T15:30:00+00:00",
-      "time": "0 - 0 (49')",
+      "time": "0 - 0 (50')",
       "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -430,7 +430,7 @@
       "matchAr": "اتحاد بن عكنون × مولودية وهران",
       "rawIsoTime": "2026-12-01T16:00:00+00:00",
       "time": "0 - 0 (39')",
-      "rawMinute": 39,
+      "rawMinute": 40,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,11 +443,11 @@
       "matchEn": "Kuwait v Salmiyah",
       "matchAr": "الكويت × السالمية",
       "rawIsoTime": "2026-12-01T16:35:00+00:00",
-      "time": "16:35",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4888751,
