@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796138655949,
+  "timestamp": 1796138774513,
   "matches": [
     {
       "matchId": 4818582,
@@ -254,6 +254,20 @@
       "isLive": false
     },
     {
+      "matchId": 4902389,
+      "competitionId": "5582",
+      "tournamentEn": "🛡️ World Cup U17",
+      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
+      "matchEn": "Serbia v China",
+      "matchAr": "صربيا × الصين",
+      "rawIsoTime": "2026-12-01T13:30:00+00:00",
+      "time": "4 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4816634,
       "competitionId": "5831",
       "tournamentEn": "🇶🇦 Qatari Q League",
@@ -310,20 +324,6 @@
       "isLive": false
     },
     {
-      "matchId": 4902389,
-      "competitionId": "5582",
-      "tournamentEn": "🛡️ World Cup U17",
-      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
-      "matchEn": "Serbia v China",
-      "matchAr": "صربيا × الصين",
-      "rawIsoTime": "2026-12-01T13:30:00+00:00",
-      "time": "4 - 2 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 4,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4884291,
       "competitionId": "5473",
       "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
@@ -331,8 +331,8 @@
       "matchEn": "Tadamon v Al Arabi",
       "matchAr": "التضامن × العربي",
       "rawIsoTime": "2026-12-01T14:20:00+00:00",
-      "time": "0 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Egypt v Colombia",
       "matchAr": "مصر × كولومبيا",
       "rawIsoTime": "2026-12-01T15:00:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
