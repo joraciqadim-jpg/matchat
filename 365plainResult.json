@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796083458190,
+  "timestamp": 1796119266246,
   "matches": [
     {
       "matchId": 4818582,
@@ -9,11 +9,11 @@
       "matchEn": "Pohang Steelers (South Korea) v Shanghai Port (China)",
       "matchAr": "بوهانغ ستيلرز (كوريا الجنوبية) × شنغهاي بورت (الصين)",
       "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "10:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4818583,
@@ -23,11 +23,11 @@
       "matchEn": "Vissel Kobe (Japan) v Newcastle Jets (Australia)",
       "matchAr": "فيسيل كوبي (اليابان) × نيوكاسل جيتس (أستراليا)",
       "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "10:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4853979,
@@ -37,11 +37,11 @@
       "matchEn": "Kashiwa Reysol (Japan) v Công An Hà Nội (Vietnam)",
       "matchAr": "كاشيوا ريسول (اليابان) × شرطة هانوي (فيتنام)",
       "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "10:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4818579,
@@ -260,20 +260,6 @@
       "tournamentAr": "🇩🇿 الدوري الجزائري",
       "matchEn": "Olympique Akbou v Cr Temouchent",
       "matchAr": "أولمبيك أقبو × شباب تموشنت",
-      "rawIsoTime": "2026-12-01T13:00:00+00:00",
-      "time": "13:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4892449,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Al Taawun v Tahaddy Benghazi",
-      "matchAr": "التعاون × التحدي بنغازي",
       "rawIsoTime": "2026-12-01T13:00:00+00:00",
       "time": "13:00",
       "rawMinute": 1,
