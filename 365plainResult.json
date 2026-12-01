@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796127254554,
+  "timestamp": 1796127335339,
   "matches": [
     {
       "matchId": 4818582,
@@ -51,11 +51,11 @@
       "matchEn": "Beijing Guoan (China) v Ratchaburi (Thailand)",
       "matchAr": "بكين غوان (الصين) × راتشابوري (تايلاند)",
       "rawIsoTime": "2026-12-01T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4818580,
@@ -65,11 +65,11 @@
       "matchEn": "Buriram United (Thailand) v Kyoto (Japan)",
       "matchAr": "بوريرام يونايتد (تايلاند) × كيوتو (اليابان)",
       "rawIsoTime": "2026-12-01T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4818581,
@@ -79,11 +79,11 @@
       "matchEn": "Johor Darul Ta’zim (Malaysia) v Daejeon Hana Citizen (South Korea)",
       "matchAr": "جوهور دار التعظيم (ماليزيا) × دايجون هانا سيتيزن (كوريا الجنوبية)",
       "rawIsoTime": "2026-12-01T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4902385,
@@ -177,8 +177,8 @@
       "matchEn": "Homs Al Fidaa v Damascus Al Ahli",
       "matchAr": "حمص الفداء × أهلي دمشق",
       "rawIsoTime": "2026-12-01T12:00:00+00:00",
-      "time": "0 - 0 (17')",
-      "rawMinute": 17,
+      "time": "0 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
