@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796125935214,
+  "timestamp": 1796126465581,
   "matches": [
     {
       "matchId": 4818582,
@@ -177,11 +177,11 @@
       "matchEn": "Homs Al Fidaa v Damascus Al Ahli",
       "matchAr": "حمص الفداء × أهلي دمشق",
       "rawIsoTime": "2026-12-01T12:00:00+00:00",
-      "time": "12:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4795538,
