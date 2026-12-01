@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796134872412,
+  "timestamp": 1796134935800,
   "matches": [
     {
       "matchId": 4818582,
@@ -156,6 +156,20 @@
       "isLive": false
     },
     {
+      "matchId": 4795541,
+      "competitionId": "5502",
+      "tournamentEn": "🇸🇦 Saudi First Division",
+      "tournamentAr": "🇸🇦 الدوري السعودي للدرجة الأولى",
+      "matchEn": "Al-Jndal v Jeddah",
+      "matchAr": "الجندل × جدة",
+      "rawIsoTime": "2026-12-01T12:25:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4822176,
       "competitionId": "5501",
       "tournamentEn": "🏆 Saudi King's Cup",
@@ -233,24 +247,10 @@
       "matchEn": "Al Ta'i v Al Jabalain",
       "matchAr": "الطائي × الجبلين",
       "rawIsoTime": "2026-12-01T12:20:00+00:00",
-      "time": "1 - 2 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 2 (90+7')",
+      "rawMinute": 97,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4795541,
-      "competitionId": "5502",
-      "tournamentEn": "🇸🇦 Saudi First Division",
-      "tournamentAr": "🇸🇦 الدوري السعودي للدرجة الأولى",
-      "matchEn": "Al-Jndal v Jeddah",
-      "matchAr": "الجندل × جدة",
-      "rawIsoTime": "2026-12-01T12:25:00+00:00",
-      "time": "0 - 0 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 0,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -261,8 +261,8 @@
       "matchEn": "Australia v Senegal",
       "matchAr": "أستراليا × السنغال",
       "rawIsoTime": "2026-12-01T12:30:00+00:00",
-      "time": "0 - 2 (90+4')",
-      "rawMinute": 95,
+      "time": "0 - 2 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Mali v Dominican Republic",
       "matchAr": "مالي × جمهورية الدومينيكان",
       "rawIsoTime": "2026-12-01T12:30:00+00:00",
-      "time": "3 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "3 - 1 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Olympique Akbou v Cr Temouchent",
       "matchAr": "أولمبيك أقبو × شباب تموشنت",
       "rawIsoTime": "2026-12-01T13:00:00+00:00",
-      "time": "1 - 0 (61')",
-      "rawMinute": 61,
+      "time": "1 - 0 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "South Korea v Japan",
       "matchAr": "كوريا الجنوبية × اليابان",
       "rawIsoTime": "2026-12-01T13:00:00+00:00",
-      "time": "0 - 1 (63')",
-      "rawMinute": 63,
+      "time": "0 - 1 (64')",
+      "rawMinute": 64,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -332,7 +332,7 @@
       "matchAr": "التضامن × العربي",
       "rawIsoTime": "2026-12-01T14:20:00+00:00",
       "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
