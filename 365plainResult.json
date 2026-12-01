@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796158695372,
+  "timestamp": 1796158751783,
   "matches": [
     {
       "matchId": 4818582,
@@ -149,8 +149,8 @@
       "matchEn": "Borussia Mönchengladbach v SV Darmstadt 98",
       "matchAr": "بوروسيا مونشنغلادباخ × دارمشتات 98",
       "rawIsoTime": "2026-12-01T19:45:00+00:00",
-      "time": "0 - 1 (55')",
-      "rawMinute": 55,
+      "time": "0 - 1 (56')",
+      "rawMinute": 56,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Bayern Munich v Hertha Berlin",
       "matchAr": "بايرن ميونخ × هيرتا برلين",
       "rawIsoTime": "2026-12-01T19:45:00+00:00",
-      "time": "3 - 1 (55')",
-      "rawMinute": 55,
+      "time": "3 - 1 (56')",
+      "rawMinute": 56,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -590,6 +590,20 @@
       "isLive": false
     },
     {
+      "matchId": 4899393,
+      "competitionId": "13",
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Albacete v Las Palmas",
+      "matchAr": "ألباسيتي × لاس بالماس",
+      "rawIsoTime": "2026-12-01T19:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4887735,
       "competitionId": "59",
       "tournamentEn": "🏆 Dutch KNVB Cup",
@@ -597,8 +611,8 @@
       "matchEn": "Willem II v Excelsior",
       "matchAr": "فيلم الثاني × إكسلسيور",
       "rawIsoTime": "2026-12-01T19:00:00+00:00",
-      "time": "1 - 1 (93')",
-      "rawMinute": 93,
+      "time": "1 - 1 (94')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -611,8 +625,8 @@
       "matchEn": "AFC v Purmersteijn",
       "matchAr": "إيه إف سي × بورمرستاين",
       "rawIsoTime": "2026-12-01T19:00:00+00:00",
-      "time": "2 - 2 (93')",
-      "rawMinute": 93,
+      "time": "2 - 2 (94')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -626,22 +640,8 @@
       "matchAr": "بونفيرادينا × أندورا",
       "rawIsoTime": "2026-12-01T19:00:00+00:00",
       "time": "0 - 1 (93')",
-      "rawMinute": 93,
+      "rawMinute": 94,
       "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4899393,
-      "competitionId": "13",
-      "tournamentEn": "🏆 Spanish Copa del Rey",
-      "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Albacete v Las Palmas",
-      "matchAr": "ألباسيتي × لاس بالماس",
-      "rawIsoTime": "2026-12-01T19:00:00+00:00",
-      "time": "2 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
     },
