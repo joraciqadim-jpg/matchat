@@ -1,6 +1,20 @@
 {
-  "timestamp": 1796125751915,
+  "timestamp": 1796125832616,
   "matches": [
+    {
+      "matchId": 4853979,
+      "competitionId": "623",
+      "tournamentEn": "🛡️ AFC Champions League Elite",
+      "tournamentAr": "🛡️ دوري أبطال آسيا للنخبة",
+      "matchEn": "Kashiwa Reysol (Japan) v Công An Hà Nội (Vietnam)",
+      "matchAr": "كاشيوا ريسول (اليابان) × شرطة هانوي (فيتنام)",
+      "rawIsoTime": "2026-12-01T10:00:00+00:00",
+      "time": "5 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "isLive": false
+    },
     {
       "matchId": 4818582,
       "competitionId": "623",
@@ -9,8 +23,8 @@
       "matchEn": "Pohang Steelers (South Korea) v Shanghai Port (China)",
       "matchAr": "بوهانغ ستيلرز (كوريا الجنوبية) × شنغهاي بورت (الصين)",
       "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "2 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -23,23 +37,9 @@
       "matchEn": "Vissel Kobe (Japan) v Newcastle Jets (Australia)",
       "matchAr": "فيسيل كوبي (اليابان) × نيوكاسل جيتس (أستراليا)",
       "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "1 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4853979,
-      "competitionId": "623",
-      "tournamentEn": "🛡️ AFC Champions League Elite",
-      "tournamentAr": "🛡️ دوري أبطال آسيا للنخبة",
-      "matchEn": "Kashiwa Reysol (Japan) v Công An Hà Nội (Vietnam)",
-      "matchAr": "كاشيوا ريسول (اليابان) × شرطة هانوي (فيتنام)",
-      "rawIsoTime": "2026-12-01T10:00:00+00:00",
-      "time": "5 - 0 (90+1')",
-      "rawMinute": 92,
-      "homeGoals": 5,
       "awayGoals": 0,
       "isLive": true
     },
