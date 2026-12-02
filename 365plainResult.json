@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796220494771,
+  "timestamp": 1796220552470,
   "matches": [
     {
       "matchId": 4818578,
@@ -51,11 +51,11 @@
       "matchEn": "Thai Port (Thailand) v Kashima Antlers (Japan)",
       "matchAr": "تاي بورت (تايلاند) × كاشيما أنتلرز (اليابان)",
       "rawIsoTime": "2026-12-02T12:15:00+00:00",
-      "time": "1 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741974,
@@ -429,7 +429,7 @@
       "matchEn": "Al-Athad Misrata v Al Bashaer",
       "matchAr": "الاتحاد مصراتة × البشائر",
       "rawIsoTime": "2026-12-02T13:30:00+00:00",
-      "time": "0 - 0 (30')",
+      "time": "0 - 0 (31')",
       "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
