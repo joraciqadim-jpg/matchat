@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796239992608,
+  "timestamp": 1796240056808,
   "matches": [
     {
       "matchId": 4818578,
@@ -65,8 +65,8 @@
       "matchEn": "Manchester City v Leeds United",
       "matchAr": "مانشستر سيتي × ليدز يونايتد",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Liverpool v Sunderland",
       "matchAr": "ليفربول × سندرلاند",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Hull City v Nottingham Forest",
       "matchAr": "هال سيتي × نوتنغهام فورست",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Chelsea v Crystal Palace",
       "matchAr": "تشيلسي × كريستال بالاس",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Real Sociedad v Real Madrid",
       "matchAr": "ريال سوسيداد × ريال مدريد",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "0 - 3 (75')",
-      "rawMinute": 75,
+      "time": "0 - 3 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Bayer Leverkusen v RB Leipzig",
       "matchAr": "باير ليفركوزن × لايبزيغ",
       "rawIsoTime": "2026-12-02T17:00:00+00:00",
-      "time": "4 - 5 (120+1')",
-      "rawMinute": 121,
+      "time": "4 - 5 (120+2')",
+      "rawMinute": 122,
       "homeGoals": 4,
       "awayGoals": 5,
       "isLive": true
@@ -450,6 +450,20 @@
       "isLive": false
     },
     {
+      "matchId": 4887739,
+      "competitionId": "59",
+      "tournamentEn": "🏆 Dutch KNVB Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
+      "matchEn": "Heerenveen v De Treffers",
+      "matchAr": "هيرنفين × دي تريفيرس",
+      "rawIsoTime": "2026-12-02T17:45:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4748750,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -471,24 +485,10 @@
       "matchEn": "AD Ceuta v Cadiz",
       "matchAr": "أتلتيكو سبتة × قادش",
       "rawIsoTime": "2026-12-02T17:30:00+00:00",
-      "time": "1 - 1 (96')",
-      "rawMinute": 96,
+      "time": "1 - 1 (97')",
+      "rawMinute": 97,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4887739,
-      "competitionId": "59",
-      "tournamentEn": "🏆 Dutch KNVB Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
-      "matchEn": "Heerenveen v De Treffers",
-      "matchAr": "هيرنفين × دي تريفيرس",
-      "rawIsoTime": "2026-12-02T17:45:00+00:00",
-      "time": "3 - 0 (90+1')",
-      "rawMinute": 92,
-      "homeGoals": 3,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -499,8 +499,8 @@
       "matchEn": "Portugalete v Deportivo La Coruña",
       "matchAr": "بورتوغاليتِه × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "2 - 3 (69')",
-      "rawMinute": 69,
+      "time": "2 - 3 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sant Andreu v Eibar",
       "matchAr": "سانت أندرو × إيبار",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "2 - 0 (73')",
-      "rawMinute": 73,
+      "time": "2 - 0 (74')",
+      "rawMinute": 74,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -527,8 +527,8 @@
       "matchEn": "Eindhoven v Quick Boys",
       "matchAr": "آيندهوفن × كويك بويز",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Zamora v Real Valladolid",
       "matchAr": "زامورا × ريال بلد الوليد",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 0 (33')",
-      "rawMinute": 33,
+      "time": "0 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -555,8 +555,8 @@
       "matchEn": "Cultural Leonesa v Castellon",
       "matchAr": "كولتورال ليونيسا × كاستيون",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 0 (33')",
-      "rawMinute": 33,
+      "time": "0 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -569,8 +569,8 @@
       "matchEn": "Mirandes v CD Leganés",
       "matchAr": "ميرانديس × ليغانيس",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 3 (32')",
-      "rawMinute": 32,
+      "time": "0 - 3 (33')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Sabadell v Sporting Gijon",
       "matchAr": "ساباديل × سبورتينغ خيخون",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 1 (33')",
-      "rawMinute": 33,
+      "time": "0 - 1 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -597,10 +597,10 @@
       "matchEn": "CD Eldense v Tenerife",
       "matchAr": "نادي إلدينسي × تينيريفي",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 0 (32')",
-      "rawMinute": 32,
+      "time": "0 - 1 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -611,8 +611,8 @@
       "matchEn": "Almeria v Granada",
       "matchAr": "ألميريا × غرناطة",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 2 (33')",
-      "rawMinute": 33,
+      "time": "0 - 2 (35')",
+      "rawMinute": 35,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
