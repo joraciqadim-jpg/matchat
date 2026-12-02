@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796248631671,
+  "timestamp": 1796248694255,
   "matches": [
     {
       "matchId": 4818578,
@@ -121,8 +121,8 @@
       "matchEn": "Newcastle United v Manchester United",
       "matchAr": "نيوكاسل يونايتد × مانشستر يونايتد",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "2 - 0 (85')",
-      "rawMinute": 85,
+      "time": "2 - 0 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -135,8 +135,8 @@
       "matchEn": "Brentford v Arsenal",
       "matchAr": "برينتفورد × أرسنال",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "0 - 1 (84')",
-      "rawMinute": 85,
+      "time": "0 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Aston Villa v Everton",
       "matchAr": "أستون فيلا × إيفرتون",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "2 - 1 (82')",
-      "rawMinute": 83,
+      "time": "2 - 1 (84')",
+      "rawMinute": 84,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Bournemouth v Brighton",
       "matchAr": "بورنموث × برايتون",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "0 - 0 (86')",
-      "rawMinute": 86,
+      "time": "0 - 0 (87')",
+      "rawMinute": 87,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Barcelona v Atletico Madrid",
       "matchAr": "برشلونة × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-02T20:30:00+00:00",
-      "time": "2 - 0 (66')",
-      "rawMinute": 67,
+      "time": "2 - 0 (67')",
+      "rawMinute": 68,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Arosa v Celta Vigo",
       "matchAr": "أروسا × سيلتا فيغو",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "1 - 0 (90+11')",
-      "rawMinute": 101,
+      "time": "1 - 0 (90+12')",
+      "rawMinute": 102,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -751,10 +751,10 @@
       "matchEn": "Rayo Majadahonda v Mallorca",
       "matchAr": "رايو ماخاداهوندا × مايوركا",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "0 - 0 (91')",
-      "rawMinute": 91,
+      "time": "0 - 1 (92')",
+      "rawMinute": 92,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     }
   ]
