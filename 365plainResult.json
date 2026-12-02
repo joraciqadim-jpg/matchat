@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796249472358,
+  "timestamp": 1796249535685,
   "matches": [
     {
       "matchId": 4818578,
@@ -191,8 +191,8 @@
       "matchEn": "Barcelona v Atletico Madrid",
       "matchAr": "برشلونة × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-02T20:30:00+00:00",
-      "time": "2 - 0 (80')",
-      "rawMinute": 81,
+      "time": "2 - 0 (81')",
+      "rawMinute": 82,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Rayo Majadahonda v Mallorca",
       "matchAr": "رايو ماخاداهوندا × مايوركا",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "0 - 1 (105')",
-      "rawMinute": 105,
+      "time": "0 - 1 (105+1')",
+      "rawMinute": 106,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
