@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796248751601,
+  "timestamp": 1796248863326,
   "matches": [
     {
       "matchId": 4818578,
@@ -121,10 +121,10 @@
       "matchEn": "Newcastle United v Manchester United",
       "matchAr": "نيوكاسل يونايتد × مانشستر يونايتد",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "2 - 0 (87')",
-      "rawMinute": 87,
+      "time": "2 - 1 (89')",
+      "rawMinute": 89,
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -135,9 +135,9 @@
       "matchEn": "Brentford v Arsenal",
       "matchAr": "برينتفورد × أرسنال",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "0 - 1 (87')",
-      "rawMinute": 87,
-      "homeGoals": 0,
+      "time": "1 - 1 (88')",
+      "rawMinute": 88,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -149,8 +149,8 @@
       "matchEn": "Aston Villa v Everton",
       "matchAr": "أستون فيلا × إيفرتون",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "2 - 1 (84')",
-      "rawMinute": 85,
+      "time": "2 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Bournemouth v Brighton",
       "matchAr": "بورنموث × برايتون",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "0 - 0 (88')",
-      "rawMinute": 88,
+      "time": "0 - 0 (90')",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Barcelona v Atletico Madrid",
       "matchAr": "برشلونة × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-02T20:30:00+00:00",
-      "time": "2 - 0 (68')",
-      "rawMinute": 69,
+      "time": "2 - 0 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Rayo Majadahonda v Mallorca",
       "matchAr": "رايو ماخاداهوندا × مايوركا",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "0 - 1 (93')",
-      "rawMinute": 93,
+      "time": "0 - 1 (94')",
+      "rawMinute": 95,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
