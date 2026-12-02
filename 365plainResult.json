@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796241191787,
+  "timestamp": 1796241255924,
   "matches": [
     {
       "matchId": 4818578,
@@ -65,8 +65,8 @@
       "matchEn": "Manchester City v Leeds United",
       "matchAr": "مانشستر سيتي × ليدز يونايتد",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Liverpool v Sunderland",
       "matchAr": "ليفربول × سندرلاند",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "1 - 0 (24')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Hull City v Nottingham Forest",
       "matchAr": "هال سيتي × نوتنغهام فورست",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Chelsea v Crystal Palace",
       "matchAr": "تشيلسي × كريستال بالاس",
       "rawIsoTime": "2026-12-02T19:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Eintracht Frankfurt v Borussia Dortmund",
       "matchAr": "أينتراخت فرانكفورت × بوروسيا دورتموند",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "VfL Bochum v Augsburg",
       "matchAr": "بوخوم × أوغسبورغ",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -464,6 +464,20 @@
       "isLive": false
     },
     {
+      "matchId": 4899378,
+      "competitionId": "13",
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Sant Andreu v Eibar",
+      "matchAr": "سانت أندرو × إيبار",
+      "rawIsoTime": "2026-12-02T18:00:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4748750,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -485,8 +499,8 @@
       "matchEn": "AD Ceuta v Cadiz",
       "matchAr": "أتلتيكو سبتة × قادش",
       "rawIsoTime": "2026-12-02T17:30:00+00:00",
-      "time": "1 - 1 (113')",
-      "rawMinute": 113,
+      "time": "1 - 1 (114')",
+      "rawMinute": 114,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -499,24 +513,10 @@
       "matchEn": "Portugalete v Deportivo La Coruña",
       "matchAr": "بورتوغاليتِه × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "2 - 3 (88')",
-      "rawMinute": 89,
+      "time": "2 - 3 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 3,
-      "isLive": true
-    },
-    {
-      "matchId": 4899378,
-      "competitionId": "13",
-      "tournamentEn": "🏆 Spanish Copa del Rey",
-      "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Sant Andreu v Eibar",
-      "matchAr": "سانت أندرو × إيبار",
-      "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 3,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -527,8 +527,8 @@
       "matchEn": "Eindhoven v Quick Boys",
       "matchAr": "آيندهوفن × كويك بويز",
       "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "0 - 0 (42')",
-      "rawMinute": 42,
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "St. Johnstone v St. Mirren",
       "matchAr": "سانت جونستون × سانت ميرين",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 1 (8')",
-      "rawMinute": 8,
+      "time": "0 - 1 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -639,8 +639,8 @@
       "matchEn": "Rangers v Dundee United",
       "matchAr": "رينجرز × دندي يونايتد",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -653,8 +653,8 @@
       "matchEn": "Kilmarnock v Hibernian",
       "matchAr": "كيلمارنوك × هيبرنيان",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 8,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -667,9 +667,9 @@
       "matchEn": "Hearts v Aberdeen",
       "matchAr": "هارتس × أبردين",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
-      "homeGoals": 0,
+      "time": "1 - 0 (8')",
+      "rawMinute": 8,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -681,8 +681,8 @@
       "matchEn": "Falkirk v Motherwell",
       "matchAr": "فالكرِك × ماذرويل",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -695,8 +695,8 @@
       "matchEn": "Dundee v Celtic",
       "matchAr": "دندي × سلتيك",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 8,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
