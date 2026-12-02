@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796237351363,
+  "timestamp": 1796237435182,
   "matches": [
     {
       "matchId": 4818578,
@@ -205,8 +205,8 @@
       "matchEn": "Bayer Leverkusen v RB Leipzig",
       "matchAr": "باير ليفركوزن × لايبزيغ",
       "rawIsoTime": "2026-12-02T17:00:00+00:00",
-      "time": "3 - 3 (89')",
-      "rawMinute": 89,
+      "time": "3 - 3 (90')",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Kaiserslautern v Freiburg",
       "matchAr": "كايزرسلاوترن × فرايبورغ",
       "rawIsoTime": "2026-12-02T17:00:00+00:00",
-      "time": "1 - 2 (90+1')",
-      "rawMinute": 92,
+      "time": "1 - 2 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -321,6 +321,20 @@
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4743871,
+      "competitionId": "117",
+      "tournamentEn": "🇨🇿 Czech League",
+      "tournamentAr": "🇨🇿 الدوري التشيكي",
+      "matchEn": "Slovan Liberec v Banik Ostrava",
+      "matchAr": "سلوفان ليبيريتس × بانيك أوسترافا",
+      "rawIsoTime": "2026-12-02T17:00:00+00:00",
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 1,
       "isLive": false
     },
     {
@@ -450,20 +464,6 @@
       "isLive": true
     },
     {
-      "matchId": 4743871,
-      "competitionId": "117",
-      "tournamentEn": "🇨🇿 Czech League",
-      "tournamentAr": "🇨🇿 الدوري التشيكي",
-      "matchEn": "Slovan Liberec v Banik Ostrava",
-      "matchAr": "سلوفان ليبيريتس × بانيك أوسترافا",
-      "rawIsoTime": "2026-12-02T17:00:00+00:00",
-      "time": "3 - 2 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 3,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4899400,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -471,8 +471,8 @@
       "matchEn": "AD Ceuta v Cadiz",
       "matchAr": "أتلتيكو سبتة × قادش",
       "rawIsoTime": "2026-12-02T17:30:00+00:00",
-      "time": "1 - 0 (60')",
-      "rawMinute": 60,
+      "time": "1 - 0 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Heerenveen v De Treffers",
       "matchAr": "هيرنفين × دي تريفيرس",
       "rawIsoTime": "2026-12-02T17:45:00+00:00",
-      "time": "2 - 0 (47')",
-      "rawMinute": 47,
+      "time": "2 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Portugalete v Deportivo La Coruña",
       "matchAr": "بورتوغاليتِه × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "2 - 2 (45+3')",
-      "rawMinute": 48,
+      "time": "2 - 2 (45+4')",
+      "rawMinute": 50,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sant Andreu v Eibar",
       "matchAr": "سانت أندرو × إيبار",
       "rawIsoTime": "2026-12-02T18:00:00+00:00",
-      "time": "2 - 0 (45+4')",
-      "rawMinute": 49,
+      "time": "2 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
