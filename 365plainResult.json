@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796247635693,
+  "timestamp": 1796247671331,
   "matches": [
     {
       "matchId": 4818578,
@@ -121,8 +121,8 @@
       "matchEn": "Newcastle United v Manchester United",
       "matchAr": "نيوكاسل يونايتد × مانشستر يونايتد",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "1 - 0 (68')",
-      "rawMinute": 68,
+      "time": "1 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -135,8 +135,8 @@
       "matchEn": "Brentford v Arsenal",
       "matchAr": "برينتفورد × أرسنال",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "0 - 1 (68')",
-      "rawMinute": 68,
+      "time": "0 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Aston Villa v Everton",
       "matchAr": "أستون فيلا × إيفرتون",
       "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "1 - 1 (66')",
-      "rawMinute": 66,
+      "time": "1 - 1 (67')",
+      "rawMinute": 67,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Barcelona v Atletico Madrid",
       "matchAr": "برشلونة × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-02T20:30:00+00:00",
-      "time": "1 - 0 (50')",
-      "rawMinute": 50,
+      "time": "1 - 0 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "VfL Bochum v Augsburg",
       "matchAr": "بوخوم × أوغسبورغ",
       "rawIsoTime": "2026-12-02T19:45:00+00:00",
-      "time": "1 - 2 (90')",
-      "rawMinute": 90,
+      "time": "1 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -548,6 +548,20 @@
       "isLive": false
     },
     {
+      "matchId": 4899384,
+      "competitionId": "13",
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Mirandes v CD Leganés",
+      "matchAr": "ميرانديس × ليغانيس",
+      "rawIsoTime": "2026-12-02T19:00:00+00:00",
+      "time": "5 - 4 (done)",
+      "rawMinute": 120,
+      "homeGoals": 5,
+      "awayGoals": 4,
+      "isLive": false
+    },
+    {
       "matchId": 4899385,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -688,20 +702,6 @@
       "isLive": true
     },
     {
-      "matchId": 4899384,
-      "competitionId": "13",
-      "tournamentEn": "🏆 Spanish Copa del Rey",
-      "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Mirandes v CD Leganés",
-      "matchAr": "ميرانديس × ليغانيس",
-      "rawIsoTime": "2026-12-02T19:00:00+00:00",
-      "time": "5 - 4 (120+2')",
-      "rawMinute": 122,
-      "homeGoals": 5,
-      "awayGoals": 4,
-      "isLive": true
-    },
-    {
       "matchId": 4887734,
       "competitionId": "59",
       "tournamentEn": "🏆 Dutch KNVB Cup",
@@ -709,8 +709,8 @@
       "matchEn": "Fortuna Sittard v Twente",
       "matchAr": "فورتونا سيتارد × تفنتي",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "1 - 0 (80')",
-      "rawMinute": 80,
+      "time": "1 - 0 (81')",
+      "rawMinute": 81,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Arosa v Celta Vigo",
       "matchAr": "أروسا × سيلتا فيغو",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "0 - 0 (84')",
-      "rawMinute": 84,
+      "time": "0 - 0 (85')",
+      "rawMinute": 85,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Rayo Majadahonda v Mallorca",
       "matchAr": "رايو ماخاداهوندا × مايوركا",
       "rawIsoTime": "2026-12-02T20:00:00+00:00",
-      "time": "0 - 0 (82')",
-      "rawMinute": 82,
+      "time": "0 - 0 (83')",
+      "rawMinute": 83,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
