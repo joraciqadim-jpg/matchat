@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796249435480,
+  "timestamp": 1796249472358,
   "matches": [
     {
       "matchId": 4818578,
@@ -142,6 +142,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741980,
+      "competitionId": "7",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
+      "matchEn": "Aston Villa v Everton",
+      "matchAr": "أستون فيلا × إيفرتون",
+      "rawIsoTime": "2026-12-02T20:15:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4741981,
       "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
@@ -154,20 +168,6 @@
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": false
-    },
-    {
-      "matchId": 4741980,
-      "competitionId": "7",
-      "tournamentEn": "🇬🇧 English Premier League",
-      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
-      "matchEn": "Aston Villa v Everton",
-      "matchAr": "أستون فيلا × إيفرتون",
-      "rawIsoTime": "2026-12-02T20:15:00+00:00",
-      "time": "2 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
     },
     {
       "matchId": 4750685,
@@ -192,7 +192,7 @@
       "matchAr": "برشلونة × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-02T20:30:00+00:00",
       "time": "2 - 0 (80')",
-      "rawMinute": 80,
+      "rawMinute": 81,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
