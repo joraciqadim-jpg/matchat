@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796233751931,
+  "timestamp": 1796233837017,
   "matches": [
     {
       "matchId": 4818578,
@@ -205,8 +205,8 @@
       "matchEn": "Bayer Leverkusen v RB Leipzig",
       "matchAr": "باير ليفركوزن × لايبزيغ",
       "rawIsoTime": "2026-12-02T17:00:00+00:00",
-      "time": "1 - 2 (45+4')",
-      "rawMinute": 49,
+      "time": "1 - 2 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "AD Ceuta v Cadiz",
       "matchAr": "أتلتيكو سبتة × قادش",
       "rawIsoTime": "2026-12-02T17:30:00+00:00",
-      "time": "0 - 0 (18')",
-      "rawMinute": 18,
+      "time": "0 - 0 (19')",
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Heerenveen v De Treffers",
       "matchAr": "هيرنفين × دي تريفيرس",
       "rawIsoTime": "2026-12-02T17:45:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
