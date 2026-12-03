@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796334671661,
+  "timestamp": 1796334735532,
   "matches": [
     {
       "matchId": 4818635,
@@ -93,11 +93,11 @@
       "matchEn": "Tottenham v Fulham",
       "matchAr": "توتنهام × فولهام",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4789413,
@@ -289,8 +289,8 @@
       "matchEn": "Juventus v Sassuolo",
       "matchAr": "يوفنتوس × ساسولو",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "2 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -674,6 +674,20 @@
       "isLive": false
     },
     {
+      "matchId": 4887731,
+      "competitionId": "59",
+      "tournamentEn": "🏆 Dutch KNVB Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
+      "matchEn": "Ajax v Den Bosch",
+      "matchAr": "أياكس × دن بوش",
+      "rawIsoTime": "2026-12-03T20:00:00+00:00",
+      "time": "5 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 5,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4899375,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -716,20 +730,6 @@
       "isLive": false
     },
     {
-      "matchId": 4887731,
-      "competitionId": "59",
-      "tournamentEn": "🏆 Dutch KNVB Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
-      "matchEn": "Ajax v Den Bosch",
-      "matchAr": "أياكس × دن بوش",
-      "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "5 - 2 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 5,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4899395,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -737,8 +737,8 @@
       "matchEn": "Real Jaen v Valencia",
       "matchAr": "ريال خاين × فالنسيا",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "0 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
