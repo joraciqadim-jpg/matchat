@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796299271580,
+  "timestamp": 1796300135028,
   "matches": [
     {
       "matchId": 4818635,
@@ -65,11 +65,11 @@
       "matchEn": "Phnom Penh Crown (Cambodia) v Gangwon (South Korea)",
       "matchAr": "بنوم بنه كراون (كمبوديا) × غانغوون (كوريا الجنوبية)",
       "rawIsoTime": "2026-12-03T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4818634,
@@ -79,11 +79,11 @@
       "matchEn": "Kitchee (Hong Kong) v Kuching City (Malaysia)",
       "matchAr": "كيتشي (هونغ كونغ) × كوتشينغ سيتي (ماليزيا)",
       "rawIsoTime": "2026-12-03T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4741972,
@@ -317,11 +317,11 @@
       "matchEn": "Al Shorta v Qamislo Sport",
       "matchAr": "الشرطة × قامشلو سبورت",
       "rawIsoTime": "2026-12-03T12:00:00+00:00",
-      "time": "12:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4866901,
