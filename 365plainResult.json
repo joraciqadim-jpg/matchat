@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796320871893,
+  "timestamp": 1796320936259,
   "matches": [
     {
       "matchId": 4818635,
@@ -135,8 +135,8 @@
       "matchEn": "Al Hilal v Diriyah",
       "matchAr": "الهلال × الدرعية",
       "rawIsoTime": "2026-12-03T17:30:00+00:00",
-      "time": "0 - 0 (30')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -534,6 +534,20 @@
       "isLive": false
     },
     {
+      "matchId": 4892445,
+      "competitionId": "559",
+      "tournamentEn": "🇱🇾 Libyan Premier League",
+      "tournamentAr": "🇱🇾 الدوري الليبي",
+      "matchEn": "Libyan Stadium v Al Madina",
+      "matchAr": "الملعب الليبي × المدينة",
+      "rawIsoTime": "2026-12-03T16:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4895691,
       "competitionId": "5479",
       "tournamentEn": "🇧🇭 Bahraini Premier League",
@@ -562,20 +576,6 @@
       "isLive": false
     },
     {
-      "matchId": 4892445,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Libyan Stadium v Al Madina",
-      "matchAr": "الملعب الليبي × المدينة",
-      "rawIsoTime": "2026-12-03T16:00:00+00:00",
-      "time": "0 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4895693,
       "competitionId": "5479",
       "tournamentEn": "🇧🇭 Bahraini Premier League",
@@ -597,8 +597,8 @@
       "matchEn": "Emmen v Utrecht",
       "matchAr": "إيمين × أوتريخت",
       "rawIsoTime": "2026-12-03T17:45:00+00:00",
-      "time": "0 - 1 (15')",
-      "rawMinute": 15,
+      "time": "0 - 1 (16')",
+      "rawMinute": 16,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -611,11 +611,11 @@
       "matchEn": "Real Ávila v Getafe",
       "matchAr": "ريال أفيلا × خيتافي",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "18:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4899388,
@@ -625,10 +625,10 @@
       "matchEn": "CD Atletico Paso v Sevilla",
       "matchAr": "نادي أتلتيكو باسو × إشبيلية",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 1 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -639,8 +639,8 @@
       "matchEn": "Varbergs BoIS v Örgryte IS",
       "matchAr": "فاربرغس بوايس × أوريبرو",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
