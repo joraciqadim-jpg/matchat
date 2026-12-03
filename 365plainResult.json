@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796264950915,
+  "timestamp": 1796265049979,
   "matches": [
     {
       "matchId": 4818635,
@@ -142,6 +142,20 @@
       "isLive": false
     },
     {
+      "matchId": 4632567,
+      "competitionId": "113",
+      "tournamentEn": "🇧🇷 Brazilian Série A",
+      "tournamentAr": "🇧🇷 الدوري البرازيلي",
+      "matchEn": "Remo v Corinthians",
+      "matchAr": "ريمو × كورينثيانز",
+      "rawIsoTime": "2026-12-03T00:30:00+00:00",
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4632574,
       "competitionId": "113",
       "tournamentEn": "🇧🇷 Brazilian Série A",
@@ -152,6 +166,20 @@
       "time": "4 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 4,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4632575,
+      "competitionId": "113",
+      "tournamentEn": "🇧🇷 Brazilian Série A",
+      "tournamentAr": "🇧🇷 الدوري البرازيلي",
+      "matchEn": "Vasco da Gama v Vitoria",
+      "matchAr": "فاسكو دي غاما × فيتوريا",
+      "rawIsoTime": "2026-12-03T00:30:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
       "awayGoals": 0,
       "isLive": false
     },
@@ -170,20 +198,6 @@
       "isLive": false
     },
     {
-      "matchId": 4632567,
-      "competitionId": "113",
-      "tournamentEn": "🇧🇷 Brazilian Série A",
-      "tournamentAr": "🇧🇷 الدوري البرازيلي",
-      "matchEn": "Remo v Corinthians",
-      "matchAr": "ريمو × كورينثيانز",
-      "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "0 - 3 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 0,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4632568,
       "competitionId": "113",
       "tournamentEn": "🇧🇷 Brazilian Série A",
@@ -191,8 +205,8 @@
       "matchEn": "Gremio v Mirassol",
       "matchAr": "غريميو × ميراسول",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +219,8 @@
       "matchEn": "Cruzeiro v Internacional",
       "matchAr": "كروزيرو × إنترناسيونال",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "3 - 2 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 2 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -219,8 +233,8 @@
       "matchEn": "Athletico Paranaense v São Paulo",
       "matchAr": "أتلتيكو باراناينسي × ساو باولو",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -233,8 +247,8 @@
       "matchEn": "Bahia v Atlético Mineiro",
       "matchAr": "باهيا × أتلتيكو مينيرو",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "2 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -247,8 +261,8 @@
       "matchEn": "RB Bragantino v Fluminense",
       "matchAr": "براغانتينو × فلومينينسي",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "2 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -261,24 +275,10 @@
       "matchEn": "Palmeiras v Coritiba",
       "matchAr": "بالميراس × كوريتيبا",
       "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4632575,
-      "competitionId": "113",
-      "tournamentEn": "🇧🇷 Brazilian Série A",
-      "tournamentAr": "🇧🇷 الدوري البرازيلي",
-      "matchEn": "Vasco da Gama v Vitoria",
-      "matchAr": "فاسكو دي غاما × فيتوريا",
-      "rawIsoTime": "2026-12-03T00:30:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 3,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -303,8 +303,8 @@
       "matchEn": "Toluca v Cruz Azul",
       "matchAr": "تولوكا × كروز أزول",
       "rawIsoTime": "2026-12-03T02:00:00+00:00",
-      "time": "1 - 0 (29')",
-      "rawMinute": 29,
+      "time": "1 - 0 (30')",
+      "rawMinute": 31,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
