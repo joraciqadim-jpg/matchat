@@ -305,6 +305,23 @@
       ]
     },
     {
+      "tournamentEn": "🏆 Netherlands KNVB Cup",
+      "tournamentAr": "🏆 كأس هولندا",
+      "matchEn": "Ajax v Den Bosch",
+      "matchAr": "أياكس × دن بوش",
+      "time": "20:00",
+      "channels": [
+        "📺 DAZN 2 POR [Hispasat 30W 12399 H 27500]",
+        "📺 Dubai Sports 2 [Nilesat 7.0W 12418 H 30000]",
+        "📺 Sport 2 [Amos 4.0W 11259 V 30000]",
+        "📺 Polsat Sport Extra 1 [Hotbird 13.0E 12265 V 27500]",
+        "📺 Sport Klub 3 HRV [Eutelsat 16.0E 11387 H 32000]",
+        "📺 Super Sport 3 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Dubai Sports 2 [Badrsat 26.0E 12130 V 30000]"
+      ]
+    },
+    {
       "tournamentEn": "🇺🇸 USA NBA",
       "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
       "matchEn": "Philadelphia 76ers v Denver Nuggets",
@@ -351,6 +368,25 @@
       "time": "03:30",
       "channels": [
         "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🏁 International EuroLeague",
+      "tournamentAr": "🏁 الدوري الأوروبي الدولي",
+      "matchEn": "Real Madrid v Barcelona",
+      "matchAr": "ريال مدريد × برشلونة",
+      "time": "19:45",
+      "channels": [
+        "📺 Sport TV 2 [Hispasat 30W 12360 H 27500]",
+        "📺 Dubai Sports 1 [Nilesat 7.0W 12418 H 30000]",
+        "📺 Max Sport 2 [BulgariaSat 1.9E 12322 V 30000]",
+        "📺 Nova Sports 4 [Hotbird 13.0E 12169 H 30000]",
+        "📺 Polsat Sport Extra 4 [Hotbird 13.0E 10911 V 27500]",
+        "📺 Sport Klub 1 HRV [Eutelsat 16.0E 11471 H 30000]",
+        "📺 Sport Klub 1 SLO [Eutelsat 16.0E 11471 H 30000]",
+        "📺 M+ Baloncesto [Astra 19.2E 10788 V 22000]",
+        "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]",
+        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]"
       ]
     }
   ]
