@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796334495416,
+  "timestamp": 1796334551132,
   "matches": [
     {
       "matchId": 4818635,
@@ -93,8 +93,8 @@
       "matchEn": "Tottenham v Fulham",
       "matchAr": "توتنهام × فولهام",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Juventus v Sassuolo",
       "matchAr": "يوفنتوس × ساسولو",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "2 - 1 (88')",
-      "rawMinute": 88,
+      "time": "2 - 1 (89')",
+      "rawMinute": 89,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -674,20 +674,6 @@
       "isLive": false
     },
     {
-      "matchId": 4887731,
-      "competitionId": "59",
-      "tournamentEn": "🏆 Dutch KNVB Cup",
-      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
-      "matchEn": "Ajax v Den Bosch",
-      "matchAr": "أياكس × دن بوش",
-      "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "5 - 2 (89')",
-      "rawMinute": 89,
-      "homeGoals": 5,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4899375,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -695,11 +681,11 @@
       "matchEn": "SD Amorebieta v Osasuna",
       "matchAr": "إس دي أموريبييتا × أوساسونا",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "0 - 3 (90')",
+      "time": "0 - 3 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4899383,
@@ -709,10 +695,24 @@
       "matchEn": "Real Zaragoza v Burgos",
       "matchAr": "ريال سرقسطة × بورغوس",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "5 - 0 (90')",
+      "time": "5 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 5,
       "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4887731,
+      "competitionId": "59",
+      "tournamentEn": "🏆 Dutch KNVB Cup",
+      "tournamentAr": "🏆 كأس الاتحاد الهولندي",
+      "matchEn": "Ajax v Den Bosch",
+      "matchAr": "أياكس × دن بوش",
+      "rawIsoTime": "2026-12-03T20:00:00+00:00",
+      "time": "5 - 2 (90')",
+      "rawMinute": 90,
+      "homeGoals": 5,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -723,8 +723,8 @@
       "matchEn": "CD Coria v Malaga",
       "matchAr": "نادي كوريا × مالقا",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "0 - 2 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 2 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Real Jaen v Valencia",
       "matchAr": "ريال خاين × فالنسيا",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "0 - 2 (88')",
-      "rawMinute": 88,
+      "time": "0 - 2 (89')",
+      "rawMinute": 89,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
