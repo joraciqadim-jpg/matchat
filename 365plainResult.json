@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796326523675,
+  "timestamp": 1796326575307,
   "matches": [
     {
       "matchId": 4818635,
@@ -597,11 +597,11 @@
       "matchEn": "Emmen v Utrecht",
       "matchAr": "إيمين × أوتريخت",
       "rawIsoTime": "2026-12-03T17:45:00+00:00",
-      "time": "2 - 5 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 5 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 5,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4899362,
@@ -611,8 +611,8 @@
       "matchEn": "Real Ávila v Getafe",
       "matchAr": "ريال أفيلا × خيتافي",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "1 - 0 (78')",
-      "rawMinute": 78,
+      "time": "1 - 0 (79')",
+      "rawMinute": 79,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "CD Atletico Paso v Sevilla",
       "matchAr": "نادي أتلتيكو باسو × إشبيلية",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "1 - 6 (72')",
-      "rawMinute": 72,
+      "time": "1 - 6 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 6,
       "isLive": true
@@ -639,8 +639,8 @@
       "matchEn": "Varbergs BoIS v Örgryte IS",
       "matchAr": "فاربرغس بوايس × أوريبرو",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "1 - 1 (77')",
-      "rawMinute": 77,
+      "time": "1 - 1 (78')",
+      "rawMinute": 78,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "Roda JC Kerkrade v Rkav Volendam",
       "matchAr": "رودا ياي سي كيركراده × آر كا في فولندام",
       "rawIsoTime": "2026-12-03T19:00:00+00:00",
-      "time": "1 - 1 (36')",
-      "rawMinute": 36,
+      "time": "1 - 1 (37')",
+      "rawMinute": 37,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
