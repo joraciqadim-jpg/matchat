@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796298552152,
+  "timestamp": 1796298633437,
   "matches": [
     {
       "matchId": 4818636,
@@ -16,6 +16,20 @@
       "isLive": false
     },
     {
+      "matchId": 4818638,
+      "competitionId": "568",
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Lion City (Singapore) v Tai Po (Hong Kong)",
+      "matchAr": "ليون سيتي (سنغافورة) × تاي بو (هونغ كونغ)",
+      "rawIsoTime": "2026-12-03T10:00:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4818635,
       "competitionId": "568",
       "tournamentEn": "🛡️ AFC Champions League Two",
@@ -23,8 +37,8 @@
       "matchEn": "Shanghai Shenhua (China) v Svay Rieng (Cambodia)",
       "matchAr": "شنغهاي شينهوا (الصين) × سفاي رينغ (كمبوديا)",
       "rawIsoTime": "2026-12-03T10:00:00+00:00",
-      "time": "1 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -37,24 +51,10 @@
       "matchEn": "Adelaide United (Australia) v BG Pathum United (Thailand)",
       "matchAr": "أديلايد يونايتد (أستراليا) × بي جي باثوم يونايتد (تايلاند)",
       "rawIsoTime": "2026-12-03T10:00:00+00:00",
-      "time": "1 - 2 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 2 (90+3')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4818638,
-      "competitionId": "568",
-      "tournamentEn": "🛡️ AFC Champions League Two",
-      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
-      "matchEn": "Lion City (Singapore) v Tai Po (Hong Kong)",
-      "matchAr": "ليون سيتي (سنغافورة) × تاي بو (هونغ كونغ)",
-      "rawIsoTime": "2026-12-03T10:00:00+00:00",
-      "time": "3 - 0 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 3,
-      "awayGoals": 0,
       "isLive": true
     },
     {
