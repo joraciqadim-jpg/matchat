@@ -45,26 +45,6 @@
     {
       "tournamentEn": "🇸🇦 Saudi Pro League",
       "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Shabab v Al-Ettifaq",
-      "matchAr": "الشباب × الاتفاق",
-      "time": "14:40",
-      "channels": [
-        "📺 Thmanyah 2 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Taawoun v Abha",
-      "matchAr": "التعاون × أبها",
-      "time": "14:45",
-      "channels": [
-        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
       "matchEn": "Al-Hilal v Diriyah",
       "matchAr": "الهلال × الدرعية",
       "time": "17:30",
@@ -187,33 +167,6 @@
       ]
     },
     {
-      "tournamentEn": "🏁 U-17 World Championship",
-      "tournamentAr": "🏁 بطولة العالم تحت 17 سنة",
-      "matchEn": "Brazil v Morocco",
-      "matchAr": "البرازيل × المغرب",
-      "time": "15:00",
-      "channels": [
-        "📺 Al Kass One [Nilesat 7.0W 11919 H 27500]",
-        "📺 Sport 6 [Amos 4.0W 11259 V 30000]",
-        "📺 Al Kass One [Badrsat 26.0E 12245 V 27500]",
-        "📺 Al Kass One [Badrsat 26.0E 10770 V 27500]",
-        "📺 Varzish TV [Al-Yah 52.5E 11785 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 U-17 World Championship",
-      "tournamentAr": "🏁 بطولة العالم تحت 17 سنة",
-      "matchEn": "Spain v Ireland",
-      "matchAr": "إسبانيا × أيرلندا",
-      "time": "16:00",
-      "channels": [
-        "📺 Al Kass Three [Nilesat 7.0W 11919 H 27500]",
-        "📺 Teledeporte [Astra 19.2E 11406 V 23500]",
-        "📺 Al Kass Three [Badrsat 26.0E 12245 V 27500]",
-        "📺 Futbol [Al-Yah 52.5E 11785 H 27500]"
-      ]
-    },
-    {
       "tournamentEn": "🏆 Netherlands KNVB Cup",
       "tournamentAr": "🏆 كأس هولندا",
       "matchEn": "Ajax v Den Bosch",
@@ -246,7 +199,10 @@
         "📺 Sport Klub 1 SLO [Eutelsat 16.0E 11471 H 30000]",
         "📺 M+ Baloncesto [Astra 19.2E 10788 V 22000]",
         "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]",
-        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]"
+        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
+        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
+        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]"
       ]
     }
   ]
