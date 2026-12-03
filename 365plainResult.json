@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796327436254,
+  "timestamp": 1796327472318,
   "matches": [
     {
       "matchId": 4818635,
@@ -611,11 +611,11 @@
       "matchEn": "Real Ávila v Getafe",
       "matchAr": "ريال أفيلا × خيتافي",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4899388,
@@ -626,7 +626,7 @@
       "matchAr": "نادي أتلتيكو باسو × إشبيلية",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
       "time": "1 - 7 (87')",
-      "rawMinute": 87,
+      "rawMinute": 88,
       "homeGoals": 1,
       "awayGoals": 7,
       "isLive": true
@@ -639,8 +639,8 @@
       "matchEn": "Varbergs BoIS v Örgryte IS",
       "matchAr": "فاربرغس بوايس × أوريبرو",
       "rawIsoTime": "2026-12-03T18:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -653,8 +653,8 @@
       "matchEn": "Al Ittihad v Al Swehly",
       "matchAr": "الاتحاد × السويحلي",
       "rawIsoTime": "2026-12-03T18:30:00+00:00",
-      "time": "0 - 0 (51')",
-      "rawMinute": 51,
+      "time": "0 - 0 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
