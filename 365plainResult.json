@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796330951599,
+  "timestamp": 1796331034334,
   "matches": [
     {
       "matchId": 4818635,
@@ -289,8 +289,8 @@
       "matchEn": "Juventus v Sassuolo",
       "matchAr": "يوفنتوس × ساسولو",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "2 - 1 (45+4')",
-      "rawMinute": 50,
+      "time": "2 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "Roda JC Kerkrade v Rkav Volendam",
       "matchAr": "رودا ياي سي كيركراده × آر كا في فولندام",
       "rawIsoTime": "2026-12-03T19:00:00+00:00",
-      "time": "2 - 2 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 2 (91')",
+      "rawMinute": 91,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Real Jaen v Valencia",
       "matchAr": "ريال خاين × فالنسيا",
       "rawIsoTime": "2026-12-03T20:00:00+00:00",
-      "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
