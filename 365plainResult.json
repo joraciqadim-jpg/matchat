@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796376652390,
+  "timestamp": 1796382069673,
   "matches": [
     {
       "matchId": 4886683,
@@ -191,11 +191,11 @@
       "matchEn": "Tokyo v Kawasaki Frontale",
       "matchAr": "طوكيو × كاواساكي فرونتال",
       "rawIsoTime": "2026-12-04T09:30:00+00:00",
-      "time": "09:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (71')",
+      "rawMinute": 71,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4806892,
