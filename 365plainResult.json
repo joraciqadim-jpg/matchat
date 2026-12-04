@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796399656674,
+  "timestamp": 1796399723561,
   "matches": [
     {
       "matchId": 4886683,
@@ -149,8 +149,8 @@
       "matchEn": "Al Ahli v Al Faysaly",
       "matchAr": "الأهلي × الفيصلي",
       "rawIsoTime": "2026-12-04T15:15:00+00:00",
-      "time": "2 - 0 (39')",
-      "rawMinute": 39,
+      "time": "2 - 0 (40')",
+      "rawMinute": 40,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -380,6 +380,20 @@
       "isLive": false
     },
     {
+      "matchId": 4865218,
+      "competitionId": "6172",
+      "tournamentEn": "🇮🇳 Indian Super League",
+      "tournamentAr": "🇮🇳 الدوري الهندي",
+      "matchEn": "East Bengal v Punjab",
+      "matchAr": "إيست بنغال × البنجاب",
+      "rawIsoTime": "2026-12-04T14:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4903973,
       "competitionId": "5582",
       "tournamentEn": "🛡️ World Cup U17",
@@ -408,20 +422,6 @@
       "isLive": false
     },
     {
-      "matchId": 4865218,
-      "competitionId": "6172",
-      "tournamentEn": "🇮🇳 Indian Super League",
-      "tournamentAr": "🇮🇳 الدوري الهندي",
-      "matchEn": "East Bengal v Punjab",
-      "matchAr": "إيست بنغال × البنجاب",
-      "rawIsoTime": "2026-12-04T14:00:00+00:00",
-      "time": "0 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4884294,
       "competitionId": "5473",
       "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
@@ -429,8 +429,8 @@
       "matchEn": "Al Nasr v Sulaibikhat",
       "matchAr": "النصر × الصليبخات",
       "rawIsoTime": "2026-12-04T14:20:00+00:00",
-      "time": "1 - 0 (73')",
-      "rawMinute": 73,
+      "time": "1 - 0 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Us Biskra v Usm Khenchela",
       "matchAr": "اتحاد بسكرة × اتحاد مدينة خنشلة",
       "rawIsoTime": "2026-12-04T14:30:00+00:00",
-      "time": "0 - 0 (72')",
-      "rawMinute": 72,
+      "time": "0 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sohar v Al Nahda",
       "matchAr": "صحار × النهضة",
       "rawIsoTime": "2026-12-04T15:10:00+00:00",
-      "time": "1 - 1 (42')",
-      "rawMinute": 42,
+      "time": "1 - 1 (44')",
+      "rawMinute": 44,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -527,8 +527,8 @@
       "matchEn": "Al Nasr v Shabab Al Ahly",
       "matchAr": "النصر × شباب الأهلي",
       "rawIsoTime": "2026-12-04T15:25:00+00:00",
-      "time": "0 - 1 (29')",
-      "rawMinute": 30,
+      "time": "0 - 1 (30')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -541,10 +541,10 @@
       "matchEn": "Al Karma v Al Julan",
       "matchAr": "الكرمة × الجولان",
       "rawIsoTime": "2026-12-04T15:30:00+00:00",
-      "time": "1 - 1 (24')",
-      "rawMinute": 24,
+      "time": "1 - 2 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -555,8 +555,8 @@
       "matchEn": "Al Sailiya v Al Duhail",
       "matchAr": "السيلية × الدحيل",
       "rawIsoTime": "2026-12-04T15:30:00+00:00",
-      "time": "1 - 1 (24')",
-      "rawMinute": 25,
+      "time": "1 - 1 (26')",
+      "rawMinute": 26,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
