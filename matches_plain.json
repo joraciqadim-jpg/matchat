@@ -113,32 +113,6 @@
       ]
     },
     {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Nassr v Al-Qadsiah",
-      "matchAr": "النصر × القادسية",
-      "time": "17:30",
-      "channels": [
-        "📺 Sport TV 2 [Hispasat 30W 12360 H 27500]",
-        "📺 Prima Sport 2 [Thor 0.8W 12723 H 27500]",
-        "📺 Spiler TV 1 [Thor 0.8W 12130 H 28000]",
-        "📺 Strike TV [Thor 0.8W 12245 H 30000]",
-        "📺 Polsat Sport Premium 1 [Hotbird 13.0E 11117 V 27500]",
-        "📺 NW Sport 1 [Eutelsat 16.0E 12562 H 30000]",
-        "📺 Sport Klub 3 HRV [Eutelsat 16.0E 11387 H 32000]",
-        "📺 Super Sport 3 [Eutelsat 16.0E 10845 H 30000]",
-        "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]",
-        "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]",
-        "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
-        "📺 HT Spor [Turksat 42.0E 11837 V 30000]",
-        "📺 Setanta Sports 2 [Turkmenlem 52.0E 10846 H 30000]",
-        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
-        "📺 Setanta Sports 2 [KazSat 58.5E 12657 V 45000]"
-      ]
-    },
-    {
       "tournamentEn": "🇬🇧 English Championship",
       "tournamentAr": "🇬🇧 دوري البطولة الإنجليزية",
       "matchEn": "Sheffield United v West Ham",
@@ -162,25 +136,6 @@
         "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
         "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]",
         "📺 SuperSport Premier League [Eutelsat 36.0E 12169 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Turkish Super Lig",
-      "tournamentAr": "🏁 الدوري التركي",
-      "matchEn": "Galatasaray v Rizespor",
-      "matchAr": "غلطة سراي × ريزسبور",
-      "time": "17:00",
-      "channels": [
-        "📺 Sport TV 1 [Hispasat 30W 12360 H 27500]",
-        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
-        "📺 Sport 1 [Amos 4.0W 11259 V 30000]",
-        "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]",
-        "📺 Arena Sport 4 SRB [Eutelsat 16.0E 11366 V 30000]",
-        "📺 Sport Klub 2 HRV [Eutelsat 16.0E 11678 V 30000]",
-        "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
-        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
-        "📺 Prima Sport 3 [Hellas-Sat 39.0E 12251 V 30000]",
-        "📺 Match! Futbol 3 [Eutelsat 80.0E 11044 V 45000]"
       ]
     }
   ]
