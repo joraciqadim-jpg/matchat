@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796388923527,
+  "timestamp": 1796388974723,
   "matches": [
     {
       "matchId": 4886683,
@@ -121,8 +121,8 @@
       "matchEn": "NEOM v Al-Kholood",
       "matchAr": "نيوم × الخلود",
       "rawIsoTime": "2026-12-04T12:40:00+00:00",
-      "time": "0 - 0 (16')",
-      "rawMinute": 16,
+      "time": "0 - 0 (17')",
+      "rawMinute": 17,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -135,11 +135,11 @@
       "matchEn": "Al Khaleej v Ittihad Jeddah",
       "matchAr": "الخليج × اتحاد جدة",
       "rawIsoTime": "2026-12-04T12:55:00+00:00",
-      "time": "12:55",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4789418,
@@ -220,7 +220,7 @@
       "matchAr": "الشرطة × دهوك",
       "rawIsoTime": "2026-12-04T11:00:00+00:00",
       "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Odisha v Bengaluru",
       "matchAr": "أوديشا × بنغالورو",
       "rawIsoTime": "2026-12-04T11:30:00+00:00",
-      "time": "1 - 2 (67')",
-      "rawMinute": 67,
+      "time": "1 - 2 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Samail v Sur",
       "matchAr": "سمائل × صور",
       "rawIsoTime": "2026-12-04T12:40:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Ajman v Dubai United",
       "matchAr": "عجمان × دبي يونايتد",
       "rawIsoTime": "2026-12-04T12:45:00+00:00",
-      "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
