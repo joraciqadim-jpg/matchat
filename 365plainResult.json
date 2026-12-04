@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796388334042,
+  "timestamp": 1796388374742,
   "matches": [
     {
       "matchId": 4886683,
@@ -121,8 +121,8 @@
       "matchEn": "NEOM v Al-Kholood",
       "matchAr": "نيوم × الخلود",
       "rawIsoTime": "2026-12-04T12:40:00+00:00",
-      "time": "0 - 0 (6')",
-      "rawMinute": 6,
+      "time": "0 - 0 (7')",
+      "rawMinute": 7,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Al Shorta v Duhok",
       "matchAr": "الشرطة × دهوك",
       "rawIsoTime": "2026-12-04T11:00:00+00:00",
-      "time": "0 - 1 (83')",
-      "rawMinute": 83,
+      "time": "0 - 1 (84')",
+      "rawMinute": 84,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Odisha v Bengaluru",
       "matchAr": "أوديشا × بنغالورو",
       "rawIsoTime": "2026-12-04T11:30:00+00:00",
-      "time": "1 - 2 (57')",
-      "rawMinute": 57,
+      "time": "1 - 2 (58')",
+      "rawMinute": 58,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Horriya v Tishreen",
       "matchAr": "الحرية × تشرين",
       "rawIsoTime": "2026-12-04T12:00:00+00:00",
-      "time": "0 - 1 (39')",
-      "rawMinute": 39,
+      "time": "0 - 1 (40')",
+      "rawMinute": 40,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -261,9 +261,9 @@
       "matchEn": "Al Taliya Hama v Jaish",
       "matchAr": "الطليعة حماة × الجيش",
       "rawIsoTime": "2026-12-04T12:00:00+00:00",
-      "time": "0 - 0 (38')",
+      "time": "1 - 0 (39')",
       "rawMinute": 39,
-      "homeGoals": 0,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -289,11 +289,11 @@
       "matchEn": "Ajman v Dubai United",
       "matchAr": "عجمان × دبي يونايتد",
       "rawIsoTime": "2026-12-04T12:45:00+00:00",
-      "time": "12:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4892075,
