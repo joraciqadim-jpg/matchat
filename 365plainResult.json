@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796396536112,
+  "timestamp": 1796396593637,
   "matches": [
     {
       "matchId": 4886683,
@@ -338,6 +338,20 @@
       "isLive": false
     },
     {
+      "matchId": 4898278,
+      "competitionId": "5480",
+      "tournamentEn": "🇴🇲 Omani Professional League",
+      "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
+      "matchEn": "Al-Nasr Salalah v Oman",
+      "matchAr": "النصر صلالة × عُمان",
+      "rawIsoTime": "2026-12-04T14:20:00+00:00",
+      "time": "14:20",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
       "matchId": 4894481,
       "competitionId": "408",
       "tournamentEn": "🇶🇦 Qatari Stars League",
@@ -345,8 +359,8 @@
       "matchEn": "Shahaniya v Al Gharafa",
       "matchAr": "الشحانية × الغرافة",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "3 - 2 (90+6')",
-      "rawMinute": 97,
+      "time": "3 - 2 (90+8')",
+      "rawMinute": 98,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -359,8 +373,8 @@
       "matchEn": "Erbil v Al Zawraa",
       "matchAr": "أربيل × الزوراء",
       "rawIsoTime": "2026-12-04T13:15:00+00:00",
-      "time": "1 - 3 (84')",
-      "rawMinute": 84,
+      "time": "1 - 3 (85')",
+      "rawMinute": 85,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -373,8 +387,8 @@
       "matchEn": "Al Watan v Assabah",
       "matchAr": "الوطن × الصباح",
       "rawIsoTime": "2026-12-04T13:30:00+00:00",
-      "time": "0 - 0 (66')",
-      "rawMinute": 66,
+      "time": "0 - 0 (67')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -401,8 +415,8 @@
       "matchEn": "Greece v Senegal",
       "matchAr": "اليونان × السنغال",
       "rawIsoTime": "2026-12-04T14:00:00+00:00",
-      "time": "0 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 1 (45')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -415,25 +429,11 @@
       "matchEn": "Al Nasr v Sulaibikhat",
       "matchAr": "النصر × الصليبخات",
       "rawIsoTime": "2026-12-04T14:20:00+00:00",
-      "time": "0 - 0 (43')",
-      "rawMinute": 43,
+      "time": "0 - 0 (44')",
+      "rawMinute": 44,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
-    },
-    {
-      "matchId": 4898278,
-      "competitionId": "5480",
-      "tournamentEn": "🇴🇲 Omani Professional League",
-      "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
-      "matchEn": "Al-Nasr Salalah v Oman",
-      "matchAr": "النصر صلالة × عُمان",
-      "rawIsoTime": "2026-12-04T14:20:00+00:00",
-      "time": "14:20",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
     },
     {
       "matchId": 4899338,
@@ -443,8 +443,8 @@
       "matchEn": "Us Biskra v Usm Khenchela",
       "matchAr": "اتحاد بسكرة × اتحاد مدينة خنشلة",
       "rawIsoTime": "2026-12-04T14:30:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Al Talaba v Al Garaf",
       "matchAr": "الطلبة × الغراف",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Riffa v Al Hidd",
       "matchAr": "الرفاع × الحد",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -485,7 +485,7 @@
       "matchEn": "Al Khalidiyah v Malkiya",
       "matchAr": "الخالدية × المالكية",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (2')",
+      "time": "0 - 0 (3')",
       "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -499,8 +499,8 @@
       "matchEn": "Serbia v France",
       "matchAr": "صربيا × فرنسا",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
