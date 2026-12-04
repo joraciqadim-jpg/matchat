@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796396351284,
+  "timestamp": 1796396469229,
   "matches": [
     {
       "matchId": 4886683,
@@ -310,6 +310,20 @@
       "isLive": false
     },
     {
+      "matchId": 4892451,
+      "competitionId": "559",
+      "tournamentEn": "🇱🇾 Libyan Premier League",
+      "tournamentAr": "🇱🇾 الدوري الليبي",
+      "matchEn": "Darnes v Al Sharara",
+      "matchAr": "دارنس × الشرارة",
+      "rawIsoTime": "2026-12-04T13:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4903986,
       "competitionId": "5582",
       "tournamentEn": "🛡️ World Cup U17",
@@ -324,20 +338,6 @@
       "isLive": false
     },
     {
-      "matchId": 4892451,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Darnes v Al Sharara",
-      "matchAr": "دارنس × الشرارة",
-      "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "2 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4894481,
       "competitionId": "408",
       "tournamentEn": "🇶🇦 Qatari Stars League",
@@ -345,8 +345,8 @@
       "matchEn": "Shahaniya v Al Gharafa",
       "matchAr": "الشحانية × الغرافة",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "3 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "3 - 2 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Erbil v Al Zawraa",
       "matchAr": "أربيل × الزوراء",
       "rawIsoTime": "2026-12-04T13:15:00+00:00",
-      "time": "1 - 3 (81')",
-      "rawMinute": 81,
+      "time": "1 - 3 (83')",
+      "rawMinute": 83,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Al Watan v Assabah",
       "matchAr": "الوطن × الصباح",
       "rawIsoTime": "2026-12-04T13:30:00+00:00",
-      "time": "0 - 0 (63')",
-      "rawMinute": 63,
+      "time": "0 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Al Nasr v Sulaibikhat",
       "matchAr": "النصر × الصليبخات",
       "rawIsoTime": "2026-12-04T14:20:00+00:00",
-      "time": "0 - 0 (40')",
-      "rawMinute": 40,
+      "time": "0 - 0 (41')",
+      "rawMinute": 42,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Us Biskra v Usm Khenchela",
       "matchAr": "اتحاد بسكرة × اتحاد مدينة خنشلة",
       "rawIsoTime": "2026-12-04T14:30:00+00:00",
-      "time": "0 - 0 (41')",
-      "rawMinute": 41,
+      "time": "0 - 0 (43')",
+      "rawMinute": 43,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Al Talaba v Al Garaf",
       "matchAr": "الطلبة × الغراف",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -471,11 +471,11 @@
       "matchEn": "Riffa v Al Hidd",
       "matchAr": "الرفاع × الحد",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "15:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4895692,
@@ -485,11 +485,11 @@
       "matchEn": "Al Khalidiyah v Malkiya",
       "matchAr": "الخالدية × المالكية",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "15:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903985,
@@ -499,11 +499,11 @@
       "matchEn": "Serbia v France",
       "matchAr": "صربيا × فرنسا",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "15:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4898279,
