@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796395871507,
+  "timestamp": 1796395934774,
   "matches": [
     {
       "matchId": 4886683,
@@ -135,11 +135,11 @@
       "matchEn": "Al Khaleej v Ittihad Jeddah",
       "matchAr": "الخليج × اتحاد جدة",
       "rawIsoTime": "2026-12-04T12:55:00+00:00",
-      "time": "2 - 2 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4789418,
@@ -303,11 +303,11 @@
       "matchEn": "Al Ramtha v Shabab Al Urdon",
       "matchAr": "الرمثا × شباب الأردن",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "3 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4892451,
@@ -317,8 +317,8 @@
       "matchEn": "Darnes v Al Sharara",
       "matchAr": "دارنس × الشرارة",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "2 - 1 (87')",
-      "rawMinute": 87,
+      "time": "2 - 1 (88')",
+      "rawMinute": 88,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Shahaniya v Al Gharafa",
       "matchAr": "الشحانية × الغرافة",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "3 - 2 (86')",
-      "rawMinute": 86,
+      "time": "3 - 2 (87')",
+      "rawMinute": 87,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -345,8 +345,8 @@
       "matchEn": "Mali v Venezuela",
       "matchAr": "مالي × فنزويلا",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "2 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 0 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Erbil v Al Zawraa",
       "matchAr": "أربيل × الزوراء",
       "rawIsoTime": "2026-12-04T13:15:00+00:00",
-      "time": "1 - 3 (73')",
-      "rawMinute": 73,
+      "time": "1 - 3 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Al Watan v Assabah",
       "matchAr": "الوطن × الصباح",
       "rawIsoTime": "2026-12-04T13:30:00+00:00",
-      "time": "0 - 0 (55')",
-      "rawMinute": 55,
+      "time": "0 - 0 (56')",
+      "rawMinute": 56,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Al Nasr v Sulaibikhat",
       "matchAr": "النصر × الصليبخات",
       "rawIsoTime": "2026-12-04T14:20:00+00:00",
-      "time": "0 - 0 (32')",
-      "rawMinute": 32,
+      "time": "0 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Us Biskra v Usm Khenchela",
       "matchAr": "اتحاد بسكرة × اتحاد مدينة خنشلة",
       "rawIsoTime": "2026-12-04T14:30:00+00:00",
-      "time": "0 - 0 (33')",
-      "rawMinute": 33,
+      "time": "0 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
