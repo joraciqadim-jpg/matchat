@@ -3,23 +3,15 @@
     {
       "tournamentEn": "🛡️ CAF Champions League",
       "tournamentAr": "🛡️ دوري أبطال إفريقيا",
-      "matchEn": "Horoya (Guinea) v Pyramids (Egypt)",
-      "matchAr": "حوريا (غينيا) × بيراميدز (مصر)",
-      "time": "16:00",
-      "channels": [
-        "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🛡️ CAF Champions League",
-      "tournamentAr": "🛡️ دوري أبطال إفريقيا",
       "matchEn": "MC Alger (Algeria) v Zamalek (Egypt)",
       "matchAr": "مولودية الجزائر (الجزائر) × الزمالك (مصر)",
       "time": "19:00",
       "channels": [
         "📺 Bein Sport 2 [Nilesat 7.0W 11013 H 27500]",
+        "📺 ENTV Algeria [Nilesat 7.0W 11680 H 27500]",
         "📺 DAZN 2 GER [Astra 19.2E 12382 H 27500]",
-        "📺 Bein Sport 2 [Badrsat 26.0E 10810 H 27500]"
+        "📺 Bein Sport 2 [Badrsat 26.0E 10810 H 27500]",
+        "📺 ENTV Algeria [Badrsat 26.0E 12523 V 30000]"
       ]
     },
     {
@@ -44,13 +36,13 @@
         "📺 Sport Klub 1 HRV [Eutelsat 16.0E 11471 H 30000]",
         "📺 Tring Sport 3 [Eutelsat 16.0E 10804 H 29950]",
         "📺 Sky Sport Bundesliga [Astra 19.2E 12304 H 27500]",
-        "📺 Sky Sport Bundesliga 1 [Astra 19.2E 11914 H 27500]",
         "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
         "📺 Nova Sport 3 CZ [Astra 23.5E 11934 V 29900]",
         "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
         "📺 Prima Sport 3 [Hellas-Sat 39.0E 12251 V 30000]",
         "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
         "📺 Idman TV [Azerspace 46.0E 11175 H 30000]",
+        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Sport TV [NSS 57.0E 11610 H 20200]",
         "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]",
         "📺 Unite8 Sports 2 [SES 108.3E 11640 H 30000]"
@@ -78,7 +70,7 @@
         "📺 Nova Sport 4 CZ [Astra 23.5E 11934 V 29900]",
         "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
         "📺 SuperSport Máximo 2 [Eutelsat 36.0E 12169 H 27500]",
-        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Futbol TV [NSS 57.0E 11610 H 20200]",
         "📺 Star Sports Select 2 [SES 108.3E 11680 H 32700]"
       ]
@@ -91,6 +83,7 @@
       "time": "19:45",
       "channels": [
         "📺 Sport TV 2 [Hispasat 30W 12360 H 27500]",
+        "📺 One 2 HD [Amos 4.0W 11259 V 30000]",
         "📺 Sport 1 CZE [Thor 0.8W 12149 V 30000]",
         "📺 Digi Sport 3 [Thor 0.8W 12687 H 27500]",
         "📺 Match 4 [Thor 0.8W 12188 V 28000]",
@@ -114,8 +107,8 @@
         "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]",
         "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
+        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Match! Futbol 1 [Eutelsat 80.0E 11044 V 45000]",
-        "📺 Match! TV [Eutelsat 80.0E 11044 V 45000]",
         "📺 Unite8 Sports 1 [SES 108.3E 11640 H 30000]"
       ]
     },
@@ -172,13 +165,16 @@
         "📺 Polsat Sport Premium 1 [Hotbird 13.0E 11117 V 27500]",
         "📺 NW Sport 1 [Eutelsat 16.0E 12562 H 30000]",
         "📺 Sport Klub 3 HRV [Eutelsat 16.0E 11387 H 32000]",
+        "📺 Super Sport 3 [Eutelsat 16.0E 10845 H 30000]",
         "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
         "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
         "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]",
         "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
         "📺 HT Spor [Turksat 42.0E 11837 V 30000]",
-        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]"
+        "📺 Setanta Sports 2 [Turkmenlem 52.0E 10846 H 30000]",
+        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 Setanta Sports 2 [KazSat 58.5E 12657 V 45000]"
       ]
     },
     {
@@ -215,14 +211,12 @@
       "time": "17:00",
       "channels": [
         "📺 Sport TV 1 [Hispasat 30W 12360 H 27500]",
-        "📺 Bein Sport 2 [Nilesat 7.0W 11013 H 27500]",
         "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
         "📺 Sport 1 [Amos 4.0W 11259 V 30000]",
         "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]",
         "📺 Arena Sport 4 SRB [Eutelsat 16.0E 11366 V 30000]",
         "📺 Sport Klub 2 HRV [Eutelsat 16.0E 11678 V 30000]",
         "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
-        "📺 Bein Sport 2 [Badrsat 26.0E 10810 H 27500]",
         "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
         "📺 Prima Sport 3 [Hellas-Sat 39.0E 12251 V 30000]",
         "📺 Match! Futbol 3 [Eutelsat 80.0E 11044 V 45000]"
