@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796420232565,
+  "timestamp": 1796420294472,
   "matches": [
     {
       "matchId": 4886683,
@@ -37,8 +37,8 @@
       "matchEn": "Alaves v Espanyol",
       "matchAr": "ألافيس × إسبانيول",
       "rawIsoTime": "2026-12-04T20:00:00+00:00",
-      "time": "1 - 1 (73')",
-      "rawMinute": 74,
+      "time": "1 - 1 (74')",
+      "rawMinute": 75,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -65,11 +65,11 @@
       "matchEn": "Toulouse v Paris Saint-Germain",
       "matchAr": "تولوز × باريس سان جيرمان",
       "rawIsoTime": "2026-12-04T19:45:00+00:00",
-      "time": "0 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4732610,
@@ -93,8 +93,8 @@
       "matchEn": "Sporting CP v Maritimo",
       "matchAr": "سبورتينغ لشبونة × ماريتيمو",
       "rawIsoTime": "2026-12-04T20:15:00+00:00",
-      "time": "2 - 2 (56')",
-      "rawMinute": 56,
+      "time": "2 - 2 (57')",
+      "rawMinute": 57,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
