@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796383455382,
+  "timestamp": 1796383523770,
   "matches": [
     {
       "matchId": 4886683,
@@ -191,11 +191,11 @@
       "matchEn": "Tokyo v Kawasaki Frontale",
       "matchAr": "طوكيو × كاواساكي فرونتال",
       "rawIsoTime": "2026-12-04T09:30:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4806892,
@@ -205,10 +205,10 @@
       "matchEn": "Al Shorta v Duhok",
       "matchAr": "الشرطة × دهوك",
       "rawIsoTime": "2026-12-04T11:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 1 (23')",
+      "rawMinute": 24,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
