@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796401151608,
+  "timestamp": 1796401235443,
   "matches": [
     {
       "matchId": 4886683,
@@ -23,8 +23,8 @@
       "matchEn": "Durban City (South Africa) v Azam (Tanzania)",
       "matchAr": "ديربان سيتي (جنوب أفريقيا) × عزام (تنزانيا)",
       "rawIsoTime": "2026-12-04T16:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 20,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,11 +443,11 @@
       "matchEn": "Us Biskra v Usm Khenchela",
       "matchAr": "اتحاد بسكرة × اتحاد مدينة خنشلة",
       "rawIsoTime": "2026-12-04T14:30:00+00:00",
-      "time": "0 - 0 (90')",
+      "time": "0 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4806889,
@@ -457,8 +457,8 @@
       "matchEn": "Al Talaba v Al Garaf",
       "matchAr": "الطلبة × الغراف",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 1 (62')",
-      "rawMinute": 62,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Riffa v Al Hidd",
       "matchAr": "الرفاع × الحد",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (62')",
-      "rawMinute": 62,
+      "time": "0 - 0 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Al Khalidiyah v Malkiya",
       "matchAr": "الخالدية × المالكية",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "1 - 0 (61')",
-      "rawMinute": 61,
+      "time": "1 - 0 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Serbia v France",
       "matchAr": "صربيا × فرنسا",
       "rawIsoTime": "2026-12-04T15:00:00+00:00",
-      "time": "0 - 0 (64')",
-      "rawMinute": 64,
+      "time": "0 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sohar v Al Nahda",
       "matchAr": "صحار × النهضة",
       "rawIsoTime": "2026-12-04T15:10:00+00:00",
-      "time": "1 - 1 (49')",
-      "rawMinute": 49,
+      "time": "1 - 1 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -569,8 +569,8 @@
       "matchEn": "Pardubice v Slavia Praha",
       "matchAr": "باردوبيتسه × سلافيا براغ",
       "rawIsoTime": "2026-12-04T16:00:00+00:00",
-      "time": "0 - 1 (19')",
-      "rawMinute": 20,
+      "time": "0 - 1 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Shakhtar Donetsk v Kryvbas",
       "matchAr": "شاختار دونيتسك × كريفباس",
       "rawIsoTime": "2026-12-04T16:00:00+00:00",
-      "time": "0 - 0 (17')",
-      "rawMinute": 17,
+      "time": "0 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -597,8 +597,8 @@
       "matchEn": "Al Faisaly v Al Wehdat",
       "matchAr": "الفيصلي × الوحدات",
       "rawIsoTime": "2026-12-04T16:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "Japan v Colombia",
       "matchAr": "اليابان × كولومبيا",
       "rawIsoTime": "2026-12-04T16:00:00+00:00",
-      "time": "1 - 0 (19')",
-      "rawMinute": 19,
+      "time": "1 - 0 (20')",
+      "rawMinute": 21,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
