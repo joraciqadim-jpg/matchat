@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796389271159,
+  "timestamp": 1796389335227,
   "matches": [
     {
       "matchId": 4886683,
@@ -122,7 +122,7 @@
       "matchAr": "نيوم × الخلود",
       "rawIsoTime": "2026-12-04T12:40:00+00:00",
       "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -135,8 +135,8 @@
       "matchEn": "Al Khaleej v Ittihad Jeddah",
       "matchAr": "الخليج × اتحاد جدة",
       "rawIsoTime": "2026-12-04T12:55:00+00:00",
-      "time": "0 - 0 (6')",
-      "rawMinute": 6,
+      "time": "0 - 0 (7')",
+      "rawMinute": 7,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Odisha v Bengaluru",
       "matchAr": "أوديشا × بنغالورو",
       "rawIsoTime": "2026-12-04T11:30:00+00:00",
-      "time": "1 - 2 (73')",
-      "rawMinute": 73,
+      "time": "1 - 2 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Samail v Sur",
       "matchAr": "سمائل × صور",
       "rawIsoTime": "2026-12-04T12:40:00+00:00",
-      "time": "0 - 0 (20')",
-      "rawMinute": 20,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Ajman v Dubai United",
       "matchAr": "عجمان × دبي يونايتد",
       "rawIsoTime": "2026-12-04T12:45:00+00:00",
-      "time": "0 - 1 (16')",
-      "rawMinute": 16,
+      "time": "0 - 1 (17')",
+      "rawMinute": 17,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -303,11 +303,11 @@
       "matchEn": "Al Ramtha v Shabab Al Urdon",
       "matchAr": "الرمثا × شباب الأردن",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4892451,
@@ -331,11 +331,11 @@
       "matchEn": "Shahaniya v Al Gharafa",
       "matchAr": "الشحانية × الغرافة",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903986,
@@ -345,8 +345,8 @@
       "matchEn": "Mali v Venezuela",
       "matchAr": "مالي × فنزويلا",
       "rawIsoTime": "2026-12-04T13:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
