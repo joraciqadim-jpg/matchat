@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796417535403,
+  "timestamp": 1796417591303,
   "matches": [
     {
       "matchId": 4886683,
@@ -9,8 +9,8 @@
       "matchEn": "MC Alger (Algeria) v Zamalek (Egypt)",
       "matchAr": "مولودية الجزائر (الجزائر) × الزمالك (مصر)",
       "rawIsoTime": "2026-12-04T19:00:00+00:00",
-      "time": "0 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Bayern Munich v Paderborn 07",
       "matchAr": "بايرن ميونخ × بادربورن 07",
       "rawIsoTime": "2026-12-04T19:30:00+00:00",
-      "time": "1 - 0 (63')",
-      "rawMinute": 63,
+      "time": "1 - 0 (64')",
+      "rawMinute": 64,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -65,8 +65,8 @@
       "matchEn": "Toulouse v Paris Saint-Germain",
       "matchAr": "تولوز × باريس سان جيرمان",
       "rawIsoTime": "2026-12-04T19:45:00+00:00",
-      "time": "0 - 2 (49')",
-      "rawMinute": 49,
+      "time": "0 - 2 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Bologna v Roma",
       "matchAr": "بولونيا × روما",
       "rawIsoTime": "2026-12-04T19:45:00+00:00",
-      "time": "1 - 0 (50')",
-      "rawMinute": 50,
+      "time": "1 - 0 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -93,10 +93,10 @@
       "matchEn": "Sporting CP v Maritimo",
       "matchAr": "سبورتينغ لشبونة × ماريتيمو",
       "rawIsoTime": "2026-12-04T20:15:00+00:00",
-      "time": "1 - 0 (35')",
-      "rawMinute": 35,
+      "time": "1 - 1 (36')",
+      "rawMinute": 36,
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -107,8 +107,8 @@
       "matchEn": "Telstar v Groningen",
       "matchAr": "تيلستار × غرونينغن",
       "rawIsoTime": "2026-12-04T19:00:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Zaglebie Lubin v Wisla Krakow",
       "matchAr": "زاغليبي لوبين × فيسوا كراكوف",
       "rawIsoTime": "2026-12-04T19:30:00+00:00",
-      "time": "1 - 0 (58')",
-      "rawMinute": 58,
+      "time": "1 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -765,8 +765,8 @@
       "matchEn": "Wimborne Town v Bradford",
       "matchAr": "ويمبورن تاون × برادفورد",
       "rawIsoTime": "2026-12-04T19:30:00+00:00",
-      "time": "0 - 1 (65')",
-      "rawMinute": 65,
+      "time": "0 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -779,8 +779,8 @@
       "matchEn": "Wycombe Wanderers v MK Dons",
       "matchAr": "ويكومب واندررز × إم كي دونز",
       "rawIsoTime": "2026-12-04T19:45:00+00:00",
-      "time": "0 - 1 (49')",
-      "rawMinute": 49,
+      "time": "0 - 1 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
