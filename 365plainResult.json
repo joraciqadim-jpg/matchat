@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796502651022,
+  "timestamp": 1796502671877,
   "matches": [
     {
       "matchId": 4886681,
@@ -37,8 +37,8 @@
       "matchEn": "Maghreb Fès (Morocco) v Al Hilal Omdurman (Sudan)",
       "matchAr": "المغرب الفاسي (المغرب) × الهلال أم درمان (السودان)",
       "rawIsoTime": "2026-12-05T19:00:00+00:00",
-      "time": "2 - 2 (66')",
-      "rawMinute": 66,
+      "time": "2 - 2 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Napoli v Lecce",
       "matchAr": "نابولي × ليتشي",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (45')",
-      "rawMinute": 45,
+      "time": "0 - 1 (45+1')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -528,7 +528,7 @@
       "matchAr": "ألكمار × أيندهوفن",
       "rawIsoTime": "2026-12-05T19:00:00+00:00",
       "time": "0 - 1 (61')",
-      "rawMinute": 61,
+      "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
