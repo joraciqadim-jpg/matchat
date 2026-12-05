@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796479991497,
+  "timestamp": 1796480054708,
   "matches": [
     {
       "matchId": 4886681,
@@ -9,8 +9,8 @@
       "matchEn": "Orlando Pirates (South Africa) v RSB Berkane (Morocco)",
       "matchAr": "أورلاندو بايرتس (جنوب أفريقيا) × نهضة بركان (المغرب)",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "0 - 0 (53')",
-      "rawMinute": 53,
+      "time": "0 - 0 (54')",
+      "rawMinute": 54,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Red Arrows (Zambia) v Maniema Union (Democratic Republic of the Congo)",
       "matchAr": "السهام الحمراء (زامبيا) × مانييما يونيون (جمهورية الكونغو الديمقراطية)",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "0 - 0 (51')",
-      "rawMinute": 51,
+      "time": "0 - 0 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -65,8 +65,8 @@
       "matchEn": "Singida Black Stars (Tanzania) v CR Belouizdad (Algeria)",
       "matchAr": "سينغيدا بلاك ستارز (تنزانيا) × شباب بلوزداد (الجزائر)",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "2 - 0 (52')",
-      "rawMinute": 52,
+      "time": "2 - 0 (53')",
+      "rawMinute": 53,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Chelsea v Liverpool",
       "matchAr": "تشيلسي × ليفربول",
       "rawIsoTime": "2026-12-05T12:30:00+00:00",
-      "time": "2 - 0 (82')",
-      "rawMinute": 82,
+      "time": "2 - 0 (83')",
+      "rawMinute": 83,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Racing Santander v Deportivo La Coruña",
       "matchAr": "راسينغ سانتاندير × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "1 - 2 (56')",
-      "rawMinute": 56,
+      "time": "1 - 2 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -416,7 +416,7 @@
       "matchAr": "مونزا × كومو",
       "rawIsoTime": "2026-12-05T14:00:00+00:00",
       "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -800,6 +800,20 @@
       "isLive": false
     },
     {
+      "matchId": 4745466,
+      "competitionId": "89",
+      "tournamentEn": "🇷🇺 Russian Premier Liga",
+      "tournamentAr": "🇷🇺 الدوري الروسي",
+      "matchEn": "Rodina Moscow v CSKA Moscow",
+      "matchAr": "رودينا موسكو × سيسكا موسكو",
+      "rawIsoTime": "2026-12-05T12:15:00+00:00",
+      "time": "7 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 7,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4892469,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -842,20 +856,6 @@
       "isLive": true
     },
     {
-      "matchId": 4745466,
-      "competitionId": "89",
-      "tournamentEn": "🇷🇺 Russian Premier Liga",
-      "tournamentAr": "🇷🇺 الدوري الروسي",
-      "matchEn": "Rodina Moscow v CSKA Moscow",
-      "matchAr": "رودينا موسكو × سيسكا موسكو",
-      "rawIsoTime": "2026-12-05T12:15:00+00:00",
-      "time": "7 - 3 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 7,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4866897,
       "competitionId": "549",
       "tournamentEn": "🇦🇪 Emirati Pro League",
@@ -863,8 +863,8 @@
       "matchEn": "Hatta v Kalba",
       "matchAr": "حتا × كلباء",
       "rawIsoTime": "2026-12-05T12:45:00+00:00",
-      "time": "1 - 1 (67')",
-      "rawMinute": 67,
+      "time": "1 - 1 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -877,8 +877,8 @@
       "matchEn": "Ibri v Bahla",
       "matchAr": "عبري × بهلاء",
       "rawIsoTime": "2026-12-05T12:45:00+00:00",
-      "time": "2 - 2 (65')",
-      "rawMinute": 65,
+      "time": "2 - 2 (66')",
+      "rawMinute": 66,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -891,8 +891,8 @@
       "matchEn": "Amed SK v Alanyaspor",
       "matchAr": "أمد سبور × ألانيا سبور",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "0 - 1 (55')",
-      "rawMinute": 55,
+      "time": "0 - 1 (56')",
+      "rawMinute": 56,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -905,8 +905,8 @@
       "matchEn": "ES Hammam Sousse v Étoile du Sahel",
       "matchAr": "حمام سوسة × النجم الساحلي",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "0 - 0 (52')",
-      "rawMinute": 52,
+      "time": "0 - 0 (53')",
+      "rawMinute": 53,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -919,8 +919,8 @@
       "matchEn": "Esperance Zarzis v Progres Sakiet",
       "matchAr": "الترجي الجرجيسي × بروغريه سكيكيت",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "1 - 0 (52')",
-      "rawMinute": 52,
+      "time": "1 - 0 (53')",
+      "rawMinute": 53,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -933,8 +933,8 @@
       "matchEn": "Qatar v Al Wakrah",
       "matchAr": "قطر × الوكرة",
       "rawIsoTime": "2026-12-05T13:00:00+00:00",
-      "time": "0 - 0 (51')",
-      "rawMinute": 51,
+      "time": "0 - 0 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -947,10 +947,10 @@
       "matchEn": "Khaleej Sirte v Hilal Benghazi",
       "matchAr": "خليج سرت × الهلال بنغازي",
       "rawIsoTime": "2026-12-05T13:30:00+00:00",
-      "time": "0 - 0 (42')",
-      "rawMinute": 42,
+      "time": "0 - 1 (43')",
+      "rawMinute": 43,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -961,8 +961,8 @@
       "matchEn": "Cracovia Krakow v Widzew Lodz",
       "matchAr": "كراكوفيا كراكوف × فيدزيف وودج",
       "rawIsoTime": "2026-12-05T13:45:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -975,8 +975,8 @@
       "matchEn": "Slovan Liberec v Zbrojovka Brno",
       "matchAr": "سلوفان ليبيريتس × زِبرويُوكا برنو",
       "rawIsoTime": "2026-12-05T14:00:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -989,8 +989,8 @@
       "matchEn": "Slovacko v Jablonec",
       "matchAr": "سلوفاكو × يابلونيتس",
       "rawIsoTime": "2026-12-05T14:00:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1003,9 +1003,9 @@
       "matchEn": "Sigma Olomouc v Artis Brno",
       "matchAr": "سيغما أولوموتس × أرتيس برنو",
       "rawIsoTime": "2026-12-05T14:00:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
-      "homeGoals": 0,
+      "time": "1 - 0 (14')",
+      "rawMinute": 14,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -1017,8 +1017,8 @@
       "matchEn": "Inter Kashi v Mohun Bagan",
       "matchAr": "إنتر كاشي × موهون باغان",
       "rawIsoTime": "2026-12-05T14:00:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
