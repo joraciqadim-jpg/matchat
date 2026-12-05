@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796507723214,
+  "timestamp": 1796507775858,
   "matches": [
     {
       "matchId": 4886681,
@@ -247,10 +247,10 @@
       "matchEn": "Barcelona v Celta Vigo",
       "matchAr": "برشلونة × سيلتا فيغو",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "4 - 0 (89')",
-      "rawMinute": 89,
+      "time": "4 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 4,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -485,8 +485,8 @@
       "matchEn": "Braga v Arouca",
       "matchAr": "براغا × أروكا",
       "rawIsoTime": "2026-12-05T20:30:00+00:00",
-      "time": "2 - 1 (64')",
-      "rawMinute": 64,
+      "time": "2 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1801,8 +1801,8 @@
       "matchEn": "Barrow v Kidderminster",
       "matchAr": "بارو × كيدرمينستر",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "2 - 2 (90+7')",
-      "rawMinute": 98,
+      "time": "2 - 2 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
