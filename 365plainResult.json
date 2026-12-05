@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796450471067,
+  "timestamp": 1796450535309,
   "matches": [
     {
       "matchId": 4886681,
@@ -576,6 +576,20 @@
       "isLive": false
     },
     {
+      "matchId": 4739541,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "JEF United Chiba v Kashima Antlers",
+      "matchAr": "جيف يونايتد تشيبا × كاشيما أنتلرز",
+      "rawIsoTime": "2026-12-05T04:00:00+00:00",
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4899347,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -588,20 +602,6 @@
       "homeGoals": -1,
       "awayGoals": -1,
       "isLive": false
-    },
-    {
-      "matchId": 4739541,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "JEF United Chiba v Kashima Antlers",
-      "matchAr": "جيف يونايتد تشيبا × كاشيما أنتلرز",
-      "rawIsoTime": "2026-12-05T04:00:00+00:00",
-      "time": "3 - 2 (90+10')",
-      "rawMinute": 100,
-      "homeGoals": 3,
-      "awayGoals": 2,
-      "isLive": true
     },
     {
       "matchId": 4739538,
@@ -667,8 +667,8 @@
       "matchEn": "Jeju SK v Bucheon 1995",
       "matchAr": "جيجو إس كيه × بوتشون 1995",
       "rawIsoTime": "2026-12-05T05:00:00+00:00",
-      "time": "0 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 0 (45')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
