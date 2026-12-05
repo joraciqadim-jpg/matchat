@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796453655159,
+  "timestamp": 1796453723233,
   "matches": [
     {
       "matchId": 4886681,
@@ -590,6 +590,20 @@
       "isLive": false
     },
     {
+      "matchId": 4885455,
+      "competitionId": "618",
+      "tournamentEn": "🇰🇷 South Korean League",
+      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
+      "matchEn": "Gimcheon Sangmu v Pohang Steelers",
+      "matchAr": "غيمتشون سانغمو × بوهانغ ستيلرز",
+      "rawIsoTime": "2026-12-05T05:00:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4885458,
       "competitionId": "618",
       "tournamentEn": "🇰🇷 South Korean League",
@@ -625,8 +639,8 @@
       "matchEn": "Tokyo Verdy v Kyoto",
       "matchAr": "طوكيو فيردي × كيوتو",
       "rawIsoTime": "2026-12-05T05:00:00+00:00",
-      "time": "1 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 0 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -639,8 +653,8 @@
       "matchEn": "Urawa Red Diamonds v Nagoya Grampus",
       "matchAr": "أوراوا ريد دايموندز × ناغويا غرامبوس",
       "rawIsoTime": "2026-12-05T05:00:00+00:00",
-      "time": "0 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 0 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -653,24 +667,10 @@
       "matchEn": "Anyang v Gwangju",
       "matchAr": "أنيانغ × غوانغجو",
       "rawIsoTime": "2026-12-05T05:00:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4885455,
-      "competitionId": "618",
-      "tournamentEn": "🇰🇷 South Korean League",
-      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
-      "matchEn": "Gimcheon Sangmu v Pohang Steelers",
-      "matchAr": "غيمتشون سانغمو × بوهانغ ستيلرز",
-      "rawIsoTime": "2026-12-05T05:00:00+00:00",
-      "time": "4 - 1 (90+5')",
-      "rawMinute": 96,
-      "homeGoals": 4,
-      "awayGoals": 1,
       "isLive": true
     },
     {
