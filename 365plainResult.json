@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796510950791,
+  "timestamp": 1796511033043,
   "matches": [
     {
       "matchId": 4886681,
@@ -1801,11 +1801,11 @@
       "matchEn": "Barrow v Kidderminster",
       "matchAr": "بارو × كيدرمينستر",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "7 - 6 (120')",
+      "time": "3 - 3 (done)",
       "rawMinute": 120,
-      "homeGoals": 7,
-      "awayGoals": 6,
-      "isLive": true
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "isLive": false
     }
   ]
 }
