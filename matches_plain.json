@@ -75,6 +75,17 @@
       ]
     },
     {
+      "tournamentEn": "🛡️ CAF Confederation Cup",
+      "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
+      "matchEn": "Al-Ahli Tripoli (Libya) v AS FAR Rabat (Morocco)",
+      "matchAr": "أهلي طرابلس (ليبيا) × الجيش الملكي (المغرب)",
+      "time": "17:00",
+      "channels": [
+        "📺 Bein Sport 9 [Nilesat 7.0W 12188 H 27500]",
+        "📺 Bein Sport 9 [Badrsat 26.0E 10850 V 27500]"
+      ]
+    },
+    {
       "tournamentEn": "🇬🇧 English Premier League",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي الممتاز",
       "matchEn": "Chelsea v Liverpool",
@@ -317,9 +328,9 @@
         "📺 Kanal 1 Sport [Eutelsat 16.0E 11055 V 27500]",
         "📺 Sport 1 CZE [Eutelsat 16.0E 11055 V 27500]",
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
-        "📺 Kanal 1 Sport [Astra 23.5E 12012 V 29900]",
-        "📺 Sport 1 CZE [Astra 23.5E 12070 H 27500]",
-        "📺 Ziggo Sport [Astra 23.5E 12129 V 29900]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 Sport 1 CZE [Eutelsat 23.5E 12070 H 27500]",
+        "📺 Ziggo Sport [Eutelsat 23.5E 12129 V 29900]",
         "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
         "📺 True Premier Football 3 [Thaicom 78.5E 11640 H 30000]"
@@ -351,9 +362,9 @@
         "📺 Sport 1 CZE [Eutelsat 16.0E 11055 V 27500]",
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
         "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
-        "📺 Kanal 1 Sport [Astra 23.5E 12012 V 29900]",
-        "📺 Sport 1 CZE [Astra 23.5E 12070 H 27500]",
-        "📺 Ziggo Sport [Astra 23.5E 12129 V 29900]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 Sport 1 CZE [Eutelsat 23.5E 12070 H 27500]",
+        "📺 Ziggo Sport [Eutelsat 23.5E 12129 V 29900]",
         "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]",
         "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
@@ -388,9 +399,9 @@
         "📺 Kanal 1 Sport [Eutelsat 16.0E 11055 V 27500]",
         "📺 Sport 1 CZE [Eutelsat 16.0E 11055 V 27500]",
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
-        "📺 Kanal 1 Sport [Astra 23.5E 12012 V 29900]",
-        "📺 Sport 1 CZE [Astra 23.5E 12070 H 27500]",
-        "📺 Ziggo Sport 2 [Astra 23.5E 12129 V 29900]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 Sport 1 CZE [Eutelsat 23.5E 12070 H 27500]",
+        "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 TNT Sports 2 [Astra 28.2E 11582 H 23000]",
         "📺 TNT Sports 5 [Astra 28.2E 11582 H 23000]",
         "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]",
@@ -441,17 +452,6 @@
         "📺 BeIn Sports Xtra 2 [Badrsat 26.0E 10850 H 27500]",
         "📺 BeIn Sports Xtra 3 [Badrsat 26.0E 10810 V 27500]",
         "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇺🇸 USA NBA",
-      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
-      "matchEn": "Atalanta Hawks v Philadelphia 76ers",
-      "matchAr": "أتلانتا هوكس × فيلادلفيا سفنتي سيكسرز",
-      "time": "00:00",
-      "channels": [
-        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
-        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]"
       ]
     },
     {
