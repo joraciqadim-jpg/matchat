@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796501352219,
+  "timestamp": 1796501434167,
   "matches": [
     {
       "matchId": 4886681,
@@ -37,8 +37,8 @@
       "matchEn": "Maghreb Fès (Morocco) v Al Hilal Omdurman (Sudan)",
       "matchAr": "المغرب الفاسي (المغرب) × الهلال أم درمان (السودان)",
       "rawIsoTime": "2026-12-05T19:00:00+00:00",
-      "time": "2 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "2 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Brentford v Manchester City",
       "matchAr": "برينتفورد × مانشستر سيتي",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Barcelona v Celta Vigo",
       "matchAr": "برشلونة × سيلتا فيغو",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Strasbourg v Lorient",
       "matchAr": "ستراسبورغ × لوريان",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Paris v Le Mans",
       "matchAr": "باريس × لو مان",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -387,9 +387,9 @@
       "matchEn": "Monaco v Angers",
       "matchAr": "موناكو × أنجيه",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
-      "homeGoals": 0,
+      "time": "1 - 1 (26')",
+      "rawMinute": 26,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -401,8 +401,8 @@
       "matchEn": "Lens v Le Havre",
       "matchAr": "لانس × لو هافر",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Napoli v Lecce",
       "matchAr": "نابولي × ليتشي",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Fortuna Sittard v PEC Zwolle",
       "matchAr": "فورتونا سيتارد × بي إي سي زفوله",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1745,11 +1745,11 @@
       "matchEn": "Ittihad Khemisset v Olympique Dcheira",
       "matchAr": "اتحاد الخميسات × أولمبيك الدشيرة",
       "rawIsoTime": "2026-12-05T18:00:00+00:00",
-      "time": "1 - 0 (90')",
+      "time": "1 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4747918,
@@ -1759,8 +1759,8 @@
       "matchEn": "Rapid Vienna v LASK Linz",
       "matchAr": "رابيد فيينا × لاسْك لينتس",
       "rawIsoTime": "2026-12-05T18:30:00+00:00",
-      "time": "0 - 1 (81')",
-      "rawMinute": 81,
+      "time": "0 - 1 (82')",
+      "rawMinute": 82,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1787,9 +1787,9 @@
       "matchEn": "Zürich v Lugano",
       "matchAr": "زيورخ × لوغانو",
       "rawIsoTime": "2026-12-05T19:30:00+00:00",
-      "time": "0 - 0 (38')",
-      "rawMinute": 38,
-      "homeGoals": 0,
+      "time": "1 - 0 (39')",
+      "rawMinute": 39,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -1801,8 +1801,8 @@
       "matchEn": "Barrow v Kidderminster",
       "matchAr": "بارو × كيدرمينستر",
       "rawIsoTime": "2026-12-05T20:00:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
