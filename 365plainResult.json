@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796496855344,
+  "timestamp": 1796496923164,
   "matches": [
     {
       "matchId": 4886681,
@@ -177,8 +177,8 @@
       "matchEn": "Nottingham Forest v Brighton",
       "matchAr": "نوتنغهام فورست × برايتون",
       "rawIsoTime": "2026-12-05T17:30:00+00:00",
-      "time": "0 - 0 (67')",
-      "rawMinute": 67,
+      "time": "0 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Villarreal v Real Sociedad",
       "matchAr": "فياريال × ريال سوسيداد",
       "rawIsoTime": "2026-12-05T17:30:00+00:00",
-      "time": "2 - 0 (68')",
-      "rawMinute": 68,
+      "time": "2 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -331,9 +331,9 @@
       "matchEn": "Eintracht Frankfurt v Werder Bremen",
       "matchAr": "أينتراخت فرانكفورت × فيردر بريمن",
       "rawIsoTime": "2026-12-05T17:30:00+00:00",
-      "time": "1 - 1 (63')",
-      "rawMinute": 63,
-      "homeGoals": 1,
+      "time": "2 - 1 (65')",
+      "rawMinute": 65,
+      "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
     },
@@ -429,8 +429,8 @@
       "matchEn": "Frosinone v Inter Milan",
       "matchAr": "فروزينوني × إنتر ميلان",
       "rawIsoTime": "2026-12-05T17:00:00+00:00",
-      "time": "4 - 4 (90+4')",
-      "rawMinute": 94,
+      "time": "4 - 4 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 4,
       "awayGoals": 4,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sparta Rotterdam v Nijmegen",
       "matchAr": "سبارتا روتردام × نيميخن",
       "rawIsoTime": "2026-12-05T17:45:00+00:00",
-      "time": "0 - 3 (52')",
-      "rawMinute": 52,
+      "time": "0 - 3 (53')",
+      "rawMinute": 53,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -1654,6 +1654,20 @@
       "isLive": false
     },
     {
+      "matchId": 4738659,
+      "competitionId": "95",
+      "tournamentEn": "🇨🇭 Swiss Super League",
+      "tournamentAr": "🇨🇭 الدوري السويسري الممتاز",
+      "matchEn": "Vaduz v Young Boys",
+      "matchAr": "فادوز × يونغ بويز",
+      "rawIsoTime": "2026-12-05T17:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4738661,
       "competitionId": "95",
       "tournamentEn": "🇨🇭 Swiss Super League",
@@ -1689,24 +1703,10 @@
       "matchEn": "Valerenga v Rosenborg",
       "matchAr": "فاليرينغا × روزنبورغ",
       "rawIsoTime": "2026-12-05T17:00:00+00:00",
-      "time": "2 - 3 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
+      "time": "3 - 3 (90+1')",
+      "rawMinute": 91,
+      "homeGoals": 3,
       "awayGoals": 3,
-      "isLive": true
-    },
-    {
-      "matchId": 4738659,
-      "competitionId": "95",
-      "tournamentEn": "🇨🇭 Swiss Super League",
-      "tournamentAr": "🇨🇭 الدوري السويسري الممتاز",
-      "matchEn": "Vaduz v Young Boys",
-      "matchAr": "فادوز × يونغ بويز",
-      "rawIsoTime": "2026-12-05T17:00:00+00:00",
-      "time": "0 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 0,
-      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -1717,8 +1717,8 @@
       "matchEn": "Dover Athletic v Leicester City",
       "matchAr": "دوفر أثلتيك × ليستر سيتي",
       "rawIsoTime": "2026-12-05T17:15:00+00:00",
-      "time": "0 - 4 (79')",
-      "rawMinute": 79,
+      "time": "0 - 4 (81')",
+      "rawMinute": 81,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -1731,8 +1731,8 @@
       "matchEn": "St. Mirren v Hearts",
       "matchAr": "سانت ميرين × هارتس",
       "rawIsoTime": "2026-12-05T17:30:00+00:00",
-      "time": "0 - 3 (65')",
-      "rawMinute": 65,
+      "time": "0 - 3 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -1745,8 +1745,8 @@
       "matchEn": "Ittihad Khemisset v Olympique Dcheira",
       "matchAr": "اتحاد الخميسات × أولمبيك الدشيرة",
       "rawIsoTime": "2026-12-05T18:00:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1759,8 +1759,8 @@
       "matchEn": "Rapid Vienna v LASK Linz",
       "matchAr": "رابيد فيينا × لاسْك لينتس",
       "rawIsoTime": "2026-12-05T18:30:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
