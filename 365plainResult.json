@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796472854455,
+  "timestamp": 1796472934902,
   "matches": [
     {
       "matchId": 4886681,
@@ -555,11 +555,11 @@
       "matchEn": "Al Feiha v Al Fateh",
       "matchAr": "الفيحاء × الفتح",
       "rawIsoTime": "2026-12-05T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4789414,
@@ -723,8 +723,8 @@
       "matchEn": "Konyaspor v Gaziantep",
       "matchAr": "قونيا سبور × غازي عنتاب",
       "rawIsoTime": "2026-12-05T10:30:00+00:00",
-      "time": "1 - 0 (87')",
-      "rawMinute": 87,
+      "time": "1 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -737,9 +737,9 @@
       "matchEn": "LNZ Cherkasy v Kolos Kovalivka",
       "matchAr": "تشيركاسي × كولوس كوفاليفكا",
       "rawIsoTime": "2026-12-05T11:00:00+00:00",
-      "time": "1 - 0 (54')",
-      "rawMinute": 54,
-      "homeGoals": 1,
+      "time": "2 - 0 (56')",
+      "rawMinute": 56,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -751,8 +751,8 @@
       "matchEn": "Karpaty Lviv v Obolon Kyiv",
       "matchAr": "كارباتي لفيف × أوبولون كييف",
       "rawIsoTime": "2026-12-05T11:00:00+00:00",
-      "time": "1 - 0 (48')",
-      "rawMinute": 48,
+      "time": "1 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -779,8 +779,8 @@
       "matchEn": "Goa v Mumbai City",
       "matchAr": "غوا × مومباي سيتي",
       "rawIsoTime": "2026-12-05T11:30:00+00:00",
-      "time": "0 - 0 (45')",
-      "rawMinute": 45,
+      "time": "0 - 0 (45+1')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -793,8 +793,8 @@
       "matchEn": "Diyala v Karkh",
       "matchAr": "ديالى × الكرخ",
       "rawIsoTime": "2026-12-05T12:00:00+00:00",
-      "time": "0 - 1 (15')",
-      "rawMinute": 15,
+      "time": "0 - 1 (16')",
+      "rawMinute": 16,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -807,8 +807,8 @@
       "matchEn": "Damascus Al Ahli v Al Wahda",
       "matchAr": "أهلي دمشق × الوحدة",
       "rawIsoTime": "2026-12-05T12:00:00+00:00",
-      "time": "0 - 0 (15')",
-      "rawMinute": 15,
+      "time": "0 - 0 (16')",
+      "rawMinute": 16,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -821,8 +821,8 @@
       "matchEn": "Homs Al Fidaa v Al Nawaeir",
       "matchAr": "حمص الفداء × النواعير",
       "rawIsoTime": "2026-12-05T12:00:00+00:00",
-      "time": "1 - 0 (16')",
-      "rawMinute": 17,
+      "time": "1 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -835,11 +835,11 @@
       "matchEn": "Rodina Moscow v CSKA Moscow",
       "matchAr": "رودينا موسكو × سيسكا موسكو",
       "rawIsoTime": "2026-12-05T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4866897,
