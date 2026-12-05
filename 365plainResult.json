@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796504534833,
+  "timestamp": 1796504591929,
   "matches": [
     {
       "matchId": 4886681,
@@ -93,11 +93,11 @@
       "matchEn": "Al Ahli Tripoli (Libya) v Far Rabat (Morocco)",
       "matchAr": "الأهلي طرابلس (ليبيا) × الجيش الملكي (المغرب)",
       "rawIsoTime": "2026-12-05T19:00:00+00:00",
-      "time": "2 - 0 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741968,
@@ -359,8 +359,8 @@
       "matchEn": "Strasbourg v Lorient",
       "matchAr": "ستراسبورغ × لوريان",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 2 (61')",
-      "rawMinute": 62,
+      "time": "0 - 2 (62')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -373,7 +373,7 @@
       "matchEn": "Paris v Le Mans",
       "matchAr": "باريس × لو مان",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 0 (60')",
+      "time": "0 - 0 (61')",
       "rawMinute": 61,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -387,8 +387,8 @@
       "matchEn": "Monaco v Angers",
       "matchAr": "موناكو × أنجيه",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "1 - 1 (58')",
-      "rawMinute": 58,
+      "time": "1 - 1 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Lens v Le Havre",
       "matchAr": "لانس × لو هافر",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (60')",
-      "rawMinute": 60,
+      "time": "0 - 1 (61')",
+      "rawMinute": 61,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Napoli v Lecce",
       "matchAr": "نابولي × ليتشي",
       "rawIsoTime": "2026-12-05T19:45:00+00:00",
-      "time": "0 - 1 (60')",
-      "rawMinute": 60,
+      "time": "0 - 1 (61')",
+      "rawMinute": 61,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Braga v Arouca",
       "matchAr": "براغا × أروكا",
       "rawIsoTime": "2026-12-05T20:30:00+00:00",
-      "time": "1 - 1 (32')",
-      "rawMinute": 32,
+      "time": "1 - 1 (33')",
+      "rawMinute": 33,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -528,7 +528,7 @@
       "matchAr": "ألكمار × أيندهوفن",
       "rawIsoTime": "2026-12-05T19:00:00+00:00",
       "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1773,8 +1773,8 @@
       "matchEn": "GKS Katowice v Legia Warszawa",
       "matchAr": "جي كي إس كاتوفيتسه × ليغيا وارسو",
       "rawIsoTime": "2026-12-05T19:15:00+00:00",
-      "time": "0 - 1 (83')",
-      "rawMinute": 83,
+      "time": "0 - 1 (84')",
+      "rawMinute": 84,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1787,8 +1787,8 @@
       "matchEn": "Zürich v Lugano",
       "matchAr": "زيورخ × لوغانو",
       "rawIsoTime": "2026-12-05T19:30:00+00:00",
-      "time": "1 - 0 (73')",
-      "rawMinute": 74,
+      "time": "1 - 0 (74')",
+      "rawMinute": 75,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
