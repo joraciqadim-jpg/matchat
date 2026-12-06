@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796544256054,
+  "timestamp": 1796544325131,
   "matches": [
     {
       "matchId": 4886679,
@@ -506,6 +506,20 @@
       "isLive": false
     },
     {
+      "matchId": 4739537,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Gamba Osaka v Yokohama Marinos",
+      "matchAr": "غامبا أوساكا × يوكوهاما مارينوس",
+      "rawIsoTime": "2026-12-06T06:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4899349,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -520,20 +534,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739537,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Gamba Osaka v Yokohama Marinos",
-      "matchAr": "غامبا أوساكا × يوكوهاما مارينوس",
-      "rawIsoTime": "2026-12-06T06:00:00+00:00",
-      "time": "0 - 0 (90+8')",
-      "rawMinute": 98,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4739539,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -541,8 +541,8 @@
       "matchEn": "Machida Zelvia v Okayama",
       "matchAr": "ماتشيدا زيلفيا × أوكاياما",
       "rawIsoTime": "2026-12-06T07:00:00+00:00",
-      "time": "0 - 0 (46')",
-      "rawMinute": 46,
+      "time": "0 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
