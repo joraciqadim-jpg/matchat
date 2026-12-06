@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796586333686,
+  "timestamp": 1796586374483,
   "matches": [
     {
       "matchId": 4886679,
@@ -52,7 +52,7 @@
       "matchAr": "نواذيبو (موريتانيا) × الترجي الرياضي (تونس)",
       "rawIsoTime": "2026-12-06T19:00:00+00:00",
       "time": "0 - 2 (45+1')",
-      "rawMinute": 46,
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -262,7 +262,7 @@
       "matchAr": "أولمبيك مرسيليا × نيس",
       "rawIsoTime": "2026-12-06T19:45:00+00:00",
       "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,11 +317,11 @@
       "matchEn": "Milan v Parma",
       "matchAr": "ميلان × بارما",
       "rawIsoTime": "2026-12-06T19:45:00+00:00",
-      "time": "19:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4757215,
@@ -359,8 +359,8 @@
       "matchEn": "Estoril v Guimarães",
       "matchAr": "إستوريل × غيمارايش",
       "rawIsoTime": "2026-12-06T18:00:00+00:00",
-      "time": "0 - 0 (85')",
-      "rawMinute": 85,
+      "time": "0 - 0 (86')",
+      "rawMinute": 86,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1297,7 +1297,7 @@
       "matchEn": "Plymouth Parkway v Barnet",
       "matchAr": "بليموث باركواي × بارنت",
       "rawIsoTime": "2026-12-06T17:30:00+00:00",
-      "time": "0 - 0 (106')",
+      "time": "0 - 0 (107')",
       "rawMinute": 107,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -1311,8 +1311,8 @@
       "matchEn": "JS Kabylie v Es Ben Aknoun",
       "matchAr": "شبيبة القبائل × اتحاد بن عكنون",
       "rawIsoTime": "2026-12-06T18:00:00+00:00",
-      "time": "3 - 0 (82')",
-      "rawMinute": 82,
+      "time": "3 - 0 (83')",
+      "rawMinute": 83,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1325,7 +1325,7 @@
       "matchEn": "Maghreb Tétouan v US Touarga",
       "matchAr": "المغرب التطواني × اتحاد تواركة",
       "rawIsoTime": "2026-12-06T18:00:00+00:00",
-      "time": "1 - 0 (81')",
+      "time": "1 - 0 (82')",
       "rawMinute": 82,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -1339,8 +1339,8 @@
       "matchEn": "Ham-kam v Sandefjord",
       "matchAr": "هام كام × ساندفيورد",
       "rawIsoTime": "2026-12-06T18:15:00+00:00",
-      "time": "3 - 2 (71')",
-      "rawMinute": 71,
+      "time": "3 - 2 (72')",
+      "rawMinute": 72,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
