@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796565551898,
+  "timestamp": 1796565658094,
   "matches": [
     {
       "matchId": 4886679,
@@ -107,11 +107,11 @@
       "matchEn": "Newcastle United v Sunderland",
       "matchAr": "نيوكاسل يونايتد × سندرلاند",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4741967,
@@ -121,11 +121,11 @@
       "matchEn": "Everton v Fulham",
       "matchAr": "إيفرتون × فولهام",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4741962,
@@ -233,11 +233,11 @@
       "matchEn": "Troyes v Lyon",
       "matchAr": "تروا × ليون",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4735185,
@@ -415,8 +415,8 @@
       "matchEn": "Go Ahead Eagles v Twente",
       "matchAr": "غو أهد إيغلز × تفنتي",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Ajax v Utrecht",
       "matchAr": "أياكس × أوتريخت",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "Foutoua v Al Ittihad Aleppo",
       "matchAr": "الفتوة × الاتحاد حلب",
       "rawIsoTime": "2026-12-06T12:00:00+00:00",
-      "time": "0 - 1 (90+11')",
-      "rawMinute": 101,
+      "time": "0 - 1 (90+13')",
+      "rawMinute": 103,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -681,8 +681,8 @@
       "matchEn": "Salisbury City v Blackpool",
       "matchAr": "سالزبري سيتي × بلاكبول",
       "rawIsoTime": "2026-12-06T12:15:00+00:00",
-      "time": "0 - 3 (84')",
-      "rawMinute": 84,
+      "time": "0 - 3 (86')",
+      "rawMinute": 86,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -695,8 +695,8 @@
       "matchEn": "Al Oruba v Al Ta'i",
       "matchAr": "العروبة × الطائي",
       "rawIsoTime": "2026-12-06T12:20:00+00:00",
-      "time": "2 - 1 (78')",
-      "rawMinute": 78,
+      "time": "2 - 1 (80')",
+      "rawMinute": 80,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -709,8 +709,8 @@
       "matchEn": "Al Ula v Al-Saqer",
       "matchAr": "العلا × الصقر",
       "rawIsoTime": "2026-12-06T12:35:00+00:00",
-      "time": "3 - 0 (64')",
-      "rawMinute": 64,
+      "time": "3 - 0 (66')",
+      "rawMinute": 66,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -849,8 +849,8 @@
       "matchEn": "Sarpsborg 08 v Brann",
       "matchAr": "ساربسبورغ 08 × بران",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "1 - 1 (27')",
-      "rawMinute": 27,
+      "time": "1 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -863,8 +863,8 @@
       "matchEn": "Wolfsberger v Austria Lustenau",
       "matchAr": "فولفسبيرغر × أوستريا لوستناو",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "1 - 1 (29')",
-      "rawMinute": 29,
+      "time": "1 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -877,8 +877,8 @@
       "matchEn": "Ried v WSG Tirol",
       "matchAr": "ريد × تيرول",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "0 - 1 (29')",
-      "rawMinute": 29,
+      "time": "0 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -891,8 +891,8 @@
       "matchEn": "Bukovyna v Chornomorets Odesa",
       "matchAr": "بوكوفينا × تشورنوموريتس أوديسا",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "0 - 1 (30')",
-      "rawMinute": 30,
+      "time": "0 - 1 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -905,8 +905,8 @@
       "matchEn": "Pogon v Gornik Zabrze",
       "matchAr": "بوغون × غورنيك زابرجه",
       "rawIsoTime": "2026-12-06T13:45:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -933,11 +933,11 @@
       "matchEn": "Spartak Moscow v Dynamo Moscow",
       "matchAr": "سبارتاك موسكو × دينامو موسكو",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4865214,
@@ -947,11 +947,11 @@
       "matchEn": "Northeast United v Chennaiyin",
       "matchAr": "نورث إيست يونايتد × تشينايين",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4884295,
