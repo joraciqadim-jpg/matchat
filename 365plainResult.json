@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796579894327,
+  "timestamp": 1796579952551,
   "matches": [
     {
       "matchId": 4886679,
@@ -93,11 +93,11 @@
       "matchEn": "ASKO Kara (Togo) v Al Ahly (Egypt)",
       "matchAr": "أسكو كارا (توغو) × الأهلي (مصر)",
       "rawIsoTime": "2026-12-06T16:00:00+00:00",
-      "time": "0 - 2 (90+7')",
-      "rawMinute": 97,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741964,
@@ -135,8 +135,8 @@
       "matchEn": "Tottenham v Arsenal",
       "matchAr": "توتنهام × أرسنال",
       "rawIsoTime": "2026-12-06T16:30:00+00:00",
-      "time": "1 - 0 (71')",
-      "rawMinute": 71,
+      "time": "1 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Getafe v Valencia",
       "matchAr": "خيتافي × فالنسيا",
       "rawIsoTime": "2026-12-06T17:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Elversberg v Stuttgart",
       "matchAr": "إلفرسبرغ × شتوتغارت",
       "rawIsoTime": "2026-12-06T16:30:00+00:00",
-      "time": "3 - 0 (67')",
-      "rawMinute": 67,
+      "time": "3 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Rennes v Brest",
       "matchAr": "رين × بريست",
       "rawIsoTime": "2026-12-06T16:15:00+00:00",
-      "time": "3 - 2 (82')",
-      "rawMinute": 82,
+      "time": "3 - 2 (83')",
+      "rawMinute": 83,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -1185,8 +1185,8 @@
       "matchEn": "Al Nasr Benghazi v Al Ahli Benghazi",
       "matchAr": "النصر بنغازي × الأهلي بنغازي",
       "rawIsoTime": "2026-12-06T16:00:00+00:00",
-      "time": "0 - 0 (88')",
-      "rawMinute": 88,
+      "time": "0 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1199,9 +1199,9 @@
       "matchEn": "CR Khemis Zemamra v Wydad",
       "matchAr": "نهضة الزمامرة × الوداد",
       "rawIsoTime": "2026-12-06T16:00:00+00:00",
-      "time": "0 - 3 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 0,
+      "time": "1 - 3 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
     },
@@ -1213,8 +1213,8 @@
       "matchEn": "Piast Gliwice v Jagiellonia",
       "matchAr": "بياست غليفيتسه × ياغيلونيا",
       "rawIsoTime": "2026-12-06T16:30:00+00:00",
-      "time": "0 - 1 (71')",
-      "rawMinute": 71,
+      "time": "0 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1227,8 +1227,8 @@
       "matchEn": "Krasnodar v Rubin Kazan",
       "matchAr": "كراسنودار × روبين قازان",
       "rawIsoTime": "2026-12-06T16:30:00+00:00",
-      "time": "1 - 0 (58')",
-      "rawMinute": 58,
+      "time": "1 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1241,8 +1241,8 @@
       "matchEn": "Fahaheel v Salmiyah",
       "matchAr": "الفحيحيل × السالمية",
       "rawIsoTime": "2026-12-06T16:35:00+00:00",
-      "time": "0 - 1 (64')",
-      "rawMinute": 64,
+      "time": "0 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1283,8 +1283,8 @@
       "matchEn": "Plymouth Parkway v Barnet",
       "matchAr": "بليموث باركواي × بارنت",
       "rawIsoTime": "2026-12-06T17:30:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
