@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796580061389,
+  "timestamp": 1796580072781,
   "matches": [
     {
       "matchId": 4886679,
@@ -135,7 +135,7 @@
       "matchEn": "Tottenham v Arsenal",
       "matchAr": "توتنهام × أرسنال",
       "rawIsoTime": "2026-12-06T16:30:00+00:00",
-      "time": "1 - 0 (73')",
+      "time": "1 - 0 (74')",
       "rawMinute": 74,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -1150,6 +1150,20 @@
       "isLive": false
     },
     {
+      "matchId": 4899931,
+      "competitionId": "557",
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 الدوري المغربي",
+      "matchEn": "CR Khemis Zemamra v Wydad",
+      "matchAr": "نهضة الزمامرة × الوداد",
+      "rawIsoTime": "2026-12-06T16:00:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4907289,
       "competitionId": "131",
       "tournamentEn": "🇳🇴 Norwegian Eliteserien",
@@ -1192,20 +1206,6 @@
       "isLive": true
     },
     {
-      "matchId": 4899931,
-      "competitionId": "557",
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "CR Khemis Zemamra v Wydad",
-      "matchAr": "نهضة الزمامرة × الوداد",
-      "rawIsoTime": "2026-12-06T16:00:00+00:00",
-      "time": "1 - 3 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4736317,
       "competitionId": "153",
       "tournamentEn": "🇵🇱 Polish Ekstraklasa",
@@ -1241,7 +1241,7 @@
       "matchEn": "Fahaheel v Salmiyah",
       "matchAr": "الفحيحيل × السالمية",
       "rawIsoTime": "2026-12-06T16:35:00+00:00",
-      "time": "0 - 1 (66')",
+      "time": "0 - 1 (67')",
       "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 1,
