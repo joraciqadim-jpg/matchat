@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796587752914,
+  "timestamp": 1796587832820,
   "matches": [
     {
       "matchId": 4886679,
@@ -51,8 +51,8 @@
       "matchEn": "Nouadhibou (Mauritania) v Esperance ST (Tunisia)",
       "matchAr": "نواذيبو (موريتانيا) × الترجي الرياضي (تونس)",
       "rawIsoTime": "2026-12-06T19:00:00+00:00",
-      "time": "0 - 2 (51')",
-      "rawMinute": 51,
+      "time": "0 - 2 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Atletico Madrid v Real Betis",
       "matchAr": "أتلتيكو مدريد × ريال بيتيس",
       "rawIsoTime": "2026-12-06T20:00:00+00:00",
-      "time": "1 - 0 (7')",
-      "rawMinute": 7,
+      "time": "1 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Olympique de Marseille v OGC Nice",
       "matchAr": "أولمبيك مرسيليا × نيس",
       "rawIsoTime": "2026-12-06T19:45:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Milan v Parma",
       "matchAr": "ميلان × بارما",
       "rawIsoTime": "2026-12-06T19:45:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1339,11 +1339,11 @@
       "matchEn": "Ham-kam v Sandefjord",
       "matchAr": "هام كام × ساندفيورد",
       "rawIsoTime": "2026-12-06T18:15:00+00:00",
-      "time": "3 - 3 (90+4')",
-      "rawMinute": 95,
+      "time": "3 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4899929,
@@ -1353,8 +1353,8 @@
       "matchEn": "FUS Rabat v Ittihad Tanger",
       "matchAr": "الفتح الرباطي × اتحاد طنجة",
       "rawIsoTime": "2026-12-06T20:00:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
