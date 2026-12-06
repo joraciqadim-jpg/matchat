@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796601190671,
+  "timestamp": 1796601254229,
   "matches": [
     {
       "matchId": 4886679,
@@ -1367,11 +1367,11 @@
       "matchEn": "River Plate v Independiente",
       "matchAr": "ريفر بليت × إنديبندينتي",
       "rawIsoTime": "2026-12-06T22:00:00+00:00",
-      "time": "6 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "6 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 6,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
