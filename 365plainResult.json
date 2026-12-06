@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796540231463,
+  "timestamp": 1796540294385,
   "matches": [
     {
       "matchId": 4886679,
@@ -478,6 +478,20 @@
       "isLive": false
     },
     {
+      "matchId": 4885457,
+      "competitionId": "618",
+      "tournamentEn": "🇰🇷 South Korean League",
+      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
+      "matchEn": "Jeonbuk Hyundai Motors v Incheon United",
+      "matchAr": "جيونبوك هيونداي موتورز × إنتشون يونايتد",
+      "rawIsoTime": "2026-12-06T05:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4899349,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -499,23 +513,9 @@
       "matchEn": "Hiroshima Sanfrecce v Vissel Kobe",
       "matchAr": "هيروشيما سانفريتشي × فيسيل كوبي",
       "rawIsoTime": "2026-12-06T05:00:00+00:00",
-      "time": "0 - 1 (90+7')",
-      "rawMinute": 97,
+      "time": "0 - 1 (90+8')",
+      "rawMinute": 98,
       "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4885457,
-      "competitionId": "618",
-      "tournamentEn": "🇰🇷 South Korean League",
-      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
-      "matchEn": "Jeonbuk Hyundai Motors v Incheon United",
-      "matchAr": "جيونبوك هيونداي موتورز × إنتشون يونايتد",
-      "rawIsoTime": "2026-12-06T05:00:00+00:00",
-      "time": "2 - 1 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
     },
