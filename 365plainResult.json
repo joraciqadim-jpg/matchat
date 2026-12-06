@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796557336503,
+  "timestamp": 1796557391934,
   "matches": [
     {
       "matchId": 4886679,
@@ -275,8 +275,8 @@
       "matchEn": "Genoa v Torino",
       "matchAr": "جنوى × تورينو",
       "rawIsoTime": "2026-12-06T11:30:00+00:00",
-      "time": "0 - 0 (11')",
-      "rawMinute": 11,
+      "time": "0 - 0 (12')",
+      "rawMinute": 12,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -380,6 +380,20 @@
       "isLive": false
     },
     {
+      "matchId": 4734509,
+      "competitionId": "57",
+      "tournamentEn": "🇳🇱 Dutch Eredivisie",
+      "tournamentAr": "🇳🇱 الدوري الهولندي",
+      "matchEn": "ADO Den Haag v Excelsior",
+      "matchAr": "أدو دن هاغ × إكسلسيور",
+      "rawIsoTime": "2026-12-06T15:45:00+00:00",
+      "time": "15:45 (cancelled)",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
       "matchId": 4734504,
       "competitionId": "57",
       "tournamentEn": "🇳🇱 Dutch Eredivisie",
@@ -387,8 +401,8 @@
       "matchEn": "Heerenveen v Cambuur",
       "matchAr": "هيرنفين × كامبور",
       "rawIsoTime": "2026-12-06T11:15:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -416,20 +430,6 @@
       "matchAr": "أياكس × أوتريخت",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
       "time": "13:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4734509,
-      "competitionId": "57",
-      "tournamentEn": "🇳🇱 Dutch Eredivisie",
-      "tournamentAr": "🇳🇱 الدوري الهولندي",
-      "matchEn": "ADO Den Haag v Excelsior",
-      "matchAr": "أدو دن هاغ × إكسلسيور",
-      "rawIsoTime": "2026-12-06T15:45:00+00:00",
-      "time": "15:45",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -569,8 +569,8 @@
       "matchEn": "Erzurumspor v Kocaelispor",
       "matchAr": "أرضروم سبور × كوجالي سبور",
       "rawIsoTime": "2026-12-06T10:30:00+00:00",
-      "time": "0 - 0 (52')",
-      "rawMinute": 52,
+      "time": "0 - 0 (53')",
+      "rawMinute": 53,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Dynamo Kyiv v Kharkiv",
       "matchAr": "دينامو كييف × خاركوف",
       "rawIsoTime": "2026-12-06T11:00:00+00:00",
-      "time": "1 - 0 (37')",
-      "rawMinute": 37,
+      "time": "1 - 0 (38')",
+      "rawMinute": 38,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -597,10 +597,10 @@
       "matchEn": "Radomiak Radom v Rakow Czestochowa",
       "matchAr": "رادومياك رادوم × راكوف تشنستوشوفا",
       "rawIsoTime": "2026-12-06T11:15:00+00:00",
-      "time": "0 - 1 (26')",
-      "rawMinute": 26,
+      "time": "0 - 2 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -611,8 +611,8 @@
       "matchEn": "Fakel Voronezh v Rostov",
       "matchAr": "فاكيل فورونيج × روستوف",
       "rawIsoTime": "2026-12-06T11:30:00+00:00",
-      "time": "1 - 0 (12')",
-      "rawMinute": 12,
+      "time": "1 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "Kerala Blasters v Churchill Brothers",
       "matchAr": "كيرالا بلاسترز × تشيرتشيل براذرز",
       "rawIsoTime": "2026-12-06T11:30:00+00:00",
-      "time": "1 - 0 (13')",
-      "rawMinute": 13,
+      "time": "1 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
