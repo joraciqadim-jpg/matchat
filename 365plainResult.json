@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796563525190,
+  "timestamp": 1796563575809,
   "matches": [
     {
       "matchId": 4886679,
@@ -149,8 +149,8 @@
       "matchEn": "Osasuna v Elche",
       "matchAr": "أوساسونا × إلتشي",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "1 - 0 (24')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -590,6 +590,20 @@
       "isLive": false
     },
     {
+      "matchId": 4865215,
+      "competitionId": "6172",
+      "tournamentEn": "🇮🇳 Indian Super League",
+      "tournamentAr": "🇮🇳 الدوري الهندي",
+      "matchEn": "Kerala Blasters v Churchill Brothers",
+      "matchAr": "كيرالا بلاسترز × تشيرتشيل براذرز",
+      "rawIsoTime": "2026-12-06T11:30:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4899349,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -611,24 +625,10 @@
       "matchEn": "Fakel Voronezh v Rostov",
       "matchAr": "فاكيل فورونيج × روستوف",
       "rawIsoTime": "2026-12-06T11:30:00+00:00",
-      "time": "2 - 2 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 2 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4865215,
-      "competitionId": "6172",
-      "tournamentEn": "🇮🇳 Indian Super League",
-      "tournamentAr": "🇮🇳 الدوري الهندي",
-      "matchEn": "Kerala Blasters v Churchill Brothers",
-      "matchAr": "كيرالا بلاسترز × تشيرتشيل براذرز",
-      "rawIsoTime": "2026-12-06T11:30:00+00:00",
-      "time": "4 - 1 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 4,
-      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -639,7 +639,7 @@
       "matchEn": "Bohemians Praha v Zlin",
       "matchAr": "بوهيميانز براغ × زلين",
       "rawIsoTime": "2026-12-06T12:00:00+00:00",
-      "time": "2 - 0 (64')",
+      "time": "2 - 0 (65')",
       "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 0,
@@ -653,8 +653,8 @@
       "matchEn": "Al Jeel v Al Anwar",
       "matchAr": "الجيل × الأنوار",
       "rawIsoTime": "2026-12-06T12:00:00+00:00",
-      "time": "1 - 1 (68')",
-      "rawMinute": 68,
+      "time": "1 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "Foutoua v Al Ittihad Aleppo",
       "matchAr": "الفتوة × الاتحاد حلب",
       "rawIsoTime": "2026-12-06T12:00:00+00:00",
-      "time": "0 - 0 (68')",
-      "rawMinute": 68,
+      "time": "0 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -682,7 +682,7 @@
       "matchAr": "سالزبري سيتي × بلاكبول",
       "rawIsoTime": "2026-12-06T12:15:00+00:00",
       "time": "0 - 2 (50')",
-      "rawMinute": 50,
+      "rawMinute": 51,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -723,8 +723,8 @@
       "matchEn": "Nordsjælland v Lyngby",
       "matchAr": "نوردشيلاند × لينغبي",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Midtjylland v Silkeborg",
       "matchAr": "ميتييلاند × سيلكيبورغ",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "2 - 1 (24')",
-      "rawMinute": 24,
+      "time": "2 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Basel v Servette",
       "matchAr": "بازل × سيرفيت",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -765,8 +765,8 @@
       "matchEn": "Genclerbirligi v Eyupspor",
       "matchAr": "غنجلربيرليغي × أيوب سبور",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -779,8 +779,8 @@
       "matchEn": "Besiktas v Samsunspor",
       "matchAr": "بشكتاش × سامسون سبور",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "1 - 0 (27')",
-      "rawMinute": 27,
+      "time": "1 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -793,8 +793,8 @@
       "matchEn": "Ben Guerdane v CA Bizertin",
       "matchAr": "بن قردان × النادي البنزرتي",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -835,8 +835,8 @@
       "matchEn": "Örgryte IS v Varbergs BoIS",
       "matchAr": "أوريبرو × فاربرغس بوايس",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
