@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796568924053,
+  "timestamp": 1796568975136,
   "matches": [
     {
       "matchId": 4886679,
@@ -65,11 +65,11 @@
       "matchEn": "Black Bulls Maputo (Mozambique) v USM Alger (Algeria)",
       "matchAr": "بلاك بولز مابوتو (موزمبيق) × اتحاد الجزائر (الجزائر)",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "2 - 3 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4886722,
@@ -205,7 +205,7 @@
       "matchEn": "Schalke 04 v Borussia Dortmund",
       "matchAr": "شالكه 04 × بوروسيا دورتموند",
       "rawIsoTime": "2026-12-06T14:30:00+00:00",
-      "time": "0 - 1 (25')",
+      "time": "0 - 1 (26')",
       "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 1,
@@ -415,8 +415,8 @@
       "matchEn": "Go Ahead Eagles v Twente",
       "matchAr": "غو أهد إيغلز × تفنتي",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "1 - 1 (64')",
-      "rawMinute": 64,
+      "time": "1 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -430,7 +430,7 @@
       "matchAr": "أياكس × أوتريخت",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
       "time": "3 - 0 (67')",
-      "rawMinute": 67,
+      "rawMinute": 68,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -821,8 +821,8 @@
       "matchEn": "Ben Guerdane v CA Bizertin",
       "matchAr": "بن قردان × النادي البنزرتي",
       "rawIsoTime": "2026-12-06T13:00:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 1 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -849,8 +849,8 @@
       "matchEn": "Sarpsborg 08 v Brann",
       "matchAr": "ساربسبورغ 08 × بران",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "3 - 1 (63')",
-      "rawMinute": 63,
+      "time": "3 - 1 (64')",
+      "rawMinute": 64,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -863,7 +863,7 @@
       "matchEn": "Wolfsberger v Austria Lustenau",
       "matchAr": "فولفسبيرغر × أوستريا لوستناو",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "3 - 1 (67')",
+      "time": "3 - 1 (68')",
       "rawMinute": 68,
       "homeGoals": 3,
       "awayGoals": 1,
@@ -877,8 +877,8 @@
       "matchEn": "Ried v WSG Tirol",
       "matchAr": "ريد × تيرول",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "3 - 2 (66')",
-      "rawMinute": 66,
+      "time": "3 - 2 (67')",
+      "rawMinute": 67,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -891,8 +891,8 @@
       "matchEn": "Bukovyna v Chornomorets Odesa",
       "matchAr": "بوكوفينا × تشورنوموريتس أوديسا",
       "rawIsoTime": "2026-12-06T13:30:00+00:00",
-      "time": "1 - 1 (65')",
-      "rawMinute": 65,
+      "time": "1 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -905,10 +905,10 @@
       "matchEn": "Pogon v Gornik Zabrze",
       "matchAr": "بوغون × غورنيك زابرجه",
       "rawIsoTime": "2026-12-06T13:45:00+00:00",
-      "time": "0 - 0 (53')",
-      "rawMinute": 53,
+      "time": "0 - 1 (53')",
+      "rawMinute": 54,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -919,8 +919,8 @@
       "matchEn": "Viktoria Plzen v Teplice",
       "matchAr": "فيكتوريا بلزن × تيبليتسه",
       "rawIsoTime": "2026-12-06T14:00:00+00:00",
-      "time": "3 - 0 (45+8')",
-      "rawMinute": 54,
+      "time": "3 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -961,8 +961,8 @@
       "matchEn": "Jahra v Tadamon",
       "matchAr": "الجهراء × التضامن",
       "rawIsoTime": "2026-12-06T14:20:00+00:00",
-      "time": "1 - 0 (34')",
-      "rawMinute": 34,
+      "time": "1 - 0 (35')",
+      "rawMinute": 35,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -975,8 +975,8 @@
       "matchEn": "AFC Fylde v Luton",
       "matchAr": "إيه إف سي فيلد × لوتون",
       "rawIsoTime": "2026-12-06T14:30:00+00:00",
-      "time": "1 - 2 (24')",
-      "rawMinute": 24,
+      "time": "1 - 2 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
