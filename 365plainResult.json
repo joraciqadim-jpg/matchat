@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796583672319,
+  "timestamp": 1796583736569,
   "matches": [
     {
       "matchId": 4886679,
@@ -51,8 +51,8 @@
       "matchEn": "Nouadhibou (Mauritania) v Esperance ST (Tunisia)",
       "matchAr": "نواذيبو (موريتانيا) × الترجي الرياضي (تونس)",
       "rawIsoTime": "2026-12-06T19:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Getafe v Valencia",
       "matchAr": "خيتافي × فالنسيا",
       "rawIsoTime": "2026-12-06T17:30:00+00:00",
-      "time": "0 - 2 (72')",
-      "rawMinute": 72,
+      "time": "0 - 2 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1283,9 +1283,9 @@
       "matchEn": "Horsens v Copenhagen",
       "matchAr": "هورسينس × كوبنهاغن",
       "rawIsoTime": "2026-12-06T17:00:00+00:00",
-      "time": "1 - 2 (90+9')",
-      "rawMinute": 99,
-      "homeGoals": 1,
+      "time": "2 - 2 (90+10')",
+      "rawMinute": 100,
+      "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
     },
@@ -1297,8 +1297,8 @@
       "matchEn": "Plymouth Parkway v Barnet",
       "matchAr": "بليموث باركواي × بارنت",
       "rawIsoTime": "2026-12-06T17:30:00+00:00",
-      "time": "0 - 0 (73')",
-      "rawMinute": 73,
+      "time": "0 - 0 (75')",
+      "rawMinute": 75,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1339,8 +1339,8 @@
       "matchEn": "Ham-kam v Sandefjord",
       "matchAr": "هام كام × ساندفيورد",
       "rawIsoTime": "2026-12-06T18:15:00+00:00",
-      "time": "1 - 2 (45+1')",
-      "rawMinute": 46,
+      "time": "1 - 2 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
