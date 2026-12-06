@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796553049149,
+  "timestamp": 1796554861103,
   "matches": [
     {
       "matchId": 4886679,
@@ -569,11 +569,11 @@
       "matchEn": "Erzurumspor v Kocaelispor",
       "matchAr": "أرضروم سبور × كوجالي سبور",
       "rawIsoTime": "2026-12-06T10:30:00+00:00",
-      "time": "10:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (30')",
+      "rawMinute": 31,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4748636,
