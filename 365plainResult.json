@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796539832942,
+  "timestamp": 1796539872113,
   "matches": [
     {
       "matchId": 4886679,
@@ -471,8 +471,8 @@
       "matchEn": "Hiroshima Sanfrecce v Vissel Kobe",
       "matchAr": "هيروشيما سانفريتشي × فيسيل كوبي",
       "rawIsoTime": "2026-12-06T05:00:00+00:00",
-      "time": "0 - 1 (90')",
-      "rawMinute": 90,
+      "time": "0 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Daejeon Hana Citizen v Ulsan HD",
       "matchAr": "دايجون هانا سيتيزن × أولسان",
       "rawIsoTime": "2026-12-06T05:00:00+00:00",
-      "time": "3 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "3 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -527,8 +527,8 @@
       "matchEn": "Gamba Osaka v Yokohama Marinos",
       "matchAr": "غامبا أوساكا × يوكوهاما مارينوس",
       "rawIsoTime": "2026-12-06T06:00:00+00:00",
-      "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 0 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
