@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796668752458,
+  "timestamp": 1796668835079,
   "matches": [
     {
       "matchId": 4818345,
@@ -51,8 +51,8 @@
       "matchEn": "Esteghlal Tehran (Iran) v Neftchi Fargona (Uzbekistan)",
       "matchAr": "استقلال طهران (إيران) × نيفتشي فرغانة (أوزبكستان)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -65,8 +65,8 @@
       "matchEn": "Al Hilal (Saudi Arabia) v Al Ain (United Arab Emirates)",
       "matchAr": "الهلال (السعودية) × العين (الإمارات العربية المتحدة)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -79,10 +79,10 @@
       "matchEn": "Al Sadd (Qatar) v Quwa Al Jawiya (Iraq)",
       "matchAr": "السد (قطر) × القوة الجوية (العراق)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "2 - 0 (24')",
-      "rawMinute": 25,
+      "time": "2 - 1 (26')",
+      "rawMinute": 26,
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -107,9 +107,9 @@
       "matchEn": "Venezia v Sassuolo",
       "matchAr": "فينيزيا × ساسولو",
       "rawIsoTime": "2026-12-07T17:30:00+00:00",
-      "time": "0 - 1 (48')",
-      "rawMinute": 48,
-      "homeGoals": 0,
+      "time": "1 - 1 (49')",
+      "rawMinute": 49,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -303,8 +303,8 @@
       "matchEn": "Kasimpasa v Goztepe",
       "matchAr": "قاسم باشا × غوزتيبه",
       "rawIsoTime": "2026-12-07T17:00:00+00:00",
-      "time": "1 - 0 (82')",
-      "rawMinute": 82,
+      "time": "1 - 0 (83')",
+      "rawMinute": 83,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Viborg v Sonderjyske",
       "matchAr": "فيبورغ × سوندر يوسكه",
       "rawIsoTime": "2026-12-07T18:00:00+00:00",
-      "time": "2 - 0 (38')",
-      "rawMinute": 38,
+      "time": "2 - 0 (40')",
+      "rawMinute": 40,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Wisla Plock v Slask Wroclaw",
       "matchAr": "فيسلا بلوك × شلاسْك فروتسواف",
       "rawIsoTime": "2026-12-07T18:00:00+00:00",
-      "time": "0 - 0 (40')",
-      "rawMinute": 40,
+      "time": "0 - 0 (41')",
+      "rawMinute": 41,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
