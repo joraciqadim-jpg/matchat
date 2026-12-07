@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796650751568,
+  "timestamp": 1796650833942,
   "matches": [
     {
       "matchId": 4818345,
@@ -149,11 +149,11 @@
       "matchEn": "Abha v Al-Kholood",
       "matchAr": "أبها × الخلود",
       "rawIsoTime": "2026-12-07T13:40:00+00:00",
-      "time": "13:40",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903261,
@@ -219,8 +219,8 @@
       "matchEn": "Zulfi v Damac",
       "matchAr": "الزلفي × ضمك",
       "rawIsoTime": "2026-12-07T12:15:00+00:00",
-      "time": "2 - 0 (64')",
-      "rawMinute": 64,
+      "time": "2 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Japan v France",
       "matchAr": "اليابان × فرنسا",
       "rawIsoTime": "2026-12-07T13:00:00+00:00",
-      "time": "0 - 0 (39')",
-      "rawMinute": 39,
+      "time": "0 - 0 (40')",
+      "rawMinute": 41,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
