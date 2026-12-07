@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796669232228,
+  "timestamp": 1796669295428,
   "matches": [
     {
       "matchId": 4818345,
@@ -51,8 +51,8 @@
       "matchEn": "Esteghlal Tehran (Iran) v Neftchi Fargona (Uzbekistan)",
       "matchAr": "استقلال طهران (إيران) × نيفتشي فرغانة (أوزبكستان)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "time": "0 - 0 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -65,8 +65,8 @@
       "matchEn": "Al Hilal (Saudi Arabia) v Al Ain (United Arab Emirates)",
       "matchAr": "الهلال (السعودية) × العين (الإمارات العربية المتحدة)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "time": "0 - 0 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Al Sadd (Qatar) v Quwa Al Jawiya (Iraq)",
       "matchAr": "السد (قطر) × القوة الجوية (العراق)",
       "rawIsoTime": "2026-12-07T18:15:00+00:00",
-      "time": "2 - 1 (32')",
-      "rawMinute": 33,
+      "time": "2 - 1 (33')",
+      "rawMinute": 34,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Venezia v Sassuolo",
       "matchAr": "فينيزيا × ساسولو",
       "rawIsoTime": "2026-12-07T17:30:00+00:00",
-      "time": "1 - 1 (56')",
-      "rawMinute": 56,
+      "time": "1 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Kasimpasa v Goztepe",
       "matchAr": "قاسم باشا × غوزتيبه",
       "rawIsoTime": "2026-12-07T17:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Viborg v Sonderjyske",
       "matchAr": "فيبورغ × سوندر يوسكه",
       "rawIsoTime": "2026-12-07T18:00:00+00:00",
-      "time": "2 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "2 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
