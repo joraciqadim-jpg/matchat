@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796677752179,
+  "timestamp": 1796677835236,
   "matches": [
     {
       "matchId": 4818345,
@@ -93,9 +93,9 @@
       "matchEn": "Sevilla v Malaga",
       "matchAr": "إشبيلية × مالقا",
       "rawIsoTime": "2026-12-07T20:00:00+00:00",
-      "time": "2 - 1 (48')",
-      "rawMinute": 48,
-      "homeGoals": 2,
+      "time": "3 - 1 (50')",
+      "rawMinute": 50,
+      "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
     },
@@ -121,8 +121,8 @@
       "matchEn": "Fiorentina v Cagliari",
       "matchAr": "فيورنتينا × كالياري",
       "rawIsoTime": "2026-12-07T19:45:00+00:00",
-      "time": "2 - 1 (60')",
-      "rawMinute": 60,
+      "time": "2 - 1 (61')",
+      "rawMinute": 62,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -345,8 +345,8 @@
       "matchEn": "Guiseley AFC v Notts County",
       "matchAr": "غايزلي × نوتس كاونتي",
       "rawIsoTime": "2026-12-07T19:30:00+00:00",
-      "time": "2 - 4 (83')",
-      "rawMinute": 83,
+      "time": "2 - 4 (84')",
+      "rawMinute": 84,
       "homeGoals": 2,
       "awayGoals": 4,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Hibernian v Rangers",
       "matchAr": "هيبرنيان × رينجرز",
       "rawIsoTime": "2026-12-07T20:00:00+00:00",
-      "time": "0 - 1 (49')",
-      "rawMinute": 49,
+      "time": "0 - 1 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
