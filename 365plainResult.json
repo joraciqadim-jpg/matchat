@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796648351429,
+  "timestamp": 1796648467711,
   "matches": [
     {
       "matchId": 4818345,
@@ -205,8 +205,8 @@
       "matchEn": "Zorya Luhansk v Kudrivka",
       "matchAr": "زوريا لوغانسك × كودريفكا",
       "rawIsoTime": "2026-12-07T11:00:00+00:00",
-      "time": "2 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -219,7 +219,7 @@
       "matchEn": "Zulfi v Damac",
       "matchAr": "الزلفي × ضمك",
       "rawIsoTime": "2026-12-07T12:15:00+00:00",
-      "time": "2 - 0 (44')",
+      "time": "2 - 0 (45')",
       "rawMinute": 45,
       "homeGoals": 2,
       "awayGoals": 0,
@@ -233,11 +233,11 @@
       "matchEn": "Japan v France",
       "matchAr": "اليابان × فرنسا",
       "rawIsoTime": "2026-12-07T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4905511,
