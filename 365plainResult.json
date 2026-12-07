@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796665455691,
+  "timestamp": 1796665535681,
   "matches": [
     {
       "matchId": 4818345,
@@ -23,8 +23,8 @@
       "matchEn": "Al Wasl (United Arab Emirates) v Ittihad Jeddah (Saudi Arabia)",
       "matchAr": "الوصل (الإمارات العربية المتحدة) × اتحاد جدة (المملكة العربية السعودية)",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "4 - 2 (86')",
-      "rawMinute": 86,
+      "time": "4 - 2 (88')",
+      "rawMinute": 88,
       "homeGoals": 4,
       "awayGoals": 2,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Qadisiya (Saudi Arabia) v Al Shamal (Qatar)",
       "matchAr": "القادسية (السعودية) × الشمال (قطر)",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "3 - 2 (83')",
-      "rawMinute": 83,
+      "time": "3 - 2 (84')",
+      "rawMinute": 85,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Venezia v Sassuolo",
       "matchAr": "فينيزيا × ساسولو",
       "rawIsoTime": "2026-12-07T17:30:00+00:00",
-      "time": "0 - 1 (14')",
-      "rawMinute": 14,
+      "time": "0 - 1 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -289,9 +289,9 @@
       "matchEn": "Spain v Argentina",
       "matchAr": "إسبانيا × الأرجنتين",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "1 - 2 (88')",
-      "rawMinute": 88,
-      "homeGoals": 1,
+      "time": "2 - 2 (90')",
+      "rawMinute": 90,
+      "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
     },
@@ -303,7 +303,7 @@
       "matchEn": "Kasimpasa v Goztepe",
       "matchAr": "قاسم باشا × غوزتيبه",
       "rawIsoTime": "2026-12-07T17:00:00+00:00",
-      "time": "0 - 0 (45')",
+      "time": "0 - 0 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
