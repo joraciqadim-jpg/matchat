@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796641272657,
+  "timestamp": 1796645737143,
   "matches": [
     {
       "matchId": 4818345,
@@ -191,11 +191,11 @@
       "matchEn": "Veres Rivne v Livyi Bereh",
       "matchAr": "فيريس ريفنه × ليفي بيريه",
       "rawIsoTime": "2026-12-07T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "3 - 0 (54')",
+      "rawMinute": 54,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4748635,
@@ -205,11 +205,11 @@
       "matchEn": "Zorya Luhansk v Kudrivka",
       "matchAr": "زوريا لوغانسك × كودريفكا",
       "rawIsoTime": "2026-12-07T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "2 - 0 (48')",
+      "rawMinute": 48,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4795531,
@@ -219,11 +219,11 @@
       "matchEn": "Zulfi v Damac",
       "matchAr": "الزلفي × ضمك",
       "rawIsoTime": "2026-12-07T12:15:00+00:00",
-      "time": "12:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4906212,
