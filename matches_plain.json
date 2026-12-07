@@ -29,7 +29,7 @@
         "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
         "📺 Sport Klub 2 HRV [Eutelsat 16.0E 11678 V 30000]",
         "📺 Sport Klub 3 SLO [Eutelsat 16.0E 11231 V 42000]",
-        "📺 ESPN 2 Netherlands [Astra 23.5E 11856 V 29900]",
+        "📺 ESPN 2 Netherlands [Eutelsat 23.5E 11856 V 29900]",
         "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
         "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]"
       ]
@@ -230,23 +230,6 @@
       "time": "13:40",
       "channels": [
         "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇦🇷 Argentinean Primera Division - Clausura",
-      "tournamentAr": "🇦🇷 الدوري الأرجنتيني الممتاز",
-      "matchEn": "Rosario Central v Boca Juniors",
-      "matchAr": "روزاريو سنترال × بوكا جونيورز",
-      "time": "01:00",
-      "channels": [
-        "📺 Sport TV 1 [Hispasat 30W 12360 H 27500]",
-        "📺 Dubai Sports 1 [Nilesat 7.0W 12418 H 30000]",
-        "📺 Sport 2 [Amos 4.0W 11259 V 30000]",
-        "📺 Sportitalia HD [Eutelsat 9.0E 12341 V 31400]",
-        "📺 Arena Premium 2 SRB [Eutelsat 16.0E 11429 V 28330]",
-        "📺 Arena Sport 2 HRV [Eutelsat 16.0E 11554 V 30000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]"
       ]
     },
     {
