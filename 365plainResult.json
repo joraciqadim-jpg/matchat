@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796659335623,
+  "timestamp": 1796659391839,
   "matches": [
     {
       "matchId": 4818345,
@@ -24,7 +24,7 @@
       "matchAr": "الوصل (الإمارات العربية المتحدة) × اتحاد جدة (المملكة العربية السعودية)",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
       "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,10 +247,10 @@
       "matchEn": "Italy v Brazil",
       "matchAr": "إيطاليا × البرازيل",
       "rawIsoTime": "2026-12-07T14:00:00+00:00",
-      "time": "0 - 0 (1)",
+      "time": "0 - 1 (1)",
       "rawMinute": 121,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -261,8 +261,8 @@
       "matchEn": "Hajer v Al Wehda",
       "matchAr": "هجر × الوحدة",
       "rawIsoTime": "2026-12-07T14:30:00+00:00",
-      "time": "1 - 1 (68')",
-      "rawMinute": 68,
+      "time": "1 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Mali v Senegal",
       "matchAr": "مالي × السنغال",
       "rawIsoTime": "2026-12-07T15:00:00+00:00",
-      "time": "2 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "2 - 0 (45')",
+      "rawMinute": 46,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Spain v Argentina",
       "matchAr": "إسبانيا × الأرجنتين",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
