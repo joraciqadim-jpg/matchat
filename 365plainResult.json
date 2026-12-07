@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796661072059,
+  "timestamp": 1796661134455,
   "matches": [
     {
       "matchId": 4818345,
@@ -23,8 +23,8 @@
       "matchEn": "Al Wasl (United Arab Emirates) v Ittihad Jeddah (Saudi Arabia)",
       "matchAr": "الوصل (الإمارات العربية المتحدة) × اتحاد جدة (المملكة العربية السعودية)",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "1 - 0 (32')",
-      "rawMinute": 32,
+      "time": "1 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Qadisiya (Saudi Arabia) v Al Shamal (Qatar)",
       "matchAr": "القادسية (السعودية) × الشمال (قطر)",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "1 - 0 (31')",
-      "rawMinute": 31,
+      "time": "1 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -261,11 +261,11 @@
       "matchEn": "Hajer v Al Wehda",
       "matchAr": "هجر × الوحدة",
       "rawIsoTime": "2026-12-07T14:30:00+00:00",
-      "time": "1 - 1 (90')",
+      "time": "1 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4906201,
@@ -275,8 +275,8 @@
       "matchEn": "Mali v Senegal",
       "matchAr": "مالي × السنغال",
       "rawIsoTime": "2026-12-07T15:00:00+00:00",
-      "time": "2 - 1 (73')",
-      "rawMinute": 74,
+      "time": "2 - 1 (74')",
+      "rawMinute": 75,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Spain v Argentina",
       "matchAr": "إسبانيا × الأرجنتين",
       "rawIsoTime": "2026-12-07T16:00:00+00:00",
-      "time": "0 - 1 (31')",
-      "rawMinute": 31,
+      "time": "0 - 1 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
