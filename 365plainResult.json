@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796655135064,
+  "timestamp": 1796655191088,
   "matches": [
     {
       "matchId": 4818345,
@@ -9,8 +9,8 @@
       "matchEn": "Pakhtakor (Uzbekistan) v Tractor (Iran)",
       "matchAr": "باختاكور (أوزبكستان) × تراكتور (إيران)",
       "rawIsoTime": "2026-12-07T13:45:00+00:00",
-      "time": "2 - 1 (48')",
-      "rawMinute": 48,
+      "time": "2 - 1 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Abha v Al-Kholood",
       "matchAr": "أبها × الخلود",
       "rawIsoTime": "2026-12-07T13:40:00+00:00",
-      "time": "0 - 0 (55')",
-      "rawMinute": 55,
+      "time": "0 - 0 (56')",
+      "rawMinute": 56,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,11 +233,11 @@
       "matchEn": "Japan v France",
       "matchAr": "اليابان × فرنسا",
       "rawIsoTime": "2026-12-07T13:00:00+00:00",
-      "time": "0 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4905511,
@@ -261,8 +261,8 @@
       "matchEn": "Hajer v Al Wehda",
       "matchAr": "هجر × الوحدة",
       "rawIsoTime": "2026-12-07T14:30:00+00:00",
-      "time": "0 - 1 (18')",
-      "rawMinute": 18,
+      "time": "0 - 1 (19')",
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
