@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796616734519,
+  "timestamp": 1796616790692,
   "matches": [
     {
       "matchId": 4818345,
@@ -177,11 +177,11 @@
       "matchEn": "Chivas v Monterrey",
       "matchAr": "تشيفاس × مونتيري",
       "rawIsoTime": "2026-12-07T02:07:00+00:00",
-      "time": "1 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4748634,
