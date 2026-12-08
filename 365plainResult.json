@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796737234128,
+  "timestamp": 1796737271340,
   "matches": [
     {
       "matchId": 4818351,
@@ -191,8 +191,8 @@
       "matchEn": "Al Raed v Albukiryah",
       "matchAr": "الرائد × البكيرية",
       "rawIsoTime": "2026-12-08T12:15:00+00:00",
-      "time": "2 - 1 (64')",
-      "rawMinute": 64,
+      "time": "2 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -205,11 +205,53 @@
       "matchEn": "Al Jabalain v Al-Jndal",
       "matchAr": "الجبلين × الجندل",
       "rawIsoTime": "2026-12-08T12:20:00+00:00",
-      "time": "0 - 1 (59')",
-      "rawMinute": 59,
+      "time": "0 - 1 (60')",
+      "rawMinute": 60,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
+    },
+    {
+      "matchId": 4908323,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Tishreen v Foutoua",
+      "matchAr": "تشرين × الفتوة",
+      "rawIsoTime": "2026-12-08T13:00:00+00:00",
+      "time": "13:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4908324,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Ittihad Aleppo v Hottin",
+      "matchAr": "الاتحاد حلب × حطين",
+      "rawIsoTime": "2026-12-08T13:00:00+00:00",
+      "time": "13:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4908325,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Nawaeir v Horriya",
+      "matchAr": "النواعير × الحرية",
+      "rawIsoTime": "2026-12-08T13:00:00+00:00",
+      "time": "13:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
     },
     {
       "matchId": 4795537,
