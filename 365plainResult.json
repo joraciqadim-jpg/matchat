@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796758833857,
+  "timestamp": 1796758871193,
   "matches": [
     {
       "matchId": 4818351,
@@ -65,11 +65,11 @@
       "matchEn": "Villarreal (Spain) v Sabah (azerbaijan)",
       "matchAr": "فياريال (إسبانيا) × صباح (أذربيجان)",
       "rawIsoTime": "2026-12-08T17:45:00+00:00",
-      "time": "4 - 2 (90+7')",
-      "rawMinute": 97,
+      "time": "4 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 4,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4818352,
@@ -79,8 +79,8 @@
       "matchEn": "Al Ahli (Saudi Arabia) v Shabab Al Ahly (Emirates)",
       "matchAr": "الأهلي (المملكة العربية السعودية) × شباب الأهلي (الإمارات)",
       "rawIsoTime": "2026-12-08T18:15:00+00:00",
-      "time": "2 - 0 (65')",
-      "rawMinute": 65,
+      "time": "2 - 0 (66')",
+      "rawMinute": 66,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
