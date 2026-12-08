@@ -17,7 +17,6 @@
         "📺 TV 3 Sport [Thor 0.8W 11309 V 25000]",
         "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
         "📺 Max Sport 3 [BulgariaSat 1.9E 12303 H 30000]",
-        "📺 Max Sport 4 [BulgariaSat 1.9E 12303 H 30000]",
         "📺 Canal+ Extra 3 [Hotbird 13.0E 11278 V 27500]",
         "📺 Sky Sport 255 [Hotbird 13.0E 12341 V 29900]",
         "📺 Sky Sport Arena [Hotbird 13.0E 11996 V 29900]",
@@ -37,6 +36,7 @@
         "📺 SuperSport Premier League [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
         "📺 CBC Sport [Azerspace 46.0E 11175 H 30000]",
+        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Sony Sports Ten 1 [SES 108.3E 11483 H 29000]"
       ]
     },
@@ -53,7 +53,6 @@
         "📺 Nova Sport 6 CZ [Thor 0.8W 12527 H 28800]",
         "📺 Prima Sport 1 [Thor 0.8W 11900 H 28000]",
         "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]",
-        "📺 Max Sport 3 [BulgariaSat 1.9E 12303 H 30000]",
         "📺 Max Sport 4 [BulgariaSat 1.9E 12303 H 30000]",
         "📺 Canal+ Extra 2 [Hotbird 13.0E 11411 H 27500]",
         "📺 Sky Sport 254 [Hotbird 13.0E 12073 V 29900]",
@@ -61,7 +60,6 @@
         "📺 Arena Premium 1 SRB [Eutelsat 16.0E 11366 V 30000]",
         "📺 Arena Premium 2 BIH [Eutelsat 16.0E 11595 V 30000]",
         "📺 Arena Sport 4 HRV [Eutelsat 16.0E 11554 V 30000]",
-        "📺 NW Sport 2 [Eutelsat 16.0E 12562 H 30000]",
         "📺 Tring Sport 2 [Eutelsat 16.0E 10804 H 29950]",
         "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
         "📺 M+ Liga de Campeones 2 [Astra 19.2E 10758 V 22000]",
@@ -70,12 +68,12 @@
         "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Bein Sport 4 [Badrsat 26.0E 11390 V 27500]",
         "📺 TNT Sports 4 [Astra 28.2E 11582 H 23000]",
-        "📺 Virgin Media Two [Astra 28.2E 12226 H 27500]",
         "📺 SuperSport Football Plus [Eutelsat 36.0E 12284 H 27500]",
         "📺 SuperSport Grandstand [Eutelsat 36.0E 12341 V 27500]",
         "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 1 [Hellas-Sat 39.0E 12290 V 30000]",
         "📺 Ictimai TV [Azerspace 46.0E 11175 H 30000]",
+        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
         "📺 QazSport [KazSat 58.5E 12657 V 45000]",
         "📺 Sony Sports Ten 2 [SES 108.3E 12711 H 44900]"
       ]
@@ -113,13 +111,10 @@
         "📺 Bein Sport 6 [Nilesat 7.0W 11054 H 27500]",
         "📺 V Sport Extra [Thor 0.8W 10903 V 25000]",
         "📺 Sky Sport 252 [Hotbird 13.0E 12341 V 29900]",
-        "📺 Sky Sport Calcio [Hotbird 13.0E 11958 V 27500]",
         "📺 Sky Sport Uno [Hotbird 13.0E 11958 V 27500]",
         "📺 Arena Premium 4 BIH [Eutelsat 16.0E 11471 H 30000]",
         "📺 Arena Premium 4 SRB [Eutelsat 16.0E 11366 V 30000]",
-        "📺 Arena Premium 5 SRB [Eutelsat 16.0E 11429 V 28330]",
         "📺 Arena Sport 8 HRV [Eutelsat 16.0E 11554 V 30000]",
-        "📺 NW Sport 4 [Eutelsat 16.0E 12604 H 30000]",
         "📺 Sport Klub 3 SLO [Eutelsat 16.0E 11231 V 42000]",
         "📺 Tring Sport 5 [Eutelsat 16.0E 10887 H 30000]",
         "📺 M+ Liga de Campeones 7 [Astra 19.2E 10936 V 22000]",
@@ -163,10 +158,14 @@
         "📺 Nova Sport 5 CZ [Eutelsat 23.5E 11973 V 29900]",
         "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Bein Sport 2 [Badrsat 26.0E 10810 H 27500]",
+        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
         "📺 TNT Sports 1 [Astra 28.2E 11582 H 23000]",
         "📺 SuperSport Action [Eutelsat 36.0E 12341 V 27500]",
         "📺 SuperSport Máximo 3 [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
+        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
+        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]",
         "📺 Sony Sports Ten 5 [SES 108.3E 11483 H 29000]"
       ]
     },
@@ -177,6 +176,7 @@
       "matchAr": "برشلونة (إسبانيا) × مانشستر سيتي (إنجلترا)",
       "time": "20:00",
       "channels": [
+        "📺 DAZN 1 POR [Hispasat 30W 12399 H 27500]",
         "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
         "📺 5 Sport [Amos 4.0W 11259 V 30000]",
         "📺 Digi Sport 1 [Thor 0.8W 11823 H 30000]",
@@ -192,18 +192,24 @@
         "📺 Arena Premium 1 SRB [Eutelsat 16.0E 11366 V 30000]",
         "📺 Arena Sport 1 HRV [Eutelsat 16.0E 11678 H 30000]",
         "📺 Kanal A [Eutelsat 16.0E 11387 H 32000]",
-        "📺 NW Sport 1 [Eutelsat 16.0E 12562 H 30000]",
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
         "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
         "📺 Sky Sport Austria 2 [Astra 19.2E 11992 H 27500]",
         "📺 Nova Sport 4 CZ [Eutelsat 23.5E 11934 V 29900]",
         "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
+        "📺 TV 3 [Badrsat 26.0E 11881 H 27500]",
         "📺 Virgin Media Two [Astra 28.2E 12226 H 27500]",
         "📺 SuperSport Football Plus [Eutelsat 36.0E 12284 H 27500]",
         "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 1 [Hellas-Sat 39.0E 12290 V 30000]",
+        "📺 TV 3 [Eutelsat 40.0E 11640 H 30000]",
         "📺 Ictimai TV [Azerspace 46.0E 11175 H 30000]",
+        "📺 Arezo TV [Al-Yah 52.5E 12015 H 27500]",
+        "📺 Esteqlal TV [Al-Yah 52.5E 12015 H 27500]",
+        "📺 GEM Sport [Al-Yah 52.5E 12034 V 27500]",
+        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
         "📺 QazSport [KazSat 58.5E 12657 V 45000]",
+        "📺 TV 3 [Thaicom 78.5E 11640 H 30000]",
         "📺 Sony Sports Ten 2 [SES 108.3E 12711 H 44900]",
         "📺 Sony Sports Ten 3 [SES 108.3E 12711 H 44900]",
         "📺 Sony Sports Ten 4 [SES 108.3E 12341 H 44920]"
@@ -224,14 +230,10 @@
         "📺 BNT 1 [BulgariaSat 1.9E 12340 H 30000]",
         "📺 BNT 1 [Hotbird 13.0E 12616 H 30000]",
         "📺 Canal+ 360 [Hotbird 13.0E 10719 V 27500]",
-        "📺 Canal+ Extra 1 [Hotbird 13.0E 10719 V 27500]",
-        "📺 Canal+ Sport 5 [Hotbird 13.0E 11449 H 27500]",
-        "📺 CANAL+ Sport 6 [Hotbird 13.0E 11449 H 27500]",
         "📺 Sky Sport 256 [Hotbird 13.0E 12341 V 29900]",
         "📺 BNT 1 [Eutelsat 16.0E 12537 V 13910]",
         "📺 Arena Sport 3 SRB [Eutelsat 16.0E 10721 H 30000]",
         "📺 Arena Sport 7 HRV [Eutelsat 16.0E 11595 H 30000]",
-        "📺 NW Sport 5 [Eutelsat 16.0E 12562 H 30000]",
         "📺 Tring Sport 3 [Eutelsat 16.0E 10804 H 29950]",
         "📺 M+ Liga de Campeones 6 [Astra 19.2E 10936 V 22000]",
         "📺 Sky Sport Austria 3 [Astra 19.2E 11758 H 27500]",
@@ -259,14 +261,10 @@
         "📺 Viaplay Sport News [Thor 0.8W 11325 H 25000]",
         "📺 Max Sport 2 [BulgariaSat 1.9E 12322 V 30000]",
         "📺 Canal+ Extra 3 [Hotbird 13.0E 11278 V 27500]",
-        "📺 Sky Sport 254 [Hotbird 13.0E 12073 V 29900]",
         "📺 Sky Sport 257 [Hotbird 13.0E 11843 V 29900]",
-        "📺 Sky Sport Calcio [Hotbird 13.0E 11958 V 27500]",
         "📺 Arena Premium 3 BIH [Eutelsat 16.0E 11231 V 42000]",
         "📺 Arena Premium 4 SRB [Eutelsat 16.0E 11366 V 30000]",
-        "📺 Arena Sport 1 SRB [Eutelsat 16.0E 11366 V 30000]",
         "📺 Arena Sport 3 HRV [Eutelsat 16.0E 11512 H 30000]",
-        "📺 NW Sport 3 [Eutelsat 16.0E 12604 H 30000]",
         "📺 Sport Klub 1 SLO [Eutelsat 16.0E 11471 H 30000]",
         "📺 Tring Sport 4 [Eutelsat 16.0E 10887 H 30000]",
         "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
@@ -278,6 +276,7 @@
         "📺 SuperSport Máximo 2 [Eutelsat 36.0E 12169 H 27500]",
         "📺 SuperSport Premier League [Eutelsat 36.0E 12169 H 27500]",
         "📺 Prima Sport 3 [Hellas-Sat 39.0E 12251 V 30000]",
+        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Sony Sports Ten 1 [SES 108.3E 11483 H 29000]"
       ]
     },
@@ -319,7 +318,14 @@
         "📺 Sportdigital 1+ [Astra 19.2E 11186 V 22000]",
         "📺 ESPN 2 Netherlands [Eutelsat 23.5E 11856 V 29900]",
         "📺 Bein Sport 3 [Badrsat 26.0E 10810 H 27500]",
-        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]"
+        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
+        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
+        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
+        "📺 Spor Smart [Turksat 42.0E 12188 V 27500]",
+        "📺 Arezo TV [Al-Yah 52.5E 12015 H 27500]",
+        "📺 GEM Sport [Al-Yah 52.5E 12034 V 27500]",
+        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]"
       ]
     },
     {
@@ -336,6 +342,7 @@
         "📺 Sportdigital 1+ [Astra 19.2E 11186 V 22000]",
         "📺 Bein Sport 3 [Badrsat 26.0E 10810 H 27500]",
         "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart 2 [Turksat 42.0E 12245 H 27500]",
         "📺 Futbol TV [NSS 57.0E 11610 H 20200]"
       ]
     },
@@ -359,7 +366,6 @@
       "time": "15:30",
       "channels": [
         "📺 Al Kass One [Nilesat 7.0W 11919 H 27500]",
-        "📺 Diema Sport 3 [Hotbird 13.0E 12673 V 30000]",
         "📺 Al Kass One [Badrsat 26.0E 12245 V 27500]",
         "📺 Al Kass One [Badrsat 26.0E 10770 V 27500]"
       ]
@@ -399,7 +405,8 @@
         "📺 Diema Sport 2 [Hotbird 13.0E 12673 V 30000]",
         "📺 Sport Klub 4 [Eutelsat 16.0E 11595 V 30000]",
         "📺 Bein Sport 6 [Badrsat 26.0E 11390 V 27500]",
-        "📺 Al Kass Seven [Badrsat 26.0E 10770 H 27500]"
+        "📺 Al Kass Seven [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart 2 [Turksat 42.0E 12245 H 27500]"
       ]
     },
     {
@@ -451,55 +458,6 @@
       "time": "14:50",
       "channels": [
         "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇺🇸 USA NBA",
-      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
-      "matchEn": "Indiana Pacers v Miami Heat",
-      "matchAr": "إنديانا بيسرز × ميامي هيت",
-      "time": "00:00",
-      "channels": [
-        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
-        "📺 Nova Sport 6 CZ [Thor 0.8W 12527 H 28800]",
-        "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]",
-        "📺 Go 3 Sport 1 [Astra 4.8E 11938 V 27500]",
-        "📺 Diema Sport 3 [Hotbird 13.0E 12673 V 30000]",
-        "📺 Eurosport 3 [Hotbird 13.0E 12015 H 27500]",
-        "📺 Sky Sport Basket [Hotbird 13.0E 11843 V 29900]",
-        "📺 Arena Premium 1 SRB [Eutelsat 16.0E 11366 V 30000]",
-        "📺 Sport Klub 1 HRV [Eutelsat 16.0E 11471 H 30000]",
-        "📺 Sport Klub 1 SLO [Eutelsat 16.0E 11471 H 30000]",
-        "📺 Sky Sport Mix Ger [Astra 19.2E 11758 H 27500]",
-        "📺 Nova Sport 6 CZ [Eutelsat 23.5E 12090 V 29900]",
-        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
-        "📺 BeIn Sports French 1 [Badrsat 26.0E 11390 V 27500]",
-        "📺 BeIn Sports English 1 [Badrsat 26.0E 10850 V 27500]",
-        "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
-        "📺 SuperSport Action [Eutelsat 36.0E 12341 V 27500]",
-        "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
-        "📺 S Sport [Turksat 42.0E 11853 H 25000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇺🇸 USA NBA",
-      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
-      "matchEn": "Toronto Raptors v Charlotte Hornets",
-      "matchAr": "تورنتو رابتورز × شارلوت هورنتس",
-      "time": "00:30",
-      "channels": [
-        "📺 Sport TV 1 [Hispasat 30W 12360 H 27500]",
-        "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇺🇸 USA NBA",
-      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
-      "matchEn": "New Orleans Pelicans v Warriors",
-      "matchAr": "نيو أورلينز بيليكانز × ووريورز",
-      "time": "01:00",
-      "channels": [
-        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]"
       ]
     }
   ]
