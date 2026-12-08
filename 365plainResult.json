@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796766791198,
+  "timestamp": 1796766855452,
   "matches": [
     {
       "matchId": 4818351,
@@ -163,11 +163,11 @@
       "matchEn": "Roma (Italy) v Sporting CP (Portugal)",
       "matchAr": "روما (إيطاليا) × سبورتينغ لشبونة (البرتغال)",
       "rawIsoTime": "2026-12-08T20:00:00+00:00",
-      "time": "0 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4828410,
@@ -177,9 +177,9 @@
       "matchEn": "AEK Athens (Greece) v Galatasaray (Turkey)",
       "matchAr": "أيك أثينا (اليونان) × غلطة سراي (تركيا)",
       "rawIsoTime": "2026-12-08T20:00:00+00:00",
-      "time": "2 - 3 (90+1')",
-      "rawMinute": 91,
-      "homeGoals": 2,
+      "time": "3 - 3 (90+2')",
+      "rawMinute": 92,
+      "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
     },
