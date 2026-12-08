@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796748550932,
+  "timestamp": 1796748633036,
   "matches": [
     {
       "matchId": 4818351,
@@ -261,11 +261,11 @@
       "matchEn": "Al-Najma v Al-Adalah",
       "matchAr": "النجمة × العدالة",
       "rawIsoTime": "2026-12-08T14:50:00+00:00",
-      "time": "3 - 2 (90+9')",
-      "rawMinute": 99,
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
