@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796739635253,
+  "timestamp": 1796741433905,
   "matches": [
     {
       "matchId": 4818351,
@@ -219,7 +219,7 @@
       "matchEn": "Tishreen v Foutoua",
       "matchAr": "تشرين × الفتوة",
       "rawIsoTime": "2026-12-08T13:00:00+00:00",
-      "time": "13:00",
+      "time": "13:00 (cancelled)",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -233,7 +233,7 @@
       "matchEn": "Al Ittihad Aleppo v Hottin",
       "matchAr": "الاتحاد حلب × حطين",
       "rawIsoTime": "2026-12-08T13:00:00+00:00",
-      "time": "13:00",
+      "time": "13:00 (cancelled)",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -247,7 +247,7 @@
       "matchEn": "Al Nawaeir v Horriya",
       "matchAr": "النواعير × الحرية",
       "rawIsoTime": "2026-12-08T13:00:00+00:00",
-      "time": "13:00",
+      "time": "13:00 (cancelled)",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -261,11 +261,11 @@
       "matchEn": "Al-Najma v Al-Adalah",
       "matchAr": "النجمة × العدالة",
       "rawIsoTime": "2026-12-08T14:50:00+00:00",
-      "time": "14:50",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     }
   ]
 }
