@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796739496011,
+  "timestamp": 1796739635253,
   "matches": [
     {
       "matchId": 4818351,
@@ -205,11 +205,11 @@
       "matchEn": "Al Jabalain v Al-Jndal",
       "matchAr": "الجبلين × الجندل",
       "rawIsoTime": "2026-12-08T12:20:00+00:00",
-      "time": "2 - 1 (90+7')",
-      "rawMinute": 97,
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4908323,
