@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796838974757,
+  "timestamp": 1796839031367,
   "matches": [
     {
       "matchId": 4818629,
@@ -44,6 +44,20 @@
       "isLive": false
     },
     {
+      "matchId": 4818626,
+      "competitionId": "568",
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Khalidiyah (Bahrain) v Kuwait (Kuwait)",
+      "matchAr": "الخالدية (البحرين) × الكويت (الكويت)",
+      "rawIsoTime": "2026-12-09T16:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4818627,
       "competitionId": "568",
       "tournamentEn": "🛡️ AFC Champions League Two",
@@ -72,20 +86,6 @@
       "isLive": false
     },
     {
-      "matchId": 4818626,
-      "competitionId": "568",
-      "tournamentEn": "🛡️ AFC Champions League Two",
-      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
-      "matchEn": "Al Khalidiyah (Bahrain) v Kuwait (Kuwait)",
-      "matchAr": "الخالدية (البحرين) × الكويت (الكويت)",
-      "rawIsoTime": "2026-12-09T16:00:00+00:00",
-      "time": "0 - 0 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4828402,
       "competitionId": "572",
       "tournamentEn": "🛡️ UEFA Champions League",
@@ -94,7 +94,7 @@
       "matchAr": "سلوفان براتيسلافا (سلوفاكيا) × شاختار دونيتسك (أوكرانيا)",
       "rawIsoTime": "2026-12-09T17:45:00+00:00",
       "time": "0 - 1 (12')",
-      "rawMinute": 12,
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
