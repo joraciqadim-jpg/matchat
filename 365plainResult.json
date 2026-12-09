@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796849296100,
+  "timestamp": 1796849351671,
   "matches": [
     {
       "matchId": 4818629,
@@ -135,8 +135,8 @@
       "matchEn": "PSV Eindhoven (Netherlands) v Atletico Madrid (Spain)",
       "matchAr": "أيندهوفن (هولندا) × أتلتيكو مدريد (إسبانيا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "0 - 1 (45+3')",
-      "rawMinute": 49,
+      "time": "0 - 1 (45+4')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -149,10 +149,10 @@
       "matchEn": "Arsenal (England) v Real Madrid (Spain)",
       "matchAr": "أرسنال (إنجلترا) × ريال مدريد (إسبانيا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "2 - 3 (45+3')",
-      "rawMinute": 48,
+      "time": "2 - 4 (45+4')",
+      "rawMinute": 49,
       "homeGoals": 2,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "isLive": true
     },
     {
@@ -163,8 +163,8 @@
       "matchEn": "Borussia Dortmund (Germany) v Inter Milan (Italy)",
       "matchAr": "بوروسيا دورتموند (ألمانيا) × إنتر ميلان (إيطاليا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "0 - 1 (45+2')",
-      "rawMinute": 47,
+      "time": "0 - 1 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -373,9 +373,9 @@
       "matchEn": "RSB Berkane v Far Rabat",
       "matchAr": "نهضة بركان × الجيش الملكي",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "0 - 0 (45+2')",
-      "rawMinute": 47,
-      "homeGoals": 0,
+      "time": "1 - 0 (45+3')",
+      "rawMinute": 48,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     }
