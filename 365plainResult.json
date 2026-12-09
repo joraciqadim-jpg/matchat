@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796821272427,
+  "timestamp": 1796821335506,
   "matches": [
     {
       "matchId": 4818629,
@@ -303,8 +303,8 @@
       "matchEn": "Odisha v Goa",
       "matchAr": "أوديشا × غوا",
       "rawIsoTime": "2026-12-09T11:30:00+00:00",
-      "time": "2 - 4 (72')",
-      "rawMinute": 72,
+      "time": "2 - 4 (73')",
+      "rawMinute": 73,
       "homeGoals": 2,
       "awayGoals": 4,
       "isLive": true
@@ -331,11 +331,11 @@
       "matchEn": "Esperance ST v ES Hammam Sousse",
       "matchAr": "الترجي الرياضي × حمام سوسة",
       "rawIsoTime": "2026-12-09T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4904341,
