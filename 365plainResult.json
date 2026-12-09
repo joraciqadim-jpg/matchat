@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796830694608,
+  "timestamp": 1796830751351,
   "matches": [
     {
       "matchId": 4818629,
@@ -345,11 +345,11 @@
       "matchEn": "Assabah v Al Ahli Tripoli",
       "matchAr": "الصباح × الأهلي طرابلس",
       "rawIsoTime": "2026-12-09T13:30:00+00:00",
-      "time": "1 - 2 (90')",
+      "time": "1 - 2 (done)",
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4865212,
@@ -359,8 +359,8 @@
       "matchEn": "Mohun Bagan v Bengaluru",
       "matchAr": "موهون باغان × بنغالورو",
       "rawIsoTime": "2026-12-09T14:00:00+00:00",
-      "time": "0 - 1 (78')",
-      "rawMinute": 78,
+      "time": "0 - 1 (79')",
+      "rawMinute": 79,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
