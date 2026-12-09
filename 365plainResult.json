@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796795831114,
+  "timestamp": 1796795894064,
   "matches": [
     {
       "matchId": 4818629,
@@ -249,8 +249,8 @@
       "rawIsoTime": "2026-12-09T11:00:00+00:00",
       "time": "11:00 (cancelled)",
       "rawMinute": 1,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": -1,
+      "awayGoals": -1,
       "isLive": false
     },
     {
