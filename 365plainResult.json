@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796845151545,
+  "timestamp": 1796845233672,
   "matches": [
     {
       "matchId": 4818629,
@@ -107,11 +107,11 @@
       "matchEn": "Real Betis (Spain) v Como (Italy)",
       "matchAr": "ريال بيتيس (إسبانيا) × كومو (إيطاليا)",
       "rawIsoTime": "2026-12-09T17:45:00+00:00",
-      "time": "0 - 0 (90+8')",
-      "rawMinute": 98,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4828395,
