@@ -30,8 +30,8 @@
         "📺 M+ Liga de Campeones 3 [Astra 19.2E 10758 V 22000]",
         "📺 Sky Sport Austria 3 [Astra 19.2E 11758 H 27500]",
         "📺 Teledeporte [Astra 19.2E 11406 V 23500]",
-        "📺 Nova Sport 4 CZ [Astra 23.5E 11934 V 29900]",
-        "📺 Ziggo Sport 2 [Astra 23.5E 12129 V 29900]",
+        "📺 Nova Sport 4 CZ [Eutelsat 23.5E 11934 V 29900]",
+        "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Bein Sport 4 [Badrsat 26.0E 11390 V 27500]",
         "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
         "📺 TNT Sports 3 [Astra 28.2E 11582 H 23000]",
@@ -70,7 +70,7 @@
         "📺 Tring Sport 2 [Eutelsat 16.0E 10804 H 29950]",
         "📺 M+ Liga de Campeones 5 [Astra 19.2E 10979 V 22000]",
         "📺 Sky Sport Austria 4 [Astra 19.2E 12382 H 27500]",
-        "📺 Nova Sport 5 CZ [Astra 23.5E 11973 V 29900]",
+        "📺 Nova Sport 5 CZ [Eutelsat 23.5E 11973 V 29900]",
         "📺 Bein Sport 5 [Badrsat 26.0E 10810 H 27500]",
         "📺 TNT Sports 10 [Astra 28.2E 11597 V 22000]",
         "📺 SuperSport Máximo 2 [Eutelsat 36.0E 12169 H 27500]",
@@ -113,10 +113,10 @@
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
         "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
         "📺 Sky Sport Austria 3 [Astra 19.2E 11758 H 27500]",
-        "📺 HRT 2 [Astra 23.5E 12460 H 30000]",
-        "📺 Nova Sport 3 CZ [Astra 23.5E 11934 V 29900]",
-        "📺 VTM 2 [Astra 23.5E 11856 V 29900]",
-        "📺 Ziggo Sport 2 [Astra 23.5E 12129 V 29900]",
+        "📺 HRT 2 [Eutelsat 23.5E 12460 H 30000]",
+        "📺 Nova Sport 3 CZ [Eutelsat 23.5E 11934 V 29900]",
+        "📺 VTM 2 [Eutelsat 23.5E 11856 V 29900]",
+        "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
         "📺 RTÉ 2 [Astra 28.2E 12363 V 27500]",
         "📺 TNT Sports 1 [Astra 28.2E 11582 H 23000]",
@@ -159,7 +159,7 @@
         "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
         "📺 M+ Liga de Campeones 6 [Astra 19.2E 10936 V 22000]",
         "📺 Sky Sport Austria 2 [Astra 19.2E 11992 H 27500]",
-        "📺 Nova Sport 6 CZ [Astra 23.5E 12090 V 29900]",
+        "📺 Nova Sport 6 CZ [Eutelsat 23.5E 12090 V 29900]",
         "📺 Bein Sport 4 [Badrsat 26.0E 11390 V 27500]",
         "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
         "📺 TNT Sports 5 [Astra 28.2E 11582 H 23000]",
@@ -186,7 +186,7 @@
         "📺 Arena Sport 10 HRV [Eutelsat 16.0E 11637 H 30000]",
         "📺 Tring Sport 5 [Eutelsat 16.0E 10887 H 30000]",
         "📺 M+ Liga de Campeones 9 [Astra 19.2E 10936 V 22000]",
-        "📺 Ziggo Sport 6 [Astra 23.5E 12129 V 29900]",
+        "📺 Ziggo Sport 6 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Bein Sport 7 [Badrsat 26.0E 10850 V 27500]",
         "📺 TNT Sports 9 [Astra 28.2E 11597 V 22000]",
         "📺 SuperSport LaLiga [Eutelsat 36.0E 12169 H 27500]",
@@ -218,7 +218,7 @@
         "📺 Tring Sport 4 [Eutelsat 16.0E 10887 H 30000]",
         "📺 M+ Liga de Campeones 2 [Astra 19.2E 10758 V 22000]",
         "📺 Sky Sport Austria 7 [Astra 19.2E 12304 H 27500]",
-        "📺 Nova Sport 4 CZ [Astra 23.5E 11934 V 29900]",
+        "📺 Nova Sport 4 CZ [Eutelsat 23.5E 11934 V 29900]",
         "📺 Bein Sport 5 [Badrsat 26.0E 10810 H 27500]",
         "📺 TNT Sports 6 [Astra 28.2E 11597 V 22000]",
         "📺 SuperSport Máximo 360 [Eutelsat 36.0E 12380 V 27500]"
@@ -263,6 +263,98 @@
         "📺 Bein Sport 6 [Badrsat 26.0E 11390 V 27500]",
         "📺 TNT Sports 7 [Astra 28.2E 11597 V 22000]",
         "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Arkadag (Turkmenistan) v Al Jazira (United Arab Emirates)",
+      "matchAr": "أركاداغ (تركمانستان) × الجزيرة (الإمارات)",
+      "time": "13:45",
+      "channels": [
+        "📺 Bein Sport 4 [Nilesat 7.0W 11054 H 27500]",
+        "📺 Nova Sport BUL [Hotbird 13.0E 12654 H 30000]",
+        "📺 Sport Klub 1 HRV [Eutelsat 16.0E 11471 H 30000]",
+        "📺 Sport Klub 3 SLO [Eutelsat 16.0E 11231 V 42000]",
+        "📺 Bein Sport 4 [Badrsat 26.0E 11390 V 27500]",
+        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart [Turksat 42.0E 12188 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Gol Gohar (Iran) v Muharraq (Bahrain)",
+      "matchAr": "غل گهر (إيران) × المحرق (البحرين)",
+      "time": "13:45",
+      "channels": [
+        "📺 Bein Sport 5 [Nilesat 7.0W 12188 H 27500]",
+        "📺 Diema Sport 2 [Hotbird 13.0E 12673 V 30000]",
+        "📺 Sport Klub 2 HRV [Eutelsat 16.0E 11678 V 30000]",
+        "📺 Bein Sport 5 [Badrsat 26.0E 10810 H 27500]",
+        "📺 Al Kass Seven [Badrsat 26.0E 10770 H 27500]",
+        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
+        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
+        "📺 Spor Smart 2 [Turksat 42.0E 12245 H 27500]",
+        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
+        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Wahda (United Arab Emirates) v Nasaf (Uzbekistan)",
+      "matchAr": "الوحدة (الإمارات) × ناساف (أوزبكستان)",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sport 7 [Nilesat 7.0W 12188 H 27500]",
+        "📺 Diema Sport 2 [Hotbird 13.0E 12673 V 30000]",
+        "📺 Sport Klub 4 [Eutelsat 16.0E 11595 V 30000]",
+        "📺 Bein Sport 7 [Badrsat 26.0E 10850 V 27500]",
+        "📺 Al Kass Eight [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart 2 [Turksat 42.0E 12245 H 27500]",
+        "📺 Futbol TV [NSS 57.0E 11610 H 20200]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Khaldiya (Bahrain) v Al Kuwait (Kuwait)",
+      "matchAr": "الخالدية (البحرين) × الكويت",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sport 6 [Nilesat 7.0W 11054 H 27500]",
+        "📺 Bein Sport 6 [Badrsat 26.0E 11390 V 27500]",
+        "📺 Al Kass Seven [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart [Turksat 42.0E 12188 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Rayyan (Qatar) v Al-Taawoun (Saudi Arabia)",
+      "matchAr": "الريان (قطر) × التعاون (السعودية)",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sport 3 [Nilesat 7.0W 12245 V 27500]",
+        "📺 Nova Sport BUL [Hotbird 13.0E 12654 H 30000]",
+        "📺 Sport Klub 2 HRV [Eutelsat 16.0E 11678 V 30000]",
+        "📺 Bein Sport 3 [Badrsat 26.0E 10810 H 27500]",
+        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
+        "📺 Spor Smart [Turksat 42.0E 12188 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Nahda (Oman) v Al Faisaly (Jordan)",
+      "matchAr": "النهضة (عُمان) × الفيصلي (الأردن)",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sport 8 [Nilesat 7.0W 11054 H 27500]",
+        "📺 Diema Sport 2 [Hotbird 13.0E 12673 V 30000]",
+        "📺 Sport Klub 4 [Eutelsat 16.0E 11595 V 30000]",
+        "📺 Bein Sport 8 [Badrsat 26.0E 10810 V 27500]"
       ]
     },
     {
