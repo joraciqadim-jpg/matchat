@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796853255029,
+  "timestamp": 1796853325575,
   "matches": [
     {
       "matchId": 4818629,
@@ -128,6 +128,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828396,
+      "competitionId": "572",
+      "tournamentEn": "🛡️ UEFA Champions League",
+      "tournamentAr": "🛡️ دوري أبطال أوروبا",
+      "matchEn": "PSV Eindhoven (Netherlands) v Atletico Madrid (Spain)",
+      "matchAr": "أيندهوفن (هولندا) × أتلتيكو مدريد (إسبانيا)",
+      "rawIsoTime": "2026-12-09T20:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4828397,
       "competitionId": "572",
       "tournamentEn": "🛡️ UEFA Champions League",
@@ -184,20 +198,6 @@
       "isLive": false
     },
     {
-      "matchId": 4828396,
-      "competitionId": "572",
-      "tournamentEn": "🛡️ UEFA Champions League",
-      "tournamentAr": "🛡️ دوري أبطال أوروبا",
-      "matchEn": "PSV Eindhoven (Netherlands) v Atletico Madrid (Spain)",
-      "matchAr": "أيندهوفن (هولندا) × أتلتيكو مدريد (إسبانيا)",
-      "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4828398,
       "competitionId": "572",
       "tournamentEn": "🛡️ UEFA Champions League",
@@ -205,8 +205,8 @@
       "matchEn": "Borussia Dortmund (Germany) v Inter Milan (Italy)",
       "matchAr": "بوروسيا دورتموند (ألمانيا) × إنتر ميلان (إيطاليا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "RSB Berkane v Far Rabat",
       "matchAr": "نهضة بركان × الجيش الملكي",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 0 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
