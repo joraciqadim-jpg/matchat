@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796831832748,
+  "timestamp": 1796831895902,
   "matches": [
     {
       "matchId": 4818629,
@@ -359,11 +359,11 @@
       "matchEn": "Mohun Bagan v Bengaluru",
       "matchAr": "موهون باغان × بنغالورو",
       "rawIsoTime": "2026-12-09T14:00:00+00:00",
-      "time": "0 - 1 (90+7')",
-      "rawMinute": 97,
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4899729,
