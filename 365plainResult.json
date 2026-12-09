@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796846352680,
+  "timestamp": 1796846472046,
   "matches": [
     {
       "matchId": 4818629,
@@ -121,11 +121,11 @@
       "matchEn": "Stuttgart (Germany) v Lille (France)",
       "matchAr": "شتوتغارت (ألمانيا) × ليل (فرنسا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828396,
@@ -135,11 +135,11 @@
       "matchEn": "PSV Eindhoven (Netherlands) v Atletico Madrid (Spain)",
       "matchAr": "أيندهوفن (هولندا) × أتلتيكو مدريد (إسبانيا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828397,
@@ -149,11 +149,11 @@
       "matchEn": "Arsenal (England) v Real Madrid (Spain)",
       "matchAr": "أرسنال (إنجلترا) × ريال مدريد (إسبانيا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828398,
@@ -191,11 +191,11 @@
       "matchEn": "Lens (France) v Bodo Glimt (Norway)",
       "matchAr": "لانس (فرنسا) × بودو/غليمت (النرويج)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828401,
@@ -205,11 +205,11 @@
       "matchEn": "LASK Linz (Austria) v Fenerbahçe SK (Turkey)",
       "matchAr": "لاسْك لينتس (النمسا) × فنربخشة (تركيا)",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4750833,
@@ -219,8 +219,8 @@
       "matchEn": "Rayo Vallecano v Athletic Bilbao",
       "matchAr": "رايو فايكانو × أتلتيك بلباو",
       "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "0 - 2 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 2 (57')",
+      "rawMinute": 57,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
