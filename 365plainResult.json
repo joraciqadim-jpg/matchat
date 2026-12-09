@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796853431910,
+  "timestamp": 1796853495189,
   "matches": [
     {
       "matchId": 4818629,
@@ -156,6 +156,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828398,
+      "competitionId": "572",
+      "tournamentEn": "🛡️ UEFA Champions League",
+      "tournamentAr": "🛡️ دوري أبطال أوروبا",
+      "matchEn": "Borussia Dortmund (Germany) v Inter Milan (Italy)",
+      "matchAr": "بوروسيا دورتموند (ألمانيا) × إنتر ميلان (إيطاليا)",
+      "rawIsoTime": "2026-12-09T20:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4828399,
       "competitionId": "572",
       "tournamentEn": "🛡️ UEFA Champions League",
@@ -196,20 +210,6 @@
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": false
-    },
-    {
-      "matchId": 4828398,
-      "competitionId": "572",
-      "tournamentEn": "🛡️ UEFA Champions League",
-      "tournamentAr": "🛡️ دوري أبطال أوروبا",
-      "matchEn": "Borussia Dortmund (Germany) v Inter Milan (Italy)",
-      "matchAr": "بوروسيا دورتموند (ألمانيا) × إنتر ميلان (إيطاليا)",
-      "rawIsoTime": "2026-12-09T20:00:00+00:00",
-      "time": "2 - 1 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
     },
     {
       "matchId": 4750833,
