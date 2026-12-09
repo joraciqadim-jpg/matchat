@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796838854552,
+  "timestamp": 1796838924008,
   "matches": [
     {
       "matchId": 4818629,
@@ -44,6 +44,20 @@
       "isLive": false
     },
     {
+      "matchId": 4818627,
+      "competitionId": "568",
+      "tournamentEn": "🛡️ AFC Champions League Two",
+      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
+      "matchEn": "Al Rayyan (Qatar) v Al Taawoun (Saudi Arabia)",
+      "matchAr": "الريان (قطر) × التعاون (السعودية)",
+      "rawIsoTime": "2026-12-09T16:00:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4818628,
       "competitionId": "568",
       "tournamentEn": "🛡️ AFC Champions League Two",
@@ -65,24 +79,10 @@
       "matchEn": "Al Khalidiyah (Bahrain) v Kuwait (Kuwait)",
       "matchAr": "الخالدية (البحرين) × الكويت (الكويت)",
       "rawIsoTime": "2026-12-09T16:00:00+00:00",
-      "time": "0 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 0 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4818627,
-      "competitionId": "568",
-      "tournamentEn": "🛡️ AFC Champions League Two",
-      "tournamentAr": "🛡️ دوري أبطال آسيا 2",
-      "matchEn": "Al Rayyan (Qatar) v Al Taawoun (Saudi Arabia)",
-      "matchAr": "الريان (قطر) × التعاون (السعودية)",
-      "rawIsoTime": "2026-12-09T16:00:00+00:00",
-      "time": "1 - 3 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 1,
-      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -93,8 +93,8 @@
       "matchEn": "Slovan Bratislava (Slovakia) v Shakhtar Donetsk (Ukraine)",
       "matchAr": "سلوفان براتيسلافا (سلوفاكيا) × شاختار دونيتسك (أوكرانيا)",
       "rawIsoTime": "2026-12-09T17:45:00+00:00",
-      "time": "0 - 1 (10')",
-      "rawMinute": 10,
+      "time": "0 - 1 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Real Betis (Spain) v Como (Italy)",
       "matchAr": "ريال بيتيس (إسبانيا) × كومو (إيطاليا)",
       "rawIsoTime": "2026-12-09T17:45:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 10,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
