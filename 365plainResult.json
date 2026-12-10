@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796931431046,
+  "timestamp": 1796931494732,
   "matches": [
     {
       "matchId": 4828660,
@@ -79,8 +79,8 @@
       "matchEn": "Rennes (France) v Dinamo Zagreb (Croatia)",
       "matchAr": "رين (فرنسا) × دينامو زغرب (كرواتيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Jagiellonia (Poland) v Crystal Palace (England)",
       "matchAr": "ياغيلونيا (بولندا) × كريستال بالاس (إنجلترا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 2 (90')",
-      "rawMinute": 90,
+      "time": "2 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Ararat-Armenia (Armenia) v Nijmegen (Netherlands)",
       "matchAr": "أرارات أرمينيا (أرمينيا) × نيميخن (هولندا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 3 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 3 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -296,6 +296,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828864,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Lincoln Red Imps (Gibraltar) v Midtjylland (Denmark)",
+      "matchAr": "لينكولن ريد إمبس (جبل طارق) × ميتييلاند (الدنمارك)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "0 - 4 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "isLive": false
+    },
+    {
       "matchId": 4828866,
       "competitionId": "7685",
       "tournamentEn": "🛡️ UEFA Conference League",
@@ -331,24 +345,10 @@
       "matchEn": "Trabzonspor (Turkey) v Jablonec (Czech Republic)",
       "matchAr": "طرابزون سبور (تركيا) × يابلونيتس (التشيك)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4828864,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Lincoln Red Imps (Gibraltar) v Midtjylland (Denmark)",
-      "matchAr": "لينكولن ريد إمبس (جبل طارق) × ميتييلاند (الدنمارك)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 4 (90+2')",
-      "rawMinute": 93,
-      "homeGoals": 0,
-      "awayGoals": 4,
       "isLive": true
     },
     {
@@ -359,8 +359,8 @@
       "matchEn": "KuPS (Finland) v CSKA Sofia (Bulgaria)",
       "matchAr": "كوبس (فنلندا) × سيسكا صوفيا (بلغاريا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "0 - 1 (90+7')",
+      "rawMinute": 98,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Iberia 1999 (Georgia) v Crvena zvezda (Serbia)",
       "matchAr": "إيبيريا 1999 (جورجيا) × النجم الأحمر (صربيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 1 (90+5')",
+      "rawMinute": 96,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -668,7 +668,7 @@
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
       "time": "0 - 1 (38')",
-      "rawMinute": 38,
+      "rawMinute": 39,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
