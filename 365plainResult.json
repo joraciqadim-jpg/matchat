@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796935751644,
+  "timestamp": 1796935833332,
   "matches": [
     {
       "matchId": 4828660,
@@ -219,8 +219,8 @@
       "matchEn": "Milan (Italy) v Sunderland (England)",
       "matchAr": "ميلان (إيطاليا) × سندرلاند (إنجلترا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "3 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "3 - 0 (45+3')",
+      "rawMinute": 49,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Bayer Leverkusen (Germany) v Besiktas (Turkey)",
       "matchAr": "باير ليفركوزن (ألمانيا) × بشكتاش (تركيا)",
       "rawIsoTime": "2026-12-10T20:15:00+00:00",
-      "time": "1 - 0 (34')",
-      "rawMinute": 34,
+      "time": "1 - 0 (35')",
+      "rawMinute": 36,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "HNK Hajduk Split (Croatia) v Nordsjælland (Denmark)",
       "matchAr": "هايدوك سبليت (كرواتيا) × نوردشيلاند (الدنمارك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 2 (45+4')",
-      "rawMinute": 50,
+      "time": "0 - 2 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "MC Alger v ES Setif",
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
-      "time": "1 - 1 (89')",
-      "rawMinute": 89,
+      "time": "1 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
