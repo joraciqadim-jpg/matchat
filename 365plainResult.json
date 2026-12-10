@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796912952055,
+  "timestamp": 1796913055751,
   "matches": [
     {
       "matchId": 4828660,
@@ -499,11 +499,11 @@
       "matchEn": "Abha v Al Riyadh",
       "matchAr": "أبها × الرياض",
       "rawIsoTime": "2026-12-10T12:30:00+00:00",
-      "time": "0 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4789406,
@@ -597,8 +597,8 @@
       "matchEn": "Marsa v CS Sfaxien",
       "matchAr": "المرسى × النادي الصفاقسي",
       "rawIsoTime": "2026-12-10T13:00:00+00:00",
-      "time": "0 - 1 (68')",
-      "rawMinute": 69,
+      "time": "0 - 1 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "Spain v Senegal",
       "matchAr": "إسبانيا × السنغال",
       "rawIsoTime": "2026-12-10T13:00:00+00:00",
-      "time": "0 - 0 (68')",
-      "rawMinute": 68,
+      "time": "0 - 0 (69')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "Chennaiyin v Churchill Brothers",
       "matchAr": "تشينايين × تشيرتشيل براذرز",
       "rawIsoTime": "2026-12-10T14:00:00+00:00",
-      "time": "1 - 0 (29')",
-      "rawMinute": 30,
+      "time": "1 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
