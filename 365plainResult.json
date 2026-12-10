@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796939894840,
+  "timestamp": 1796939951724,
   "matches": [
     {
       "matchId": 4828660,
@@ -219,8 +219,8 @@
       "matchEn": "Bournemouth (England) v Viktoria Plzen (Czech Republic)",
       "matchAr": "بورنموث (إنجلترا) × فيكتوريا بلزن (التشيك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "2 - 3 (90+10')",
-      "rawMinute": 101,
+      "time": "2 - 3 (90+11')",
+      "rawMinute": 102,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -233,9 +233,9 @@
       "matchEn": "Bayer Leverkusen (Germany) v Besiktas (Turkey)",
       "matchAr": "باير ليفركوزن (ألمانيا) × بشكتاش (تركيا)",
       "rawIsoTime": "2026-12-10T20:15:00+00:00",
-      "time": "2 - 0 (86')",
-      "rawMinute": 86,
-      "homeGoals": 2,
+      "time": "3 - 0 (87')",
+      "rawMinute": 87,
+      "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
     },
