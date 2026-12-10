@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796931374782,
+  "timestamp": 1796931431046,
   "matches": [
     {
       "matchId": 4828660,
@@ -30,6 +30,34 @@
       "isLive": false
     },
     {
+      "matchId": 4828668,
+      "competitionId": "573",
+      "tournamentEn": "🛡️ UEFA Europa League",
+      "tournamentAr": "🛡️ الدوري الأوروبي",
+      "matchEn": "Olympique de Marseille (France) v Celta Vigo (Spain)",
+      "matchAr": "أولمبيك مرسيليا (فرنسا) × سيلتا فيغو (إسبانيا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4828671,
+      "competitionId": "573",
+      "tournamentEn": "🛡️ UEFA Europa League",
+      "tournamentAr": "🛡️ الدوري الأوروبي",
+      "matchEn": "Omonia Nicosia (Cyprus) v Celtic (Scotland)",
+      "matchAr": "أومونيا نيقوسيا (قبرص) × سلتيك (اسكتلندا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4828674,
       "competitionId": "573",
       "tournamentEn": "🛡️ UEFA Europa League",
@@ -44,20 +72,6 @@
       "isLive": false
     },
     {
-      "matchId": 4828668,
-      "competitionId": "573",
-      "tournamentEn": "🛡️ UEFA Europa League",
-      "tournamentAr": "🛡️ الدوري الأوروبي",
-      "matchEn": "Olympique de Marseille (France) v Celta Vigo (Spain)",
-      "matchAr": "أولمبيك مرسيليا (فرنسا) × سيلتا فيغو (إسبانيا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4828669,
       "competitionId": "573",
       "tournamentEn": "🛡️ UEFA Europa League",
@@ -65,8 +79,8 @@
       "matchEn": "Rennes (France) v Dinamo Zagreb (Croatia)",
       "matchAr": "رين (فرنسا) × دينامو زغرب (كرواتيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -79,24 +93,10 @@
       "matchEn": "Jagiellonia (Poland) v Crystal Palace (England)",
       "matchAr": "ياغيلونيا (بولندا) × كريستال بالاس (إنجلترا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 2 (89')",
-      "rawMinute": 89,
+      "time": "2 - 2 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4828671,
-      "competitionId": "573",
-      "tournamentEn": "🛡️ UEFA Europa League",
-      "tournamentAr": "🛡️ الدوري الأوروبي",
-      "matchEn": "Omonia Nicosia (Cyprus) v Celtic (Scotland)",
-      "matchAr": "أومونيا نيقوسيا (قبرص) × سلتيك (اسكتلندا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 3 (90+3')",
-      "rawMinute": 94,
-      "homeGoals": 2,
-      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -107,8 +107,8 @@
       "matchEn": "Ararat-Armenia (Armenia) v Nijmegen (Netherlands)",
       "matchAr": "أرارات أرمينيا (أرمينيا) × نيميخن (هولندا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 3 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 3 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -268,20 +268,6 @@
       "isLive": false
     },
     {
-      "matchId": 4828859,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Trabzonspor (Turkey) v Jablonec (Czech Republic)",
-      "matchAr": "طرابزون سبور (تركيا) × يابلونيتس (التشيك)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 0 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4828862,
       "competitionId": "7685",
       "tournamentEn": "🛡️ UEFA Conference League",
@@ -289,11 +275,11 @@
       "matchEn": "Freiburg (Germany) v Panathinaikos (Greece)",
       "matchAr": "فرايبورغ (ألمانيا) × باناثينايكوس (اليونان)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4828863,
@@ -303,10 +289,52 @@
       "matchEn": "Riga (Latvia) v Atalanta (Italy)",
       "matchAr": "ريغا (لاتفيا) × أتلانتا (إيطاليا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "1 - 6 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 6 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 6,
+      "isLive": false
+    },
+    {
+      "matchId": 4828866,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Getafe (Spain) v Inter Escaldes (Andorra)",
+      "matchAr": "خيتافي (إسبانيا) × إنتر إسكالديس (أندورا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4828868,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Copenhagen (Denmark) v Lugano (Switzerland)",
+      "matchAr": "كوبنهاغن (الدنمارك) × لوغانو (سويسرا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4828859,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Trabzonspor (Turkey) v Jablonec (Czech Republic)",
+      "matchAr": "طرابزون سبور (تركيا) × يابلونيتس (التشيك)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "2 - 0 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 2,
+      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -317,8 +345,8 @@
       "matchEn": "Lincoln Red Imps (Gibraltar) v Midtjylland (Denmark)",
       "matchAr": "لينكولن ريد إمبس (جبل طارق) × ميتييلاند (الدنمارك)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 4 (90+1')",
-      "rawMinute": 92,
+      "time": "0 - 4 (90+2')",
+      "rawMinute": 93,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -331,23 +359,9 @@
       "matchEn": "KuPS (Finland) v CSKA Sofia (Bulgaria)",
       "matchAr": "كوبس (فنلندا) × سيسكا صوفيا (بلغاريا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+5')",
+      "time": "0 - 1 (90+6')",
       "rawMinute": 96,
       "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4828866,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Getafe (Spain) v Inter Escaldes (Andorra)",
-      "matchAr": "خيتافي (إسبانيا) × إنتر إسكالديس (أندورا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "4 - 1 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
     },
@@ -359,23 +373,9 @@
       "matchEn": "Iberia 1999 (Georgia) v Crvena zvezda (Serbia)",
       "matchAr": "إيبيريا 1999 (جورجيا) × النجم الأحمر (صربيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+3')",
+      "time": "0 - 1 (90+4')",
       "rawMinute": 94,
       "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4828868,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Copenhagen (Denmark) v Lugano (Switzerland)",
-      "matchAr": "كوبنهاغن (الدنمارك) × لوغانو (سويسرا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 94,
-      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -667,8 +667,8 @@
       "matchEn": "MC Alger v ES Setif",
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
-      "time": "0 - 1 (37')",
-      "rawMinute": 37,
+      "time": "0 - 1 (38')",
+      "rawMinute": 38,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
