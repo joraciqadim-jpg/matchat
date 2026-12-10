@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796923031488,
+  "timestamp": 1796923095395,
   "matches": [
     {
       "matchId": 4828660,
@@ -247,8 +247,8 @@
       "matchEn": "Kairat Almaty (Kazakhstan) v Universitatea Craiova (Romania)",
       "matchAr": "كايرات ألماتي (كازاخستان) × جامعة كرايوفا (رومانيا)",
       "rawIsoTime": "2026-12-10T15:30:00+00:00",
-      "time": "0 - 3 (90')",
-      "rawMinute": 90,
+      "time": "0 - 3 (90+1')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
