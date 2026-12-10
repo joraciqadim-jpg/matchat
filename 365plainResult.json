@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796921435670,
+  "timestamp": 1796921471515,
   "matches": [
     {
       "matchId": 4828660,
@@ -653,11 +653,11 @@
       "matchEn": "France v Italy",
       "matchAr": "فرنسا × إيطاليا",
       "rawIsoTime": "2026-12-10T15:00:00+00:00",
-      "time": "0 - 3 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4905518,
