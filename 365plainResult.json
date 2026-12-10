@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796935833332,
+  "timestamp": 1796935871438,
   "matches": [
     {
       "matchId": 4828660,
@@ -219,8 +219,8 @@
       "matchEn": "Milan (Italy) v Sunderland (England)",
       "matchAr": "ميلان (إيطاليا) × سندرلاند (إنجلترا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "3 - 0 (45+3')",
-      "rawMinute": 49,
+      "time": "3 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -233,7 +233,7 @@
       "matchEn": "Bayer Leverkusen (Germany) v Besiktas (Turkey)",
       "matchAr": "باير ليفركوزن (ألمانيا) × بشكتاش (تركيا)",
       "rawIsoTime": "2026-12-10T20:15:00+00:00",
-      "time": "1 - 0 (35')",
+      "time": "1 - 0 (36')",
       "rawMinute": 36,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -667,8 +667,8 @@
       "matchEn": "MC Alger v ES Setif",
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
