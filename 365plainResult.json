@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796931494732,
+  "timestamp": 1796931552147,
   "matches": [
     {
       "matchId": 4828660,
@@ -58,6 +58,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828673,
+      "competitionId": "573",
+      "tournamentEn": "🛡️ UEFA Europa League",
+      "tournamentAr": "🛡️ الدوري الأوروبي",
+      "matchEn": "Ararat-Armenia (Armenia) v Nijmegen (Netherlands)",
+      "matchAr": "أرارات أرمينيا (أرمينيا) × نيميخن (هولندا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4828674,
       "competitionId": "573",
       "tournamentEn": "🛡️ UEFA Europa League",
@@ -79,8 +93,8 @@
       "matchEn": "Rennes (France) v Dinamo Zagreb (Croatia)",
       "matchAr": "رين (فرنسا) × دينامو زغرب (كرواتيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "2 - 1 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -93,24 +107,10 @@
       "matchEn": "Jagiellonia (Poland) v Crystal Palace (England)",
       "matchAr": "ياغيلونيا (بولندا) × كريستال بالاس (إنجلترا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4828673,
-      "competitionId": "573",
-      "tournamentEn": "🛡️ UEFA Europa League",
-      "tournamentAr": "🛡️ الدوري الأوروبي",
-      "matchEn": "Ararat-Armenia (Armenia) v Nijmegen (Netherlands)",
-      "matchAr": "أرارات أرمينيا (أرمينيا) × نيميخن (هولندا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 3 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 2,
-      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -254,6 +254,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828859,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Trabzonspor (Turkey) v Jablonec (Czech Republic)",
+      "matchAr": "طرابزون سبور (تركيا) × يابلونيتس (التشيك)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4828861,
       "competitionId": "7685",
       "tournamentEn": "🛡️ UEFA Conference League",
@@ -310,6 +324,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828865,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "KuPS (Finland) v CSKA Sofia (Bulgaria)",
+      "matchAr": "كوبس (فنلندا) × سيسكا صوفيا (بلغاريا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4828866,
       "competitionId": "7685",
       "tournamentEn": "🛡️ UEFA Conference League",
@@ -320,6 +348,20 @@
       "time": "4 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4828867,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Iberia 1999 (Georgia) v Crvena zvezda (Serbia)",
+      "matchAr": "إيبيريا 1999 (جورجيا) × النجم الأحمر (صربيا)",
+      "rawIsoTime": "2026-12-10T17:45:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
       "awayGoals": 1,
       "isLive": false
     },
@@ -336,48 +378,6 @@
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": false
-    },
-    {
-      "matchId": 4828859,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Trabzonspor (Turkey) v Jablonec (Czech Republic)",
-      "matchAr": "طرابزون سبور (تركيا) × يابلونيتس (التشيك)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "2 - 0 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4828865,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "KuPS (Finland) v CSKA Sofia (Bulgaria)",
-      "matchAr": "كوبس (فنلندا) × سيسكا صوفيا (بلغاريا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+7')",
-      "rawMinute": 98,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4828867,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Iberia 1999 (Georgia) v Crvena zvezda (Serbia)",
-      "matchAr": "إيبيريا 1999 (جورجيا) × النجم الأحمر (صربيا)",
-      "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "0 - 1 (90+5')",
-      "rawMinute": 96,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
     },
     {
       "matchId": 4828852,
@@ -667,8 +667,8 @@
       "matchEn": "MC Alger v ES Setif",
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
-      "time": "0 - 1 (38')",
-      "rawMinute": 39,
+      "time": "0 - 1 (40')",
+      "rawMinute": 40,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
