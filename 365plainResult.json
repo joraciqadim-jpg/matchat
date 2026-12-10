@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796861654402,
+  "timestamp": 1796861734028,
   "matches": [
     {
       "matchId": 4828660,
@@ -541,8 +541,8 @@
       "matchEn": "Peru v Panama",
       "matchAr": "بيرو × بنما",
       "rawIsoTime": "2026-12-09T23:00:00+00:00",
-      "time": "2 - 0 (53')",
-      "rawMinute": 53,
+      "time": "2 - 0 (54')",
+      "rawMinute": 54,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -556,20 +556,6 @@
       "matchAr": "كيرالا بلاسترز × دلهي",
       "rawIsoTime": "2026-12-10T11:30:00+00:00",
       "time": "11:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4806898,
-      "competitionId": "6822",
-      "tournamentEn": "🇮🇶 Iraqi League",
-      "tournamentAr": "🇮🇶 الدوري العراقي",
-      "matchEn": "Al Mosoul v Gas Alshimal",
-      "matchAr": "الموصل × غاز الشمال",
-      "rawIsoTime": "2026-12-10T12:00:00+00:00",
-      "time": "12:00",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -596,6 +582,20 @@
       "tournamentAr": "🇸🇾 الدوري السوري",
       "matchEn": "Qamislo Sport v Homs Al Fidaa",
       "matchAr": "قامشلو سبورت × حمص الفداء",
+      "rawIsoTime": "2026-12-10T12:00:00+00:00",
+      "time": "12:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4806898,
+      "competitionId": "6822",
+      "tournamentEn": "🇮🇶 Iraqi League",
+      "tournamentAr": "🇮🇶 الدوري العراقي",
+      "matchEn": "Al Mosoul v Gas Alshimal",
+      "matchAr": "الموصل × غاز الشمال",
       "rawIsoTime": "2026-12-10T12:00:00+00:00",
       "time": "12:00",
       "rawMinute": 1,
