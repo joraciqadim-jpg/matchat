@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796924655884,
+  "timestamp": 1796924735373,
   "matches": [
     {
       "matchId": 4828660,
@@ -9,11 +9,11 @@
       "matchEn": "NK Celje (Slovenia) v Olympiacos (Greece)",
       "matchAr": "إن كي تشيليي (سلوفينيا) × أولمبياكوس (اليونان)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828667,
@@ -23,11 +23,11 @@
       "matchEn": "AZ Alkmaar (Netherlands) v Sturm Graz (Austria)",
       "matchAr": "ألكمار (هولندا) × شتورم غراتس (النمسا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828668,
@@ -65,11 +65,11 @@
       "matchEn": "Jagiellonia (Poland) v Crystal Palace (England)",
       "matchAr": "ياغيلونيا (بولندا) × كريستال بالاس (إنجلترا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828671,
@@ -79,11 +79,11 @@
       "matchEn": "Omonia Nicosia (Cyprus) v Celtic (Scotland)",
       "matchAr": "أومونيا نيقوسيا (قبرص) × سلتيك (اسكتلندا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828673,
@@ -93,11 +93,11 @@
       "matchEn": "Ararat-Armenia (Armenia) v Nijmegen (Netherlands)",
       "matchAr": "أرارات أرمينيا (أرمينيا) × نيميخن (هولندا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828674,
@@ -107,11 +107,11 @@
       "matchEn": "Anderlecht (Belgium) v Hoffenheim (Germany)",
       "matchAr": "أندرلخت (بلجيكا) × هوفنهايم (ألمانيا)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828657,
@@ -275,11 +275,11 @@
       "matchEn": "Brann (Norway) v Braga (Portugal)",
       "matchAr": "بران (النرويج) × براغا (البرتغال)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828862,
@@ -317,11 +317,11 @@
       "matchEn": "Lincoln Red Imps (Gibraltar) v Midtjylland (Denmark)",
       "matchAr": "لينكولن ريد إمبس (جبل طارق) × ميتييلاند (الدنمارك)",
       "rawIsoTime": "2026-12-10T17:45:00+00:00",
-      "time": "17:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4828865,
@@ -527,8 +527,8 @@
       "matchEn": "Diriyah v Al Feiha",
       "matchAr": "الدرعية × الفيحاء",
       "rawIsoTime": "2026-12-10T17:30:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 16,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
