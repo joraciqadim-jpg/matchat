@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796934134786,
+  "timestamp": 1796934191283,
   "matches": [
     {
       "matchId": 4828660,
@@ -121,10 +121,10 @@
       "matchEn": "Lyon (France) v Union St. Gilloise (Belgium)",
       "matchAr": "ليون (فرنسا) × يونيون سان جيلواز (بلجيكا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 22,
+      "time": "0 - 1 (22')",
+      "rawMinute": 23,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -135,8 +135,8 @@
       "matchEn": "Levski Sofia (Bulgaria) v Lillestrom (Norway)",
       "matchAr": "ليفسكي صوفيا (بلغاريا) × ليلستروم (النرويج)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 1 (22')",
-      "rawMinute": 22,
+      "time": "1 - 1 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Lech Poznan (Poland) v Ferencvaros (Hungary)",
       "matchAr": "ليخ بوزنان (بولندا) × فيرينتسفاروش (المجر)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 0 (22')",
-      "rawMinute": 22,
+      "time": "1 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Bournemouth (England) v Viktoria Plzen (Czech Republic)",
       "matchAr": "بورنموث (إنجلترا) × فيكتوريا بلزن (التشيك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 1 (22')",
-      "rawMinute": 22,
+      "time": "1 - 1 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Red Bull Salzburg (Austria) v Sparta Praha (Czech Republic)",
       "matchAr": "ريد بول سالزبورغ (النمسا) × سبارتا براغ (جمهورية التشيك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Real Sociedad (Spain) v Torreense (Portugal)",
       "matchAr": "ريال سوسيداد (إسبانيا) × تورينسي (البرتغال)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Benfica (Portugal) v OFI Crete (Greece)",
       "matchAr": "بنفيكا (البرتغال) × أوفي كريت (اليونان)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "2 - 0 (22')",
-      "rawMinute": 22,
+      "time": "2 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Milan (Italy) v Sunderland (England)",
       "matchAr": "ميلان (إيطاليا) × سندرلاند (إنجلترا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 0 (20')",
-      "rawMinute": 20,
+      "time": "1 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Bayer Leverkusen (Germany) v Besiktas (Turkey)",
       "matchAr": "باير ليفركوزن (ألمانيا) × بشكتاش (تركيا)",
       "rawIsoTime": "2026-12-10T20:15:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Mjällby AIF (Sweden) v Pafos (Cyprus)",
       "matchAr": "مييلبي (السويد) × بافوس (قبرص)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 1 (21')",
-      "rawMinute": 21,
+      "time": "0 - 1 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "KF Egnatia (Albania) v Kauno Zalgiris (Lithuania)",
       "matchAr": "كي إف إغناتيا (ألبانيا) × كاوناس زالغريس (ليتوانيا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "STVV (Belgium) v Ajax (Netherlands)",
       "matchAr": "سينت ترويدن (بلجيكا) × أياكس (هولندا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "HNK Hajduk Split (Croatia) v Nordsjælland (Denmark)",
       "matchAr": "هايدوك سبليت (كرواتيا) × نوردشيلاند (الدنمارك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 23,
+      "time": "0 - 0 (23')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Hearts (Scotland) v Borac Banjaluka (Bosnia and Herzegovina)",
       "matchAr": "هارتس (اسكتلندا) × بوراتس بانيا لوكا (البوسنة والهرسك)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 23,
+      "time": "0 - 0 (23')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Thun (Switzerland) v KAA Gent (Belgium)",
       "matchAr": "تون (سويسرا) × جنت (بلجيكا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 0 (22')",
-      "rawMinute": 22,
+      "time": "1 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Brighton (England) v Monaco (France)",
       "matchAr": "برايتون (إنجلترا) × موناكو (فرنسا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "1 - 0 (22')",
-      "rawMinute": 22,
+      "time": "1 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Aarhus (Denmark) v Twente (Netherlands)",
       "matchAr": "آرهوس (الدنمارك) × تفنتي (هولندا)",
       "rawIsoTime": "2026-12-10T20:00:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -667,8 +667,8 @@
       "matchEn": "MC Alger v ES Setif",
       "matchAr": "مولودية الجزائر × وفاق سطيف",
       "rawIsoTime": "2026-12-10T19:00:00+00:00",
-      "time": "0 - 1 (62')",
-      "rawMinute": 62,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
