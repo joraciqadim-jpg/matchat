@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797008122182,
+  "timestamp": 1797008173815,
   "matches": [
     {
       "matchId": 4750758,
@@ -296,20 +296,6 @@
       "isLive": false
     },
     {
-      "matchId": 4895697,
-      "competitionId": "5479",
-      "tournamentEn": "🇧🇭 Bahraini Premier League",
-      "tournamentAr": "🇧🇭 الدوري البحريني الممتاز",
-      "matchEn": "Ali Csc v Al Ahli Manama",
-      "matchAr": "علي سي إس سي × الأهلي المنامة",
-      "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "1 - 2 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4895698,
       "competitionId": "5479",
       "tournamentEn": "🇧🇭 Bahraini Premier League",
@@ -317,10 +303,24 @@
       "matchEn": "Najma v Ittifaq Maqaba",
       "matchAr": "النجمة × اتفاق مقابة",
       "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "0 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4895697,
+      "competitionId": "5479",
+      "tournamentEn": "🇧🇭 Bahraini Premier League",
+      "tournamentAr": "🇧🇭 الدوري البحريني الممتاز",
+      "matchEn": "Ali Csc v Al Ahli Manama",
+      "matchAr": "علي سي إس سي × الأهلي المنامة",
+      "rawIsoTime": "2026-12-11T15:00:00+00:00",
+      "time": "1 - 2 (90+8')",
+      "rawMinute": 98,
+      "homeGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -387,8 +387,8 @@
       "matchEn": "Al Karma v Al Talaba",
       "matchAr": "الكرمة × الطلبة",
       "rawIsoTime": "2026-12-11T16:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
