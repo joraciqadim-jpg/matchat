@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797025990408,
+  "timestamp": 1797026053315,
   "matches": [
     {
       "matchId": 4750758,
@@ -9,11 +9,11 @@
       "matchEn": "Elche v Sevilla",
       "matchAr": "إلتشي × إشبيلية",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "0 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4755312,
@@ -65,8 +65,8 @@
       "matchEn": "Viseu v Arouca",
       "matchAr": "فيزيو × أروكا",
       "rawIsoTime": "2026-12-11T20:15:00+00:00",
-      "time": "0 - 1 (76')",
-      "rawMinute": 76,
+      "time": "0 - 1 (77')",
+      "rawMinute": 77,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Wydad Temara v FUS Rabat",
       "matchAr": "وداد تمارة × الفتح الرباطي",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "3 - 3 (89')",
-      "rawMinute": 89,
+      "time": "3 - 3 (90')",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
