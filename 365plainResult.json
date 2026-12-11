@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796962390284,
+  "timestamp": 1796962454087,
   "matches": [
     {
       "matchId": 4750758,
@@ -121,11 +121,11 @@
       "matchEn": "Cruz Azul v Chivas",
       "matchAr": "كروز أزول × تشيفاس",
       "rawIsoTime": "2026-12-11T02:00:00+00:00",
-      "time": "2 - 1 (90+10')",
-      "rawMinute": 100,
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4806900,
