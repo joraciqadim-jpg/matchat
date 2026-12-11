@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797018790700,
+  "timestamp": 1797018854398,
   "matches": [
     {
       "matchId": 4750758,
@@ -23,8 +23,8 @@
       "matchEn": "Hamburger SV v Schalke 04",
       "matchAr": "هامبورغ × شالكه 04",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "0 - 2 (24')",
-      "rawMinute": 24,
+      "time": "0 - 2 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Auxerre v Toulouse",
       "matchAr": "أوكسير × تولوز",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 8,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Udinese v Frosinone",
       "matchAr": "أودينيزي × فروزينوني",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 1 (6')",
-      "rawMinute": 6,
+      "time": "0 - 1 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Kawkab Marrakech v Maghreb Tétouan",
       "matchAr": "الكوكب المراكشي × المغرب التطواني",
       "rawIsoTime": "2026-12-11T18:00:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Austria Lustenau v TSV Hartberg",
       "matchAr": "أوستريا لوستناو × هارتبرغ",
       "rawIsoTime": "2026-12-11T18:30:00+00:00",
-      "time": "0 - 5 (65')",
-      "rawMinute": 65,
+      "time": "0 - 5 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 5,
       "isLive": true
@@ -472,7 +472,7 @@
       "matchAr": "ليغيا وارسو × بوغون",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
       "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
