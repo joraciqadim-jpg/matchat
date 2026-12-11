@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797019390806,
+  "timestamp": 1797019453737,
   "matches": [
     {
       "matchId": 4750758,
@@ -9,11 +9,11 @@
       "matchEn": "Elche v Sevilla",
       "matchAr": "إلتشي × إشبيلية",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4755312,
@@ -23,8 +23,8 @@
       "matchEn": "Hamburger SV v Schalke 04",
       "matchAr": "هامبورغ × شالكه 04",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "0 - 2 (34')",
-      "rawMinute": 34,
+      "time": "0 - 2 (35')",
+      "rawMinute": 35,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Auxerre v Toulouse",
       "matchAr": "أوكسير × تولوز",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (18')",
-      "rawMinute": 18,
+      "time": "0 - 0 (19')",
+      "rawMinute": 19,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Udinese v Frosinone",
       "matchAr": "أودينيزي × فروزينوني",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 2 (16')",
-      "rawMinute": 16,
+      "time": "0 - 2 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Austria Lustenau v TSV Hartberg",
       "matchAr": "أوستريا لوستناو × هارتبرغ",
       "rawIsoTime": "2026-12-11T18:30:00+00:00",
-      "time": "0 - 5 (75')",
-      "rawMinute": 75,
+      "time": "0 - 5 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 5,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Legia Warszawa v Pogon",
       "matchAr": "ليغيا وارسو × بوغون",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "0 - 1 (34')",
-      "rawMinute": 34,
+      "time": "0 - 1 (35')",
+      "rawMinute": 35,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (17')",
-      "rawMinute": 17,
+      "time": "0 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Wydad Temara v FUS Rabat",
       "matchAr": "وداد تمارة × الفتح الرباطي",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
