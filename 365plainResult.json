@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797016990787,
+  "timestamp": 1797017053872,
   "matches": [
     {
       "matchId": 4750758,
@@ -107,9 +107,9 @@
       "matchEn": "Ittihad Jeddah v Al Ahli",
       "matchAr": "اتحاد جدة × الأهلي",
       "rawIsoTime": "2026-12-11T17:30:00+00:00",
-      "time": "2 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -443,8 +443,8 @@
       "matchEn": "Kawkab Marrakech v Maghreb Tétouan",
       "matchAr": "الكوكب المراكشي × المغرب التطواني",
       "rawIsoTime": "2026-12-11T18:00:00+00:00",
-      "time": "1 - 0 (63')",
-      "rawMinute": 63,
+      "time": "1 - 0 (64')",
+      "rawMinute": 64,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
