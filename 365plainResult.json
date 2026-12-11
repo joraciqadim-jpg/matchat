@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797020431887,
+  "timestamp": 1797020470526,
   "matches": [
     {
       "matchId": 4750758,
@@ -65,8 +65,8 @@
       "matchEn": "Viseu v Arouca",
       "matchAr": "فيزيو × أروكا",
       "rawIsoTime": "2026-12-11T20:15:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -457,11 +457,11 @@
       "matchEn": "Austria Lustenau v TSV Hartberg",
       "matchAr": "أوستريا لوستناو × هارتبرغ",
       "rawIsoTime": "2026-12-11T18:30:00+00:00",
-      "time": "0 - 5 (90+2')",
-      "rawMinute": 93,
+      "time": "0 - 5 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 5,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4736310,
@@ -485,8 +485,8 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (34')",
-      "rawMinute": 34,
+      "time": "0 - 0 (35')",
+      "rawMinute": 35,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Wydad Temara v FUS Rabat",
       "matchAr": "وداد تمارة × الفتح الرباطي",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
