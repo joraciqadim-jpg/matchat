@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797024648516,
+  "timestamp": 1797024671476,
   "matches": [
     {
       "matchId": 4750758,
@@ -37,8 +37,8 @@
       "matchEn": "Auxerre v Toulouse",
       "matchAr": "أوكسير × تولوز",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -485,7 +485,7 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 1 (88')",
+      "time": "0 - 1 (89')",
       "rawMinute": 89,
       "homeGoals": 0,
       "awayGoals": 1,
