@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797013233669,
+  "timestamp": 1797013270544,
   "matches": [
     {
       "matchId": 4750758,
@@ -107,8 +107,8 @@
       "matchEn": "Ittihad Jeddah v Al Ahli",
       "matchAr": "اتحاد جدة × الأهلي",
       "rawIsoTime": "2026-12-11T17:30:00+00:00",
-      "time": "0 - 1 (45+5')",
-      "rawMinute": 50,
+      "time": "0 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -401,7 +401,7 @@
       "matchEn": "Wisla Plock v Rakow Czestochowa",
       "matchAr": "فيسلا بلوك × راكوف تشنستوشوفا",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "0 - 0 (61')",
+      "time": "0 - 0 (62')",
       "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -416,7 +416,7 @@
       "matchAr": "تشوروم × أمد سبور",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
       "time": "0 - 3 (59')",
-      "rawMinute": 59,
+      "rawMinute": 60,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Kawkab Marrakech v Maghreb Tétouan",
       "matchAr": "الكوكب المراكشي × المغرب التطواني",
       "rawIsoTime": "2026-12-11T18:00:00+00:00",
-      "time": "0 - 0 (20')",
-      "rawMinute": 20,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
