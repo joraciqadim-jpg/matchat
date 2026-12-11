@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797013990719,
+  "timestamp": 1797014053317,
   "matches": [
     {
       "matchId": 4750758,
@@ -387,11 +387,11 @@
       "matchEn": "Al Karma v Al Talaba",
       "matchAr": "الكرمة × الطلبة",
       "rawIsoTime": "2026-12-11T16:30:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4736306,
@@ -401,8 +401,8 @@
       "matchEn": "Wisla Plock v Rakow Czestochowa",
       "matchAr": "فيسلا بلوك × راكوف تشنستوشوفا",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "0 - 1 (74')",
-      "rawMinute": 74,
+      "time": "0 - 1 (75')",
+      "rawMinute": 75,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Corum v Amed SK",
       "matchAr": "تشوروم × أمد سبور",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "0 - 4 (71')",
-      "rawMinute": 72,
+      "time": "0 - 4 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "USM Alger v MC Oran",
       "matchAr": "اتحاد الجزائر × مولودية وهران",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "2 - 0 (66')",
-      "rawMinute": 66,
+      "time": "2 - 0 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Kawkab Marrakech v Maghreb Tétouan",
       "matchAr": "الكوكب المراكشي × المغرب التطواني",
       "rawIsoTime": "2026-12-11T18:00:00+00:00",
-      "time": "0 - 0 (33')",
-      "rawMinute": 33,
+      "time": "0 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Austria Lustenau v TSV Hartberg",
       "matchAr": "أوستريا لوستناو × هارتبرغ",
       "rawIsoTime": "2026-12-11T18:30:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
