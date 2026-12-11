@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797006550492,
+  "timestamp": 1797006651468,
   "matches": [
     {
       "matchId": 4750758,
@@ -93,8 +93,8 @@
       "matchEn": "Al-Kholood v Al Hilal",
       "matchAr": "الخلود × الهلال",
       "rawIsoTime": "2026-12-11T14:50:00+00:00",
-      "time": "1 - 1 (74')",
-      "rawMinute": 74,
+      "time": "1 - 1 (76')",
+      "rawMinute": 76,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -289,11 +289,11 @@
       "matchEn": "Hajer v Al Oruba",
       "matchAr": "هجر × العروبة",
       "rawIsoTime": "2026-12-11T14:35:00+00:00",
-      "time": "0 - 1 (90')",
+      "time": "0 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4895697,
@@ -303,8 +303,8 @@
       "matchEn": "Ali Csc v Al Ahli Manama",
       "matchAr": "علي سي إس سي × الأهلي المنامة",
       "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "1 - 0 (71')",
-      "rawMinute": 71,
+      "time": "1 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Najma v Ittifaq Maqaba",
       "matchAr": "النجمة × اتفاق مقابة",
       "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "0 - 1 (69')",
-      "rawMinute": 69,
+      "time": "0 - 1 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Bahla v Fanja",
       "matchAr": "بهلاء × فنجاء",
       "rawIsoTime": "2026-12-11T15:10:00+00:00",
-      "time": "0 - 1 (56')",
-      "rawMinute": 56,
+      "time": "0 - 1 (58')",
+      "rawMinute": 58,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -345,8 +345,8 @@
       "matchEn": "Al Wehdat v Al Salt",
       "matchAr": "الوحدات × السلط",
       "rawIsoTime": "2026-12-11T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Al Wahda v Al Shorta",
       "matchAr": "الوحدة × الشرطة",
       "rawIsoTime": "2026-12-11T16:00:00+00:00",
-      "time": "0 - 2 (29')",
-      "rawMinute": 30,
+      "time": "0 - 2 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Hilal Benghazi v Al Sadaqa",
       "matchAr": "الهلال بنغازي × الصداقة",
       "rawIsoTime": "2026-12-11T16:00:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
