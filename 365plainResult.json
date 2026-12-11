@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797022521731,
+  "timestamp": 1797022573841,
   "matches": [
     {
       "matchId": 4750758,
@@ -23,8 +23,8 @@
       "matchEn": "Hamburger SV v Schalke 04",
       "matchAr": "هامبورغ × شالكه 04",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "0 - 3 (65')",
-      "rawMinute": 65,
+      "time": "0 - 3 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Auxerre v Toulouse",
       "matchAr": "أوكسير × تولوز",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 1 (55')",
-      "rawMinute": 55,
+      "time": "0 - 1 (56')",
+      "rawMinute": 56,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Udinese v Frosinone",
       "matchAr": "أودينيزي × فروزينوني",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "1 - 2 (51')",
-      "rawMinute": 51,
+      "time": "1 - 2 (52')",
+      "rawMinute": 52,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -65,8 +65,8 @@
       "matchEn": "Viseu v Arouca",
       "matchAr": "فيزيو × أروكا",
       "rawIsoTime": "2026-12-11T20:15:00+00:00",
-      "time": "0 - 1 (38')",
-      "rawMinute": 38,
+      "time": "0 - 1 (39')",
+      "rawMinute": 39,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -471,9 +471,9 @@
       "matchEn": "Legia Warszawa v Pogon",
       "matchAr": "ليغيا وارسو × بوغون",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "0 - 1 (63')",
-      "rawMinute": 63,
-      "homeGoals": 0,
+      "time": "1 - 1 (64')",
+      "rawMinute": 64,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -485,8 +485,8 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (53')",
-      "rawMinute": 53,
+      "time": "0 - 0 (54')",
+      "rawMinute": 54,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
