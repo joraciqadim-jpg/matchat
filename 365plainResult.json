@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797026590893,
+  "timestamp": 1797026653571,
   "matches": [
     {
       "matchId": 4750758,
@@ -65,8 +65,8 @@
       "matchEn": "Viseu v Arouca",
       "matchAr": "فيزيو × أروكا",
       "rawIsoTime": "2026-12-11T20:15:00+00:00",
-      "time": "1 - 1 (86')",
-      "rawMinute": 86,
+      "time": "1 - 1 (87')",
+      "rawMinute": 87,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -499,11 +499,11 @@
       "matchEn": "Wydad Temara v FUS Rabat",
       "matchAr": "وداد تمارة × الفتح الرباطي",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "4 - 3 (90+9')",
-      "rawMinute": 99,
-      "homeGoals": 4,
+      "time": "3 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
