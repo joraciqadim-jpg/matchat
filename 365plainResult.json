@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797015253112,
+  "timestamp": 1797015322148,
   "matches": [
     {
       "matchId": 4750758,
@@ -107,8 +107,8 @@
       "matchEn": "Ittihad Jeddah v Al Ahli",
       "matchAr": "اتحاد جدة × الأهلي",
       "rawIsoTime": "2026-12-11T17:30:00+00:00",
-      "time": "0 - 1 (61')",
-      "rawMinute": 61,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -415,11 +415,11 @@
       "matchEn": "Corum v Amed SK",
       "matchAr": "تشوروم × أمد سبور",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "0 - 4 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 4 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 4,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4905519,
@@ -429,8 +429,8 @@
       "matchEn": "USM Alger v MC Oran",
       "matchAr": "اتحاد الجزائر × مولودية وهران",
       "rawIsoTime": "2026-12-11T17:00:00+00:00",
-      "time": "2 - 0 (87')",
-      "rawMinute": 87,
+      "time": "2 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Austria Lustenau v TSV Hartberg",
       "matchAr": "أوستريا لوستناو × هارتبرغ",
       "rawIsoTime": "2026-12-11T18:30:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
