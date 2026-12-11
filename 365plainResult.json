@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796997493485,
+  "timestamp": 1796997551119,
   "matches": [
     {
       "matchId": 4750758,
@@ -156,6 +156,20 @@
       "isLive": false
     },
     {
+      "matchId": 4903365,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Karamah v Al Taliya Hama",
+      "matchAr": "الكرامة × الطليعة حماة",
+      "rawIsoTime": "2026-12-11T12:00:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4908194,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -170,20 +184,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903365,
-      "competitionId": "564",
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري",
-      "matchEn": "Al Karamah v Al Taliya Hama",
-      "matchAr": "الكرامة × الطليعة حماة",
-      "rawIsoTime": "2026-12-11T12:00:00+00:00",
-      "time": "4 - 1 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 4,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4795576,
       "competitionId": "5502",
       "tournamentEn": "🇸🇦 Saudi First Division",
@@ -191,8 +191,8 @@
       "matchEn": "Al Anwar v Al-Akhdoud",
       "matchAr": "الأنوار × الأخدود",
       "rawIsoTime": "2026-12-11T12:10:00+00:00",
-      "time": "2 - 1 (85')",
-      "rawMinute": 85,
+      "time": "2 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Al Ula v Al Jeel",
       "matchAr": "العلا × الجيل",
       "rawIsoTime": "2026-12-11T12:35:00+00:00",
-      "time": "4 - 0 (67')",
-      "rawMinute": 67,
+      "time": "4 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Al Sharara v Al Taawun",
       "matchAr": "الشرارة × التعاون",
       "rawIsoTime": "2026-12-11T13:30:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Olympic Zawiya v Libyan Stadium",
       "matchAr": "أولمبي الزاوية × الملعب الليبي",
       "rawIsoTime": "2026-12-11T13:30:00+00:00",
-      "time": "1 - 0 (18')",
-      "rawMinute": 18,
+      "time": "1 - 0 (19')",
+      "rawMinute": 19,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
