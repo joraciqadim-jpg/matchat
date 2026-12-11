@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797024033051,
+  "timestamp": 1797024070376,
   "matches": [
     {
       "matchId": 4750758,
@@ -9,7 +9,7 @@
       "matchEn": "Elche v Sevilla",
       "matchAr": "إلتشي × إشبيلية",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "0 - 0 (60')",
+      "time": "0 - 0 (61')",
       "rawMinute": 61,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -23,7 +23,7 @@
       "matchEn": "Hamburger SV v Schalke 04",
       "matchAr": "هامبورغ × شالكه 04",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "1 - 3 (90')",
+      "time": "1 - 3 (90+1')",
       "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 3,
@@ -37,8 +37,8 @@
       "matchEn": "Auxerre v Toulouse",
       "matchAr": "أوكسير × تولوز",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "1 - 1 (80')",
-      "rawMinute": 80,
+      "time": "1 - 1 (81')",
+      "rawMinute": 81,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Udinese v Frosinone",
       "matchAr": "أودينيزي × فروزينوني",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "2 - 2 (76')",
-      "rawMinute": 76,
+      "time": "2 - 2 (77')",
+      "rawMinute": 77,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -471,7 +471,7 @@
       "matchEn": "Legia Warszawa v Pogon",
       "matchAr": "ليغيا وارسو × بوغون",
       "rawIsoTime": "2026-12-11T19:30:00+00:00",
-      "time": "1 - 1 (88')",
+      "time": "1 - 1 (89')",
       "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 1,
@@ -485,10 +485,10 @@
       "matchEn": "KRC Genk v Oud-Heverlee Leuven",
       "matchAr": "جينك × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-11T19:45:00+00:00",
-      "time": "0 - 0 (78')",
-      "rawMinute": 78,
+      "time": "0 - 1 (79')",
+      "rawMinute": 79,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -499,7 +499,7 @@
       "matchEn": "Wydad Temara v FUS Rabat",
       "matchAr": "وداد تمارة × الفتح الرباطي",
       "rawIsoTime": "2026-12-11T20:00:00+00:00",
-      "time": "2 - 3 (56')",
+      "time": "2 - 3 (57')",
       "rawMinute": 57,
       "homeGoals": 2,
       "awayGoals": 3,
