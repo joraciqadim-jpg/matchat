@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797003550421,
+  "timestamp": 1797003631122,
   "matches": [
     {
       "matchId": 4750758,
@@ -93,8 +93,8 @@
       "matchEn": "Al-Kholood v Al Hilal",
       "matchAr": "الخلود × الهلال",
       "rawIsoTime": "2026-12-11T14:50:00+00:00",
-      "time": "1 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "1 - 0 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -226,20 +226,6 @@
       "isLive": false
     },
     {
-      "matchId": 4905577,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Al Sharara v Al Taawun",
-      "matchAr": "الشرارة × التعاون",
-      "rawIsoTime": "2026-12-11T13:30:00+00:00",
-      "time": "2 - 1 (86')",
-      "rawMinute": 86,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4908190,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -247,10 +233,24 @@
       "matchEn": "Olympic Zawiya v Libyan Stadium",
       "matchAr": "أولمبي الزاوية × الملعب الليبي",
       "rawIsoTime": "2026-12-11T13:30:00+00:00",
-      "time": "1 - 0 (90')",
+      "time": "1 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4905577,
+      "competitionId": "559",
+      "tournamentEn": "🇱🇾 Libyan Premier League",
+      "tournamentAr": "🇱🇾 الدوري الليبي",
+      "matchEn": "Al Sharara v Al Taawun",
+      "matchAr": "الشرارة × التعاون",
+      "rawIsoTime": "2026-12-11T13:30:00+00:00",
+      "time": "2 - 1 (88')",
+      "rawMinute": 88,
+      "homeGoals": 2,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -261,9 +261,9 @@
       "matchEn": "Oman v Sohar",
       "matchAr": "عُمان × صحار",
       "rawIsoTime": "2026-12-11T13:55:00+00:00",
-      "time": "4 - 1 (84')",
-      "rawMinute": 84,
-      "homeGoals": 4,
+      "time": "5 - 1 (85')",
+      "rawMinute": 85,
+      "homeGoals": 5,
       "awayGoals": 1,
       "isLive": true
     },
@@ -275,8 +275,8 @@
       "matchEn": "Duhok v Naft Maysan",
       "matchAr": "دهوك × نفط ميسان",
       "rawIsoTime": "2026-12-11T14:15:00+00:00",
-      "time": "0 - 1 (61')",
-      "rawMinute": 61,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Hajer v Al Oruba",
       "matchAr": "هجر × العروبة",
       "rawIsoTime": "2026-12-11T14:35:00+00:00",
-      "time": "0 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 0 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Ali Csc v Al Ahli Manama",
       "matchAr": "علي سي إس سي × الأهلي المنامة",
       "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "1 - 0 (38')",
-      "rawMinute": 38,
+      "time": "1 - 0 (40')",
+      "rawMinute": 40,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Najma v Ittifaq Maqaba",
       "matchAr": "النجمة × اتفاق مقابة",
       "rawIsoTime": "2026-12-11T15:00:00+00:00",
-      "time": "0 - 0 (39')",
-      "rawMinute": 39,
+      "time": "0 - 0 (41')",
+      "rawMinute": 41,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Bahla v Fanja",
       "matchAr": "بهلاء × فنجاء",
       "rawIsoTime": "2026-12-11T15:10:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
