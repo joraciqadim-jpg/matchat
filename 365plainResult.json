@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797103390129,
+  "timestamp": 1797103452756,
   "matches": [
     {
       "matchId": 4904317,
@@ -9,9 +9,9 @@
       "matchEn": "CR Belouizdad (Algeria) v Red Arrows (Zambia)",
       "matchAr": "شباب بلوزداد (الجزائر) × السهام الحمراء (زامبيا)",
       "rawIsoTime": "2026-12-12T19:00:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
-      "homeGoals": 0,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -65,8 +65,8 @@
       "matchEn": "Manchester City v Chelsea",
       "matchAr": "مانشستر سيتي × تشيلسي",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "3 - 3 (90')",
-      "rawMinute": 90,
+      "time": "3 - 3 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Malaga v Barcelona",
       "matchAr": "مالقا × برشلونة",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "0 - 6 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 6 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 6,
       "isLive": true
@@ -191,11 +191,11 @@
       "matchEn": "Borussia Mönchengladbach v Eintracht Frankfurt",
       "matchAr": "بوروسيا مونشنغلادباخ × أينتراخت فرانكفورت",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "2 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4735175,
@@ -331,8 +331,8 @@
       "matchEn": "Maritimo v Rio Ave",
       "matchAr": "ماريتيمو × ريو آفي",
       "rawIsoTime": "2026-12-12T18:00:00+00:00",
-      "time": "1 - 1 (65')",
-      "rawMinute": 65,
+      "time": "1 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Heerenveen v Go Ahead Eagles",
       "matchAr": "هيرنفين × غو أهد إيغلز",
       "rawIsoTime": "2026-12-12T17:45:00+00:00",
-      "time": "1 - 0 (76')",
-      "rawMinute": 76,
+      "time": "1 - 0 (77')",
+      "rawMinute": 77,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1227,8 +1227,8 @@
       "matchEn": "El Jadida v Hassania Agadir",
       "matchAr": "الجديدة × حسنية أكادير",
       "rawIsoTime": "2026-12-12T18:00:00+00:00",
-      "time": "1 - 0 (67')",
-      "rawMinute": 67,
+      "time": "1 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1255,8 +1255,8 @@
       "matchEn": "Slask Wroclaw v Gornik Zabrze",
       "matchAr": "شلاسْك فروتسواف × غورنيك زابرجه",
       "rawIsoTime": "2026-12-12T19:15:00+00:00",
-      "time": "0 - 0 (6')",
-      "rawMinute": 6,
+      "time": "0 - 0 (7')",
+      "rawMinute": 7,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
