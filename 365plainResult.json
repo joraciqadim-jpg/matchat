@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797100452906,
+  "timestamp": 1797100520238,
   "matches": [
     {
       "matchId": 4904317,
@@ -191,8 +191,8 @@
       "matchEn": "Borussia Mönchengladbach v Eintracht Frankfurt",
       "matchAr": "بوروسيا مونشنغلادباخ × أينتراخت فرانكفورت",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "1 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "1 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Lecce v Sassuolo",
       "matchAr": "ليتشي × ساسولو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 1 (75')",
-      "rawMinute": 75,
+      "time": "0 - 1 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Maritimo v Rio Ave",
       "matchAr": "ماريتيمو × ريو آفي",
       "rawIsoTime": "2026-12-12T18:00:00+00:00",
-      "time": "0 - 1 (35')",
-      "rawMinute": 35,
+      "time": "0 - 1 (36')",
+      "rawMinute": 36,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Heerenveen v Go Ahead Eagles",
       "matchAr": "هيرنفين × غو أهد إيغلز",
       "rawIsoTime": "2026-12-12T17:45:00+00:00",
-      "time": "0 - 0 (45')",
-      "rawMinute": 45,
+      "time": "0 - 0 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1094,6 +1094,20 @@
       "isLive": false
     },
     {
+      "matchId": 4736313,
+      "competitionId": "153",
+      "tournamentEn": "🇵🇱 Polish Ekstraklasa",
+      "tournamentAr": "🇵🇱 الدوري البولندي الممتاز",
+      "matchEn": "Motor Lublin v Widzew Lodz",
+      "matchAr": "موتور لوبلين × فيدزيف وودج",
+      "rawIsoTime": "2026-12-12T16:30:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4806906,
       "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
@@ -1136,20 +1150,6 @@
       "isLive": false
     },
     {
-      "matchId": 4736313,
-      "competitionId": "153",
-      "tournamentEn": "🇵🇱 Polish Ekstraklasa",
-      "tournamentAr": "🇵🇱 الدوري البولندي الممتاز",
-      "matchEn": "Motor Lublin v Widzew Lodz",
-      "matchAr": "موتور لوبلين × فيدزيف وودج",
-      "rawIsoTime": "2026-12-12T16:30:00+00:00",
-      "time": "1 - 3 (90+11')",
-      "rawMinute": 101,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4738653,
       "competitionId": "95",
       "tournamentEn": "🇨🇭 Swiss Super League",
@@ -1157,8 +1157,8 @@
       "matchEn": "Zürich v Grasshopper",
       "matchAr": "زيورخ × غراسهوبر",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "1 - 2 (76')",
-      "rawMinute": 76,
+      "time": "1 - 2 (77')",
+      "rawMinute": 77,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1171,8 +1171,8 @@
       "matchEn": "St. Gallen v Vaduz",
       "matchAr": "سانت غالن × فادوز",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "1 - 2 (76')",
-      "rawMinute": 76,
+      "time": "1 - 2 (77')",
+      "rawMinute": 77,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1185,8 +1185,8 @@
       "matchEn": "Hradec Kralove v Zbrojovka Brno",
       "matchAr": "هرادتس كرالوفه × زِبرويُوكا برنو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 2 (72')",
-      "rawMinute": 72,
+      "time": "0 - 2 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1199,8 +1199,8 @@
       "matchEn": "La Louvière Centre v Royal Antwerp",
       "matchAr": "لوفيير سنتر × رويال أنتويرب",
       "rawIsoTime": "2026-12-12T17:15:00+00:00",
-      "time": "1 - 0 (60')",
-      "rawMinute": 60,
+      "time": "1 - 0 (61')",
+      "rawMinute": 61,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1213,8 +1213,8 @@
       "matchEn": "East Kilbride v East Fife",
       "matchAr": "إيست كيلبرايد × إيست فايف",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "2 - 0 (46')",
-      "rawMinute": 46,
+      "time": "2 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1227,8 +1227,8 @@
       "matchEn": "El Jadida v Hassania Agadir",
       "matchAr": "الجديدة × حسنية أكادير",
       "rawIsoTime": "2026-12-12T18:00:00+00:00",
-      "time": "0 - 0 (35')",
-      "rawMinute": 35,
+      "time": "0 - 0 (36')",
+      "rawMinute": 36,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1241,8 +1241,8 @@
       "matchEn": "Rapid Vienna v Ried",
       "matchAr": "رابيد فيينا × ريد",
       "rawIsoTime": "2026-12-12T18:30:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
