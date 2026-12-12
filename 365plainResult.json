@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797096028704,
+  "timestamp": 1797096069921,
   "matches": [
     {
       "matchId": 4904317,
@@ -290,7 +290,7 @@
       "matchAr": "ليتشي × ساسولو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
       "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "rawMinute": 20,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,9 +317,9 @@
       "matchEn": "Estoril v Santa Clara",
       "matchAr": "إستوريل × سانتا كلارا",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
-      "time": "1 - 0 (90+1')",
-      "rawMinute": 91,
-      "homeGoals": 1,
+      "time": "2 - 0 (90+2')",
+      "rawMinute": 92,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -359,8 +359,8 @@
       "matchEn": "Utrecht v Fortuna Sittard",
       "matchAr": "أوتريخت × فورتونا سيتارد",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
-      "time": "1 - 0 (88')",
-      "rawMinute": 88,
+      "time": "1 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Al Nassr v Al Shabab",
       "matchAr": "النصر × الشباب",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "1 - 1 (59')",
-      "rawMinute": 59,
+      "time": "1 - 1 (60')",
+      "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1017,8 +1017,8 @@
       "matchEn": "Al Wasl v Sharjah",
       "matchAr": "الوصل × الشارقة",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
-      "time": "1 - 1 (89')",
-      "rawMinute": 89,
+      "time": "1 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1045,7 +1045,7 @@
       "matchEn": "Eyupspor v Galatasaray",
       "matchAr": "أيوب سبور × غلطة سراي",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "0 - 3 (61')",
+      "time": "0 - 3 (62')",
       "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 3,
@@ -1073,8 +1073,8 @@
       "matchEn": "Amal Tiznit v CR Khemis Zemamra",
       "matchAr": "أمل تزنيت × نهضة الزمامرة",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "0 - 1 (62')",
-      "rawMinute": 62,
+      "time": "0 - 1 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1087,8 +1087,8 @@
       "matchEn": "Al Ittihad Aleppo v Hottin",
       "matchAr": "الاتحاد حلب × حطين",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "1 - 0 (58')",
-      "rawMinute": 58,
+      "time": "1 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1101,8 +1101,8 @@
       "matchEn": "Tahaddy Benghazi v Al Akhdar",
       "matchAr": "التحدي بنغازي × الأخضر",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "0 - 0 (46')",
-      "rawMinute": 46,
+      "time": "0 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1143,8 +1143,8 @@
       "matchEn": "Salmiyah v Qadisiya Kuwait",
       "matchAr": "السالمية × القادسية الكويتي",
       "rawIsoTime": "2026-12-12T16:35:00+00:00",
-      "time": "0 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1157,8 +1157,8 @@
       "matchEn": "Zürich v Grasshopper",
       "matchAr": "زيورخ × غراسهوبر",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (20')",
+      "rawMinute": 20,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1171,8 +1171,8 @@
       "matchEn": "St. Gallen v Vaduz",
       "matchAr": "سانت غالن × فادوز",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (20')",
+      "rawMinute": 20,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
