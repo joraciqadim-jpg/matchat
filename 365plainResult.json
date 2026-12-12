@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797061030741,
+  "timestamp": 1797061093056,
   "matches": [
     {
       "matchId": 4904317,
@@ -464,6 +464,20 @@
       "isLive": false
     },
     {
+      "matchId": 4906305,
+      "competitionId": "618",
+      "tournamentEn": "🇰🇷 South Korean League",
+      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
+      "matchEn": "Gwangju v Seoul E-Land",
+      "matchAr": "غوانغجو × سيول إي-لاند",
+      "rawIsoTime": "2026-12-12T05:00:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 120,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4748629,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -506,20 +520,6 @@
       "isLive": false
     },
     {
-      "matchId": 4906305,
-      "competitionId": "618",
-      "tournamentEn": "🇰🇷 South Korean League",
-      "tournamentAr": "🇰🇷 الدوري الكوري الجنوبي",
-      "matchEn": "Gwangju v Seoul E-Land",
-      "matchAr": "غوانغجو × سيول إي-لاند",
-      "rawIsoTime": "2026-12-12T05:00:00+00:00",
-      "time": "2 - 1 (120+2')",
-      "rawMinute": 122,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4739529,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -527,8 +527,8 @@
       "matchEn": "Gamba Osaka v Tokyo Verdy",
       "matchAr": "غامبا أوساكا × طوكيو فيردي",
       "rawIsoTime": "2026-12-12T07:00:00+00:00",
-      "time": "1 - 0 (34')",
-      "rawMinute": 34,
+      "time": "1 - 0 (35')",
+      "rawMinute": 35,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
