@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797079531246,
+  "timestamp": 1797079572663,
   "matches": [
     {
       "matchId": 4904317,
@@ -401,8 +401,8 @@
       "matchEn": "NEOM v Al Taawoun",
       "matchAr": "نيوم × التعاون",
       "rawIsoTime": "2026-12-12T12:40:00+00:00",
-      "time": "0 - 0 (6')",
-      "rawMinute": 6,
+      "time": "0 - 0 (7')",
+      "rawMinute": 7,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -520,20 +520,6 @@
       "isLive": false
     },
     {
-      "matchId": 4906405,
-      "competitionId": "5480",
-      "tournamentEn": "🇴🇲 Omani Professional League",
-      "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
-      "matchEn": "Saham v Al-Nasr Salalah",
-      "matchAr": "صحم × النصر صلالة",
-      "rawIsoTime": "2026-12-12T12:45:00+00:00",
-      "time": "12:45",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
       "matchId": 4748632,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -555,8 +541,8 @@
       "matchEn": "LNZ Cherkasy v Bukovyna",
       "matchAr": "تشيركاسي × بوكوفينا",
       "rawIsoTime": "2026-12-12T11:00:00+00:00",
-      "time": "2 - 0 (85')",
-      "rawMinute": 85,
+      "time": "2 - 0 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -583,8 +569,8 @@
       "matchEn": "Diyala v Al Shorta",
       "matchAr": "ديالى × الشرطة",
       "rawIsoTime": "2026-12-12T12:00:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -597,7 +583,7 @@
       "matchEn": "Sur v Ibri",
       "matchAr": "صور × عبري",
       "rawIsoTime": "2026-12-12T12:35:00+00:00",
-      "time": "0 - 0 (8')",
+      "time": "0 - 0 (9')",
       "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -624,6 +610,20 @@
       "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Al Ain v Hatta",
       "matchAr": "العين × حتا",
+      "rawIsoTime": "2026-12-12T12:45:00+00:00",
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
+    },
+    {
+      "matchId": 4906405,
+      "competitionId": "5480",
+      "tournamentEn": "🇴🇲 Omani Professional League",
+      "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
+      "matchEn": "Saham v Al-Nasr Salalah",
+      "matchAr": "صحم × النصر صلالة",
       "rawIsoTime": "2026-12-12T12:45:00+00:00",
       "time": "0 - 0 (1')",
       "rawMinute": 1,
