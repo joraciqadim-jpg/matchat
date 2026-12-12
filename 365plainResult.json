@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797101773249,
+  "timestamp": 1797101830878,
   "matches": [
     {
       "matchId": 4904317,
@@ -65,8 +65,8 @@
       "matchEn": "Manchester City v Chelsea",
       "matchAr": "مانشستر سيتي × تشيلسي",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "2 - 1 (63')",
-      "rawMinute": 63,
+      "time": "2 - 1 (64')",
+      "rawMinute": 64,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Malaga v Barcelona",
       "matchAr": "مالقا × برشلونة",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "0 - 3 (64')",
-      "rawMinute": 64,
+      "time": "0 - 3 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Borussia Mönchengladbach v Eintracht Frankfurt",
       "matchAr": "بوروسيا مونشنغلادباخ × أينتراخت فرانكفورت",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "2 - 1 (67')",
-      "rawMinute": 67,
+      "time": "2 - 1 (68')",
+      "rawMinute": 68,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Heerenveen v Go Ahead Eagles",
       "matchAr": "هيرنفين × غو أهد إيغلز",
       "rawIsoTime": "2026-12-12T17:45:00+00:00",
-      "time": "0 - 0 (49')",
-      "rawMinute": 49,
+      "time": "0 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1136,6 +1136,20 @@
       "isLive": false
     },
     {
+      "matchId": 4738653,
+      "competitionId": "95",
+      "tournamentEn": "🇨🇭 Swiss Super League",
+      "tournamentAr": "🇨🇭 الدوري السويسري الممتاز",
+      "matchEn": "Zürich v Grasshopper",
+      "matchAr": "زيورخ × غراسهوبر",
+      "rawIsoTime": "2026-12-12T17:00:00+00:00",
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4738657,
       "competitionId": "95",
       "tournamentEn": "🇨🇭 Swiss Super League",
@@ -1164,20 +1178,6 @@
       "isLive": false
     },
     {
-      "matchId": 4738653,
-      "competitionId": "95",
-      "tournamentEn": "🇨🇭 Swiss Super League",
-      "tournamentAr": "🇨🇭 الدوري السويسري الممتاز",
-      "matchEn": "Zürich v Grasshopper",
-      "matchAr": "زيورخ × غراسهوبر",
-      "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "2 - 2 (90+8')",
-      "rawMinute": 98,
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4743822,
       "competitionId": "117",
       "tournamentEn": "🇨🇿 Czech League",
@@ -1185,8 +1185,8 @@
       "matchEn": "Hradec Kralove v Zbrojovka Brno",
       "matchAr": "هرادتس كرالوفه × زِبرويُوكا برنو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "1 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 2 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1199,8 +1199,8 @@
       "matchEn": "La Louvière Centre v Royal Antwerp",
       "matchAr": "لوفيير سنتر × رويال أنتويرب",
       "rawIsoTime": "2026-12-12T17:15:00+00:00",
-      "time": "2 - 1 (82')",
-      "rawMinute": 82,
+      "time": "2 - 1 (83')",
+      "rawMinute": 83,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1213,8 +1213,8 @@
       "matchEn": "East Kilbride v East Fife",
       "matchAr": "إيست كيلبرايد × إيست فايف",
       "rawIsoTime": "2026-12-12T17:30:00+00:00",
-      "time": "3 - 0 (68')",
-      "rawMinute": 68,
+      "time": "3 - 0 (69')",
+      "rawMinute": 69,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1241,8 +1241,8 @@
       "matchEn": "Rapid Vienna v Ried",
       "matchAr": "رابيد فيينا × ريد",
       "rawIsoTime": "2026-12-12T18:30:00+00:00",
-      "time": "1 - 0 (26')",
-      "rawMinute": 26,
+      "time": "1 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
