@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797094932804,
+  "timestamp": 1797094989955,
   "matches": [
     {
       "matchId": 4904317,
@@ -93,8 +93,8 @@
       "matchEn": "Villarreal v Rayo Vallecano",
       "matchAr": "فياريال × رايو فايكانو",
       "rawIsoTime": "2026-12-12T15:15:00+00:00",
-      "time": "1 - 0 (90')",
-      "rawMinute": 90,
+      "time": "1 - 0 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Paris Saint-Germain v Paris",
       "matchAr": "باريس سان جيرمان × باريس",
       "rawIsoTime": "2026-12-12T16:15:00+00:00",
-      "time": "2 - 0 (45+2')",
-      "rawMinute": 47,
+      "time": "2 - 0 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -289,11 +289,11 @@
       "matchEn": "Lecce v Sassuolo",
       "matchAr": "ليتشي × ساسولو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "17:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (1')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4732598,
@@ -317,10 +317,10 @@
       "matchEn": "Estoril v Santa Clara",
       "matchAr": "إستوريل × سانتا كلارا",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
-      "time": "1 - 1 (73')",
-      "rawMinute": 73,
+      "time": "1 - 0 (74')",
+      "rawMinute": 74,
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -360,7 +360,7 @@
       "matchAr": "أوتريخت × فورتونا سيتارد",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
       "time": "1 - 0 (70')",
-      "rawMinute": 70,
+      "rawMinute": 71,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -989,8 +989,8 @@
       "matchEn": "Al Hidd v Malkiya",
       "matchAr": "الحد × المالكية",
       "rawIsoTime": "2026-12-12T15:00:00+00:00",
-      "time": "2 - 0 (90+8')",
-      "rawMinute": 98,
+      "time": "2 - 0 (90+9')",
+      "rawMinute": 99,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1003,8 +1003,8 @@
       "matchEn": "Al Shabab v Mussanah",
       "matchAr": "الشباب × المصنعة",
       "rawIsoTime": "2026-12-12T15:10:00+00:00",
-      "time": "2 - 1 (86')",
-      "rawMinute": 87,
+      "time": "2 - 1 (87')",
+      "rawMinute": 88,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -1018,7 +1018,7 @@
       "matchAr": "الوصل × الشارقة",
       "rawIsoTime": "2026-12-12T15:30:00+00:00",
       "time": "1 - 1 (71')",
-      "rawMinute": 71,
+      "rawMinute": 72,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1031,8 +1031,8 @@
       "matchEn": "WSG Tirol v SCR Altach",
       "matchAr": "تيرول × ألتاش",
       "rawIsoTime": "2026-12-12T16:00:00+00:00",
-      "time": "0 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1116,7 +1116,7 @@
       "matchAr": "موتور لوبلين × فيدزيف وودج",
       "rawIsoTime": "2026-12-12T16:30:00+00:00",
       "time": "0 - 1 (32')",
-      "rawMinute": 32,
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1129,8 +1129,8 @@
       "matchEn": "Quwa Al Jawiya v Al Kahrabaa",
       "matchAr": "القوة الجوية × الكهرباء",
       "rawIsoTime": "2026-12-12T16:30:00+00:00",
-      "time": "0 - 1 (32')",
-      "rawMinute": 32,
+      "time": "0 - 1 (33')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1144,7 +1144,7 @@
       "matchAr": "السالمية × القادسية الكويتي",
       "rawIsoTime": "2026-12-12T16:35:00+00:00",
       "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1157,8 +1157,8 @@
       "matchEn": "Zürich v Grasshopper",
       "matchAr": "زيورخ × غراسهوبر",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1171,8 +1171,8 @@
       "matchEn": "St. Gallen v Vaduz",
       "matchAr": "سانت غالن × فادوز",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1185,11 +1185,11 @@
       "matchEn": "Hradec Kralove v Zbrojovka Brno",
       "matchAr": "هرادتس كرالوفه × زِبرويُوكا برنو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "17:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4740669,
