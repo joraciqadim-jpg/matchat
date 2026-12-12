@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797073270369,
+  "timestamp": 1797073333585,
   "matches": [
     {
       "matchId": 4904317,
@@ -541,8 +541,8 @@
       "matchEn": "Erzurumspor v Kasimpasa",
       "matchAr": "أرضروم سبور × قاسم باشا",
       "rawIsoTime": "2026-12-12T10:30:00+00:00",
-      "time": "0 - 1 (31')",
-      "rawMinute": 31,
+      "time": "0 - 1 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -569,11 +569,11 @@
       "matchEn": "Al Nawaeir v Horriya",
       "matchAr": "النواعير × الحرية",
       "rawIsoTime": "2026-12-12T11:00:00+00:00",
-      "time": "11:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4806904,
