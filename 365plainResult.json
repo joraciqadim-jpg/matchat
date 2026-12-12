@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797100248540,
+  "timestamp": 1797100269910,
   "matches": [
     {
       "matchId": 4904317,
@@ -289,8 +289,8 @@
       "matchEn": "Lecce v Sassuolo",
       "matchAr": "ليتشي × ساسولو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 1 (71')",
-      "rawMinute": 71,
+      "time": "0 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1157,8 +1157,8 @@
       "matchEn": "Zürich v Grasshopper",
       "matchAr": "زيورخ × غراسهوبر",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "1 - 2 (72')",
-      "rawMinute": 72,
+      "time": "1 - 2 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1185,8 +1185,8 @@
       "matchEn": "Hradec Kralove v Zbrojovka Brno",
       "matchAr": "هرادتس كرالوفه × زِبرويُوكا برنو",
       "rawIsoTime": "2026-12-12T17:00:00+00:00",
-      "time": "0 - 2 (68')",
-      "rawMinute": 68,
+      "time": "0 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -1227,10 +1227,10 @@
       "matchEn": "El Jadida v Hassania Agadir",
       "matchAr": "الجديدة × حسنية أكادير",
       "rawIsoTime": "2026-12-12T18:00:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "time": "0 - 1 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -1241,11 +1241,11 @@
       "matchEn": "Rapid Vienna v Ried",
       "matchAr": "رابيد فيينا × ريد",
       "rawIsoTime": "2026-12-12T18:30:00+00:00",
-      "time": "18:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4736308,
