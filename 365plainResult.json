@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797058990582,
+  "timestamp": 1797059053769,
   "matches": [
     {
       "matchId": 4904317,
@@ -513,8 +513,8 @@
       "matchEn": "Gwangju v Seoul E-Land",
       "matchAr": "غوانغجو × سيول إي-لاند",
       "rawIsoTime": "2026-12-12T05:00:00+00:00",
-      "time": "2 - 1 (94')",
-      "rawMinute": 94,
+      "time": "2 - 1 (95')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -527,11 +527,11 @@
       "matchEn": "Gamba Osaka v Tokyo Verdy",
       "matchAr": "غامبا أوساكا × طوكيو فيردي",
       "rawIsoTime": "2026-12-12T07:00:00+00:00",
-      "time": "07:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4763715,
