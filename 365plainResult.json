@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797051660165,
+  "timestamp": 1797058861096,
   "matches": [
     {
       "matchId": 4904317,
@@ -436,6 +436,34 @@
       "isLive": false
     },
     {
+      "matchId": 4739527,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Cerezo Osaka v Machida Zelvia",
+      "matchAr": "سيريزو أوساكا × ماتشيدا زيلفيا",
+      "rawIsoTime": "2026-12-12T05:00:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
+      "matchId": 4739531,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Shimizu S-Pulse v Vissel Kobe",
+      "matchAr": "شيميزو إس-بالس × فيسيل كوبي",
+      "rawIsoTime": "2026-12-12T05:00:00+00:00",
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4748629,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -478,34 +506,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739527,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Cerezo Osaka v Machida Zelvia",
-      "matchAr": "سيريزو أوساكا × ماتشيدا زيلفيا",
-      "rawIsoTime": "2026-12-12T05:00:00+00:00",
-      "time": "05:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4739531,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Shimizu S-Pulse v Vissel Kobe",
-      "matchAr": "شيميزو إس-بالس × فيسيل كوبي",
-      "rawIsoTime": "2026-12-12T05:00:00+00:00",
-      "time": "05:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
       "matchId": 4906305,
       "competitionId": "618",
       "tournamentEn": "🇰🇷 South Korean League",
@@ -513,11 +513,11 @@
       "matchEn": "Gwangju v Seoul E-Land",
       "matchAr": "غوانغجو × سيول إي-لاند",
       "rawIsoTime": "2026-12-12T05:00:00+00:00",
-      "time": "05:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 1 (92')",
+      "rawMinute": 92,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": true
     },
     {
       "matchId": 4739529,
