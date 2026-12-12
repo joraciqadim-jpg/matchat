@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797112390674,
+  "timestamp": 1797112453554,
   "matches": [
     {
       "matchId": 4904317,
@@ -121,8 +121,8 @@
       "matchEn": "Real Betis v Racing Santander",
       "matchAr": "ريال بيتيس × راسينغ سانتاندير",
       "rawIsoTime": "2026-12-12T20:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -345,8 +345,8 @@
       "matchEn": "Gil Vicente v Sporting CP",
       "matchAr": "جيل فيسنتي × سبورتينغ لشبونة",
       "rawIsoTime": "2026-12-12T20:30:00+00:00",
-      "time": "0 - 1 (61')",
-      "rawMinute": 61,
+      "time": "0 - 1 (62')",
+      "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -387,11 +387,11 @@
       "matchEn": "PEC Zwolle v Excelsior",
       "matchAr": "بي إي سي زفوله × إكسلسيور",
       "rawIsoTime": "2026-12-12T20:00:00+00:00",
-      "time": "0 - 2 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4789402,
@@ -1311,9 +1311,9 @@
       "matchEn": "CODM Meknes v Raja Casablanca",
       "matchAr": "النادي المكناسي × الرجاء الرياضي",
       "rawIsoTime": "2026-12-12T20:00:00+00:00",
-      "time": "4 - 2 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 4,
+      "time": "3 - 2 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
     },
