@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797114372427,
+  "timestamp": 1797114429898,
   "matches": [
     {
       "matchId": 4904317,
@@ -345,11 +345,11 @@
       "matchEn": "Gil Vicente v Sporting CP",
       "matchAr": "جيل فيسنتي × سبورتينغ لشبونة",
       "rawIsoTime": "2026-12-12T20:30:00+00:00",
-      "time": "0 - 4 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 4 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 4,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4734495,
@@ -1325,8 +1325,8 @@
       "matchEn": "Rosario Central v River Plate",
       "matchAr": "روزاريو سنترال × ريفر بليت",
       "rawIsoTime": "2026-12-12T22:00:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
