@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797198733554,
+  "timestamp": 1797198790196,
   "matches": [
     {
       "matchId": 4741952,
@@ -121,8 +121,8 @@
       "matchEn": "Real Madrid v Osasuna",
       "matchAr": "ريال مدريد × أوساسونا",
       "rawIsoTime": "2026-12-13T20:00:00+00:00",
-      "time": "5 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "5 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 5,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Porto v Estrela da Amadora",
       "matchAr": "بورتو × إستريلا أمادورا",
       "rawIsoTime": "2026-12-13T20:30:00+00:00",
-      "time": "2 - 1 (61')",
-      "rawMinute": 61,
+      "time": "2 - 1 (62')",
+      "rawMinute": 62,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -402,7 +402,7 @@
       "matchAr": "أمريكا × جامايكا",
       "rawIsoTime": "2026-12-13T20:30:00+00:00",
       "time": "3 - 0 (55')",
-      "rawMinute": 55,
+      "rawMinute": 56,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1410,7 +1410,7 @@
       "matchAr": "اتحاد تواركة × الجيش الملكي",
       "rawIsoTime": "2026-12-13T20:00:00+00:00",
       "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
