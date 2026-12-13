@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797184629966,
+  "timestamp": 1797184692704,
   "matches": [
     {
       "matchId": 4741952,
@@ -51,8 +51,8 @@
       "matchEn": "Coventry v Aston Villa",
       "matchAr": "كوفنتري × أستون فيلا",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "0 - 3 (65')",
-      "rawMinute": 65,
+      "time": "0 - 3 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Real Sociedad v Getafe",
       "matchAr": "ريال سوسيداد × خيتافي",
       "rawIsoTime": "2026-12-13T17:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Hoffenheim v Bayern Munich",
       "matchAr": "هوفنهايم × بايرن ميونخ",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "2 - 1 (69')",
-      "rawMinute": 69,
+      "time": "2 - 1 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Rennes v Monaco",
       "matchAr": "رين × موناكو",
       "rawIsoTime": "2026-12-13T16:15:00+00:00",
-      "time": "4 - 2 (81')",
-      "rawMinute": 81,
+      "time": "4 - 2 (82')",
+      "rawMinute": 83,
       "homeGoals": 4,
       "awayGoals": 2,
       "isLive": true
@@ -1220,6 +1220,20 @@
       "isLive": false
     },
     {
+      "matchId": 4763717,
+      "competitionId": "78",
+      "tournamentEn": "🇹🇷 Turkish Super Lig",
+      "tournamentAr": "🇹🇷 الدوري التركي الممتاز",
+      "matchEn": "Fenerbahçe SK v Trabzonspor",
+      "matchAr": "فنربخشة × طرابزون سبور",
+      "rawIsoTime": "2026-12-13T16:00:00+00:00",
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4895700,
       "competitionId": "5479",
       "tournamentEn": "🇧🇭 Bahraini Premier League",
@@ -1290,20 +1304,6 @@
       "isLive": false
     },
     {
-      "matchId": 4763717,
-      "competitionId": "78",
-      "tournamentEn": "🇹🇷 Turkish Super Lig",
-      "tournamentAr": "🇹🇷 الدوري التركي الممتاز",
-      "matchEn": "Fenerbahçe SK v Trabzonspor",
-      "matchAr": "فنربخشة × طرابزون سبور",
-      "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 1 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 3,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4736309,
       "competitionId": "153",
       "tournamentEn": "🇵🇱 Polish Ekstraklasa",
@@ -1311,8 +1311,8 @@
       "matchEn": "GKS Katowice v Wisla Krakow",
       "matchAr": "جي كي إس كاتوفيتسه × فيسوا كراكوف",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "4 - 0 (67')",
-      "rawMinute": 67,
+      "time": "4 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -1325,10 +1325,10 @@
       "matchEn": "Kazma v Al Nasr",
       "matchAr": "كاظمة × النصر",
       "rawIsoTime": "2026-12-13T16:35:00+00:00",
-      "time": "1 - 0 (56')",
-      "rawMinute": 56,
+      "time": "1 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -1367,8 +1367,8 @@
       "matchEn": "KV Mechelen v Union St. Gilloise",
       "matchAr": "ميخيلين × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-13T17:30:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
