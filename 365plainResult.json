@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797148630467,
+  "timestamp": 1797148692609,
   "matches": [
     {
       "matchId": 4741952,
@@ -499,11 +499,11 @@
       "matchEn": "Urawa Red Diamonds v Kawasaki Frontale",
       "matchAr": "أوراوا ريد دايموندز × كاواساكي فرونتال",
       "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "0 - 3 (90+5')",
-      "rawMinute": 95,
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4763716,
