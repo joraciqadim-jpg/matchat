@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797157846925,
+  "timestamp": 1797159661210,
   "matches": [
     {
       "matchId": 4741952,
@@ -527,11 +527,11 @@
       "matchEn": "Kocaelispor v Genclerbirligi",
       "matchAr": "كوجالي سبور × غنجلربيرليغي",
       "rawIsoTime": "2026-12-13T10:30:00+00:00",
-      "time": "10:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (30')",
+      "rawMinute": 30,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4748626,
@@ -555,11 +555,11 @@
       "matchEn": "Veres Rivne v Kharkiv",
       "matchAr": "فيريس ريفنه × خاركوف",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4748628,
