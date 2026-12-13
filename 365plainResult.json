@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797145150081,
+  "timestamp": 1797145259959,
   "matches": [
     {
       "matchId": 4741952,
@@ -422,6 +422,20 @@
       "isLive": false
     },
     {
+      "matchId": 4739525,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Hiroshima Sanfrecce v Kashima Antlers",
+      "matchAr": "هيروشيما سانفريتشي × كاشيما أنتلرز",
+      "rawIsoTime": "2026-12-13T05:00:00+00:00",
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4739526,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -436,20 +450,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739525,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Hiroshima Sanfrecce v Kashima Antlers",
-      "matchAr": "هيروشيما سانفريتشي × كاشيما أنتلرز",
-      "rawIsoTime": "2026-12-13T05:00:00+00:00",
-      "time": "3 - 1 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 3,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4739528,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -457,8 +457,8 @@
       "matchEn": "Kyoto v JEF United Chiba",
       "matchAr": "كيوتو × جيف يونايتد تشيبا",
       "rawIsoTime": "2026-12-13T05:00:00+00:00",
-      "time": "1 - 3 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 3 (90+8')",
+      "rawMinute": 98,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
