@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797183047885,
+  "timestamp": 1797183070460,
   "matches": [
     {
       "matchId": 4741952,
@@ -1129,7 +1129,7 @@
       "matchEn": "Sandefjord v Valerenga",
       "matchAr": "ساندفيورد × فاليرينغا",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 0 (72')",
+      "time": "3 - 0 (73')",
       "rawMinute": 73,
       "homeGoals": 3,
       "awayGoals": 0,
@@ -1241,7 +1241,7 @@
       "matchEn": "Fenerbahçe SK v Trabzonspor",
       "matchAr": "فنربخشة × طرابزون سبور",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 1 (68')",
+      "time": "3 - 1 (69')",
       "rawMinute": 69,
       "homeGoals": 3,
       "awayGoals": 1,
@@ -1269,8 +1269,8 @@
       "matchEn": "East Riffa v Al Khalidiyah",
       "matchAr": "الرفاع الشرقي × الخالدية",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "0 - 1 (74')",
-      "rawMinute": 74,
+      "time": "0 - 1 (75')",
+      "rawMinute": 75,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1367,11 +1367,11 @@
       "matchEn": "KV Mechelen v Union St. Gilloise",
       "matchAr": "ميخيلين × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-13T17:30:00+00:00",
-      "time": "17:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4899951,
