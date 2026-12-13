@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797165047079,
+  "timestamp": 1797165070641,
   "matches": [
     {
       "matchId": 4741952,
@@ -583,8 +583,8 @@
       "matchEn": "Polissya v Chornomorets Odesa",
       "matchAr": "بوليسيا × تشورنوموريتس أوديسا",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "2 - 1 (72')",
-      "rawMinute": 72,
+      "time": "2 - 1 (73')",
+      "rawMinute": 73,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "Kolos Kovalivka v Zorya Luhansk",
       "matchAr": "كولوس كوفاليفكا × زوريا لوغانسك",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "0 - 2 (69')",
-      "rawMinute": 69,
+      "time": "0 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "Korona Kielce v Jagiellonia",
       "matchAr": "كورونا كيلتسه × ياغيلونيا",
       "rawIsoTime": "2026-12-13T11:15:00+00:00",
-      "time": "1 - 1 (56')",
-      "rawMinute": 56,
+      "time": "1 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -681,11 +681,11 @@
       "matchEn": "Senegal v France",
       "matchAr": "السنغال × فرنسا",
       "rawIsoTime": "2026-12-13T12:30:00+00:00",
-      "time": "12:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4866890,
