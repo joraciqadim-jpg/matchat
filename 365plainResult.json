@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797184453145,
+  "timestamp": 1797184522005,
   "matches": [
     {
       "matchId": 4741952,
@@ -51,8 +51,8 @@
       "matchEn": "Coventry v Aston Villa",
       "matchAr": "كوفنتري × أستون فيلا",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "0 - 3 (62')",
-      "rawMinute": 62,
+      "time": "0 - 3 (64')",
+      "rawMinute": 64,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Real Sociedad v Getafe",
       "matchAr": "ريال سوسيداد × خيتافي",
       "rawIsoTime": "2026-12-13T17:30:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Hoffenheim v Bayern Munich",
       "matchAr": "هوفنهايم × بايرن ميونخ",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "2 - 1 (66')",
-      "rawMinute": 66,
+      "time": "2 - 1 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Rennes v Monaco",
       "matchAr": "رين × موناكو",
       "rawIsoTime": "2026-12-13T16:15:00+00:00",
-      "time": "4 - 2 (78')",
-      "rawMinute": 79,
+      "time": "4 - 2 (80')",
+      "rawMinute": 80,
       "homeGoals": 4,
       "awayGoals": 2,
       "isLive": true
@@ -1094,6 +1094,20 @@
       "isLive": false
     },
     {
+      "matchId": 4637249,
+      "competitionId": "131",
+      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
+      "tournamentAr": "🇳🇴 الدوري النرويجي",
+      "matchEn": "Rosenborg v KFUM Oslo",
+      "matchAr": "روزنبورغ × كفوم أوسلو",
+      "rawIsoTime": "2026-12-13T16:00:00+00:00",
+      "time": "5 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 5,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4638380,
       "competitionId": "131",
       "tournamentEn": "🇳🇴 Norwegian Eliteserien",
@@ -1118,6 +1132,20 @@
       "time": "0 - 3 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
+      "matchId": 4638382,
+      "competitionId": "131",
+      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
+      "tournamentAr": "🇳🇴 الدوري النرويجي",
+      "matchEn": "Start v Kristiansund",
+      "matchAr": "ستارت × كريستيانسوند",
+      "rawIsoTime": "2026-12-13T16:00:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
       "awayGoals": 3,
       "isLive": false
     },
@@ -1150,18 +1178,18 @@
       "isLive": false
     },
     {
-      "matchId": 4637249,
-      "competitionId": "131",
-      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
-      "tournamentAr": "🇳🇴 الدوري النرويجي",
-      "matchEn": "Rosenborg v KFUM Oslo",
-      "matchAr": "روزنبورغ × كفوم أوسلو",
+      "matchId": 4918988,
+      "competitionId": "5582",
+      "tournamentEn": "🛡️ World Cup U17",
+      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
+      "matchEn": "Spain v Italy",
+      "matchAr": "إسبانيا × إيطاليا",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "5 - 1 (90+4')",
-      "rawMinute": 95,
-      "homeGoals": 5,
-      "awayGoals": 1,
-      "isLive": true
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
     },
     {
       "matchId": 4637250,
@@ -1171,8 +1199,8 @@
       "matchEn": "Sandefjord v Valerenga",
       "matchAr": "ساندفيورد × فاليرينغا",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 0 (90+6')",
-      "rawMinute": 96,
+      "time": "3 - 0 (90+7')",
+      "rawMinute": 97,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1185,8 +1213,8 @@
       "matchEn": "Fredrikstad v Molde",
       "matchAr": "فريدريكستاد × مولده",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "2 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 2 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1199,8 +1227,8 @@
       "matchEn": "Viking v Ham-kam",
       "matchAr": "فايكينغ × هام كام",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 0 (90+4')",
-      "rawMinute": 95,
+      "time": "3 - 0 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1213,24 +1241,10 @@
       "matchEn": "Bodo Glimt v Sarpsborg 08",
       "matchAr": "بودو/غليمت × ساربسبورغ 08",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 95,
+      "time": "1 - 0 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4638382,
-      "competitionId": "131",
-      "tournamentEn": "🇳🇴 Norwegian Eliteserien",
-      "tournamentAr": "🇳🇴 الدوري النرويجي",
-      "matchEn": "Start v Kristiansund",
-      "matchAr": "ستارت × كريستيانسوند",
-      "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "1 - 3 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
-      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -1241,8 +1255,8 @@
       "matchEn": "LASK Linz v Austria Vienna",
       "matchAr": "لاسْك لينتس × أوستريا فيينا",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -1255,8 +1269,8 @@
       "matchEn": "Fenerbahçe SK v Trabzonspor",
       "matchAr": "فنربخشة × طرابزون سبور",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "3 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "3 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -1269,8 +1283,8 @@
       "matchEn": "Riffa v Muharraq",
       "matchAr": "الرفاع × المحرق",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "2 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1283,22 +1297,8 @@
       "matchEn": "Ittihad Tanger v RSB Berkane",
       "matchAr": "اتحاد طنجة × نهضة بركان",
       "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "1 - 3 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
-      "matchId": 4918988,
-      "competitionId": "5582",
-      "tournamentEn": "🛡️ World Cup U17",
-      "tournamentAr": "🛡️ كأس العالم تحت 17 سنة",
-      "matchEn": "Spain v Italy",
-      "matchAr": "إسبانيا × إيطاليا",
-      "rawIsoTime": "2026-12-13T16:00:00+00:00",
-      "time": "1 - 3 (90+6')",
-      "rawMinute": 97,
+      "time": "1 - 3 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -1311,8 +1311,8 @@
       "matchEn": "GKS Katowice v Wisla Krakow",
       "matchAr": "جي كي إس كاتوفيتسه × فيسوا كراكوف",
       "rawIsoTime": "2026-12-13T16:30:00+00:00",
-      "time": "3 - 0 (64')",
-      "rawMinute": 64,
+      "time": "3 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -1325,8 +1325,8 @@
       "matchEn": "Kazma v Al Nasr",
       "matchAr": "كاظمة × النصر",
       "rawIsoTime": "2026-12-13T16:35:00+00:00",
-      "time": "1 - 0 (53')",
-      "rawMinute": 53,
+      "time": "1 - 0 (54')",
+      "rawMinute": 54,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1367,8 +1367,8 @@
       "matchEn": "KV Mechelen v Union St. Gilloise",
       "matchAr": "ميخيلين × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-13T17:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
