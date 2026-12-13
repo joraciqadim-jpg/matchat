@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797141430950,
+  "timestamp": 1797141493057,
   "matches": [
     {
       "matchId": 4741952,
@@ -415,11 +415,11 @@
       "matchEn": "Yokohama Marinos v V-Varen Nagasaki",
       "matchAr": "يوكوهاما مارينوس × في-فارين ناغاساكي",
       "rawIsoTime": "2026-12-13T04:00:00+00:00",
-      "time": "1 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4739525,
