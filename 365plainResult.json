@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797138191071,
+  "timestamp": 1797138252672,
   "matches": [
     {
       "matchId": 4741952,
@@ -429,11 +429,11 @@
       "matchEn": "Hiroshima Sanfrecce v Kashima Antlers",
       "matchAr": "هيروشيما سانفريتشي × كاشيما أنتلرز",
       "rawIsoTime": "2026-12-13T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739526,
@@ -443,11 +443,11 @@
       "matchEn": "Okayama v Kashiwa Reysol",
       "matchAr": "أوكاياما × كاشيوا ريسول",
       "rawIsoTime": "2026-12-13T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739528,
@@ -457,11 +457,11 @@
       "matchEn": "Kyoto v JEF United Chiba",
       "matchAr": "كيوتو × جيف يونايتد تشيبا",
       "rawIsoTime": "2026-12-13T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739524,
