@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797200949866,
+  "timestamp": 1797201047105,
   "matches": [
     {
       "matchId": 4741952,
@@ -401,11 +401,11 @@
       "matchEn": "USA v Jamaica",
       "matchAr": "أمريكا × جامايكا",
       "rawIsoTime": "2026-12-13T20:30:00+00:00",
-      "time": "3 - 0 (90+1')",
-      "rawMinute": 92,
-      "homeGoals": 3,
+      "time": "4 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4739532,
