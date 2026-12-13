@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797161172523,
+  "timestamp": 1797161231507,
   "matches": [
     {
       "matchId": 4741952,
@@ -331,8 +331,8 @@
       "matchEn": "PSV Eindhoven v Telstar",
       "matchAr": "أيندهوفن × تيلستار",
       "rawIsoTime": "2026-12-13T11:15:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -415,23 +415,9 @@
       "matchEn": "Al-Bidda v Al Waab",
       "matchAr": "البدع × الوعب",
       "rawIsoTime": "2026-12-11T13:00:00+00:00",
-      "time": "13:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4816641,
-      "competitionId": "5831",
-      "tournamentEn": "🇶🇦 Qatari Q League",
-      "tournamentAr": "🇶🇦 دوري Q القطري",
-      "matchEn": "Muaither v Markhiya",
-      "matchAr": "معيذر × المرخية",
-      "rawIsoTime": "2026-12-12T15:30:00+00:00",
-      "time": "0 - 2 (done)",
+      "time": "2 - 2 (done)",
       "rawMinute": 90,
-      "homeGoals": 0,
+      "homeGoals": 2,
       "awayGoals": 2,
       "isLive": false
     },
@@ -611,8 +597,8 @@
       "matchEn": "Polissya v Chornomorets Odesa",
       "matchAr": "بوليسيا × تشورنوموريتس أوديسا",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "0 - 1 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -625,9 +611,9 @@
       "matchEn": "Veres Rivne v Kharkiv",
       "matchAr": "فيريس ريفنه × خاركوف",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
-      "homeGoals": 0,
+      "time": "1 - 0 (29')",
+      "rawMinute": 29,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -639,8 +625,8 @@
       "matchEn": "Kolos Kovalivka v Zorya Luhansk",
       "matchAr": "كولوس كوفاليفكا × زوريا لوغانسك",
       "rawIsoTime": "2026-12-13T11:00:00+00:00",
-      "time": "0 - 2 (24')",
-      "rawMinute": 24,
+      "time": "0 - 2 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -653,8 +639,8 @@
       "matchEn": "Korona Kielce v Jagiellonia",
       "matchAr": "كورونا كيلتسه × ياغيلونيا",
       "rawIsoTime": "2026-12-13T11:15:00+00:00",
-      "time": "1 - 0 (10')",
-      "rawMinute": 10,
+      "time": "1 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
