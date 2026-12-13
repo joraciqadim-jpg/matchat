@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797175520784,
+  "timestamp": 1797175572819,
   "matches": [
     {
       "matchId": 4741952,
@@ -9,8 +9,8 @@
       "matchEn": "Sunderland v Nottingham Forest",
       "matchAr": "سندرلاند × نوتنغهام فورست",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 2 (66')",
-      "rawMinute": 66,
+      "time": "2 - 2 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Brighton v Everton",
       "matchAr": "برايتون × إيفرتون",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 0 (66')",
-      "rawMinute": 66,
+      "time": "2 - 0 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Arsenal v Bournemouth",
       "matchAr": "أرسنال × بورنموث",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "3 - 1 (68')",
-      "rawMinute": 68,
+      "time": "3 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Deportivo La Coruña v Athletic Bilbao",
       "matchAr": "ديبورتيفو لاكورونيا × أتلتيك بلباو",
       "rawIsoTime": "2026-12-13T15:15:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -178,7 +178,7 @@
       "matchAr": "لوريان × ليل",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
       "time": "0 - 0 (67')",
-      "rawMinute": 67,
+      "rawMinute": 68,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Inter Milan v Torino",
       "matchAr": "إنتر ميلان × تورينو",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 3 (68')",
-      "rawMinute": 68,
+      "time": "2 - 3 (69')",
+      "rawMinute": 69,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -359,11 +359,11 @@
       "matchEn": "Groningen v Feyenoord",
       "matchAr": "غرونينغن × فاينورد",
       "rawIsoTime": "2026-12-13T13:30:00+00:00",
-      "time": "6 - 5 (90+5')",
-      "rawMinute": 95,
+      "time": "6 - 5 (done)",
+      "rawMinute": 90,
       "homeGoals": 6,
       "awayGoals": 5,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4734499,
@@ -849,8 +849,8 @@
       "matchEn": "Al Watan v Al Ahli Tripoli",
       "matchAr": "الوطن × الأهلي طرابلس",
       "rawIsoTime": "2026-12-13T13:30:00+00:00",
-      "time": "0 - 3 (88')",
-      "rawMinute": 88,
+      "time": "0 - 3 (89')",
+      "rawMinute": 89,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -863,8 +863,8 @@
       "matchEn": "Cracovia Krakow v Lech Poznan",
       "matchAr": "كراكوفيا كراكوف × ليخ بوزنان",
       "rawIsoTime": "2026-12-13T13:45:00+00:00",
-      "time": "1 - 3 (75')",
-      "rawMinute": 75,
+      "time": "1 - 3 (76')",
+      "rawMinute": 76,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -891,8 +891,8 @@
       "matchEn": "Nafat Al Basra v AL Jaish",
       "matchAr": "نفط البصرة × الجيش",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "0 - 2 (68')",
-      "rawMinute": 68,
+      "time": "0 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -905,8 +905,8 @@
       "matchEn": "Sulaibikhat v Tadamon",
       "matchAr": "الصليبخات × التضامن",
       "rawIsoTime": "2026-12-13T14:20:00+00:00",
-      "time": "0 - 0 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 0 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -961,8 +961,8 @@
       "matchEn": "Brugge v KVC Westerlo",
       "matchAr": "بروج × فيسترلو",
       "rawIsoTime": "2026-12-13T15:00:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
