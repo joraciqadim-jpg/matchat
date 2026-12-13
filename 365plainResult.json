@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797148521294,
+  "timestamp": 1797148572633,
   "matches": [
     {
       "matchId": 4741952,
@@ -464,20 +464,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739524,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Fukuoka v Tokyo",
-      "matchAr": "فوكوكا × طوكيو",
-      "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "1 - 3 (90+4')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4739530,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -485,10 +471,24 @@
       "matchEn": "Nagoya Grampus v Mito Hollyhock",
       "matchAr": "ناغويا غرامبوس × ميتو هوليهوك",
       "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "1 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4739524,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Fukuoka v Tokyo",
+      "matchAr": "فوكوكا × طوكيو",
+      "rawIsoTime": "2026-12-13T06:00:00+00:00",
+      "time": "1 - 3 (90+5')",
+      "rawMinute": 95,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -499,8 +499,8 @@
       "matchEn": "Urawa Red Diamonds v Kawasaki Frontale",
       "matchAr": "أوراوا ريد دايموندز × كاواساكي فرونتال",
       "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "0 - 3 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 3 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
