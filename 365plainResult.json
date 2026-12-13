@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797175692502,
+  "timestamp": 1797175750438,
   "matches": [
     {
       "matchId": 4741952,
@@ -9,8 +9,8 @@
       "matchEn": "Sunderland v Nottingham Forest",
       "matchAr": "سندرلاند × نوتنغهام فورست",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 2 (69')",
-      "rawMinute": 69,
+      "time": "2 - 2 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Brighton v Everton",
       "matchAr": "برايتون × إيفرتون",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 0 (69')",
-      "rawMinute": 69,
+      "time": "2 - 0 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Arsenal v Bournemouth",
       "matchAr": "أرسنال × بورنموث",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "3 - 1 (71')",
-      "rawMinute": 71,
+      "time": "3 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Deportivo La Coruña v Athletic Bilbao",
       "matchAr": "ديبورتيفو لاكورونيا × أتلتيك بلباو",
       "rawIsoTime": "2026-12-13T15:15:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,7 +177,7 @@
       "matchEn": "Lorient v Lille",
       "matchAr": "لوريان × ليل",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "0 - 0 (69')",
+      "time": "0 - 0 (70')",
       "rawMinute": 70,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -233,8 +233,8 @@
       "matchEn": "Inter Milan v Torino",
       "matchAr": "إنتر ميلان × تورينو",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 3 (71')",
-      "rawMinute": 71,
+      "time": "2 - 3 (72')",
+      "rawMinute": 72,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -863,8 +863,8 @@
       "matchEn": "Cracovia Krakow v Lech Poznan",
       "matchAr": "كراكوفيا كراكوف × ليخ بوزنان",
       "rawIsoTime": "2026-12-13T13:45:00+00:00",
-      "time": "1 - 3 (78')",
-      "rawMinute": 78,
+      "time": "1 - 3 (79')",
+      "rawMinute": 79,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -877,8 +877,8 @@
       "matchEn": "Churchill Brothers v Goa",
       "matchAr": "تشيرتشيل براذرز × غوا",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 1 (68')",
-      "rawMinute": 68,
+      "time": "2 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -891,8 +891,8 @@
       "matchEn": "Nafat Al Basra v AL Jaish",
       "matchAr": "نفط البصرة × الجيش",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "0 - 2 (71')",
-      "rawMinute": 71,
+      "time": "0 - 2 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -905,8 +905,8 @@
       "matchEn": "Sulaibikhat v Tadamon",
       "matchAr": "الصليبخات × التضامن",
       "rawIsoTime": "2026-12-13T14:20:00+00:00",
-      "time": "0 - 0 (48')",
-      "rawMinute": 48,
+      "time": "0 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -961,8 +961,8 @@
       "matchEn": "Brugge v KVC Westerlo",
       "matchAr": "بروج × فيسترلو",
       "rawIsoTime": "2026-12-13T15:00:00+00:00",
-      "time": "1 - 0 (28')",
-      "rawMinute": 28,
+      "time": "1 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -975,8 +975,8 @@
       "matchEn": "Hearts v Motherwell",
       "matchAr": "هارتس × ماذرويل",
       "rawIsoTime": "2026-12-13T15:00:00+00:00",
-      "time": "1 - 0 (27')",
-      "rawMinute": 27,
+      "time": "1 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -989,8 +989,8 @@
       "matchEn": "Doqarah v Al Faisaly",
       "matchAr": "ذوقرة × الفيصلي",
       "rawIsoTime": "2026-12-13T15:00:00+00:00",
-      "time": "0 - 0 (30')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1003,8 +1003,8 @@
       "matchEn": "Al Seeb v Dhofar Salalah",
       "matchAr": "السيب × ظفار صلالة",
       "rawIsoTime": "2026-12-13T15:10:00+00:00",
-      "time": "1 - 0 (17')",
-      "rawMinute": 17,
+      "time": "1 - 0 (18')",
+      "rawMinute": 18,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
