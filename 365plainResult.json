@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797175848551,
+  "timestamp": 1797175870350,
   "matches": [
     {
       "matchId": 4741952,
@@ -9,8 +9,8 @@
       "matchEn": "Sunderland v Nottingham Forest",
       "matchAr": "سندرلاند × نوتنغهام فورست",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 2 (71')",
-      "rawMinute": 71,
+      "time": "2 - 2 (72')",
+      "rawMinute": 72,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -23,10 +23,10 @@
       "matchEn": "Brighton v Everton",
       "matchAr": "برايتون × إيفرتون",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 0 (72')",
+      "time": "2 - 1 (72')",
       "rawMinute": 72,
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -37,7 +37,7 @@
       "matchEn": "Arsenal v Bournemouth",
       "matchAr": "أرسنال × بورنموث",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "3 - 1 (73')",
+      "time": "3 - 1 (74')",
       "rawMinute": 74,
       "homeGoals": 3,
       "awayGoals": 1,
@@ -93,8 +93,8 @@
       "matchEn": "Deportivo La Coruña v Athletic Bilbao",
       "matchAr": "ديبورتيفو لاكورونيا × أتلتيك بلباو",
       "rawIsoTime": "2026-12-13T15:15:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Inter Milan v Torino",
       "matchAr": "إنتر ميلان × تورينو",
       "rawIsoTime": "2026-12-13T14:00:00+00:00",
-      "time": "2 - 3 (73')",
-      "rawMinute": 73,
+      "time": "2 - 3 (74')",
+      "rawMinute": 74,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -275,11 +275,11 @@
       "matchEn": "Casa Pia v Nacional Madeira",
       "matchAr": "كازا بيا × ناسيونال ماديرا",
       "rawIsoTime": "2026-12-13T15:30:00+00:00",
-      "time": "15:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4757228,
@@ -961,8 +961,8 @@
       "matchEn": "Brugge v KVC Westerlo",
       "matchAr": "بروج × فيسترلو",
       "rawIsoTime": "2026-12-13T15:00:00+00:00",
-      "time": "1 - 0 (30')",
-      "rawMinute": 30,
+      "time": "1 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
