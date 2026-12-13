@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797148572633,
+  "timestamp": 1797148630467,
   "matches": [
     {
       "matchId": 4741952,
@@ -464,6 +464,20 @@
       "isLive": false
     },
     {
+      "matchId": 4739524,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Fukuoka v Tokyo",
+      "matchAr": "فوكوكا × طوكيو",
+      "rawIsoTime": "2026-12-13T06:00:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4739530,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -478,20 +492,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739524,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Fukuoka v Tokyo",
-      "matchAr": "فوكوكا × طوكيو",
-      "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "1 - 3 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4739533,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -499,8 +499,8 @@
       "matchEn": "Urawa Red Diamonds v Kawasaki Frontale",
       "matchAr": "أوراوا ريد دايموندز × كاواساكي فرونتال",
       "rawIsoTime": "2026-12-13T06:00:00+00:00",
-      "time": "0 - 3 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 3 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
