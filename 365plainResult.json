@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797254950639,
+  "timestamp": 1797255049215,
   "matches": [
     {
       "matchId": 4741956,
@@ -135,10 +135,10 @@
       "matchEn": "Al Atesalat v Masafi Al-Shamal",
       "matchAr": "الاتصالات × مصافي الشمال",
       "rawIsoTime": "2026-12-14T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 2,
       "isLive": false
     },
     {
@@ -149,10 +149,10 @@
       "matchEn": "AL Hashid Al Shaabi v Al Fahd",
       "matchAr": "الحشد الشعبي × الفهد",
       "rawIsoTime": "2026-12-14T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
+      "time": "1 - 1 (done)",
+      "rawMinute": 120,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "isLive": false
     },
     {
@@ -191,8 +191,8 @@
       "matchEn": "Al-Saqer v Zulfi",
       "matchAr": "الصقر × الزلفي",
       "rawIsoTime": "2026-12-14T12:15:00+00:00",
-      "time": "0 - 1 (56')",
-      "rawMinute": 56,
+      "time": "0 - 1 (58')",
+      "rawMinute": 58,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Al Ta'i v Al-Najma",
       "matchAr": "الطائي × النجمة",
       "rawIsoTime": "2026-12-14T12:20:00+00:00",
-      "time": "1 - 0 (47')",
-      "rawMinute": 47,
+      "time": "1 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
