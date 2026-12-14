@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797264790311,
+  "timestamp": 1797264853009,
   "matches": [
     {
       "matchId": 4741956,
@@ -240,6 +240,20 @@
       "isLive": false
     },
     {
+      "matchId": 4884305,
+      "competitionId": "5473",
+      "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
+      "tournamentAr": "🇰🇼 الدوري الكويتي",
+      "matchEn": "Kuwait v Fahaheel",
+      "matchAr": "الكويت × الفحيحيل",
+      "rawIsoTime": "2026-12-14T14:20:00+00:00",
+      "time": "4 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4743829,
       "competitionId": "117",
       "tournamentEn": "🇨🇿 Czech League",
@@ -254,20 +268,6 @@
       "isLive": false
     },
     {
-      "matchId": 4884305,
-      "competitionId": "5473",
-      "tournamentEn": "🇰🇼 Kuwaiti Premier Division",
-      "tournamentAr": "🇰🇼 الدوري الكويتي",
-      "matchEn": "Kuwait v Fahaheel",
-      "matchAr": "الكويت × الفحيحيل",
-      "rawIsoTime": "2026-12-14T14:20:00+00:00",
-      "time": "4 - 1 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 4,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4748631,
       "competitionId": "129",
       "tournamentEn": "🇺🇦 Ukrainian Premier League",
@@ -275,8 +275,8 @@
       "matchEn": "Karpaty Lviv v Kryvbas",
       "matchAr": "كارباتي لفيف × كريفباس",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "0 - 1 (10')",
-      "rawMinute": 11,
+      "time": "0 - 1 (12')",
+      "rawMinute": 12,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Al Sadd v Al Rayyan",
       "matchAr": "السد × الريان",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 12,
+      "time": "0 - 0 (13')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
