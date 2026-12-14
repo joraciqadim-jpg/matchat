@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797286270217,
+  "timestamp": 1797286334346,
   "matches": [
     {
       "matchId": 4741956,
@@ -65,11 +65,11 @@
       "matchEn": "Benfica v Braga",
       "matchAr": "بنفيكا × براغا",
       "rawIsoTime": "2026-12-14T20:15:00+00:00",
-      "time": "3 - 2 (90+7')",
-      "rawMinute": 97,
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4907619,
