@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797285493476,
+  "timestamp": 1797285550680,
   "matches": [
     {
       "matchId": 4741956,
@@ -23,11 +23,11 @@
       "matchEn": "Espanyol v Celta Vigo",
       "matchAr": "إسبانيول × سيلتا فيغو",
       "rawIsoTime": "2026-12-14T20:00:00+00:00",
-      "time": "1 - 1 (90+9')",
-      "rawMinute": 99,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4732600,
@@ -65,8 +65,8 @@
       "matchEn": "Benfica v Braga",
       "matchAr": "بنفيكا × براغا",
       "rawIsoTime": "2026-12-14T20:15:00+00:00",
-      "time": "2 - 2 (84')",
-      "rawMinute": 84,
+      "time": "2 - 2 (85')",
+      "rawMinute": 85,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
