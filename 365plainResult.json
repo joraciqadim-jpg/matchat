@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797271092840,
+  "timestamp": 1797271150250,
   "matches": [
     {
       "matchId": 4741956,
@@ -37,7 +37,7 @@
       "matchEn": "Atalanta v Genoa",
       "matchAr": "أتلانتا × جنوى",
       "rawIsoTime": "2026-12-14T17:30:00+00:00",
-      "time": "1 - 0 (28')",
+      "time": "1 - 0 (29')",
       "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -275,11 +275,11 @@
       "matchEn": "Karpaty Lviv v Kryvbas",
       "matchAr": "كارباتي لفيف × كريفباس",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "2 - 2 (90+8')",
-      "rawMinute": 98,
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4844619,
@@ -289,11 +289,11 @@
       "matchEn": "Al Sadd v Al Rayyan",
       "matchAr": "السد × الريان",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "2 - 0 (90+7')",
-      "rawMinute": 97,
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4884304,
@@ -303,8 +303,8 @@
       "matchEn": "Sahel v Jahra",
       "matchAr": "الساحل × الجهراء",
       "rawIsoTime": "2026-12-14T16:35:00+00:00",
-      "time": "1 - 0 (61')",
-      "rawMinute": 61,
+      "time": "1 - 0 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
