@@ -207,26 +207,6 @@
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
-      "matchEn": "Smouha v Zamalek",
-      "matchAr": "سموحة × الزمالك",
-      "time": "15:00",
-      "channels": [
-        "📺 On Sport Plus [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
-      "matchEn": "ZED v Suez Petrojet",
-      "matchAr": "زد × بتروجت السويس",
-      "time": "15:00",
-      "channels": [
-        "📺 On Sport MAX [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
       "matchEn": "Al Ahly v Asyut Petroleum",
       "matchAr": "الأهلي × بترول أسيوط",
       "time": "18:00",
@@ -242,20 +222,6 @@
       "time": "18:00",
       "channels": [
         "📺 On Sport MAX [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏆 Qatar Cup",
-      "tournamentAr": "🏆 كأس قطر",
-      "matchEn": "Al Sadd v Al Rayyan",
-      "matchAr": "السد × الريان",
-      "time": "16:00",
-      "channels": [
-        "📺 BeIN Sports [Nilesat 7.0W 11054 H 27500]",
-        "📺 Al Kass One [Nilesat 7.0W 11919 H 27500]",
-        "📺 BeIN Sports [Badrsat 26.0E 10850 H 27500]",
-        "📺 Al Kass One [Badrsat 26.0E 12245 V 27500]",
-        "📺 Al Kass One [Badrsat 26.0E 10770 V 27500]"
       ]
     }
   ]
