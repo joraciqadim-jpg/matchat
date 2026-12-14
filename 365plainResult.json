@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797246254044,
+  "timestamp": 1797246322030,
   "matches": [
     {
       "matchId": 4741956,
@@ -107,11 +107,11 @@
       "matchEn": "Obolon Kyiv v Epicentr",
       "matchAr": "أوبولون كييف × إبيسنتر",
       "rawIsoTime": "2026-12-14T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4921260,
@@ -121,8 +121,8 @@
       "matchEn": "Peshmerge Sulimaniya v Maysan",
       "matchAr": "بيشمركة السليمانية × ميسان",
       "rawIsoTime": "2026-12-14T11:00:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
