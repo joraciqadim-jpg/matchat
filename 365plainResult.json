@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797214030540,
+  "timestamp": 1797246063498,
   "matches": [
     {
       "matchId": 4741956,
@@ -72,6 +72,20 @@
       "isLive": false
     },
     {
+      "matchId": 4907619,
+      "competitionId": "141",
+      "tournamentEn": "🇲🇽 Mexican League",
+      "tournamentAr": "🇲🇽 الدوري المكسيكي",
+      "matchEn": "Chivas v Cruz Azul",
+      "matchAr": "تشيفاس × كروز أزول",
+      "rawIsoTime": "2026-12-14T02:07:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 125,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4743829,
       "competitionId": "117",
       "tournamentEn": "🇨🇿 Czech League",
@@ -80,20 +94,6 @@
       "matchAr": "زلين × فيكتوريا بلزن",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
       "time": "16:00 (cancelled)",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
-      "matchId": 4907619,
-      "competitionId": "141",
-      "tournamentEn": "🇲🇽 Mexican League",
-      "tournamentAr": "🇲🇽 الدوري المكسيكي",
-      "matchEn": "Chivas v Cruz Azul",
-      "matchAr": "تشيفاس × كروز أزول",
-      "rawIsoTime": "2026-12-14T02:07:00+00:00",
-      "time": "02:07",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -121,11 +121,11 @@
       "matchEn": "Peshmerge Sulimaniya v Maysan",
       "matchAr": "بيشمركة السليمانية × ميسان",
       "rawIsoTime": "2026-12-14T11:00:00+00:00",
-      "time": "11:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4921261,
