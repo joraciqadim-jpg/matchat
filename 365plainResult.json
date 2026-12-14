@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797266894008,
+  "timestamp": 1797266950219,
   "matches": [
     {
       "matchId": 4741956,
@@ -275,8 +275,8 @@
       "matchEn": "Karpaty Lviv v Kryvbas",
       "matchAr": "كارباتي لفيف × كريفباس",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "0 - 1 (45')",
-      "rawMinute": 46,
+      "time": "0 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -289,7 +289,7 @@
       "matchEn": "Al Sadd v Al Rayyan",
       "matchAr": "السد × الريان",
       "rawIsoTime": "2026-12-14T16:00:00+00:00",
-      "time": "2 - 0 (45+2')",
+      "time": "2 - 0 (45+3')",
       "rawMinute": 48,
       "homeGoals": 2,
       "awayGoals": 0,
@@ -303,8 +303,8 @@
       "matchEn": "Sahel v Jahra",
       "matchAr": "الساحل × الجهراء",
       "rawIsoTime": "2026-12-14T16:35:00+00:00",
-      "time": "0 - 0 (13')",
-      "rawMinute": 13,
+      "time": "0 - 0 (14')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
