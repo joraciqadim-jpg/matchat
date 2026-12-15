@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797361149678,
+  "timestamp": 1797361260683,
   "matches": [
     {
       "matchId": 4789398,
@@ -107,11 +107,11 @@
       "matchEn": "USM Alger v ASO Chlef",
       "matchAr": "اتحاد الجزائر × جمعية الشلف",
       "rawIsoTime": "2026-12-15T19:00:00+00:00",
-      "time": "19:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4741257,
