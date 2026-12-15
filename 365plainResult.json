@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797374052390,
+  "timestamp": 1797374121470,
   "matches": [
     {
       "matchId": 4789398,
@@ -163,8 +163,8 @@
       "matchEn": "Cartagena v Sevilla",
       "matchAr": "قرطاجنة × إشبيلية",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "1 - 1 (120+1')",
-      "rawMinute": 121,
+      "time": "1 - 1 (106)",
+      "rawMinute": 106,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -177,9 +177,9 @@
       "matchEn": "Antequera v Villarreal",
       "matchAr": "أنتيكيرا × فياريال",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "3 - 3 (120')",
+      "time": "4 - 3 (120')",
       "rawMinute": 120,
-      "homeGoals": 3,
+      "homeGoals": 4,
       "awayGoals": 3,
       "isLive": true
     }
