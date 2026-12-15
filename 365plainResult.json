@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797360373106,
+  "timestamp": 1797360430194,
   "matches": [
     {
       "matchId": 4789398,
@@ -23,8 +23,8 @@
       "matchEn": "Al Ahli v Al Ettifaq",
       "matchAr": "الأهلي × الاتفاق",
       "rawIsoTime": "2026-12-15T17:00:00+00:00",
-      "time": "2 - 1 (85')",
-      "rawMinute": 85,
+      "time": "2 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Zamora v Real Betis",
       "matchAr": "زامورا × ريال بيتيس",
       "rawIsoTime": "2026-12-15T18:00:00+00:00",
-      "time": "0 - 1 (45')",
-      "rawMinute": 45,
+      "time": "0 - 1 (45+1')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -93,7 +93,7 @@
       "matchEn": "CE Europa v Malaga",
       "matchAr": "سي إي أوروبا × مالقا",
       "rawIsoTime": "2026-12-15T18:00:00+00:00",
-      "time": "0 - 0 (45')",
+      "time": "0 - 0 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
