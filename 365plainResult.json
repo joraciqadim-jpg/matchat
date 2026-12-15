@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797361092360,
+  "timestamp": 1797361149678,
   "matches": [
     {
       "matchId": 4789398,
@@ -23,11 +23,11 @@
       "matchEn": "Al Ahli v Al Ettifaq",
       "matchAr": "الأهلي × الاتفاق",
       "rawIsoTime": "2026-12-15T17:00:00+00:00",
-      "time": "3 - 1 (90+7')",
-      "rawMinute": 97,
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4845723,
