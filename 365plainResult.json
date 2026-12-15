@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797364750227,
+  "timestamp": 1797364860933,
   "matches": [
     {
       "matchId": 4789398,
@@ -37,11 +37,11 @@
       "matchEn": "Bologna v Palermo",
       "matchAr": "بولونيا × باليرمو",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908474,
@@ -149,11 +149,11 @@
       "matchEn": "Real Zaragoza v Barcelona",
       "matchAr": "ريال سرقسطة × برشلونة",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4906033,
@@ -163,11 +163,11 @@
       "matchEn": "Cartagena v Sevilla",
       "matchAr": "قرطاجنة × إشبيلية",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4906039,
@@ -177,11 +177,11 @@
       "matchEn": "Antequera v Villarreal",
       "matchAr": "أنتيكيرا × فياريال",
       "rawIsoTime": "2026-12-15T20:00:00+00:00",
-      "time": "20:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     }
   ]
 }
