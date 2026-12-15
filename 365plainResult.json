@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797337750162,
+  "timestamp": 1797337850829,
   "matches": [
     {
       "matchId": 4789398,
@@ -51,8 +51,8 @@
       "matchEn": "Albukiryah v Jeddah",
       "matchAr": "البكيرية × جدة",
       "rawIsoTime": "2026-12-15T12:20:00+00:00",
-      "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -65,11 +65,11 @@
       "matchEn": "Damac v Al Raed",
       "matchAr": "ضمك × الرائد",
       "rawIsoTime": "2026-12-15T12:30:00+00:00",
-      "time": "12:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4906035,
