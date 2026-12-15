@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797344470480,
+  "timestamp": 1797344532724,
   "matches": [
     {
       "matchId": 4789398,
@@ -65,11 +65,11 @@
       "matchEn": "Damac v Al Raed",
       "matchAr": "ضمك × الرائد",
       "rawIsoTime": "2026-12-15T12:30:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4906035,
