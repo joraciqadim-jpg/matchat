@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797357671269,
+  "timestamp": 1797357733725,
   "matches": [
     {
       "matchId": 4789398,
@@ -79,11 +79,11 @@
       "matchEn": "Zamora v Real Betis",
       "matchAr": "زامورا × ريال بيتيس",
       "rawIsoTime": "2026-12-15T18:00:00+00:00",
-      "time": "18:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4906038,
@@ -93,11 +93,11 @@
       "matchEn": "CE Europa v Malaga",
       "matchAr": "سي إي أوروبا × مالقا",
       "rawIsoTime": "2026-12-15T18:00:00+00:00",
-      "time": "18:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4905522,
