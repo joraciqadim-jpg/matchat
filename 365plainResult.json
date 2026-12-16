@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797458292451,
+  "timestamp": 1797458350258,
   "matches": [
     {
       "matchId": 4789400,
@@ -51,8 +51,8 @@
       "matchEn": "Napoli v Fiorentina",
       "matchAr": "نابولي × فيورنتينا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 1 (90+8')",
-      "rawMinute": 98,
+      "time": "1 - 1 (46)",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -429,11 +429,11 @@
       "matchEn": "Mirandes v Deportivo La Coruña",
       "matchAr": "ميرانديس × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 2 (90+9')",
-      "rawMinute": 99,
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4898322,
@@ -443,8 +443,8 @@
       "matchEn": "Sporting CP v Atletico Clube Portugal",
       "matchAr": "سبورتينغ لشبونة × أتلتيكو كلوب البرتغال",
       "rawIsoTime": "2026-12-16T20:45:00+00:00",
-      "time": "2 - 1 (48')",
-      "rawMinute": 48,
+      "time": "2 - 1 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
