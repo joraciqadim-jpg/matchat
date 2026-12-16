@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797436630439,
+  "timestamp": 1797436693005,
   "matches": [
     {
       "matchId": 4789400,
@@ -9,8 +9,8 @@
       "matchEn": "Al Fateh v Al-Kholood",
       "matchAr": "الفتح × الخلود",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "1 - 0 (67')",
-      "rawMinute": 67,
+      "time": "1 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Al Shabab v NEOM",
       "matchAr": "الشباب × نيوم",
       "rawIsoTime": "2026-12-16T14:45:00+00:00",
-      "time": "0 - 1 (51')",
-      "rawMinute": 51,
+      "time": "0 - 1 (52')",
+      "rawMinute": 52,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Al-Adalah v Hajer",
       "matchAr": "العدالة × هجر",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "1 - 0 (70')",
-      "rawMinute": 70,
+      "time": "1 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -219,7 +219,7 @@
       "matchEn": "Mjees v Al Shabab",
       "matchAr": "مجيس × الشباب",
       "rawIsoTime": "2026-12-16T15:10:00+00:00",
-      "time": "0 - 1 (45')",
+      "time": "0 - 1 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
@@ -233,8 +233,8 @@
       "matchEn": "Al Wehda v Al Ula",
       "matchAr": "الوحدة × العلا",
       "rawIsoTime": "2026-12-16T15:15:00+00:00",
-      "time": "0 - 1 (41')",
-      "rawMinute": 41,
+      "time": "0 - 1 (42')",
+      "rawMinute": 42,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
