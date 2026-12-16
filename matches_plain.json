@@ -1,83 +1,6 @@
 {
   "matches": [
     {
-      "tournamentEn": "🛡️ FIFA Intercontinental Cup",
-      "tournamentAr": "🛡️ كأس القارات للأندية",
-      "matchEn": "Paris Saint-Germain (France) v Mamelodi Sundowns (South Africa)",
-      "matchAr": "باريس سان جيرمان (فرنسا) × ماميلودي صنداونز (جنوب أفريقيا)",
-      "time": "16:00",
-      "channels": [
-        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
-        "📺 M6 [Eutelsat 5.0W 12732 V 29500]",
-        "📺 Max Sport 4 [BulgariaSat 1.9E 12303 H 30000]",
-        "📺 M6 [Hotbird 13.0E 10892 H 27500]",
-        "📺 M6 [Astra 19.2E 12168 V 29700]",
-        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
-        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
-        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
-        "📺 SuperSport Kickoff [Eutelsat 36.0E 12341 V 27500]",
-        "📺 SuperSport Máximo 360 [Eutelsat 36.0E 12380 V 27500]",
-        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
-        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
-        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]",
-        "📺 Unite8 Sports 2 [SES 108.3E 11640 H 30000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Fateh v Al-Kholood",
-      "matchAr": "الفتح × الخلود",
-      "time": "14:30",
-      "channels": [
-        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Shabab v Neom",
-      "matchAr": "الشباب × نيوم",
-      "time": "14:45",
-      "channels": [
-        "📺 Thmanyah 2 [Badrsat 26.0E 11919 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
-      "matchEn": "Al-Fayha v Al-Nassr",
-      "matchAr": "الفيحاء × النصر",
-      "time": "16:00",
-      "channels": [
-        "📺 Sport TV 2 [Hispasat 30.0W 12360 H 27500]",
-        "📺 Prima Sport 1 [Thor 0.8W 11900 H 28000]",
-        "📺 Spiler TV 1 [Thor 0.8W 12130 H 28000]",
-        "📺 Strike TV [Thor 0.8W 12245 H 30000]",
-        "📺 Sportitalia HD [Eutelsat 9.0E 12341 V 31400]",
-        "📺 Polsat Sport Premium 2 [Hotbird 13.0E 11117 V 27500]",
-        "📺 NW Sport 1 [Eutelsat 16.0E 12562 H 30000]",
-        "📺 Sport Klub 2 SLO [Eutelsat 16.0E 11387 H 32000]",
-        "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
-        "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
-        "📺 M+ Vamos 2 [Astra 19.2E 10758 V 22000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]",
-        "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]",
-        "📺 Prima Sport 1 [Hellas-Sat 39.0E 12290 V 30000]",
-        "📺 HT Spor [Turksat 42.0E 11837 V 30000]",
-        "📺 Meraj TV [Turkmenlem 52.0E 11221 V 27500]",
-        "📺 Setanta Sports 1 [Turkmenlem 52.0E 11958 H 27500]",
-        "📺 Solhsports [Turkmenlem 52.0E 10845 V 27500]",
-        "📺 Meraj TV [Al-Yah 52.5E 11977 H 27500]",
-        "📺 Persiana Sports 3 [Al-Yah 52.5E 11343 H 27500]",
-        "📺 Varzish TV [Al-Yah 52.5E 11785 H 27500]",
-        "📺 Setanta Sports 1 [KazSat 58.5E 12657 V 45000]",
-        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
-        "📺 True Premier Football 4 [Thaicom 78.5E 11640 H 30000]"
-      ]
-    },
-    {
       "tournamentEn": "🏆 Coppa Italia",
       "tournamentAr": "🏆 كأس إيطاليا",
       "matchEn": "Napoli v Fiorentina",
@@ -292,16 +215,6 @@
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
-      "matchEn": "Arab Contractors v Modern Sport",
-      "matchAr": "المقاولون العرب × مودرن سبورت",
-      "time": "15:00",
-      "channels": [
-        "📺 On Sport 1 [Nilesat 7.0W 11862 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
       "matchEn": "Al Masry v Ghazl El Mahalla",
       "matchAr": "المصري × غزل المحلة",
       "time": "18:00",
@@ -358,16 +271,6 @@
         "📺 ESPN 2 Netherlands [Eutelsat 23.5E 11856 V 29900]",
         "📺 ESPN Netherlands [Eutelsat 23.5E 11739 V 29900]",
         "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Arabia Division 1",
-      "tournamentAr": "🇸🇦 الدوري السعودي - الدرجة 1",
-      "matchEn": "Al-Wehda v Al Ula",
-      "matchAr": "الوحدة × العلا",
-      "time": "15:15",
-      "channels": [
-        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
       ]
     }
   ]
