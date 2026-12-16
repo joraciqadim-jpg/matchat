@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797454390464,
+  "timestamp": 1797454453641,
   "matches": [
     {
       "matchId": 4789400,
@@ -331,11 +331,11 @@
       "matchEn": "HSV Hoek v AZ Alkmaar",
       "matchAr": "إتش إس في هوك × ألكمار",
       "rawIsoTime": "2026-12-16T19:00:00+00:00",
-      "time": "1 - 3 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4886863,
@@ -345,8 +345,8 @@
       "matchEn": "Crystal Palace v Sunderland",
       "matchAr": "كريستال بالاس × سندرلاند",
       "rawIsoTime": "2026-12-16T19:30:00+00:00",
-      "time": "1 - 0 (63')",
-      "rawMinute": 63,
+      "time": "1 - 0 (64')",
+      "rawMinute": 64,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Sporting CP v Atletico Clube Portugal",
       "matchAr": "سبورتينغ لشبونة × أتلتيكو كلوب البرتغال",
       "rawIsoTime": "2026-12-16T20:45:00+00:00",
-      "time": "1 - 0 (10')",
-      "rawMinute": 10,
+      "time": "1 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
