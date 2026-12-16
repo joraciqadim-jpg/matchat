@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797439532438,
+  "timestamp": 1797439573274,
   "matches": [
     {
       "matchId": 4789400,
@@ -37,9 +37,9 @@
       "matchEn": "Al Feiha v Al Nassr",
       "matchAr": "الفيحاء × النصر",
       "rawIsoTime": "2026-12-16T16:00:00+00:00",
-      "time": "0 - 2 (45+1')",
-      "rawMinute": 46,
-      "homeGoals": 0,
+      "time": "1 - 2 (45+2')",
+      "rawMinute": 47,
+      "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
     },
@@ -170,6 +170,20 @@
       "isLive": false
     },
     {
+      "matchId": 4898827,
+      "competitionId": "75",
+      "tournamentEn": "🏆 Portuguese Cup",
+      "tournamentAr": "🏆 كأس البرتغال",
+      "matchEn": "Vianense v Mafra",
+      "matchAr": "فيانينسي × مافرا",
+      "rawIsoTime": "2026-12-16T14:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 120,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4908486,
       "competitionId": "5502",
       "tournamentEn": "🇸🇦 Saudi First Division",
@@ -182,20 +196,6 @@
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": false
-    },
-    {
-      "matchId": 4898827,
-      "competitionId": "75",
-      "tournamentEn": "🏆 Portuguese Cup",
-      "tournamentAr": "🏆 كأس البرتغال",
-      "matchEn": "Vianense v Mafra",
-      "matchAr": "فيانينسي × مافرا",
-      "rawIsoTime": "2026-12-16T14:00:00+00:00",
-      "time": "3 - 5 (120')",
-      "rawMinute": 120,
-      "homeGoals": 3,
-      "awayGoals": 5,
-      "isLive": true
     },
     {
       "matchId": 4896810,
@@ -219,8 +219,8 @@
       "matchEn": "Mjees v Al Shabab",
       "matchAr": "مجيس × الشباب",
       "rawIsoTime": "2026-12-16T15:10:00+00:00",
-      "time": "0 - 1 (75')",
-      "rawMinute": 75,
+      "time": "0 - 1 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Al Wehda v Al Ula",
       "matchAr": "الوحدة × العلا",
       "rawIsoTime": "2026-12-16T15:15:00+00:00",
-      "time": "0 - 2 (70')",
-      "rawMinute": 70,
+      "time": "0 - 2 (71')",
+      "rawMinute": 71,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
