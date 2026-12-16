@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797440590798,
+  "timestamp": 1797440653303,
   "matches": [
     {
       "matchId": 4789400,
@@ -219,11 +219,11 @@
       "matchEn": "Mjees v Al Shabab",
       "matchAr": "مجيس × الشباب",
       "rawIsoTime": "2026-12-16T15:10:00+00:00",
-      "time": "0 - 4 (90')",
+      "time": "0 - 4 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 4,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4908468,
@@ -233,8 +233,8 @@
       "matchEn": "Al Wehda v Al Ula",
       "matchAr": "الوحدة × العلا",
       "rawIsoTime": "2026-12-16T15:15:00+00:00",
-      "time": "0 - 3 (88')",
-      "rawMinute": 88,
+      "time": "0 - 3 (89')",
+      "rawMinute": 89,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
