@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797415261923,
+  "timestamp": 1797420650109,
   "matches": [
     {
       "matchId": 4789400,
@@ -65,11 +65,11 @@
       "matchEn": "Gamba Osaka v Kashiwa Reysol",
       "matchAr": "غامبا أوساكا × كاشيوا ريسول",
       "rawIsoTime": "2026-12-16T10:00:00+00:00",
-      "time": "10:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (69')",
+      "rawMinute": 69,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4750912,
@@ -79,11 +79,11 @@
       "matchEn": "Kashima Antlers v Machida Zelvia",
       "matchAr": "كاشيما أنتلرز × ماتشيدا زيلفيا",
       "rawIsoTime": "2026-12-16T10:00:00+00:00",
-      "time": "10:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (72')",
+      "rawMinute": 72,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4865205,
@@ -93,11 +93,11 @@
       "matchEn": "Chennaiyin v Inter Kashi",
       "matchAr": "تشينايين × إنتر كاشي",
       "rawIsoTime": "2026-12-16T11:30:00+00:00",
-      "time": "11:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908467,
