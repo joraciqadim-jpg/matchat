@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797443720930,
+  "timestamp": 1797443773311,
   "matches": [
     {
       "matchId": 4789400,
@@ -37,11 +37,11 @@
       "matchEn": "Al Feiha v Al Nassr",
       "matchAr": "الفيحاء × النصر",
       "rawIsoTime": "2026-12-16T16:00:00+00:00",
-      "time": "2 - 4 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 4 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 4,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4856829,
@@ -247,8 +247,8 @@
       "matchEn": "GVVV v Feyenoord",
       "matchAr": "جي في في في × فاينورد",
       "rawIsoTime": "2026-12-16T17:45:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
