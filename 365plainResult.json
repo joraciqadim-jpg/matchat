@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797458892804,
+  "timestamp": 1797458950282,
   "matches": [
     {
       "matchId": 4789400,
@@ -51,10 +51,10 @@
       "matchEn": "Napoli v Fiorentina",
       "matchAr": "نابولي × فيورنتينا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "3 - 4 (120')",
+      "time": "4 - 5 (120')",
       "rawMinute": 120,
-      "homeGoals": 3,
-      "awayGoals": 4,
+      "homeGoals": 4,
+      "awayGoals": 5,
       "isLive": true
     },
     {
@@ -443,8 +443,8 @@
       "matchEn": "Sporting CP v Atletico Clube Portugal",
       "matchAr": "سبورتينغ لشبونة × أتلتيكو كلوب البرتغال",
       "rawIsoTime": "2026-12-16T20:45:00+00:00",
-      "time": "4 - 1 (58')",
-      "rawMinute": 58,
+      "time": "4 - 1 (59')",
+      "rawMinute": 59,
       "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
