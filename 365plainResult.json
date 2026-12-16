@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797423031144,
+  "timestamp": 1797423070644,
   "matches": [
     {
       "matchId": 4789400,
@@ -107,11 +107,11 @@
       "matchEn": "Al Anwar v Al Jabalain",
       "matchAr": "الأنوار × الجبلين",
       "rawIsoTime": "2026-12-16T12:10:00+00:00",
-      "time": "12:10",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908480,
