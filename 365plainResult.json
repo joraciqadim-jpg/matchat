@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797431350195,
+  "timestamp": 1797431453713,
   "matches": [
     {
       "matchId": 4789400,
@@ -9,11 +9,11 @@
       "matchEn": "Al Fateh v Al-Kholood",
       "matchAr": "الفتح × الخلود",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "14:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4789394,
@@ -135,8 +135,8 @@
       "matchEn": "Fanja v Al-Nasr Salalah",
       "matchAr": "فنجاء × النصر صلالة",
       "rawIsoTime": "2026-12-16T12:40:00+00:00",
-      "time": "1 - 0 (88')",
-      "rawMinute": 88,
+      "time": "1 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Odisha v Delhi",
       "matchAr": "أوديشا × دلهي",
       "rawIsoTime": "2026-12-16T14:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Vianense v Mafra",
       "matchAr": "فيانينسي × مافرا",
       "rawIsoTime": "2026-12-16T14:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,11 +191,11 @@
       "matchEn": "Al-Adalah v Hajer",
       "matchAr": "العدالة × هجر",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "14:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4896810,
