@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797437230973,
+  "timestamp": 1797437293239,
   "matches": [
     {
       "matchId": 4789400,
@@ -9,8 +9,8 @@
       "matchEn": "Al Fateh v Al-Kholood",
       "matchAr": "الفتح × الخلود",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "1 - 1 (77')",
-      "rawMinute": 77,
+      "time": "1 - 1 (78')",
+      "rawMinute": 78,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Al Shabab v NEOM",
       "matchAr": "الشباب × نيوم",
       "rawIsoTime": "2026-12-16T14:45:00+00:00",
-      "time": "1 - 1 (61')",
-      "rawMinute": 61,
+      "time": "1 - 1 (62')",
+      "rawMinute": 62,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -37,10 +37,10 @@
       "matchEn": "Al Feiha v Al Nassr",
       "matchAr": "الفيحاء × النصر",
       "rawIsoTime": "2026-12-16T16:00:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 1 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -177,8 +177,8 @@
       "matchEn": "Vianense v Mafra",
       "matchAr": "فيانينسي × مافرا",
       "rawIsoTime": "2026-12-16T14:00:00+00:00",
-      "time": "0 - 0 (99')",
-      "rawMinute": 99,
+      "time": "0 - 0 (100')",
+      "rawMinute": 100,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Al-Adalah v Hajer",
       "matchAr": "العدالة × هجر",
       "rawIsoTime": "2026-12-16T14:30:00+00:00",
-      "time": "1 - 0 (80')",
-      "rawMinute": 80,
+      "time": "1 - 0 (82')",
+      "rawMinute": 82,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Al Hussein v Doqarah",
       "matchAr": "الحسين × ذوقرة",
       "rawIsoTime": "2026-12-16T15:00:00+00:00",
-      "time": "2 - 0 (46')",
-      "rawMinute": 46,
+      "time": "2 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
