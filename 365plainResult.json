@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797457750035,
+  "timestamp": 1797457828867,
   "matches": [
     {
       "matchId": 4789400,
@@ -51,8 +51,8 @@
       "matchEn": "Napoli v Fiorentina",
       "matchAr": "نابولي × فيورنتينا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 1 (89')",
-      "rawMinute": 89,
+      "time": "1 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Liverpool v Bournemouth",
       "matchAr": "ليفربول × بورنموث",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "4 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "4 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 4,
       "awayGoals": 2,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Rayo Majadahonda v Osasuna",
       "matchAr": "رايو ماخاداهوندا × أوساسونا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "2 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Sant Andreu v Valencia",
       "matchAr": "سانت أندرو × فالنسيا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 1 (89')",
-      "rawMinute": 89,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -429,10 +429,10 @@
       "matchEn": "Mirandes v Deportivo La Coruña",
       "matchAr": "ميرانديس × ديبورتيفو لاكورونيا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
