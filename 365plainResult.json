@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797424150079,
+  "timestamp": 1797424250448,
   "matches": [
     {
       "matchId": 4789400,
@@ -107,10 +107,10 @@
       "matchEn": "Al Anwar v Al Jabalain",
       "matchAr": "الأنوار × الجبلين",
       "rawIsoTime": "2026-12-16T12:10:00+00:00",
-      "time": "2 - 0 (19')",
-      "rawMinute": 19,
+      "time": "2 - 1 (20')",
+      "rawMinute": 20,
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -121,8 +121,8 @@
       "matchEn": "Al-Jndal v Al Oruba",
       "matchAr": "الجندل × العروبة",
       "rawIsoTime": "2026-12-16T12:25:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
