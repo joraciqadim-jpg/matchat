@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797453932217,
+  "timestamp": 1797453973244,
   "matches": [
     {
       "matchId": 4789400,
@@ -373,8 +373,8 @@
       "matchEn": "PSV Eindhoven v Vitesse",
       "matchAr": "أيندهوفن × فيتيسه",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "0 - 0 (45')",
-      "rawMinute": 45,
+      "time": "0 - 0 (45+1')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Arosa v Atletico Madrid",
       "matchAr": "أروسا × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "0 - 1 (45+1')",
-      "rawMinute": 46,
+      "time": "0 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -401,7 +401,7 @@
       "matchEn": "Rayo Majadahonda v Osasuna",
       "matchAr": "رايو ماخاداهوندا × أوساسونا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "0 - 0 (45')",
+      "time": "0 - 0 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
@@ -415,8 +415,8 @@
       "matchEn": "Sant Andreu v Valencia",
       "matchAr": "سانت أندرو × فالنسيا",
       "rawIsoTime": "2026-12-16T20:00:00+00:00",
-      "time": "1 - 0 (44')",
-      "rawMinute": 44,
+      "time": "1 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Sporting CP v Atletico Clube Portugal",
       "matchAr": "سبورتينغ لشبونة × أتلتيكو كلوب البرتغال",
       "rawIsoTime": "2026-12-16T20:45:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
