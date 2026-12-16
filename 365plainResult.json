@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797450853948,
+  "timestamp": 1797450921075,
   "matches": [
     {
       "matchId": 4789400,
@@ -268,6 +268,20 @@
       "isLive": false
     },
     {
+      "matchId": 4906029,
+      "competitionId": "13",
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Reus Reddis v Real Sociedad",
+      "matchAr": "ريوس ريديس × ريال سوسيداد",
+      "rawIsoTime": "2026-12-16T18:00:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4906036,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -294,20 +308,6 @@
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": false
-    },
-    {
-      "matchId": 4906029,
-      "competitionId": "13",
-      "tournamentEn": "🏆 Spanish Copa del Rey",
-      "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Reus Reddis v Real Sociedad",
-      "matchAr": "ريوس ريديس × ريال سوسيداد",
-      "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "1 - 2 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
     },
     {
       "matchId": 4736435,
@@ -345,8 +345,8 @@
       "matchEn": "Crystal Palace v Sunderland",
       "matchAr": "كريستال بالاس × سندرلاند",
       "rawIsoTime": "2026-12-16T19:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
