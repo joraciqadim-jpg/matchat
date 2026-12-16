@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797450734385,
+  "timestamp": 1797450790894,
   "matches": [
     {
       "matchId": 4789400,
@@ -268,20 +268,6 @@
       "isLive": false
     },
     {
-      "matchId": 4906029,
-      "competitionId": "13",
-      "tournamentEn": "🏆 Spanish Copa del Rey",
-      "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Reus Reddis v Real Sociedad",
-      "matchAr": "ريوس ريديس × ريال سوسيداد",
-      "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "1 - 2 (90+3')",
-      "rawMinute": 93,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4906036,
       "competitionId": "13",
       "tournamentEn": "🏆 Spanish Copa del Rey",
@@ -289,11 +275,11 @@
       "matchEn": "Girona v Alaves",
       "matchAr": "جيرونا × ألافيس",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "0 - 3 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4906051,
@@ -303,10 +289,24 @@
       "matchEn": "Castellon v Albacete",
       "matchAr": "كاستيون × ألباسيتي",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "3 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4906029,
+      "competitionId": "13",
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Reus Reddis v Real Sociedad",
+      "matchAr": "ريوس ريديس × ريال سوسيداد",
+      "rawIsoTime": "2026-12-16T18:00:00+00:00",
+      "time": "1 - 2 (90+4')",
+      "rawMinute": 94,
+      "homeGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -345,8 +345,8 @@
       "matchEn": "Crystal Palace v Sunderland",
       "matchAr": "كريستال بالاس × سندرلاند",
       "rawIsoTime": "2026-12-16T19:30:00+00:00",
-      "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
