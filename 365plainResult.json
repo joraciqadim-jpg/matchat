@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797446173221,
+  "timestamp": 1797446230354,
   "matches": [
     {
       "matchId": 4789400,
@@ -247,8 +247,8 @@
       "matchEn": "GVVV v Feyenoord",
       "matchAr": "جي في في في × فاينورد",
       "rawIsoTime": "2026-12-16T17:45:00+00:00",
-      "time": "0 - 1 (45')",
-      "rawMinute": 45,
+      "time": "0 - 1 (45+1')",
+      "rawMinute": 47,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -261,9 +261,9 @@
       "matchEn": "Maritimo v Lusitania De Lourosa",
       "matchAr": "ماريتيمو × لوسيتانيا دي لوروسا",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "0 - 1 (37')",
-      "rawMinute": 37,
-      "homeGoals": 0,
+      "time": "1 - 1 (38')",
+      "rawMinute": 38,
+      "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
     },
@@ -275,8 +275,8 @@
       "matchEn": "Reus Reddis v Real Sociedad",
       "matchAr": "ريوس ريديس × ريال سوسيداد",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "1 - 0 (33')",
-      "rawMinute": 33,
+      "time": "1 - 0 (34')",
+      "rawMinute": 34,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Girona v Alaves",
       "matchAr": "جيرونا × ألافيس",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "0 - 1 (34')",
-      "rawMinute": 34,
+      "time": "0 - 1 (35')",
+      "rawMinute": 35,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Castellon v Albacete",
       "matchAr": "كاستيون × ألباسيتي",
       "rawIsoTime": "2026-12-16T18:00:00+00:00",
-      "time": "1 - 1 (34')",
-      "rawMinute": 34,
+      "time": "1 - 1 (35')",
+      "rawMinute": 35,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
