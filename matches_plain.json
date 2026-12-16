@@ -1,140 +1,435 @@
 {
   "matches": [
     {
-      "tournamentEn": "🏆 Coppa Italia",
-      "tournamentAr": "🏆 كأس إيطاليا",
-      "matchEn": "Bologna v Palermo",
-      "matchAr": "بولونيا × باليرمو",
-      "time": "20:00",
+      "tournamentEn": "🛡️ FIFA Intercontinental Cup",
+      "tournamentAr": "🛡️ كأس القارات للأندية",
+      "matchEn": "Paris Saint-Germain (France) v Mamelodi Sundowns (South Africa)",
+      "matchAr": "باريس سان جيرمان (فرنسا) × ماميلودي صنداونز (جنوب أفريقيا)",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
+        "📺 M6 [Eutelsat 5.0W 12732 V 29500]",
+        "📺 Max Sport 4 [BulgariaSat 1.9E 12303 H 30000]",
+        "📺 M6 [Hotbird 13.0E 10892 H 27500]",
+        "📺 M6 [Astra 19.2E 12168 V 29700]",
+        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
+        "📺 Al Kass Five [Badrsat 26.0E 10770 H 27500]",
+        "📺 SuperSport Kickoff [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Máximo 360 [Eutelsat 36.0E 12380 V 27500]",
+        "📺 Unite8 Sports 2 [SES 108.3E 11640 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
+      "matchEn": "Al-Fateh v Al-Kholood",
+      "matchAr": "الفتح × الخلود",
+      "time": "14:30",
+      "channels": [
+        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
+      "matchEn": "Al-Shabab v Neom",
+      "matchAr": "الشباب × نيوم",
+      "time": "14:45",
+      "channels": [
+        "📺 Thmanyah 2 [Badrsat 26.0E 11919 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 الدوري السعودي للمحترفين",
+      "matchEn": "Al-Fayha v Al-Nassr",
+      "matchAr": "الفيحاء × النصر",
+      "time": "16:00",
       "channels": [
         "📺 Sport TV 2 [Hispasat 30.0W 12360 H 27500]",
+        "📺 Prima Sport 1 [Thor 0.8W 11900 H 28000]",
+        "📺 Spiler TV 1 [Thor 0.8W 12130 H 28000]",
+        "📺 Strike TV [Thor 0.8W 12245 H 30000]",
+        "📺 Sportitalia HD [Eutelsat 9.0E 12341 V 31400]",
+        "📺 Polsat Sport Premium 2 [Hotbird 13.0E 11117 V 27500]",
+        "📺 NW Sport 1 [Eutelsat 16.0E 12562 H 30000]",
+        "📺 Sport Klub 2 SLO [Eutelsat 16.0E 11387 H 32000]",
+        "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]",
+        "📺 M+ Vamos 2 [Astra 19.2E 10758 V 22000]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]",
+        "📺 ESPN South Africa [Eutelsat 36.0E 12476 H 27500]",
+        "📺 Prima Sport 1 [Hellas-Sat 39.0E 12290 V 30000]",
+        "📺 HT Spor [Turksat 42.0E 11837 V 30000]",
+        "📺 Setanta Sports 1 [Turkmenlem 52.0E 11958 H 27500]",
+        "📺 Setanta Sports 1 [KazSat 58.5E 12657 V 45000]",
+        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
+        "📺 True Premier Football 4 [Thaicom 78.5E 11640 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Coppa Italia",
+      "tournamentAr": "🏆 كأس إيطاليا",
+      "matchEn": "Napoli v Fiorentina",
+      "matchAr": "نابولي × فيورنتينا",
+      "time": "20:00",
+      "channels": [
+        "📺 Sport TV 4 [Hispasat 30.0W 12360 H 27500]",
         "📺 MBC Action [Nilesat 7.0W 11471 V 27500]",
-        "📺 Sport 3 [Eutelsat 4.0W 11259 V 30000]",
+        "📺 Sport 6 [Amos 4.0W 11259 V 30000]",
         "📺 Kanal 1 Sport [Thor 0.8W 12456 V 30000]",
         "📺 Sport 1 CZE [Thor 0.8W 12149 V 30000]",
         "📺 Arena 4 [Thor 0.8W 12265 V 28000]",
         "📺 Max Sport 3 [BulgariaSat 1.9E 12303 H 30000]",
         "📺 Italia 1 [Hotbird 13.0E 11432 V 29900]",
         "📺 Nova Sports 1 [Hotbird 13.0E 11804 V 30000]",
-        "📺 Polsat Sport 2 [Hotbird 13.0E 12265 V 27500]",
-        "📺 Polsat Sport Extra 1 [Hotbird 13.0E 12265 V 27500]",
+        "📺 Polsat Sport 3 [Hotbird 13.0E 12284 H 27500]",
         "📺 Arena Premium 2 BIH [Eutelsat 16.0E 11595 V 30000]",
-        "📺 Arena Premium 5 SRB [Eutelsat 16.0E 11429 V 28330]",
-        "📺 Arena Sport 1x2 [Eutelsat 16.0E 11366 V 30000]",
+        "📺 Arena Premium 4 SRB [Eutelsat 16.0E 11366 V 30000]",
         "📺 Arena Sport 3 HRV [Eutelsat 16.0E 11512 H 30000]",
         "📺 Kanal 1 Sport [Eutelsat 16.0E 11055 V 27500]",
         "📺 Sport 1 CZE [Eutelsat 16.0E 11055 V 27500]",
         "📺 Tring Sport 1 [Eutelsat 16.0E 10804 H 29950]",
         "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
         "📺 DAZN 1 SPA [Astra 19.2E 10788 V 22000]",
-        "📺 Arena Sport 1x2 [Astra 23.5E 12402 V 30000]",
-        "📺 Kanal 1 Sport [Astra 23.5E 12012 V 29900]",
-        "📺 Sport 1 CZE [Astra 23.5E 12070 H 27500]",
-        "📺 Megogo Sport [Astra 23.5E 12285 V 30000]",
-        "📺 Ziggo Sport [Astra 23.5E 12129 V 29900]",
-        "📺 Ziggo Sport 2 [Astra 23.5E 12129 V 29900]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 Sport 1 CZE [Eutelsat 23.5E 12070 H 27500]",
+        "📺 Megogo Sport [Eutelsat 23.5E 12285 V 30000]",
         "📺 MBC Action [Badrsat 26.0E 11270 V 27500]",
+        "📺 Premier Sports 2 [Astra 28.2E 12188 H 27500]",
         "📺 TRT Spor [Turksat 42.0E 11054 V 30000]",
+        "📺 QazSport [KazSat 58.5E 12657 V 45000]",
         "📺 True Premier Football 3 [Thaicom 78.5E 11640 H 30000]",
         "📺 Match! Futbol 1 [Eutelsat 80.0E 11044 V 45000]",
-        "📺 Unite8 Sports 1 [SES 108.3E 11640 H 30000]"
+        "📺 Match! TV [Eutelsat 80.0E 11044 V 45000]"
       ]
     },
     {
       "tournamentEn": "🏆 English EFL Cup",
       "tournamentAr": "🏆 كأس رابطة الأندية الإنجليزية",
-      "matchEn": "Manchester City v Bradford",
-      "matchAr": "مانشستر سيتي × برادفورد",
+      "matchEn": "Crystal Palace v Sunderland",
+      "matchAr": "كريستال بالاس × سندرلاند",
+      "time": "19:30",
+      "channels": [
+        "📺 Sport TV 6 [Hispasat 30.0W 12360 H 27500]",
+        "📺 Bein Sport 3 [Nilesat 7.0W 12245 V 27500]",
+        "📺 Sport 3 [Amos 4.0W 11259 V 30000]",
+        "📺 Digi Sport 4 [Thor 0.8W 12687 H 27500]",
+        "📺 Nova Sport 3 CZ [Thor 0.8W 12245 H 30000]",
+        "📺 V Sport 2 [Thor 0.8W 10809 V 25000]",
+        "📺 V Sport Football [Thor 0.8W 10809 V 25000]",
+        "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
+        "📺 Diema Sport [Hotbird 13.0E 12673 V 30000]",
+        "📺 Diema Sport 3 [Hotbird 13.0E 12673 V 30000]",
+        "📺 TVP Sport [Hotbird 13.0E 11449 H 27500]",
+        "📺 Arena Premium 4 BIH [Eutelsat 16.0E 11471 H 30000]",
+        "📺 Arena Premium 5 SRB [Eutelsat 16.0E 11429 V 28330]",
+        "📺 Arena Sport 6 HRV [Eutelsat 16.0E 11554 V 30000]",
+        "📺 Super Sport 3 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 Sky Sport Mix Ger [Astra 19.2E 11758 H 27500]",
+        "📺 Nova Sport 3 CZ [Eutelsat 23.5E 11934 V 29900]",
+        "📺 Bein Sport 3 [Badrsat 26.0E 10810 H 27500]",
+        "📺 SuperSport Football [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
+        "📺 Setanta Sports 2 [Turkmenlem 52.0E 10846 H 30000]",
+        "📺 Setanta Sports 2 [KazSat 58.5E 12657 V 45000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 English EFL Cup",
+      "tournamentAr": "🏆 كأس رابطة الأندية الإنجليزية",
+      "matchEn": "Liverpool v Bournemouth",
+      "matchAr": "ليفربول × بورنموث",
       "time": "20:00",
       "channels": [
-        "📺 Sport TV 1 [Hispasat 30.0W 12360 H 27500]",
-        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
-        "📺 Sport 2 [Eutelsat 4.0W 11259 V 30000]",
+        "📺 Sport TV 3 [Hispasat 30.0W 12360 H 27500]",
+        "📺 Bein Sport 2 [Nilesat 7.0W 11013 H 27500]",
+        "📺 Sport 2 [Amos 4.0W 11259 V 30000]",
         "📺 Nova Sport 1 CZ [Thor 0.8W 12456 V 30000]",
-        "📺 Digi Sport 2 [Thor 0.8W 11823 H 30000]",
+        "📺 Digi Sport 1 [Thor 0.8W 11823 H 30000]",
         "📺 Match 4 [Thor 0.8W 12188 V 28000]",
+        "📺 V Sport 1 [Thor 0.8W 10809 H 25000]",
         "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
         "📺 Diema Sport 2 [Hotbird 13.0E 12673 V 30000]",
+        "📺 Diema Sport 3 [Hotbird 13.0E 12673 V 30000]",
+        "📺 TVP Sport [Hotbird 13.0E 11449 H 27500]",
         "📺 Arena Premium 1 BIH [Eutelsat 16.0E 11595 V 30000]",
-        "📺 Arena Premium 1 SLO [Eutelsat 16.0E 11678 V 30000]",
-        "📺 Arena Premium 4 SRB [Eutelsat 16.0E 11366 V 30000]",
-        "📺 Arena Sport 2 HRV [Eutelsat 16.0E 11554 V 30000]",
+        "📺 Arena Premium 3 SRB [Eutelsat 16.0E 10721 H 30000]",
+        "📺 Arena Sport 1 HRV [Eutelsat 16.0E 11678 H 30000]",
+        "📺 Arena Sport 1 SLO [Eutelsat 16.0E 11678 V 30000]",
         "📺 Nova Sport 1 CZ [Eutelsat 16.0E 11055 V 27500]",
-        "📺 Super Sport 3 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
         "📺 Sky Sport Premier League [Astra 19.2E 12032 H 27500]",
         "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
-        "📺 Nova Sport 1 CZ [Astra 23.5E 12266 H 29900]",
-        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
-        "📺 BeIn Sports English 1 [Badrsat 26.0E 10850 V 27500]",
-        "📺 TV 3 [Badrsat 26.0E 11881 H 27500]",
+        "📺 Nova Sport 1 CZ [Eutelsat 23.5E 12266 H 29900]",
+        "📺 Bein Sport 2 [Badrsat 26.0E 10810 H 27500]",
+        "📺 BBC One Northern Ireland [Astra 28.2E 10847 V 23000]",
         "📺 Sky Sports Football [Astra 28.2E 12012 V 27500]",
         "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
-        "📺 Sporty TV [Eutelsat 36.0E 12265 V 27500]",
+        "📺 SuperSport Grandstand [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Máximo 2 [Eutelsat 36.0E 12169 H 27500]",
         "📺 SuperSport Premier League [Eutelsat 36.0E 12169 H 27500]",
-        "📺 TV 3 [Eutelsat 40.0E 11640 H 30000]",
         "📺 Setanta Sports 1 [Turkmenlem 52.0E 11958 H 27500]",
-        "📺 Persiana Sports 2 [Al-Yah 52.5E 11343 H 27500]",
         "📺 Setanta Sports 1 [KazSat 58.5E 12657 V 45000]",
-        "📺 TV 3 [Thaicom 78.5E 11640 H 30000]"
+        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]"
       ]
     },
     {
       "tournamentEn": "🏆 Spanish Copa del Rey",
       "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Antequera v Villarreal",
-      "matchAr": "أنتيكيرا × فياريال",
-      "time": "20:00",
+      "matchEn": "Castellón v Albacete",
+      "matchAr": "كاستيون × ألباسيتي",
+      "time": "18:00",
       "channels": [
-        "📺 Sky Sport Arena [Hotbird 13.0E 11996 V 29900]",
-        "📺 M+ Liga de Campeones [Astra 19.2E 11259 V 22000]"
+        "📺 M+ LaLiga 4 [Astra 19.2E 11127 V 22000]"
       ]
     },
     {
       "tournamentEn": "🏆 Spanish Copa del Rey",
       "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Cartagena v Sevilla",
-      "matchAr": "قرطاجنة × إشبيلية",
-      "time": "20:00",
+      "matchEn": "Girona v Alavés",
+      "matchAr": "جيرونا × ألافيس",
+      "time": "18:00",
       "channels": [
-        "📺 Eleven Sports 2 [Hotbird 13.0E 10796 V 27500]",
+        "📺 Sport 4 [Amos 4.0W 11259 V 30000]",
+        "📺 Sport 2 HD HUN [Thor 0.8W 12111 V 30000]",
         "📺 Arena Sport 8 HRV [Eutelsat 16.0E 11554 V 30000]",
-        "📺 LaLiga TV Bar [Astra 19.2E 10818 V 22000]",
-        "📺 M+ LaLiga [Astra 19.2E 10818 V 22000]"
+        "📺 M+ Liga de Campeones 2 [Astra 19.2E 10758 V 22000]"
       ]
     },
     {
       "tournamentEn": "🏆 Spanish Copa del Rey",
       "tournamentAr": "🏆 كأس ملك إسبانيا",
-      "matchEn": "Real Zaragoza v Barcelona",
-      "matchAr": "ريال سرقسطة × برشلونة",
+      "matchEn": "Reus v Real Sociedad",
+      "matchAr": "ريوس × ريال سوسيداد",
+      "time": "18:00",
+      "channels": [
+        "📺 Digi Sport 2 [Thor 0.8W 11823 H 30000]",
+        "📺 Prima Sport 2 [Thor 0.8W 12723 H 27500]",
+        "📺 Eleven Sports 2 [Hotbird 13.0E 10796 V 27500]",
+        "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
+        "📺 LaLiga TV Bar [Astra 19.2E 10818 V 22000]",
+        "📺 Prima Sport 2 [Hellas-Sat 39.0E 12290 V 30000]",
+        "📺 Match! Futbol 3 [Eutelsat 80.0E 11044 V 45000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Arosa v Atlético Madrid",
+      "matchAr": "أروسا × أتلتيكو مدريد",
       "time": "20:00",
       "channels": [
-        "📺 La 1 UHD [Hispasat 30.0W 12580 V 16900]",
-        "📺 TVE La 1 [Hispasat 30.0W 12631 V 30000]",
-        "📺 Sport 4 [Eutelsat 4.0W 11259 V 30000]",
-        "📺 Digi Sport 1 [Thor 0.8W 11823 H 30000]",
+        "📺 Sport 4 [Amos 4.0W 11259 V 30000]",
+        "📺 Digi Sport 2 [Thor 0.8W 11823 H 30000]",
         "📺 Prima Sport 1 [Thor 0.8W 11900 H 28000]",
         "📺 Sport 2 HD HUN [Thor 0.8W 12111 V 30000]",
         "📺 Max Sport 4 [BulgariaSat 1.9E 12303 H 30000]",
         "📺 Eleven Sports 1 [Hotbird 13.0E 10796 V 27500]",
         "📺 Eleven Sports 1 4K [Hotbird 13.0E 11117 V 27500]",
-        "📺 Arena Premium 3 BIH [Eutelsat 16.0E 11231 V 42000]",
-        "📺 Arena Premium 5 SRB [Eutelsat 16.0E 11429 V 28330]",
-        "📺 Arena Sport 1 SLO [Eutelsat 16.0E 11678 V 30000]",
-        "📺 Arena Sport 6 HRV [Eutelsat 16.0E 11554 V 30000]",
-        "📺 Super Sport 2 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 Arena Sport 7 HRV [Eutelsat 16.0E 11595 H 30000]",
+        "📺 Super Sport 1 [Eutelsat 16.0E 10845 H 30000]",
         "📺 DAZN 1 GER [Astra 19.2E 12382 H 27500]",
-        "📺 La 1 UHD [Astra 19.2E 10729 V 23500]",
-        "📺 TVE La 1 [Astra 19.2E 11038 V 22000]",
-        "📺 IRIB Varzesh [Badrsat 26.0E 11881 H 27500]",
+        "📺 LaLiga TV Bar [Astra 19.2E 10818 V 22000]",
+        "📺 M+ LaLiga [Astra 19.2E 10818 V 22000]",
+        "📺 Ziggo Sport 2 [Eutelsat 23.5E 12129 V 29900]",
         "📺 Premier Sports 1 [Astra 28.2E 12188 H 27500]",
         "📺 Premier Sports 1 UK [Astra 28.2E 11671 H 23000]",
         "📺 Prima Sport 1 [Hellas-Sat 39.0E 12290 V 30000]",
-        "📺 IRIB Varzesh [Eutelsat 40.0E 11640 H 30000]",
-        "📺 HT Spor [Turksat 42.0E 11837 V 30000]",
-        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]",
-        "📺 IRIB Varzesh [Thaicom 78.5E 11640 H 30000]",
         "📺 Match! Futbol 2 [Eutelsat 80.0E 11044 V 45000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Mirandés v Deportivo La Coruña",
+      "matchAr": "ميرانديس × ديبورتيفو لاكورونيا",
+      "time": "20:00",
+      "channels": [
+        "📺 Sport 2 HD HUN [Thor 0.8W 12111 V 30000]",
+        "📺 Arena Sport 8 HRV [Eutelsat 16.0E 11554 V 30000]",
+        "📺 M+ LaLiga 3 [Astra 19.2E 10758 V 22000]",
+        "📺 Ziggo Sport [Eutelsat 23.5E 12129 V 29900]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Rayo Majadahonda v Osasuna",
+      "matchAr": "رايو ماخاداهوندا × أوساسونا",
+      "time": "20:00",
+      "channels": [
+        "📺 M+ Liga de Campeones 3 [Astra 19.2E 10758 V 22000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Spanish Copa del Rey",
+      "tournamentAr": "🏆 كأس ملك إسبانيا",
+      "matchEn": "Sant Andreu v Valencia",
+      "matchAr": "سانت أندريو × فالنسيا",
+      "time": "20:00",
+      "channels": [
+        "📺 M+ LaLiga 2 [Astra 19.2E 10818 V 22000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇪🇬 Egyptian Premier League",
+      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "matchEn": "Arab Contractors v Modern Sport",
+      "matchAr": "المقاولون العرب × مودرن سبورت",
+      "time": "15:00",
+      "channels": [
+        "📺 On Sport 1 [Nilesat 7.0W 11862 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇪🇬 Egyptian Premier League",
+      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "matchEn": "Al Masry v Ghazl El Mahalla",
+      "matchAr": "المصري × غزل المحلة",
+      "time": "18:00",
+      "channels": [
+        "📺 On Sport 1 [Nilesat 7.0W 11862 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇪🇬 Egyptian Premier League",
+      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "matchEn": "El Sharkia ENPPI v El Gaish",
+      "matchAr": "الشرقية إنبي × طلائع الجيش",
+      "time": "18:00",
+      "channels": [
+        "📺 On Sport MAX [Nilesat 7.0W 11977 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Netherlands KNVB Cup",
+      "tournamentAr": "🏆 كأس هولندا",
+      "matchEn": "GVVV v Feyenoord",
+      "matchAr": "جي في في في × فينورد",
+      "time": "17:45",
+      "channels": [
+        "📺 DAZN 1 POR [Hispasat 30.0W 12399 H 27500]",
+        "📺 Dubai Sports 1 [Nilesat 7.0W 12418 H 30000]",
+        "📺 Sport 6 [Amos 4.0W 11259 V 30000]",
+        "📺 Kanal 1 Sport [Thor 0.8W 12456 V 30000]",
+        "📺 Polsat Sport Premium 1 [Hotbird 13.0E 11117 V 27500]",
+        "📺 Kanal 1 Sport [Eutelsat 16.0E 11055 V 27500]",
+        "📺 Super Sport 5 [Eutelsat 16.0E 10804 H 29950]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 ESPN 2 Netherlands [Eutelsat 23.5E 11856 V 29900]",
+        "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🏆 Netherlands KNVB Cup",
+      "tournamentAr": "🏆 كأس هولندا",
+      "matchEn": "PSV Eindhoven v Vitesse",
+      "matchAr": "أيندهوفن × فيتيسه",
+      "time": "20:00",
+      "channels": [
+        "📺 DAZN 1 POR [Hispasat 30.0W 12399 H 27500]",
+        "📺 Dubai Sports 1 [Nilesat 7.0W 12418 H 30000]",
+        "📺 Kanal 1 Sport [Thor 0.8W 12456 V 30000]",
+        "📺 Polsat Sport Premium 1 [Hotbird 13.0E 11117 V 27500]",
+        "📺 Kanal 1 Sport [Eutelsat 16.0E 11055 V 27500]",
+        "📺 Sport Klub 2 SLO [Eutelsat 16.0E 11387 H 32000]",
+        "📺 Sport Klub 3 HRV [Eutelsat 16.0E 11387 H 32000]",
+        "📺 Super Sport 4 [Eutelsat 16.0E 10845 H 30000]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Kanal 1 Sport [Eutelsat 23.5E 12012 V 29900]",
+        "📺 ESPN 2 Netherlands [Eutelsat 23.5E 11856 V 29900]",
+        "📺 ESPN Netherlands [Eutelsat 23.5E 11739 V 29900]",
+        "📺 Dubai Sports 1 [Badrsat 26.0E 12130 V 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Arabia Division 1",
+      "tournamentAr": "🇸🇦 الدوري السعودي - الدرجة 1",
+      "matchEn": "Al-Anwar v Al-Jabalain",
+      "matchAr": "الأنوار × الجبلين",
+      "time": "12:10",
+      "channels": [
+        "📺 Thmanyah 1 [Badrsat 26.0E 11919 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Arabia Division 1",
+      "tournamentAr": "🇸🇦 الدوري السعودي - الدرجة 1",
+      "matchEn": "Al-Jandal v Al Orobah",
+      "matchAr": "الجندل × العروبة",
+      "time": "12:25",
+      "channels": [
+        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Arabia Division 1",
+      "tournamentAr": "🇸🇦 الدوري السعودي - الدرجة 1",
+      "matchEn": "Al-Wehda v Al Ula",
+      "matchAr": "الوحدة × العلا",
+      "time": "15:15",
+      "channels": [
+        "📺 Thmanyah 3 [Badrsat 26.0E 11919 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇺🇸 USA NBA",
+      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
+      "matchEn": "Cavaliers v SanAntonio Spurs",
+      "matchAr": "كافالييرز × سان أنتونيو سبيرز",
+      "time": "01:00",
+      "channels": [
+        "📺 Sport TV 1 [Hispasat 30.0W 12360 H 27500]",
+        "📺 Bein Sport 1 [Nilesat 7.0W 11013 H 27500]",
+        "📺 5 Sport [Amos 4.0W 11259 V 30000]",
+        "📺 Nova Sport 6 CZ [Thor 0.8W 12527 H 28800]",
+        "📺 Sport 1 HD HUN [Thor 0.8W 12034 V 30000]",
+        "📺 Go 3 Sport 1 [Astra 4.8E 11938 V 27500]",
+        "📺 Diema Sport 3 [Hotbird 13.0E 12673 V 30000]",
+        "📺 Eurosport 3 [Hotbird 13.0E 12015 H 27500]",
+        "📺 Sky Sport Basket [Hotbird 13.0E 11843 V 29900]",
+        "📺 Sky Sport Uno [Hotbird 13.0E 11958 V 27500]",
+        "📺 Arena Premium 1 SRB [Eutelsat 16.0E 11366 V 30000]",
+        "📺 Sport Klub 1 HRV [Eutelsat 16.0E 11471 H 30000]",
+        "📺 Sport Klub 1 SLO [Eutelsat 16.0E 11471 H 30000]",
+        "📺 BeIn Sports 1 France [Astra 19.2E 12168 V 29700]",
+        "📺 Sky Sport 1 [Astra 19.2E 11914 H 27500]",
+        "📺 Sky Sport Mix Ger [Astra 19.2E 11758 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Nova Sport 6 CZ [Eutelsat 23.5E 12090 V 29900]",
+        "📺 ESPN Netherlands [Eutelsat 23.5E 11739 V 29900]",
+        "📺 Bein Sport 1 [Badrsat 26.0E 10810 H 27500]",
+        "📺 BeIn Sports English 1 [Badrsat 26.0E 10850 V 27500]",
+        "📺 BeIn Sports French 1 [Badrsat 26.0E 11390 V 27500]",
+        "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
+        "📺 SuperSport Action [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Grandstand [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
+        "📺 S Sport [Turksat 42.0E 11853 H 25000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇺🇸 USA NBA",
+      "tournamentAr": "🇺🇸 الدوري الأميركي لكرة السلة",
+      "matchEn": "Trail Blazers v Denver Nuggets",
+      "matchAr": "ترايل بلايزرز × دنفر ناغتس",
+      "time": "04:00",
+      "channels": [
+        "📺 Bein Sport 8 [Nilesat 7.0W 11054 H 27500]",
+        "📺 5 Sport [Amos 4.0W 11259 V 30000]",
+        "📺 Eurosport 3 [Hotbird 13.0E 12015 H 27500]",
+        "📺 Sky Sport Mix Ger [Astra 19.2E 11758 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Bein Sport 8 [Badrsat 26.0E 10810 V 27500]",
+        "📺 BeIn Sports English 1 [Badrsat 26.0E 10850 V 27500]",
+        "📺 BeIn Sports French 1 [Badrsat 26.0E 11390 V 27500]",
+        "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
+        "📺 SuperSport Action [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Grandstand [Eutelsat 36.0E 12341 V 27500]",
+        "📺 SuperSport Máximo 1 [Eutelsat 36.0E 12169 H 27500]",
+        "📺 Persiana Sports 1 [Al-Yah 52.5E 11343 H 27500]"
       ]
     }
   ]
