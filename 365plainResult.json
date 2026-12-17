@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797512053737,
+  "timestamp": 1797512121656,
   "matches": [
     {
       "matchId": 4828834,
@@ -282,6 +282,20 @@
       "isLive": false
     },
     {
+      "matchId": 4921273,
+      "competitionId": "7181",
+      "tournamentEn": "🏆 FA Iraqi Cup",
+      "tournamentAr": "🏆 كأس الاتحاد العراقي",
+      "matchEn": "Zakho v Al Hudod",
+      "matchAr": "زاخو × الحدود",
+      "rawIsoTime": "2026-12-17T12:45:00+00:00",
+      "time": "12:45",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
       "matchId": 4921271,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -303,25 +317,11 @@
       "matchEn": "Mumbai City v Mohun Bagan",
       "matchAr": "مومباي سيتي × موهون باغان",
       "rawIsoTime": "2026-12-17T11:30:00+00:00",
-      "time": "2 - 2 (67')",
-      "rawMinute": 67,
+      "time": "2 - 2 (68')",
+      "rawMinute": 68,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
-    },
-    {
-      "matchId": 4921273,
-      "competitionId": "7181",
-      "tournamentEn": "🏆 FA Iraqi Cup",
-      "tournamentAr": "🏆 كأس الاتحاد العراقي",
-      "matchEn": "Zakho v Al Hudod",
-      "matchAr": "زاخو × الحدود",
-      "rawIsoTime": "2026-12-17T12:45:00+00:00",
-      "time": "12:45",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
     },
     {
       "matchId": 4906078,
@@ -331,8 +331,8 @@
       "matchEn": "Al Nahda v Sohar",
       "matchAr": "النهضة × صحار",
       "rawIsoTime": "2026-12-17T12:50:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
