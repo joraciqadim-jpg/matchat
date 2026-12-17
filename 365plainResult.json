@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797520150821,
+  "timestamp": 1797520229783,
   "matches": [
     {
       "matchId": 4828834,
@@ -261,10 +261,10 @@
       "matchEn": "Al Riyadh v Ittihad Jeddah",
       "matchAr": "الرياض × اتحاد جدة",
       "rawIsoTime": "2026-12-17T14:45:00+00:00",
-      "time": "0 - 2 (24')",
-      "rawMinute": 24,
+      "time": "0 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
-      "awayGoals": 2,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -359,8 +359,8 @@
       "matchEn": "Bengaluru v East Bengal",
       "matchAr": "بنغالورو × إيست بنغال",
       "rawIsoTime": "2026-12-17T14:00:00+00:00",
-      "time": "2 - 3 (50')",
-      "rawMinute": 50,
+      "time": "2 - 3 (51')",
+      "rawMinute": 51,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
@@ -387,11 +387,11 @@
       "matchEn": "Al Seeb v Oman",
       "matchAr": "السيب × عُمان",
       "rawIsoTime": "2026-12-17T15:10:00+00:00",
-      "time": "15:10",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4923406,
