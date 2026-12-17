@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797540852791,
+  "timestamp": 1797540921171,
   "matches": [
     {
       "matchId": 4828834,
@@ -107,8 +107,8 @@
       "matchEn": "Kauno Zalgiris (Lithuania) v Freiburg (Germany)",
       "matchAr": "كاوناس زالغريس (ليتوانيا) × فرايبورغ (ألمانيا)",
       "rawIsoTime": "2026-12-17T20:00:00+00:00",
-      "time": "0 - 2 (45+9')",
-      "rawMinute": 54,
+      "time": "0 - 2 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -527,11 +527,11 @@
       "matchEn": "Leiria v Porto",
       "matchAr": "ليريا × بورتو",
       "rawIsoTime": "2026-12-17T19:00:00+00:00",
-      "time": "0 - 2 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4887227,
@@ -583,10 +583,10 @@
       "matchEn": "Benfica v Tondela",
       "matchAr": "بنفيكا × تونديلا",
       "rawIsoTime": "2026-12-17T20:45:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 1 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     }
   ]
