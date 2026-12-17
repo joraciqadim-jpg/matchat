@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797511829422,
+  "timestamp": 1797511870299,
   "matches": [
     {
       "matchId": 4828834,
@@ -289,8 +289,8 @@
       "matchEn": "Al Shorta v Amanat Baghdad",
       "matchAr": "الشرطة × أمانة بغداد",
       "rawIsoTime": "2026-12-17T11:00:00+00:00",
-      "time": "2 - 1 (89')",
-      "rawMinute": 89,
+      "time": "2 - 1 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -331,11 +331,11 @@
       "matchEn": "Al Nahda v Sohar",
       "matchAr": "النهضة × صحار",
       "rawIsoTime": "2026-12-17T12:50:00+00:00",
-      "time": "12:50",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4921801,
