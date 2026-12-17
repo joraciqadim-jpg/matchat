@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797519321670,
+  "timestamp": 1797519373195,
   "matches": [
     {
       "matchId": 4828834,
@@ -261,10 +261,10 @@
       "matchEn": "Al Riyadh v Ittihad Jeddah",
       "matchAr": "الرياض × اتحاد جدة",
       "rawIsoTime": "2026-12-17T14:45:00+00:00",
-      "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "time": "0 - 1 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -373,8 +373,8 @@
       "matchEn": "Duhok v Najaf",
       "matchAr": "دهوك × النجف",
       "rawIsoTime": "2026-12-17T14:15:00+00:00",
-      "time": "2 - 1 (41')",
-      "rawMinute": 41,
+      "time": "2 - 1 (42')",
+      "rawMinute": 42,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
