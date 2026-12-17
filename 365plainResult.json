@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797544520816,
+  "timestamp": 1797544572651,
   "matches": [
     {
       "matchId": 4828834,
@@ -82,6 +82,20 @@
       "time": "0 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4828842,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Jablonec (Czech Republic) v Iberia 1999 (Georgia)",
+      "matchAr": "يابلونيتس (التشيك) × إيبيريا 1999 (جورجيا)",
+      "rawIsoTime": "2026-12-17T20:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": false
     },
@@ -198,6 +212,20 @@
       "isLive": false
     },
     {
+      "matchId": 4828851,
+      "competitionId": "7685",
+      "tournamentEn": "🛡️ UEFA Conference League",
+      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
+      "matchEn": "Ajax (Netherlands) v Getafe (Spain)",
+      "matchAr": "أياكس (هولندا) × خيتافي (إسبانيا)",
+      "rawIsoTime": "2026-12-17T20:00:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4828839,
       "competitionId": "7685",
       "tournamentEn": "🛡️ UEFA Conference League",
@@ -205,8 +233,8 @@
       "matchEn": "KAA Gent (Belgium) v Brann (Norway)",
       "matchAr": "جنت (بلجيكا) × بران (النرويج)",
       "rawIsoTime": "2026-12-17T20:00:00+00:00",
-      "time": "2 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -219,37 +247,9 @@
       "matchEn": "Kauno Zalgiris (Lithuania) v Freiburg (Germany)",
       "matchAr": "كاوناس زالغريس (ليتوانيا) × فرايبورغ (ألمانيا)",
       "rawIsoTime": "2026-12-17T20:00:00+00:00",
-      "time": "0 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4828842,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Jablonec (Czech Republic) v Iberia 1999 (Georgia)",
-      "matchAr": "يابلونيتس (التشيك) × إيبيريا 1999 (جورجيا)",
-      "rawIsoTime": "2026-12-17T20:00:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4828851,
-      "competitionId": "7685",
-      "tournamentEn": "🛡️ UEFA Conference League",
-      "tournamentAr": "🛡️ دوري المؤتمر الأوروبي",
-      "matchEn": "Ajax (Netherlands) v Getafe (Spain)",
-      "matchAr": "أياكس (هولندا) × خيتافي (إسبانيا)",
-      "rawIsoTime": "2026-12-17T20:00:00+00:00",
-      "time": "1 - 2 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
     },
@@ -583,8 +583,8 @@
       "matchEn": "Benfica v Tondela",
       "matchAr": "بنفيكا × تونديلا",
       "rawIsoTime": "2026-12-17T20:45:00+00:00",
-      "time": "0 - 1 (50')",
-      "rawMinute": 50,
+      "time": "0 - 1 (51')",
+      "rawMinute": 51,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
