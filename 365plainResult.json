@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797531732960,
+  "timestamp": 1797531789996,
   "matches": [
     {
       "matchId": 4828834,
@@ -443,11 +443,11 @@
       "matchEn": "Al Naft v Al-Qassim",
       "matchAr": "النفط × القصيم",
       "rawIsoTime": "2026-12-17T16:30:00+00:00",
-      "time": "2 - 0 (90')",
+      "time": "2 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4924906,
@@ -457,8 +457,8 @@
       "matchEn": "Kongsvinger v Ham-kam",
       "matchAr": "كونغسفينغر × هام كام",
       "rawIsoTime": "2026-12-17T17:00:00+00:00",
-      "time": "0 - 1 (65')",
-      "rawMinute": 66,
+      "time": "0 - 1 (66')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Excelsior '31 v Nijmegen",
       "matchAr": "إكسلسيور '31 × نيميخن",
       "rawIsoTime": "2026-12-17T17:45:00+00:00",
-      "time": "2 - 1 (38')",
-      "rawMinute": 38,
+      "time": "2 - 1 (39')",
+      "rawMinute": 39,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Andorra v Tenerife",
       "matchAr": "أندورا × تينيريفي",
       "rawIsoTime": "2026-12-17T18:00:00+00:00",
-      "time": "1 - 0 (19')",
-      "rawMinute": 19,
+      "time": "1 - 0 (20')",
+      "rawMinute": 20,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Cadiz v Sporting Gijon",
       "matchAr": "قادش × سبورتينغ خيخون",
       "rawIsoTime": "2026-12-17T18:00:00+00:00",
-      "time": "1 - 0 (22')",
-      "rawMinute": 22,
+      "time": "1 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
