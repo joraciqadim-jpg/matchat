@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797601932956,
+  "timestamp": 1797601990108,
   "matches": [
     {
       "matchId": 4886669,
@@ -128,6 +128,20 @@
       "isLive": false
     },
     {
+      "matchId": 4922930,
+      "competitionId": "7181",
+      "tournamentEn": "🏆 FA Iraqi Cup",
+      "tournamentAr": "🏆 كأس الاتحاد العراقي",
+      "matchEn": "Al Zawraa v Shatra",
+      "matchAr": "الزوراء × الشطرة",
+      "rawIsoTime": "2026-12-18T12:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4921802,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -177,8 +191,8 @@
       "matchEn": "Al Taliya Hama v Al Ittihad Aleppo",
       "matchAr": "الطليعة حماة × الاتحاد حلب",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -191,8 +205,8 @@
       "matchEn": "Tishreen v Al Nawaeir",
       "matchAr": "تشرين × النواعير",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -205,8 +219,8 @@
       "matchEn": "Foutoua v Hottin",
       "matchAr": "الفتوة × حطين",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "1 - 1 (90+2')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+3')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -219,24 +233,10 @@
       "matchEn": "Homs Al Fidaa v Al Wahda",
       "matchAr": "حمص الفداء × الوحدة",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "1 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4922930,
-      "competitionId": "7181",
-      "tournamentEn": "🏆 FA Iraqi Cup",
-      "tournamentAr": "🏆 كأس الاتحاد العراقي",
-      "matchEn": "Al Zawraa v Shatra",
-      "matchAr": "الزوراء × الشطرة",
-      "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "1 - 0 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 0,
       "isLive": true
     },
     {
