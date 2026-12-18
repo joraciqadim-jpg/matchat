@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797623172524,
+  "timestamp": 1797623230269,
   "matches": [
     {
       "matchId": 4886669,
@@ -24,7 +24,7 @@
       "matchAr": "الترجي الرياضي (تونس) × بترو لواندا (أنغولا)",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
       "time": "3 - 0 (45+1')",
-      "rawMinute": 46,
+      "rawMinute": 47,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "CR Belouizdad (Algeria) v Maniema Union (Democratic Republic of the Congo)",
       "matchAr": "شباب بلوزداد (الجزائر) × مانييما يونيون (جمهورية الكونغو الديمقراطية)",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
-      "time": "0 - 0 (45+1')",
-      "rawMinute": 47,
+      "time": "0 - 0 (45+2')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Bayern Munich v Werder Bremen",
       "matchAr": "بايرن ميونخ × فيردر بريمن",
       "rawIsoTime": "2026-12-18T19:30:00+00:00",
-      "time": "1 - 0 (16')",
-      "rawMinute": 16,
+      "time": "1 - 0 (17')",
+      "rawMinute": 17,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -93,7 +93,7 @@
       "matchEn": "Telstar v Willem II",
       "matchAr": "تيلستار × فيلم الثاني",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
-      "time": "2 - 0 (45')",
+      "time": "2 - 0 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 2,
       "awayGoals": 0,
@@ -527,8 +527,8 @@
       "matchEn": "Royal Antwerp v Oud-Heverlee Leuven",
       "matchAr": "رويال أنتويرب × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Bayonne v Angers",
       "matchAr": "بايون × أنجيه",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -555,9 +555,9 @@
       "matchEn": "Clermont Foot v Red Star",
       "matchAr": "كليرمون فوت × النجم الأحمر",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
-      "homeGoals": 0,
+      "time": "1 - 0 (5')",
+      "rawMinute": 5,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -569,8 +569,8 @@
       "matchEn": "Versailles 78 v Nantes",
       "matchAr": "فرساي 78 × نانت",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Stade Bordelais v Lorient",
       "matchAr": "ستاد بوردليه × لوريان",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -597,8 +597,8 @@
       "matchEn": "Oberlauterbach v Strasbourg",
       "matchAr": "أوبرلاوتر باخ × ستراسبورغ",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (4')",
-      "rawMinute": 4,
+      "time": "0 - 0 (5')",
+      "rawMinute": 5,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
