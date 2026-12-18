@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797552252916,
+  "timestamp": 1797595258542,
   "matches": [
     {
       "matchId": 4886669,
@@ -128,20 +128,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903370,
-      "competitionId": "564",
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري",
-      "matchEn": "Al Shorta v Jaish",
-      "matchAr": "الشرطة × الجيش",
-      "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "16:00 (cancelled)",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
       "matchId": 4903371,
       "competitionId": "564",
       "tournamentEn": "🇸🇾 Syrian Premier League",
@@ -149,11 +135,11 @@
       "matchEn": "Al Taliya Hama v Al Ittihad Aleppo",
       "matchAr": "الطليعة حماة × الاتحاد حلب",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903372,
@@ -163,11 +149,11 @@
       "matchEn": "Tishreen v Al Nawaeir",
       "matchAr": "تشرين × النواعير",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903373,
@@ -177,11 +163,11 @@
       "matchEn": "Foutoua v Hottin",
       "matchAr": "الفتوة × حطين",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903374,
@@ -191,11 +177,11 @@
       "matchEn": "Homs Al Fidaa v Al Wahda",
       "matchAr": "حمص الفداء × الوحدة",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4922930,
@@ -205,11 +191,11 @@
       "matchEn": "Al Zawraa v Shatra",
       "matchAr": "الزوراء × الشطرة",
       "rawIsoTime": "2026-12-18T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4921802,
@@ -360,6 +346,20 @@
       "matchAr": "الاتحاد مصراتة × الوطن",
       "rawIsoTime": "2026-12-18T15:00:00+00:00",
       "time": "15:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4903370,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Shorta v Jaish",
+      "matchAr": "الشرطة × الجيش",
+      "rawIsoTime": "2026-12-18T16:00:00+00:00",
+      "time": "16:00",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
