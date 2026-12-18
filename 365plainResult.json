@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797612549862,
+  "timestamp": 1797612629178,
   "matches": [
     {
       "matchId": 4886669,
@@ -310,6 +310,20 @@
       "isLive": false
     },
     {
+      "matchId": 4895942,
+      "competitionId": "7184",
+      "tournamentEn": "🏆 Bahraini King's Cup",
+      "tournamentAr": "🏆 كأس ملك البحرين",
+      "matchEn": "Ali Csc v Budaiya",
+      "matchAr": "علي سي إس سي × البديع",
+      "rawIsoTime": "2026-12-18T15:00:00+00:00",
+      "time": "4 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4923336,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -331,24 +345,10 @@
       "matchEn": "Sitra v Bahrain",
       "matchAr": "سترة × البحرين",
       "rawIsoTime": "2026-12-18T15:00:00+00:00",
-      "time": "1 - 3 (87')",
-      "rawMinute": 88,
+      "time": "1 - 3 (89')",
+      "rawMinute": 89,
       "homeGoals": 1,
       "awayGoals": 3,
-      "isLive": true
-    },
-    {
-      "matchId": 4895942,
-      "competitionId": "7184",
-      "tournamentEn": "🏆 Bahraini King's Cup",
-      "tournamentAr": "🏆 كأس ملك البحرين",
-      "matchEn": "Ali Csc v Budaiya",
-      "matchAr": "علي سي إس سي × البديع",
-      "rawIsoTime": "2026-12-18T15:00:00+00:00",
-      "time": "4 - 2 (90')",
-      "rawMinute": 90,
-      "homeGoals": 4,
-      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -359,8 +359,8 @@
       "matchEn": "Al Shorta v Jaish",
       "matchAr": "الشرطة × الجيش",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "0 - 0 (40')",
-      "rawMinute": 40,
+      "time": "0 - 0 (41')",
+      "rawMinute": 41,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Al Salt v Al Faisaly",
       "matchAr": "السلط × الفيصلي",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 1 (45+4')",
-      "rawMinute": 50,
+      "time": "1 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -415,8 +415,8 @@
       "matchEn": "Military Union v Hilal Benghazi",
       "matchAr": "الاتحاد العسكري × الهلال بنغازي",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Newroz v AL Jaish",
       "matchAr": "نوروز × الجيش",
       "rawIsoTime": "2026-12-18T16:30:00+00:00",
-      "time": "1 - 0 (22')",
-      "rawMinute": 22,
+      "time": "1 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Kuwait v Kazma",
       "matchAr": "الكويت × كاظمة",
       "rawIsoTime": "2026-12-18T16:40:00+00:00",
-      "time": "1 - 0 (10')",
-      "rawMinute": 10,
+      "time": "1 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
