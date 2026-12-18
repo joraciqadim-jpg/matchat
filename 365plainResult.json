@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797625750425,
+  "timestamp": 1797625846929,
   "matches": [
     {
       "matchId": 4886669,
@@ -23,8 +23,8 @@
       "matchEn": "Esperance ST (Tunisia) v Petro Luanda (Angola)",
       "matchAr": "الترجي الرياضي (تونس) × بترو لواندا (أنغولا)",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
-      "time": "3 - 3 (63')",
-      "rawMinute": 64,
+      "time": "3 - 3 (65')",
+      "rawMinute": 65,
       "homeGoals": 3,
       "awayGoals": 3,
       "isLive": true
@@ -37,9 +37,9 @@
       "matchEn": "CR Belouizdad (Algeria) v Maniema Union (Democratic Republic of the Congo)",
       "matchAr": "شباب بلوزداد (الجزائر) × مانييما يونيون (جمهورية الكونغو الديمقراطية)",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
-      "time": "1 - 0 (66')",
-      "rawMinute": 67,
-      "homeGoals": 1,
+      "time": "2 - 0 (68')",
+      "rawMinute": 68,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -79,10 +79,10 @@
       "matchEn": "Lecce v Inter Milan",
       "matchAr": "ليتشي × إنتر ميلان",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 2 (42')",
-      "rawMinute": 42,
+      "time": "0 - 3 (44')",
+      "rawMinute": 44,
       "homeGoals": 0,
-      "awayGoals": 2,
+      "awayGoals": 3,
       "isLive": true
     },
     {
@@ -93,8 +93,8 @@
       "matchEn": "Telstar v Willem II",
       "matchAr": "تيلستار × فيلم الثاني",
       "rawIsoTime": "2026-12-18T19:00:00+00:00",
-      "time": "2 - 0 (72')",
-      "rawMinute": 72,
+      "time": "2 - 0 (74')",
+      "rawMinute": 74,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -527,8 +527,8 @@
       "matchEn": "Royal Antwerp v Oud-Heverlee Leuven",
       "matchAr": "رويال أنتويرب × أود هيفرلي لوفين",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "1 - 0 (43')",
-      "rawMinute": 44,
+      "time": "1 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Bayonne v Angers",
       "matchAr": "بايون × أنجيه",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 0 (45+1')",
-      "rawMinute": 47,
+      "time": "0 - 0 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -555,9 +555,9 @@
       "matchEn": "Clermont Foot v Red Star",
       "matchAr": "كليرمون فوت × النجم الأحمر",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "1 - 0 (45+1')",
-      "rawMinute": 47,
-      "homeGoals": 1,
+      "time": "2 - 0 (45+3')",
+      "rawMinute": 48,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -569,8 +569,8 @@
       "matchEn": "Versailles 78 v Nantes",
       "matchAr": "فرساي 78 × نانت",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "2 - 0 (45+1')",
-      "rawMinute": 47,
+      "time": "2 - 0 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Stade Bordelais v Lorient",
       "matchAr": "ستاد بوردليه × لوريان",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 3 (45+1')",
-      "rawMinute": 47,
+      "time": "0 - 3 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -597,8 +597,8 @@
       "matchEn": "Oberlauterbach v Strasbourg",
       "matchAr": "أوبرلاوتر باخ × ستراسبورغ",
       "rawIsoTime": "2026-12-18T19:45:00+00:00",
-      "time": "0 - 4 (45+1')",
-      "rawMinute": 47,
+      "time": "0 - 4 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "CA Pontarlier v Saint-Étienne",
       "matchAr": "سي إيه بونتارلييه × سانت إتيان",
       "rawIsoTime": "2026-12-18T20:00:00+00:00",
-      "time": "0 - 0 (32')",
-      "rawMinute": 32,
+      "time": "0 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "FUS Rabat v El Jadida",
       "matchAr": "الفتح الرباطي × الجديدة",
       "rawIsoTime": "2026-12-18T20:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
