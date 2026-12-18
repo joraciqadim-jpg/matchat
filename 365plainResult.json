@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797618646082,
+  "timestamp": 1797618670182,
   "matches": [
     {
       "matchId": 4886669,
@@ -443,7 +443,7 @@
       "matchEn": "Kuwait v Kazma",
       "matchAr": "الكويت × كاظمة",
       "rawIsoTime": "2026-12-18T16:40:00+00:00",
-      "time": "3 - 2 (90')",
+      "time": "3 - 2 (90+1')",
       "rawMinute": 91,
       "homeGoals": 3,
       "awayGoals": 2,
@@ -471,7 +471,7 @@
       "matchEn": "Amed SK v Goztepe",
       "matchAr": "أمد سبور × غوزتيبه",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "3 - 0 (72')",
+      "time": "3 - 0 (73')",
       "rawMinute": 73,
       "homeGoals": 3,
       "awayGoals": 0,
@@ -485,8 +485,8 @@
       "matchEn": "Nimes v Cannes",
       "matchAr": "نيم × كان",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "1 - 1 (70')",
-      "rawMinute": 70,
+      "time": "1 - 1 (71')",
+      "rawMinute": 71,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
