@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797630852582,
+  "timestamp": 1797630920434,
   "matches": [
     {
       "matchId": 4886669,
@@ -611,11 +611,11 @@
       "matchEn": "CA Pontarlier v Saint-Étienne",
       "matchAr": "سي إيه بونتارلييه × سانت إتيان",
       "rawIsoTime": "2026-12-18T20:00:00+00:00",
-      "time": "1 - 2 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4922871,
@@ -625,8 +625,8 @@
       "matchEn": "FUS Rabat v El Jadida",
       "matchAr": "الفتح الرباطي × الجديدة",
       "rawIsoTime": "2026-12-18T20:00:00+00:00",
-      "time": "2 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
