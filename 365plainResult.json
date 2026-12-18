@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797631030717,
+  "timestamp": 1797631093177,
   "matches": [
     {
       "matchId": 4886669,
@@ -625,11 +625,11 @@
       "matchEn": "FUS Rabat v El Jadida",
       "matchAr": "الفتح الرباطي × الجديدة",
       "rawIsoTime": "2026-12-18T20:00:00+00:00",
-      "time": "2 - 0 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
