@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797611120884,
+  "timestamp": 1797611173008,
   "matches": [
     {
       "matchId": 4886669,
@@ -9,8 +9,8 @@
       "matchEn": "Pyramids (Egypt) v Al Hilal Omdurman (Sudan)",
       "matchAr": "بيراميدز (مصر) × الهلال أم درمان (السودان)",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 0 (26')",
-      "rawMinute": 26,
+      "time": "1 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -121,7 +121,7 @@
       "matchEn": "Al Taawoun v Al Faysaly",
       "matchAr": "التعاون × الفيصلي",
       "rawIsoTime": "2026-12-18T14:45:00+00:00",
-      "time": "2 - 0 (78')",
+      "time": "2 - 0 (79')",
       "rawMinute": 79,
       "homeGoals": 2,
       "awayGoals": 0,
@@ -332,7 +332,7 @@
       "matchAr": "سترة × البحرين",
       "rawIsoTime": "2026-12-18T15:00:00+00:00",
       "time": "1 - 2 (64')",
-      "rawMinute": 64,
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Al Shorta v Jaish",
       "matchAr": "الشرطة × الجيش",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "0 - 0 (16')",
-      "rawMinute": 16,
+      "time": "0 - 0 (17')",
+      "rawMinute": 17,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,10 +373,10 @@
       "matchEn": "Al Salt v Al Faisaly",
       "matchAr": "السلط × الفيصلي",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 1 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -401,8 +401,8 @@
       "matchEn": "CS Constantine v MC Oran",
       "matchAr": "النادي القسنطيني × مولودية وهران",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 0 (23')",
-      "rawMinute": 23,
+      "time": "1 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -416,7 +416,7 @@
       "matchAr": "الاتحاد العسكري × الهلال بنغازي",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
       "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
