@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797617173329,
+  "timestamp": 1797617230809,
   "matches": [
     {
       "matchId": 4886669,
@@ -65,8 +65,8 @@
       "matchEn": "Frosinone v Lazio",
       "matchAr": "فروزينوني × لاتسيو",
       "rawIsoTime": "2026-12-18T17:30:00+00:00",
-      "time": "0 - 1 (34')",
-      "rawMinute": 35,
+      "time": "0 - 1 (35')",
+      "rawMinute": 36,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -352,6 +352,34 @@
       "isLive": false
     },
     {
+      "matchId": 4903370,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Shorta v Jaish",
+      "matchAr": "الشرطة × الجيش",
+      "rawIsoTime": "2026-12-18T16:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4905004,
+      "competitionId": "5635",
+      "tournamentEn": "🏆 Jordanian Cup",
+      "tournamentAr": "🏆 كأس الأردن",
+      "matchEn": "Al Salt v Al Faisaly",
+      "matchAr": "السلط × الفيصلي",
+      "rawIsoTime": "2026-12-18T16:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 120,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4905525,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -394,34 +422,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903370,
-      "competitionId": "564",
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري",
-      "matchEn": "Al Shorta v Jaish",
-      "matchAr": "الشرطة × الجيش",
-      "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 0 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4905004,
-      "competitionId": "5635",
-      "tournamentEn": "🏆 Jordanian Cup",
-      "tournamentAr": "🏆 كأس الأردن",
-      "matchEn": "Al Salt v Al Faisaly",
-      "matchAr": "السلط × الفيصلي",
-      "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 4 (120')",
-      "rawMinute": 120,
-      "homeGoals": 1,
-      "awayGoals": 4,
-      "isLive": true
-    },
-    {
       "matchId": 4921568,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -429,7 +429,7 @@
       "matchEn": "Newroz v AL Jaish",
       "matchAr": "نوروز × الجيش",
       "rawIsoTime": "2026-12-18T16:30:00+00:00",
-      "time": "1 - 0 (82')",
+      "time": "1 - 0 (83')",
       "rawMinute": 83,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -443,8 +443,8 @@
       "matchEn": "Kuwait v Kazma",
       "matchAr": "الكويت × كاظمة",
       "rawIsoTime": "2026-12-18T16:40:00+00:00",
-      "time": "2 - 2 (66')",
-      "rawMinute": 66,
+      "time": "2 - 2 (67')",
+      "rawMinute": 67,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -457,8 +457,8 @@
       "matchEn": "Kasimpasa v Fenerbahçe SK",
       "matchAr": "قاسم باشا × فنربخشة",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "0 - 0 (47')",
-      "rawMinute": 47,
+      "time": "0 - 0 (48')",
+      "rawMinute": 48,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Amed SK v Goztepe",
       "matchAr": "أمد سبور × غوزتيبه",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "3 - 0 (48')",
-      "rawMinute": 48,
+      "time": "3 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Nimes v Cannes",
       "matchAr": "نيم × كان",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "1 - 0 (45')",
-      "rawMinute": 46,
+      "time": "1 - 0 (47')",
+      "rawMinute": 47,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "OGC Nice v Toulouse",
       "matchAr": "نيس × تولوز",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "1 - 0 (49')",
-      "rawMinute": 49,
+      "time": "1 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Reims v Rouen",
       "matchAr": "ريمس × روان",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "0 - 1 (49')",
-      "rawMinute": 49,
+      "time": "0 - 1 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
