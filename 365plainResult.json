@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797609322283,
+  "timestamp": 1797609372713,
   "matches": [
     {
       "matchId": 4886669,
@@ -121,9 +121,9 @@
       "matchEn": "Al Taawoun v Al Faysaly",
       "matchAr": "التعاون × الفيصلي",
       "rawIsoTime": "2026-12-18T14:45:00+00:00",
-      "time": "1 - 0 (48')",
+      "time": "2 - 0 (49')",
       "rawMinute": 49,
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -268,6 +268,20 @@
       "isLive": false
     },
     {
+      "matchId": 4905523,
+      "competitionId": "560",
+      "tournamentEn": "🇩🇿 Algerian Ligue 1",
+      "tournamentAr": "🇩🇿 الدوري الجزائري",
+      "matchEn": "Olympique Akbou v ES Setif",
+      "matchAr": "أولمبيك أقبو × وفاق سطيف",
+      "rawIsoTime": "2026-12-18T14:15:00+00:00",
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4923336,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -282,20 +296,6 @@
       "isLive": false
     },
     {
-      "matchId": 4905523,
-      "competitionId": "560",
-      "tournamentEn": "🇩🇿 Algerian Ligue 1",
-      "tournamentAr": "🇩🇿 الدوري الجزائري",
-      "matchEn": "Olympique Akbou v ES Setif",
-      "matchAr": "أولمبيك أقبو × وفاق سطيف",
-      "rawIsoTime": "2026-12-18T14:15:00+00:00",
-      "time": "2 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4922932,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -303,8 +303,8 @@
       "matchEn": "Quwa Al Jawiya v Naft Al Wasat",
       "matchAr": "القوة الجوية × نفط الوسط",
       "rawIsoTime": "2026-12-18T14:15:00+00:00",
-      "time": "2 - 0 (79')",
-      "rawMinute": 79,
+      "time": "2 - 0 (80')",
+      "rawMinute": 80,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -318,7 +318,7 @@
       "matchAr": "القادسية الكويتي × الساحل",
       "rawIsoTime": "2026-12-18T14:25:00+00:00",
       "time": "3 - 1 (67')",
-      "rawMinute": 67,
+      "rawMinute": 68,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
