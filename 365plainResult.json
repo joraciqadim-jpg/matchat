@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797616871071,
+  "timestamp": 1797616933666,
   "matches": [
     {
       "matchId": 4886669,
@@ -65,8 +65,8 @@
       "matchEn": "Frosinone v Lazio",
       "matchAr": "فروزينوني × لاتسيو",
       "rawIsoTime": "2026-12-18T17:30:00+00:00",
-      "time": "0 - 1 (30')",
-      "rawMinute": 30,
+      "time": "0 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "Al Shorta v Jaish",
       "matchAr": "الشرطة × الجيش",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "0 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -387,10 +387,10 @@
       "matchEn": "Al Salt v Al Faisaly",
       "matchAr": "السلط × الفيصلي",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 1 (120')",
+      "time": "1 - 2 (120')",
       "rawMinute": 120,
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -401,8 +401,8 @@
       "matchEn": "CS Constantine v MC Oran",
       "matchAr": "النادي القسنطيني × مولودية وهران",
       "rawIsoTime": "2026-12-18T16:00:00+00:00",
-      "time": "1 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "1 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -429,8 +429,8 @@
       "matchEn": "Newroz v AL Jaish",
       "matchAr": "نوروز × الجيش",
       "rawIsoTime": "2026-12-18T16:30:00+00:00",
-      "time": "1 - 0 (77')",
-      "rawMinute": 77,
+      "time": "1 - 0 (78')",
+      "rawMinute": 79,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,9 +443,9 @@
       "matchEn": "Kuwait v Kazma",
       "matchAr": "الكويت × كاظمة",
       "rawIsoTime": "2026-12-18T16:40:00+00:00",
-      "time": "1 - 2 (61')",
-      "rawMinute": 61,
-      "homeGoals": 1,
+      "time": "2 - 2 (62')",
+      "rawMinute": 62,
+      "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
     },
