@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797613150182,
+  "timestamp": 1797613260457,
   "matches": [
     {
       "matchId": 4886669,
@@ -310,6 +310,20 @@
       "isLive": false
     },
     {
+      "matchId": 4895941,
+      "competitionId": "7184",
+      "tournamentEn": "🏆 Bahraini King's Cup",
+      "tournamentAr": "🏆 كأس ملك البحرين",
+      "matchEn": "Sitra v Bahrain",
+      "matchAr": "سترة × البحرين",
+      "rawIsoTime": "2026-12-18T15:00:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4895942,
       "competitionId": "7184",
       "tournamentEn": "🏆 Bahraini King's Cup",
@@ -336,20 +350,6 @@
       "homeGoals": -1,
       "awayGoals": -1,
       "isLive": false
-    },
-    {
-      "matchId": 4895941,
-      "competitionId": "7184",
-      "tournamentEn": "🏆 Bahraini King's Cup",
-      "tournamentAr": "🏆 كأس ملك البحرين",
-      "matchEn": "Sitra v Bahrain",
-      "matchAr": "سترة × البحرين",
-      "rawIsoTime": "2026-12-18T15:00:00+00:00",
-      "time": "1 - 3 (90+7')",
-      "rawMinute": 98,
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "isLive": true
     },
     {
       "matchId": 4903370,
@@ -429,8 +429,8 @@
       "matchEn": "Newroz v AL Jaish",
       "matchAr": "نوروز × الجيش",
       "rawIsoTime": "2026-12-18T16:30:00+00:00",
-      "time": "1 - 0 (31')",
-      "rawMinute": 32,
+      "time": "1 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -443,8 +443,8 @@
       "matchEn": "Kuwait v Kazma",
       "matchAr": "الكويت × كاظمة",
       "rawIsoTime": "2026-12-18T16:40:00+00:00",
-      "time": "1 - 0 (19')",
-      "rawMinute": 20,
+      "time": "1 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Nimes v Cannes",
       "matchAr": "نيم × كان",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "OGC Nice v Toulouse",
       "matchAr": "نيس × تولوز",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Reims v Rouen",
       "matchAr": "ريمس × روان",
       "rawIsoTime": "2026-12-18T17:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
