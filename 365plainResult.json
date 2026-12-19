@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797670692905,
+  "timestamp": 1797676245918,
   "matches": [
     {
       "matchId": 4886674,
@@ -72,20 +72,6 @@
       "isLive": false
     },
     {
-      "matchId": 4886719,
-      "competitionId": "627",
-      "tournamentEn": "🛡️ CAF Confederation Cup",
-      "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
-      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
-      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
-      "rawIsoTime": "2026-12-19T16:00:00+00:00",
-      "time": "16:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
-    },
-    {
       "matchId": 4886721,
       "competitionId": "627",
       "tournamentEn": "🛡️ CAF Confederation Cup",
@@ -94,6 +80,20 @@
       "matchAr": "أول أغسطس (أنغولا) × أسكو كارا (توغو)",
       "rawIsoTime": "2026-12-19T16:00:00+00:00",
       "time": "16:00",
+      "rawMinute": 1,
+      "homeGoals": -1,
+      "awayGoals": -1,
+      "isLive": false
+    },
+    {
+      "matchId": 4886719,
+      "competitionId": "627",
+      "tournamentEn": "🛡️ CAF Confederation Cup",
+      "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
+      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
+      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
+      "rawIsoTime": "2026-12-19T19:00:00+00:00",
+      "time": "19:00",
       "rawMinute": 1,
       "homeGoals": -1,
       "awayGoals": -1,
@@ -569,11 +569,11 @@
       "matchEn": "Konyaspor v Eyupspor",
       "matchAr": "قونيا سبور × أيوب سبور",
       "rawIsoTime": "2026-12-19T10:30:00+00:00",
-      "time": "10:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4903375,
