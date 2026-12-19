@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797706933182,
+  "timestamp": 1797706990920,
   "matches": [
     {
       "matchId": 4886674,
@@ -37,9 +37,9 @@
       "matchEn": "Maghreb Fès (Morocco) v Horoya (Guinea)",
       "matchAr": "المغرب الفاسي (المغرب) × حوريا (غينيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
-      "time": "0 - 0 (3')",
+      "time": "1 - 0 (3')",
       "rawMinute": 3,
-      "homeGoals": 0,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -51,8 +51,8 @@
       "matchEn": "RSB Berkane (Morocco) v Simba (Tanzania)",
       "matchAr": "نهضة بركان (المغرب) × سيمبا (تنزانيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Far Rabat (Morocco) v Azam (Tanzania)",
       "matchAr": "الجيش الملكي (المغرب) × عزام (تنزانيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
       "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Liverpool v Tottenham",
       "matchAr": "ليفربول × توتنهام",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "1 - 1 (76')",
-      "rawMinute": 76,
+      "time": "1 - 1 (77')",
+      "rawMinute": 77,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "RB Leipzig v Borussia Dortmund",
       "matchAr": "لايبزيغ × بوروسيا دورتموند",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "1 - 0 (72')",
-      "rawMinute": 72,
+      "time": "1 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Fortuna Sittard v Sparta Rotterdam",
       "matchAr": "فورتونا سيتارد × سبارتا روتردام",
       "rawIsoTime": "2026-12-19T17:45:00+00:00",
-      "time": "1 - 0 (60')",
-      "rawMinute": 60,
+      "time": "1 - 0 (61')",
+      "rawMinute": 61,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1220,6 +1220,20 @@
       "isLive": false
     },
     {
+      "matchId": 4903531,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Cosne v Auxerre",
+      "matchAr": "كون × أوكسير",
+      "rawIsoTime": "2026-12-19T17:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 120,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4903542,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -1262,20 +1276,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903531,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Cosne v Auxerre",
-      "matchAr": "كون × أوكسير",
-      "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "4 - 4 (120')",
-      "rawMinute": 120,
-      "homeGoals": 4,
-      "awayGoals": 4,
-      "isLive": true
-    },
-    {
       "matchId": 4740660,
       "competitionId": "98",
       "tournamentEn": "🇧🇪 Belgian Jupiler Pro League",
@@ -1283,10 +1283,10 @@
       "matchEn": "Cercle Brugge v Zulte Waregem",
       "matchAr": "سيركل بروج × زولته فاريغيم",
       "rawIsoTime": "2026-12-19T17:15:00+00:00",
-      "time": "2 - 3 (88')",
-      "rawMinute": 88,
+      "time": "2 - 4 (89')",
+      "rawMinute": 89,
       "homeGoals": 2,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "isLive": true
     },
     {
