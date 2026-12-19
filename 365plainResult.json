@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797704532377,
+  "timestamp": 1797704590393,
   "matches": [
     {
       "matchId": 4886674,
@@ -23,11 +23,11 @@
       "matchEn": "Club Africain (Tunisia) v MC Alger (Algeria)",
       "matchAr": "النادي الإفريقي (تونس) × مولودية الجزائر (الجزائر)",
       "rawIsoTime": "2026-12-19T16:15:00+00:00",
-      "time": "0 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4886671,
@@ -219,8 +219,8 @@
       "matchEn": "Osasuna v Villarreal",
       "matchAr": "أوساسونا × فياريال",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "1 - 3 (45+7')",
-      "rawMinute": 52,
+      "time": "1 - 3 (45+8')",
+      "rawMinute": 53,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Milan v Como",
       "matchAr": "ميلان × كومو",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "1 - 0 (59')",
-      "rawMinute": 59,
+      "time": "1 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -359,8 +359,8 @@
       "matchEn": "Alverca v Gil Vicente",
       "matchAr": "ألفيركا × جيل فيسنتي",
       "rawIsoTime": "2026-12-19T18:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (20')",
+      "rawMinute": 20,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -401,9 +401,9 @@
       "matchEn": "Fortuna Sittard v Sparta Rotterdam",
       "matchAr": "فورتونا سيتارد × سبارتا روتردام",
       "rawIsoTime": "2026-12-19T17:45:00+00:00",
-      "time": "0 - 0 (36')",
-      "rawMinute": 36,
-      "homeGoals": 0,
+      "time": "1 - 0 (37')",
+      "rawMinute": 37,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -1185,10 +1185,10 @@
       "matchEn": "Lausanne-Sport v St. Gallen",
       "matchAr": "لوزان سبورت × سانت غالن",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "2 - 1 (62')",
-      "rawMinute": 62,
+      "time": "2 - 2 (63')",
+      "rawMinute": 63,
       "homeGoals": 2,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -1199,8 +1199,8 @@
       "matchEn": "Grasshopper v Luzern",
       "matchAr": "غراسهوبر × لوزيرن",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "1 - 2 (64')",
-      "rawMinute": 64,
+      "time": "1 - 2 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1213,8 +1213,8 @@
       "matchEn": "St Paul en Jarez v Troyes",
       "matchAr": "سان بول أون جاريخ × تروا",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "0 - 6 (66')",
-      "rawMinute": 66,
+      "time": "0 - 6 (67')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 6,
       "isLive": true
@@ -1227,8 +1227,8 @@
       "matchEn": "Cosne v Auxerre",
       "matchAr": "كون × أوكسير",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "0 - 0 (67')",
-      "rawMinute": 67,
+      "time": "0 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1241,8 +1241,8 @@
       "matchEn": "Chateaubriant v Brest",
       "matchAr": "شاتوبريان × بريست",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "0 - 0 (62')",
-      "rawMinute": 62,
+      "time": "0 - 0 (63')",
+      "rawMinute": 63,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1255,8 +1255,8 @@
       "matchEn": "Lannion v Le Mans",
       "matchAr": "لانيون × لو مان",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "0 - 1 (65')",
-      "rawMinute": 65,
+      "time": "0 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1269,8 +1269,8 @@
       "matchEn": "Racing De France v Le Havre",
       "matchAr": "راسينغ دو فرانس × لو هافر",
       "rawIsoTime": "2026-12-19T17:00:00+00:00",
-      "time": "1 - 1 (65')",
-      "rawMinute": 65,
+      "time": "1 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1283,8 +1283,8 @@
       "matchEn": "Cercle Brugge v Zulte Waregem",
       "matchAr": "سيركل بروج × زولته فاريغيم",
       "rawIsoTime": "2026-12-19T17:15:00+00:00",
-      "time": "2 - 1 (48')",
-      "rawMinute": 48,
+      "time": "2 - 1 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
