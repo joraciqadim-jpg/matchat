@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797685092493,
+  "timestamp": 1797685150725,
   "matches": [
     {
       "matchId": 4886674,
@@ -86,12 +86,12 @@
       "isLive": false
     },
     {
-      "matchId": 4886719,
+      "matchId": 4886718,
       "competitionId": "627",
       "tournamentEn": "🛡️ CAF Confederation Cup",
       "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
-      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
-      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
+      "matchEn": "Far Rabat (Morocco) v Azam (Tanzania)",
+      "matchAr": "الجيش الملكي (المغرب) × عزام (تنزانيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
       "time": "19:00",
       "rawMinute": 1,
@@ -100,12 +100,12 @@
       "isLive": false
     },
     {
-      "matchId": 4886718,
+      "matchId": 4886719,
       "competitionId": "627",
       "tournamentEn": "🛡️ CAF Confederation Cup",
       "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
-      "matchEn": "Far Rabat (Morocco) v Azam (Tanzania)",
-      "matchAr": "الجيش الملكي (المغرب) × عزام (تنزانيا)",
+      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
+      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
       "time": "19:00",
       "rawMinute": 1,
@@ -121,8 +121,8 @@
       "matchEn": "Brentford v Newcastle United",
       "matchAr": "برينتفورد × نيوكاسل يونايتد",
       "rawIsoTime": "2026-12-19T12:30:00+00:00",
-      "time": "1 - 0 (28')",
-      "rawMinute": 28,
+      "time": "1 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "Damascus Al Ahli v Al Karamah",
       "matchAr": "أهلي دمشق × الكرامة",
       "rawIsoTime": "2026-12-19T11:00:00+00:00",
-      "time": "1 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
