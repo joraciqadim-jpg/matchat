@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797683350427,
+  "timestamp": 1797683447168,
   "matches": [
     {
       "matchId": 4886674,
@@ -121,11 +121,11 @@
       "matchEn": "Brentford v Newcastle United",
       "matchAr": "برينتفورد × نيوكاسل يونايتد",
       "rawIsoTime": "2026-12-19T12:30:00+00:00",
-      "time": "12:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4741944,
@@ -576,34 +576,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903375,
-      "competitionId": "564",
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري",
-      "matchEn": "Damascus Al Ahli v Al Karamah",
-      "matchAr": "أهلي دمشق × الكرامة",
-      "rawIsoTime": "2026-12-19T11:00:00+00:00",
-      "time": "0 - 1 (65')",
-      "rawMinute": 65,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4903569,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Les Ulis v St Ouen Aumone",
-      "matchAr": "لي أوليس × سان أوين لومون",
-      "rawIsoTime": "2026-12-19T12:00:00+00:00",
-      "time": "1 - 0 (31')",
-      "rawMinute": 32,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4921278,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -616,6 +588,34 @@
       "homeGoals": -1,
       "awayGoals": -1,
       "isLive": false
+    },
+    {
+      "matchId": 4903375,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Damascus Al Ahli v Al Karamah",
+      "matchAr": "أهلي دمشق × الكرامة",
+      "rawIsoTime": "2026-12-19T11:00:00+00:00",
+      "time": "0 - 1 (67')",
+      "rawMinute": 67,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": true
+    },
+    {
+      "matchId": 4903569,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Les Ulis v St Ouen Aumone",
+      "matchAr": "لي أوليس × سان أوين لومون",
+      "rawIsoTime": "2026-12-19T12:00:00+00:00",
+      "time": "1 - 0 (33')",
+      "rawMinute": 33,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4922933,
