@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797652857222,
+  "timestamp": 1797656457469,
   "matches": [
     {
       "matchId": 4886674,
@@ -429,11 +429,11 @@
       "matchEn": "Kyoto v Okayama",
       "matchAr": "كيوتو × أوكاياما",
       "rawIsoTime": "2026-12-19T04:00:00+00:00",
-      "time": "04:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (Halftime)",
+      "rawMinute": 45,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739521,
@@ -443,11 +443,11 @@
       "matchEn": "JEF United Chiba v Cerezo Osaka",
       "matchAr": "جيف يونايتد تشيبا × سيريزو أوساكا",
       "rawIsoTime": "2026-12-19T04:00:00+00:00",
-      "time": "04:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (Halftime)",
+      "rawMinute": 45,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739519,
