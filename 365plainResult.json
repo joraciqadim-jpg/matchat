@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797679573639,
+  "timestamp": 1797679630815,
   "matches": [
     {
       "matchId": 4886674,
@@ -86,12 +86,12 @@
       "isLive": false
     },
     {
-      "matchId": 4886718,
+      "matchId": 4886719,
       "competitionId": "627",
       "tournamentEn": "🛡️ CAF Confederation Cup",
       "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
-      "matchEn": "Far Rabat (Morocco) v Azam (Tanzania)",
-      "matchAr": "الجيش الملكي (المغرب) × عزام (تنزانيا)",
+      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
+      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
       "time": "19:00",
       "rawMinute": 1,
@@ -100,12 +100,12 @@
       "isLive": false
     },
     {
-      "matchId": 4886719,
+      "matchId": 4886718,
       "competitionId": "627",
       "tournamentEn": "🛡️ CAF Confederation Cup",
       "tournamentAr": "🛡️ كأس الكونفدرالية الأفريقية",
-      "matchEn": "Durban City (South Africa) v Al Ahli Tripoli (Libya)",
-      "matchAr": "ديربان سيتي (جنوب أفريقيا) × الأهلي طرابلس (ليبيا)",
+      "matchEn": "Far Rabat (Morocco) v Azam (Tanzania)",
+      "matchAr": "الجيش الملكي (المغرب) × عزام (تنزانيا)",
       "rawIsoTime": "2026-12-19T19:00:00+00:00",
       "time": "19:00",
       "rawMinute": 1,
@@ -583,8 +583,8 @@
       "matchEn": "Damascus Al Ahli v Al Karamah",
       "matchAr": "أهلي دمشق × الكرامة",
       "rawIsoTime": "2026-12-19T11:00:00+00:00",
-      "time": "0 - 0 (20')",
-      "rawMinute": 20,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
