@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797659773539,
+  "timestamp": 1797659830815,
   "matches": [
     {
       "matchId": 4886674,
@@ -422,20 +422,6 @@
       "isLive": false
     },
     {
-      "matchId": 4739518,
-      "competitionId": "147",
-      "tournamentEn": "🇯🇵 Japanese J1 League",
-      "tournamentAr": "🇯🇵 الدوري الياباني",
-      "matchEn": "Kyoto v Okayama",
-      "matchAr": "كيوتو × أوكاياما",
-      "rawIsoTime": "2026-12-19T04:00:00+00:00",
-      "time": "4 - 1 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 4,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4739521,
       "competitionId": "147",
       "tournamentEn": "🇯🇵 Japanese J1 League",
@@ -443,10 +429,24 @@
       "matchEn": "JEF United Chiba v Cerezo Osaka",
       "matchAr": "جيف يونايتد تشيبا × سيريزو أوساكا",
       "rawIsoTime": "2026-12-19T04:00:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4739518,
+      "competitionId": "147",
+      "tournamentEn": "🇯🇵 Japanese J1 League",
+      "tournamentAr": "🇯🇵 الدوري الياباني",
+      "matchEn": "Kyoto v Okayama",
+      "matchAr": "كيوتو × أوكاياما",
+      "rawIsoTime": "2026-12-19T04:00:00+00:00",
+      "time": "4 - 1 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 4,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -485,8 +485,8 @@
       "matchEn": "V-Varen Nagasaki v Urawa Red Diamonds",
       "matchAr": "في-فارين ناغاساكي × أوراوا ريد دايموندز",
       "rawIsoTime": "2026-12-19T05:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Fukuoka v Shimizu S-Pulse",
       "matchAr": "فوكوكا × شيميزو إس-بالس",
       "rawIsoTime": "2026-12-19T05:30:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
