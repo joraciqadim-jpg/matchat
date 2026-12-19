@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797699132783,
+  "timestamp": 1797699189994,
   "matches": [
     {
       "matchId": 4886674,
@@ -23,8 +23,8 @@
       "matchEn": "Club Africain (Tunisia) v MC Alger (Algeria)",
       "matchAr": "النادي الإفريقي (تونس) × مولودية الجزائر (الجزائر)",
       "rawIsoTime": "2026-12-19T16:15:00+00:00",
-      "time": "0 - 0 (32')",
-      "rawMinute": 33,
+      "time": "0 - 0 (33')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -128,6 +128,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741951,
+      "competitionId": "7",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
+      "matchEn": "Bournemouth v Coventry",
+      "matchAr": "بورنموث × كوفنتري",
+      "rawIsoTime": "2026-12-19T15:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4741944,
       "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
@@ -135,7 +149,7 @@
       "matchEn": "Manchester City v Hull City",
       "matchAr": "مانشستر سيتي × هال سيتي",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 1 (89')",
+      "time": "2 - 1 (90')",
       "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
@@ -149,24 +163,10 @@
       "matchEn": "Leeds United v Fulham",
       "matchAr": "ليدز يونايتد × فولهام",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 0 (89')",
-      "rawMinute": 89,
+      "time": "2 - 0 (90')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4741951,
-      "competitionId": "7",
-      "tournamentEn": "🇬🇧 English Premier League",
-      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
-      "matchEn": "Bournemouth v Coventry",
-      "matchAr": "بورنموث × كوفنتري",
-      "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -205,8 +205,8 @@
       "matchEn": "Valencia v Espanyol",
       "matchAr": "فالنسيا × إسبانيول",
       "rawIsoTime": "2026-12-19T15:15:00+00:00",
-      "time": "0 - 2 (76')",
-      "rawMinute": 76,
+      "time": "0 - 2 (77')",
+      "rawMinute": 77,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "Excelsior v AZ Alkmaar",
       "matchAr": "إكسلسيور × ألكمار",
       "rawIsoTime": "2026-12-19T15:30:00+00:00",
-      "time": "1 - 1 (64')",
-      "rawMinute": 65,
+      "time": "1 - 1 (65')",
+      "rawMinute": 66,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -912,6 +912,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741219,
+      "competitionId": "66",
+      "tournamentEn": "🏁 Scotland League One",
+      "tournamentAr": "🏁 الدوري الإسكتلندي الدرجة الأولى",
+      "matchEn": "Queen Of The South v Peterhead",
+      "matchAr": "كوين أوف ساوث × بيترهيد",
+      "rawIsoTime": "2026-12-19T15:00:00+00:00",
+      "time": "1 - 4 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "isLive": false
+    },
+    {
       "matchId": 4741220,
       "competitionId": "66",
       "tournamentEn": "🏁 Scotland League One",
@@ -954,6 +968,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741578,
+      "competitionId": "61",
+      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
+      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
+      "matchEn": "St. Mirren v Falkirk",
+      "matchAr": "سانت ميرين × فالكرِك",
+      "rawIsoTime": "2026-12-19T15:00:00+00:00",
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4921804,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -966,20 +994,6 @@
       "homeGoals": -1,
       "awayGoals": -1,
       "isLive": false
-    },
-    {
-      "matchId": 4741219,
-      "competitionId": "66",
-      "tournamentEn": "🏁 Scotland League One",
-      "tournamentAr": "🏁 الدوري الإسكتلندي الدرجة الأولى",
-      "matchEn": "Queen Of The South v Peterhead",
-      "matchAr": "كوين أوف ساوث × بيترهيد",
-      "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 4 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 4,
-      "isLive": true
     },
     {
       "matchId": 4741223,
@@ -996,20 +1010,6 @@
       "isLive": true
     },
     {
-      "matchId": 4741578,
-      "competitionId": "61",
-      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
-      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
-      "matchEn": "St. Mirren v Falkirk",
-      "matchAr": "سانت ميرين × فالكرِك",
-      "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 2 (90+4')",
-      "rawMinute": 95,
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4741580,
       "competitionId": "61",
       "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
@@ -1017,8 +1017,8 @@
       "matchEn": "Motherwell v Dundee",
       "matchAr": "ماذرويل × دندي",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 0 (90+1')",
-      "rawMinute": 92,
+      "time": "2 - 0 (90+2')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1031,8 +1031,8 @@
       "matchEn": "Hibernian v St. Johnstone",
       "matchAr": "هيبرنيان × سانت جونستون",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 2 (90+2')",
-      "rawMinute": 92,
+      "time": "2 - 2 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1045,8 +1045,8 @@
       "matchEn": "Dundee United v Kilmarnock",
       "matchAr": "دندي يونايتد × كيلمارنوك",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 0 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1059,8 +1059,8 @@
       "matchEn": "Shabab Manama v Al Hala",
       "matchAr": "شباب المنامة × الحالة",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1073,8 +1073,8 @@
       "matchEn": "Al Hidd v Malkiya",
       "matchAr": "الحد × المالكية",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "4 - 0 (90')",
-      "rawMinute": 90,
+      "time": "4 - 0 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -1087,8 +1087,8 @@
       "matchEn": "Al Wakrah v Al Khor",
       "matchAr": "الوكرة × الخور",
       "rawIsoTime": "2026-12-19T15:30:00+00:00",
-      "time": "1 - 0 (60')",
-      "rawMinute": 60,
+      "time": "1 - 0 (61')",
+      "rawMinute": 61,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1171,8 +1171,8 @@
       "matchEn": "Karkh v Al Hussein",
       "matchAr": "الكرخ × الحسين",
       "rawIsoTime": "2026-12-19T16:30:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
