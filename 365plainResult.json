@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797688030298,
+  "timestamp": 1797688093284,
   "matches": [
     {
       "matchId": 4886674,
@@ -65,8 +65,8 @@
       "matchEn": "Red Arrows (Zambia) v Singida Black Stars (Tanzania)",
       "matchAr": "السهام الحمراء (زامبيا) × سينغيدا بلاك ستارز (تنزانيا)",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "1 - 1 (45+2')",
-      "rawMinute": 47,
+      "time": "1 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -121,10 +121,10 @@
       "matchEn": "Brentford v Newcastle United",
       "matchAr": "برينتفورد × نيوكاسل يونايتد",
       "rawIsoTime": "2026-12-19T12:30:00+00:00",
-      "time": "1 - 3 (57')",
-      "rawMinute": 57,
+      "time": "1 - 4 (58')",
+      "rawMinute": 58,
       "homeGoals": 1,
-      "awayGoals": 3,
+      "awayGoals": 4,
       "isLive": true
     },
     {
@@ -191,8 +191,8 @@
       "matchEn": "Sevilla v Racing Santander",
       "matchAr": "إشبيلية × راسينغ سانتاندير",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "2 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "2 - 0 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -625,8 +625,8 @@
       "matchEn": "Les Ulis v St Ouen Aumone",
       "matchAr": "لي أوليس × سان أوين لومون",
       "rawIsoTime": "2026-12-19T12:00:00+00:00",
-      "time": "1 - 0 (87')",
-      "rawMinute": 87,
+      "time": "1 - 0 (88')",
+      "rawMinute": 88,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -639,8 +639,8 @@
       "matchEn": "Başakşehir v Erzurumspor",
       "matchAr": "باشاك شهير × أرضروم سبور",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "1 - 1 (45+2')",
-      "rawMinute": 47,
+      "time": "1 - 1 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -695,8 +695,8 @@
       "matchEn": "Al Wehdat v Ittihad Al Ramtha",
       "matchAr": "الوحدات × اتحاد الرمثا",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "1 - 0 (45+2')",
-      "rawMinute": 48,
+      "time": "1 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -723,8 +723,8 @@
       "matchEn": "Usm Khenchela v MB Rouisset",
       "matchAr": "اتحاد مدينة خنشلة × مولودية الرويسات",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -737,8 +737,8 @@
       "matchEn": "Al Akhdar v Al Sharara",
       "matchAr": "الأخضر × الشرارة",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -751,8 +751,8 @@
       "matchEn": "Khaleej Sirte v Al Ahli Benghazi",
       "matchAr": "خليج سرت × الأهلي بنغازي",
       "rawIsoTime": "2026-12-19T13:30:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
