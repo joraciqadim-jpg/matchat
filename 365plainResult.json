@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797716428341,
+  "timestamp": 1797716470101,
   "matches": [
     {
       "matchId": 4886674,
@@ -415,8 +415,8 @@
       "matchEn": "Utrecht v Heerenveen",
       "matchAr": "أوتريخت × هيرنفين",
       "rawIsoTime": "2026-12-19T20:00:00+00:00",
-      "time": "0 - 0 (79')",
-      "rawMinute": 79,
+      "time": "0 - 0 (80')",
+      "rawMinute": 80,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1304,6 +1304,20 @@
       "isLive": false
     },
     {
+      "matchId": 4740659,
+      "competitionId": "98",
+      "tournamentEn": "🇧🇪 Belgian Jupiler Pro League",
+      "tournamentAr": "🇧🇪 الدوري البلجيكي للمحترفين",
+      "matchEn": "Charleroi v KRC Genk",
+      "matchAr": "شارلروا × جينك",
+      "rawIsoTime": "2026-12-19T19:45:00+00:00",
+      "time": "2 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4738652,
       "competitionId": "95",
       "tournamentEn": "🇨🇭 Swiss Super League",
@@ -1318,20 +1332,6 @@
       "isLive": true
     },
     {
-      "matchId": 4740659,
-      "competitionId": "98",
-      "tournamentEn": "🇧🇪 Belgian Jupiler Pro League",
-      "tournamentAr": "🇧🇪 الدوري البلجيكي للمحترفين",
-      "matchEn": "Charleroi v KRC Genk",
-      "matchAr": "شارلروا × جينك",
-      "rawIsoTime": "2026-12-19T19:45:00+00:00",
-      "time": "2 - 3 (90+7')",
-      "rawMinute": 97,
-      "homeGoals": 2,
-      "awayGoals": 3,
-      "isLive": true
-    },
-    {
       "matchId": 4903560,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -1339,8 +1339,8 @@
       "matchEn": "Saint-Pierre Milizac v Paris Saint-Germain",
       "matchAr": "سان بيير ميليزاك × باريس سان جيرمان",
       "rawIsoTime": "2026-12-19T20:00:00+00:00",
-      "time": "0 - 4 (83')",
-      "rawMinute": 83,
+      "time": "0 - 4 (84')",
+      "rawMinute": 84,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
