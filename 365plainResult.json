@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797663549974,
+  "timestamp": 1797663659485,
   "matches": [
     {
       "matchId": 4886674,
@@ -471,11 +471,11 @@
       "matchEn": "Mito Hollyhock v Tokyo",
       "matchAr": "ميتو هوليهوك × طوكيو",
       "rawIsoTime": "2026-12-19T05:00:00+00:00",
-      "time": "0 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4739514,
@@ -485,8 +485,8 @@
       "matchEn": "V-Varen Nagasaki v Urawa Red Diamonds",
       "matchAr": "في-فارين ناغاساكي × أوراوا ريد دايموندز",
       "rawIsoTime": "2026-12-19T05:30:00+00:00",
-      "time": "1 - 1 (69')",
-      "rawMinute": 69,
+      "time": "1 - 1 (71')",
+      "rawMinute": 71,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Fukuoka v Shimizu S-Pulse",
       "matchAr": "فوكوكا × شيميزو إس-بالس",
       "rawIsoTime": "2026-12-19T05:30:00+00:00",
-      "time": "0 - 0 (70')",
-      "rawMinute": 70,
+      "time": "0 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
