@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797699070229,
+  "timestamp": 1797699132783,
   "matches": [
     {
       "matchId": 4886674,
@@ -23,8 +23,8 @@
       "matchEn": "Club Africain (Tunisia) v MC Alger (Algeria)",
       "matchAr": "النادي الإفريقي (تونس) × مولودية الجزائر (الجزائر)",
       "rawIsoTime": "2026-12-19T16:15:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 32,
+      "time": "0 - 0 (32')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -135,8 +135,8 @@
       "matchEn": "Manchester City v Hull City",
       "matchAr": "مانشستر سيتي × هال سيتي",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 1 (88')",
-      "rawMinute": 89,
+      "time": "2 - 1 (89')",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -149,8 +149,8 @@
       "matchEn": "Leeds United v Fulham",
       "matchAr": "ليدز يونايتد × فولهام",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 0 (88')",
-      "rawMinute": 88,
+      "time": "2 - 0 (89')",
+      "rawMinute": 89,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Bournemouth v Coventry",
       "matchAr": "بورنموث × كوفنتري",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "1 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Valencia v Espanyol",
       "matchAr": "فالنسيا × إسبانيول",
       "rawIsoTime": "2026-12-19T15:15:00+00:00",
-      "time": "0 - 2 (75')",
-      "rawMinute": 75,
+      "time": "0 - 2 (76')",
+      "rawMinute": 76,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -388,7 +388,7 @@
       "matchAr": "إكسلسيور × ألكمار",
       "rawIsoTime": "2026-12-19T15:30:00+00:00",
       "time": "1 - 1 (64')",
-      "rawMinute": 64,
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -1004,7 +1004,7 @@
       "matchAr": "سانت ميرين × فالكرِك",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
       "time": "2 - 2 (90+4')",
-      "rawMinute": 94,
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -1018,7 +1018,7 @@
       "matchAr": "ماذرويل × دندي",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
       "time": "2 - 0 (90+1')",
-      "rawMinute": 91,
+      "rawMinute": 92,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -1031,10 +1031,10 @@
       "matchEn": "Hibernian v St. Johnstone",
       "matchAr": "هيبرنيان × سانت جونستون",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "2 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "2 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 2,
-      "awayGoals": 1,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -1045,8 +1045,8 @@
       "matchEn": "Dundee United v Kilmarnock",
       "matchAr": "دندي يونايتد × كيلمارنوك",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 0 (90')",
-      "rawMinute": 90,
+      "time": "1 - 0 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1059,8 +1059,8 @@
       "matchEn": "Shabab Manama v Al Hala",
       "matchAr": "شباب المنامة × الحالة",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "1 - 0 (90')",
-      "rawMinute": 90,
+      "time": "1 - 0 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1073,8 +1073,8 @@
       "matchEn": "Al Hidd v Malkiya",
       "matchAr": "الحد × المالكية",
       "rawIsoTime": "2026-12-19T15:00:00+00:00",
-      "time": "4 - 0 (89')",
-      "rawMinute": 89,
+      "time": "4 - 0 (90')",
+      "rawMinute": 90,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
@@ -1087,8 +1087,8 @@
       "matchEn": "Al Wakrah v Al Khor",
       "matchAr": "الوكرة × الخور",
       "rawIsoTime": "2026-12-19T15:30:00+00:00",
-      "time": "1 - 0 (59')",
-      "rawMinute": 59,
+      "time": "1 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1171,8 +1171,8 @@
       "matchEn": "Karkh v Al Hussein",
       "matchAr": "الكرخ × الحسين",
       "rawIsoTime": "2026-12-19T16:30:00+00:00",
-      "time": "0 - 0 (20')",
-      "rawMinute": 20,
+      "time": "0 - 0 (21')",
+      "rawMinute": 21,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
