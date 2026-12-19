@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797656591034,
+  "timestamp": 1797656653253,
   "matches": [
     {
       "matchId": 4886674,
@@ -457,11 +457,11 @@
       "matchEn": "Nagoya Grampus v Hiroshima Sanfrecce",
       "matchAr": "ناغويا غرامبوس × هيروشيما سانفريتشي",
       "rawIsoTime": "2026-12-19T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739522,
