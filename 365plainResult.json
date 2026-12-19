@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797702852937,
+  "timestamp": 1797702920228,
   "matches": [
     {
       "matchId": 4886674,
@@ -9,8 +9,8 @@
       "matchEn": "Zamalek (Egypt) v Young Africans (Tanzania)",
       "matchAr": "الزمالك (مصر) × يانغ أفريكانز (تنزانيا)",
       "rawIsoTime": "2026-12-19T16:00:00+00:00",
-      "time": "3 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "3 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Club Africain (Tunisia) v MC Alger (Algeria)",
       "matchAr": "النادي الإفريقي (تونس) × مولودية الجزائر (الجزائر)",
       "rawIsoTime": "2026-12-19T16:15:00+00:00",
-      "time": "0 - 1 (68')",
-      "rawMinute": 68,
+      "time": "0 - 1 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -79,8 +79,8 @@
       "matchEn": "Primeiro De Agosto (Angola) v ASKO Kara (Togo)",
       "matchAr": "أول أغسطس (أنغولا) × أسكو كارا (توغو)",
       "rawIsoTime": "2026-12-19T16:00:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Liverpool v Tottenham",
       "matchAr": "ليفربول × توتنهام",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "0 - 0 (25')",
-      "rawMinute": 25,
+      "time": "0 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Osasuna v Villarreal",
       "matchAr": "أوساسونا × فياريال",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "1 - 1 (24')",
-      "rawMinute": 24,
+      "time": "1 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "RB Leipzig v Borussia Dortmund",
       "matchAr": "لايبزيغ × بوروسيا دورتموند",
       "rawIsoTime": "2026-12-19T17:30:00+00:00",
-      "time": "1 - 0 (24')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -401,8 +401,8 @@
       "matchEn": "Fortuna Sittard v Sparta Rotterdam",
       "matchAr": "فورتونا سيتارد × سبارتا روتردام",
       "rawIsoTime": "2026-12-19T17:45:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 8,
+      "time": "0 - 0 (9')",
+      "rawMinute": 9,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1122,6 +1122,20 @@
       "isLive": false
     },
     {
+      "matchId": 4922872,
+      "competitionId": "557",
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 الدوري المغربي",
+      "matchEn": "Ittihad Tanger v US Touarga",
+      "matchAr": "اتحاد طنجة × اتحاد تواركة",
+      "rawIsoTime": "2026-12-19T16:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4924087,
       "competitionId": "5635",
       "tournamentEn": "🏆 Jordanian Cup",
@@ -1143,24 +1157,10 @@
       "matchEn": "Al Nasr Benghazi v Tahaddy Benghazi",
       "matchAr": "النصر بنغازي × التحدي بنغازي",
       "rawIsoTime": "2026-12-19T16:00:00+00:00",
-      "time": "1 - 1 (86')",
-      "rawMinute": 86,
+      "time": "1 - 1 (87')",
+      "rawMinute": 87,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4922872,
-      "competitionId": "557",
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "Ittihad Tanger v US Touarga",
-      "matchAr": "اتحاد طنجة × اتحاد تواركة",
-      "rawIsoTime": "2026-12-19T16:00:00+00:00",
-      "time": "1 - 0 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 1,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -1171,8 +1171,8 @@
       "matchEn": "Karkh v Al Hussein",
       "matchAr": "الكرخ × الحسين",
       "rawIsoTime": "2026-12-19T16:30:00+00:00",
-      "time": "1 - 0 (67')",
-      "rawMinute": 67,
+      "time": "1 - 0 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1283,8 +1283,8 @@
       "matchEn": "Cercle Brugge v Zulte Waregem",
       "matchAr": "سيركل بروج × زولته فاريغيم",
       "rawIsoTime": "2026-12-19T17:15:00+00:00",
-      "time": "1 - 0 (38')",
-      "rawMinute": 38,
+      "time": "1 - 0 (39')",
+      "rawMinute": 39,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
