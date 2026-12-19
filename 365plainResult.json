@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797656653253,
+  "timestamp": 1797656721176,
   "matches": [
     {
       "matchId": 4886674,
@@ -457,8 +457,8 @@
       "matchEn": "Nagoya Grampus v Hiroshima Sanfrecce",
       "matchAr": "ناغويا غرامبوس × هيروشيما سانفريتشي",
       "rawIsoTime": "2026-12-19T05:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -471,11 +471,11 @@
       "matchEn": "Mito Hollyhock v Tokyo",
       "matchAr": "ميتو هوليهوك × طوكيو",
       "rawIsoTime": "2026-12-19T05:00:00+00:00",
-      "time": "05:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4739514,
