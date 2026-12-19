@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797692173067,
+  "timestamp": 1797692230750,
   "matches": [
     {
       "matchId": 4886674,
@@ -247,8 +247,8 @@
       "matchEn": "Elversberg v Hamburger SV",
       "matchAr": "إلفرسبرغ × هامبورغ",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Mainz 05 v Köln",
       "matchAr": "ماينتس 05 × كولن",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "2 - 1 (27')",
-      "rawMinute": 27,
+      "time": "2 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Augsburg v Paderborn 07",
       "matchAr": "أوغسبورغ × بادربورن 07",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 1 (27')",
-      "rawMinute": 27,
+      "time": "0 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Bayer Leverkusen v Eintracht Frankfurt",
       "matchAr": "باير ليفركوزن × أينتراخت فرانكفورت",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "1 - 0 (27')",
-      "rawMinute": 27,
+      "time": "1 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -660,6 +660,20 @@
       "isLive": false
     },
     {
+      "matchId": 4850765,
+      "competitionId": "7653",
+      "tournamentEn": "🏆 Qatari QSL Cup",
+      "tournamentAr": "🏆 كأس QSL القطري",
+      "matchEn": "Al Duhail v Markhiya",
+      "matchAr": "الدحيل × المرخية",
+      "rawIsoTime": "2026-12-19T13:00:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4905044,
       "competitionId": "5635",
       "tournamentEn": "🏆 Jordanian Cup",
@@ -670,6 +684,20 @@
       "time": "3 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 3,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4905527,
+      "competitionId": "560",
+      "tournamentEn": "🇩🇿 Algerian Ligue 1",
+      "tournamentAr": "🇩🇿 الدوري الجزائري",
+      "matchEn": "JS El Biar v Us Biskra",
+      "matchAr": "شبيبة الأبيار × اتحاد بسكرة",
+      "rawIsoTime": "2026-12-19T13:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
       "awayGoals": 1,
       "isLive": false
     },
@@ -688,34 +716,6 @@
       "isLive": true
     },
     {
-      "matchId": 4850765,
-      "competitionId": "7653",
-      "tournamentEn": "🏆 Qatari QSL Cup",
-      "tournamentAr": "🏆 كأس QSL القطري",
-      "matchEn": "Al Duhail v Markhiya",
-      "matchAr": "الدحيل × المرخية",
-      "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4905527,
-      "competitionId": "560",
-      "tournamentEn": "🇩🇿 Algerian Ligue 1",
-      "tournamentAr": "🇩🇿 الدوري الجزائري",
-      "matchEn": "JS El Biar v Us Biskra",
-      "matchAr": "شبيبة الأبيار × اتحاد بسكرة",
-      "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "0 - 1 (90')",
-      "rawMinute": 90,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4905528,
       "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
@@ -723,8 +723,8 @@
       "matchEn": "Usm Khenchela v MB Rouisset",
       "matchAr": "اتحاد مدينة خنشلة × مولودية الرويسات",
       "rawIsoTime": "2026-12-19T13:00:00+00:00",
-      "time": "1 - 0 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 0 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -765,8 +765,8 @@
       "matchEn": "Al Karma v Al-Nasiriya",
       "matchAr": "الكرمة × الناصرية",
       "rawIsoTime": "2026-12-19T14:15:00+00:00",
-      "time": "1 - 0 (41')",
-      "rawMinute": 41,
+      "time": "1 - 0 (42')",
+      "rawMinute": 42,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -779,8 +779,8 @@
       "matchEn": "Montpellier v La Tamponnaise",
       "matchAr": "مونبلييه × لا تامبونيز",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "1 - 1 (24')",
-      "rawMinute": 24,
+      "time": "1 - 1 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -793,8 +793,8 @@
       "matchEn": "Limonest v Annecy",
       "matchAr": "ليمونيه × أنسي",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 1 (28')",
-      "rawMinute": 29,
+      "time": "0 - 1 (29')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -807,8 +807,8 @@
       "matchEn": "Saint-Pryve v US Orléans",
       "matchAr": "سان بريفيه × أورليان",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -822,7 +822,7 @@
       "matchAr": "تاون × كويفيي روان",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
       "time": "0 - 1 (29')",
-      "rawMinute": 29,
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -835,8 +835,8 @@
       "matchEn": "Chambly v Epinal",
       "matchAr": "شامبلي × إبينال",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 29,
+      "time": "0 - 0 (29')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -849,8 +849,8 @@
       "matchEn": "SCC Mohammédia v US Boujaad",
       "matchAr": "شباب المحمدية × اتحاد أبي الجعد",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -863,8 +863,8 @@
       "matchEn": "Chabab Khénifra v JSM Laayoune",
       "matchAr": "شباب خنيفرة × شباب المسيرة العيون",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -878,7 +878,7 @@
       "matchAr": "أولمبيك خريبكة × اتحاد يعقوب المنصور",
       "rawIsoTime": "2026-12-19T14:30:00+00:00",
       "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
