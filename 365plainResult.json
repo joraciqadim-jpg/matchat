@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797670520910,
+  "timestamp": 1797670572487,
   "matches": [
     {
       "matchId": 4886674,
@@ -541,11 +541,11 @@
       "matchEn": "Gamba Osaka v Machida Zelvia",
       "matchAr": "غامبا أوساكا × ماتشيدا زيلفيا",
       "rawIsoTime": "2026-12-19T07:00:00+00:00",
-      "time": "1 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4739520,
@@ -555,8 +555,8 @@
       "matchEn": "Kawasaki Frontale v Kashiwa Reysol",
       "matchAr": "كاواساكي فرونتال × كاشيوا ريسول",
       "rawIsoTime": "2026-12-19T07:00:00+00:00",
-      "time": "4 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "4 - 0 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 4,
       "awayGoals": 0,
       "isLive": true
