@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797688452881,
+  "timestamp": 1797688521355,
   "matches": [
     {
       "matchId": 4886674,
@@ -121,8 +121,8 @@
       "matchEn": "Brentford v Newcastle United",
       "matchAr": "برينتفورد × نيوكاسل يونايتد",
       "rawIsoTime": "2026-12-19T12:30:00+00:00",
-      "time": "1 - 4 (64')",
-      "rawMinute": 64,
+      "time": "1 - 4 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 4,
       "isLive": true
@@ -590,6 +590,20 @@
       "isLive": false
     },
     {
+      "matchId": 4903569,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Les Ulis v St Ouen Aumone",
+      "matchAr": "لي أوليس × سان أوين لومون",
+      "rawIsoTime": "2026-12-19T12:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4921278,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -616,20 +630,6 @@
       "homeGoals": -1,
       "awayGoals": -1,
       "isLive": false
-    },
-    {
-      "matchId": 4903569,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Les Ulis v St Ouen Aumone",
-      "matchAr": "لي أوليس × سان أوين لومون",
-      "rawIsoTime": "2026-12-19T12:00:00+00:00",
-      "time": "1 - 0 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
     },
     {
       "matchId": 4764336,
@@ -751,8 +751,8 @@
       "matchEn": "Khaleej Sirte v Al Ahli Benghazi",
       "matchAr": "خليج سرت × الأهلي بنغازي",
       "rawIsoTime": "2026-12-19T13:30:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
