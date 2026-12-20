@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797784150073,
+  "timestamp": 1797784247467,
   "matches": [
     {
       "matchId": 4886673,
@@ -9,8 +9,8 @@
       "matchEn": "Colombe (Cameroon) v Orlando Pirates (South Africa)",
       "matchAr": "كولومب (الكاميرون) × أورلاندو بايرتس (جنوب أفريقيا)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Wiliete (Angola) v Nouadhibou (Mauritania)",
       "matchAr": "ويليتي (أنغولا) × نواذيبو (موريتانيا)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Real Bamako (Mali) v Black Bulls Maputo (Mozambique)",
       "matchAr": "ريال باماكو (مالي) × بلاك بولز مابوتو (موزمبيق)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 1 (29')",
-      "rawMinute": 30,
+      "time": "0 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -51,8 +51,8 @@
       "matchEn": "Al Ahly (Egypt) v Raja Casablanca (Morocco)",
       "matchAr": "الأهلي (مصر) × الرجاء الرياضي (المغرب)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -121,11 +121,11 @@
       "matchEn": "Arsenal v Manchester United",
       "matchAr": "أرسنال × مانشستر يونايتد",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "16:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4750744,
@@ -149,8 +149,8 @@
       "matchEn": "Celta Vigo v Atletico Madrid",
       "matchAr": "سيلتا فيغو × أتلتيكو مدريد",
       "rawIsoTime": "2026-12-20T15:15:00+00:00",
-      "time": "0 - 1 (56')",
-      "rawMinute": 56,
+      "time": "0 - 1 (57')",
+      "rawMinute": 57,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -219,11 +219,11 @@
       "matchEn": "Union Berlin v Hoffenheim",
       "matchAr": "يونيون برلين × هوفنهايم",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "16:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4755301,
@@ -401,8 +401,8 @@
       "matchEn": "Go Ahead Eagles v Ajax",
       "matchAr": "غو أهد إيغلز × أياكس",
       "rawIsoTime": "2026-12-20T15:45:00+00:00",
-      "time": "0 - 0 (43')",
-      "rawMinute": 43,
+      "time": "0 - 0 (44')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -835,10 +835,10 @@
       "matchEn": "STVV v KV Kortrijk",
       "matchAr": "سينت ترويدن × كورتريك",
       "rawIsoTime": "2026-12-20T15:00:00+00:00",
-      "time": "4 - 0 (70')",
-      "rawMinute": 70,
+      "time": "4 - 1 (71')",
+      "rawMinute": 71,
       "homeGoals": 4,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -905,8 +905,8 @@
       "matchEn": "Besiktas v Rizespor",
       "matchAr": "بشكتاش × ريزه سبور",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (30')",
-      "rawMinute": 30,
+      "time": "0 - 0 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -919,8 +919,8 @@
       "matchEn": "Al Nassr v Al-Kholood",
       "matchAr": "النصر × الخلود",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -933,8 +933,8 @@
       "matchEn": "Riffa v Manama",
       "matchAr": "الرفاع × المنامة",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "3 - 0 (29')",
-      "rawMinute": 29,
+      "time": "3 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -947,8 +947,8 @@
       "matchEn": "East Riffa v Najma",
       "matchAr": "الرفاع الشرقي × النجمة",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 29,
+      "time": "0 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -961,8 +961,8 @@
       "matchEn": "Hassania Agadir v CODM Meknes",
       "matchAr": "حسنية أكادير × النادي المكناسي",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1003,8 +1003,8 @@
       "matchEn": "Fleury v Concarneau",
       "matchAr": "فلوري × كونكارنو",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 0 (2')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1017,8 +1017,8 @@
       "matchEn": "Bressuire v Anglet Genets",
       "matchAr": "بريسوير × أنغليه جينيه",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1031,8 +1031,8 @@
       "matchEn": "Saint Omer v Besancon RC",
       "matchAr": "سان أومير × بيزانسون آر سي",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 2,
+      "time": "0 - 0 (3')",
+      "rawMinute": 3,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
