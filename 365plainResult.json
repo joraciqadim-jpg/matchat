@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797797430334,
+  "timestamp": 1797797469718,
   "matches": [
     {
       "matchId": 4886673,
@@ -191,10 +191,10 @@
       "matchEn": "Deportivo La Coruña v Real Madrid",
       "matchAr": "ديبورتيفو لاكورونيا × ريال مدريد",
       "rawIsoTime": "2026-12-20T20:00:00+00:00",
-      "time": "0 - 0 (11')",
+      "time": "0 - 1 (11')",
       "rawMinute": 11,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -234,7 +234,7 @@
       "matchAr": "شالكه 04 × بوروسيا مونشنغلادباخ",
       "rawIsoTime": "2026-12-20T18:30:00+00:00",
       "time": "1 - 1 (83')",
-      "rawMinute": 83,
+      "rawMinute": 84,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -303,8 +303,8 @@
       "matchEn": "Atalanta v Napoli",
       "matchAr": "أتلانتا × نابولي",
       "rawIsoTime": "2026-12-20T19:45:00+00:00",
-      "time": "0 - 1 (26')",
-      "rawMinute": 26,
+      "time": "0 - 1 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1129,8 +1129,8 @@
       "matchEn": "Lens v Reipertswiller",
       "matchAr": "لانس × رايبرتسويلر",
       "rawIsoTime": "2026-12-20T20:00:00+00:00",
-      "time": "0 - 0 (12')",
-      "rawMinute": 13,
+      "time": "0 - 0 (13')",
+      "rawMinute": 14,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
