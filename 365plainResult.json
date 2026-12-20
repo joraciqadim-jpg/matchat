@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797769990909,
+  "timestamp": 1797770053254,
   "matches": [
     {
       "matchId": 4886673,
@@ -359,8 +359,8 @@
       "matchEn": "Nijmegen v ADO Den Haag",
       "matchAr": "نيميخن × أدو دن هاغ",
       "rawIsoTime": "2026-12-20T11:15:00+00:00",
-      "time": "1 - 0 (59')",
-      "rawMinute": 59,
+      "time": "1 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Aberdeen v Celtic",
       "matchAr": "أبردين × سلتيك",
       "rawIsoTime": "2026-12-20T12:00:00+00:00",
-      "time": "0 - 1 (33')",
-      "rawMinute": 33,
+      "time": "0 - 1 (34')",
+      "rawMinute": 34,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -527,8 +527,8 @@
       "matchEn": "Karbalaa v Al Mosoul",
       "matchAr": "كربلاء × الموصل",
       "rawIsoTime": "2026-12-20T12:00:00+00:00",
-      "time": "2 - 1 (35')",
-      "rawMinute": 36,
+      "time": "2 - 1 (36')",
+      "rawMinute": 37,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -541,11 +541,11 @@
       "matchEn": "Standard de Liège v Anderlecht",
       "matchAr": "ستاندار دو لييج × أندرلخت",
       "rawIsoTime": "2026-12-20T12:30:00+00:00",
-      "time": "12:30",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4738646,
