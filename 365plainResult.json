@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797789429910,
+  "timestamp": 1797789493723,
   "matches": [
     {
       "matchId": 4886673,
@@ -51,8 +51,8 @@
       "matchEn": "Al Ahly (Egypt) v Raja Casablanca (Morocco)",
       "matchAr": "الأهلي (مصر) × الرجاء الرياضي (المغرب)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "2 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "2 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -121,8 +121,8 @@
       "matchEn": "Arsenal v Manchester United",
       "matchAr": "أرسنال × مانشستر يونايتد",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "3 - 2 (68')",
-      "rawMinute": 68,
+      "time": "3 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 3,
       "awayGoals": 2,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Getafe v Levante",
       "matchAr": "خيتافي × ليفانتي",
       "rawIsoTime": "2026-12-20T17:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,9 +177,9 @@
       "matchEn": "Alaves v Elche",
       "matchAr": "ألافيس × إلتشي",
       "rawIsoTime": "2026-12-20T17:30:00+00:00",
-      "time": "1 - 0 (26')",
-      "rawMinute": 26,
-      "homeGoals": 1,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
+      "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
     },
@@ -219,8 +219,8 @@
       "matchEn": "Union Berlin v Hoffenheim",
       "matchAr": "يونيون برلين × هوفنهايم",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 4 (68')",
-      "rawMinute": 68,
+      "time": "0 - 4 (69')",
+      "rawMinute": 69,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -926,6 +926,20 @@
       "isLive": false
     },
     {
+      "matchId": 4895946,
+      "competitionId": "7184",
+      "tournamentEn": "🏆 Bahraini King's Cup",
+      "tournamentAr": "🏆 كأس ملك البحرين",
+      "matchEn": "East Riffa v Najma",
+      "matchAr": "الرفاع الشرقي × النجمة",
+      "rawIsoTime": "2026-12-20T16:00:00+00:00",
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "isLive": false
+    },
+    {
       "matchId": 4922873,
       "competitionId": "557",
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
@@ -954,20 +968,6 @@
       "isLive": true
     },
     {
-      "matchId": 4895946,
-      "competitionId": "7184",
-      "tournamentEn": "🏆 Bahraini King's Cup",
-      "tournamentAr": "🏆 كأس ملك البحرين",
-      "matchEn": "East Riffa v Najma",
-      "matchAr": "الرفاع الشرقي × النجمة",
-      "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "2 - 2 (90+8')",
-      "rawMinute": 98,
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4903525,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -975,8 +975,8 @@
       "matchEn": "Marseille Endoume v Bourg-Péronnas",
       "matchAr": "مرسيليا أندوم × بورغ بيرونا",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 0 (66')",
-      "rawMinute": 66,
+      "time": "0 - 0 (67')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -989,8 +989,8 @@
       "matchEn": "Rivieres v Monaco",
       "matchAr": "ريفيير × موناكو",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 5 (66')",
-      "rawMinute": 66,
+      "time": "0 - 5 (67')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 5,
       "isLive": true
@@ -1003,8 +1003,8 @@
       "matchEn": "Fleury v Concarneau",
       "matchAr": "فلوري × كونكارنو",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 1 (65')",
-      "rawMinute": 65,
+      "time": "0 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -1017,8 +1017,8 @@
       "matchEn": "Bressuire v Anglet Genets",
       "matchAr": "بريسوير × أنغليه جينيه",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 3 (69')",
-      "rawMinute": 69,
+      "time": "1 - 3 (70')",
+      "rawMinute": 70,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -1031,8 +1031,8 @@
       "matchEn": "Saint Omer v Besancon RC",
       "matchAr": "سان أومير × بيزانسون آر سي",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 3 (67')",
-      "rawMinute": 67,
+      "time": "1 - 3 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 3,
       "isLive": true
@@ -1045,8 +1045,8 @@
       "matchEn": "Naft Maysan v Gas Alshimal",
       "matchAr": "نفط ميسان × غاز الشمال",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 2 (66')",
-      "rawMinute": 66,
+      "time": "1 - 2 (67')",
+      "rawMinute": 67,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1059,8 +1059,8 @@
       "matchEn": "Al Shomooa v Al-Khmes",
       "matchAr": "الشموع × الخمس",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "0 - 0 (53')",
-      "rawMinute": 53,
+      "time": "0 - 0 (54')",
+      "rawMinute": 54,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1087,8 +1087,8 @@
       "matchEn": "Union St. Gilloise v Brugge",
       "matchAr": "يونيون سان جيلواز × بروج",
       "rawIsoTime": "2026-12-20T17:30:00+00:00",
-      "time": "1 - 0 (25')",
-      "rawMinute": 25,
+      "time": "1 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
