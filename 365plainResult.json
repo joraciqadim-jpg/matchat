@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797791229841,
+  "timestamp": 1797791293481,
   "matches": [
     {
       "matchId": 4886673,
@@ -289,8 +289,8 @@
       "matchEn": "Genoa v Udinese",
       "matchAr": "جنوى × أودينيزي",
       "rawIsoTime": "2026-12-20T17:00:00+00:00",
-      "time": "0 - 1 (70')",
-      "rawMinute": 70,
+      "time": "0 - 1 (71')",
+      "rawMinute": 71,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -331,8 +331,8 @@
       "matchEn": "Estrela da Amadora v Maritimo",
       "matchAr": "إستريلا أمادورا × ماريتيمو",
       "rawIsoTime": "2026-12-20T18:00:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -569,9 +569,9 @@
       "matchEn": "Progres Sakiet v Ben Guerdane",
       "matchAr": "بروغريه سكيكيت × بن قردان",
       "rawIsoTime": "2026-12-20T13:00:00+00:00",
-      "time": "1 - 1 (done)",
+      "time": "0 - 1 (done)",
       "rawMinute": 90,
-      "homeGoals": 1,
+      "homeGoals": 0,
       "awayGoals": 1,
       "isLive": false
     },
@@ -968,6 +968,20 @@
       "isLive": false
     },
     {
+      "matchId": 4903525,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Marseille Endoume v Bourg-Péronnas",
+      "matchAr": "مرسيليا أندوم × بورغ بيرونا",
+      "rawIsoTime": "2026-12-20T16:30:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4903526,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -979,6 +993,20 @@
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 6,
+      "isLive": false
+    },
+    {
+      "matchId": 4903559,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Fleury v Concarneau",
+      "matchAr": "فلوري × كونكارنو",
+      "rawIsoTime": "2026-12-20T16:30:00+00:00",
+      "time": "1 - 2 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 2,
       "isLive": false
     },
     {
@@ -1010,34 +1038,6 @@
       "isLive": false
     },
     {
-      "matchId": 4903525,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Marseille Endoume v Bourg-Péronnas",
-      "matchAr": "مرسيليا أندوم × بورغ بيرونا",
-      "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 0 (90+6')",
-      "rawMinute": 96,
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4903559,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Fleury v Concarneau",
-      "matchAr": "فلوري × كونكارنو",
-      "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 2 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
       "matchId": 4921277,
       "competitionId": "7181",
       "tournamentEn": "🏆 FA Iraqi Cup",
@@ -1045,10 +1045,10 @@
       "matchEn": "Naft Maysan v Gas Alshimal",
       "matchAr": "نفط ميسان × غاز الشمال",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 2 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 2,
+      "time": "0 - 0 (120')",
+      "rawMinute": 120,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -1059,9 +1059,9 @@
       "matchEn": "Al Shomooa v Al-Khmes",
       "matchAr": "الشموع × الخمس",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 0 (82')",
-      "rawMinute": 83,
-      "homeGoals": 1,
+      "time": "2 - 0 (83')",
+      "rawMinute": 84,
+      "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
     },
@@ -1073,8 +1073,8 @@
       "matchEn": "Ittihad Khemisset v Chabab Ben Guerir",
       "matchAr": "اتحاد الخميسات × شباب بن جرير",
       "rawIsoTime": "2026-12-20T17:00:00+00:00",
-      "time": "1 - 2 (67')",
-      "rawMinute": 67,
+      "time": "1 - 2 (68')",
+      "rawMinute": 68,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1101,8 +1101,8 @@
       "matchEn": "CR Khemis Zemamra v Kawkab Marrakech",
       "matchAr": "نهضة الزمامرة × الكوكب المراكشي",
       "rawIsoTime": "2026-12-20T18:00:00+00:00",
-      "time": "0 - 0 (29')",
-      "rawMinute": 29,
+      "time": "0 - 0 (30')",
+      "rawMinute": 30,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1115,8 +1115,8 @@
       "matchEn": "KVC Westerlo v KAA Gent",
       "matchAr": "فيسترلو × جنت",
       "rawIsoTime": "2026-12-20T18:15:00+00:00",
-      "time": "0 - 0 (11')",
-      "rawMinute": 11,
+      "time": "0 - 0 (13')",
+      "rawMinute": 13,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
