@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797762647421,
+  "timestamp": 1797765331535,
   "matches": [
     {
       "matchId": 4886673,
@@ -485,11 +485,11 @@
       "matchEn": "Genclerbirligi v Corum",
       "matchAr": "غنجلربيرليغي × تشوروم",
       "rawIsoTime": "2026-12-20T10:30:00+00:00",
-      "time": "10:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 1 (44')",
+      "rawMinute": 44,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": true
     },
     {
       "matchId": 4865202,
