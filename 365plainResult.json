@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797765372639,
+  "timestamp": 1797765430019,
   "matches": [
     {
       "matchId": 4886673,
@@ -359,11 +359,11 @@
       "matchEn": "Nijmegen v ADO Den Haag",
       "matchAr": "نيميخن × أدو دن هاغ",
       "rawIsoTime": "2026-12-20T11:15:00+00:00",
-      "time": "11:15",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4734484,
@@ -485,8 +485,8 @@
       "matchEn": "Genclerbirligi v Corum",
       "matchAr": "غنجلربيرليغي × تشوروم",
       "rawIsoTime": "2026-12-20T10:30:00+00:00",
-      "time": "1 - 1 (44')",
-      "rawMinute": 45,
+      "time": "1 - 1 (45')",
+      "rawMinute": 46,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
