@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797791053074,
+  "timestamp": 1797791120251,
   "matches": [
     {
       "matchId": 4886673,
@@ -121,11 +121,11 @@
       "matchEn": "Arsenal v Manchester United",
       "matchAr": "أرسنال × مانشستر يونايتد",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "3 - 2 (90+4')",
-      "rawMinute": 95,
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4750744,
@@ -289,10 +289,10 @@
       "matchEn": "Genoa v Udinese",
       "matchAr": "جنوى × أودينيزي",
       "rawIsoTime": "2026-12-20T17:00:00+00:00",
-      "time": "0 - 0 (67')",
-      "rawMinute": 67,
+      "time": "0 - 1 (68')",
+      "rawMinute": 68,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -331,8 +331,8 @@
       "matchEn": "Estrela da Amadora v Maritimo",
       "matchAr": "إستريلا أمادورا × ماريتيمو",
       "rawIsoTime": "2026-12-20T18:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (23')",
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -996,6 +996,20 @@
       "isLive": false
     },
     {
+      "matchId": 4903812,
+      "competitionId": "37",
+      "tournamentEn": "🏆 French Cup",
+      "tournamentAr": "🏆 كأس فرنسا",
+      "matchEn": "Saint Omer v Besancon RC",
+      "matchAr": "سان أومير × بيزانسون آر سي",
+      "rawIsoTime": "2026-12-20T16:30:00+00:00",
+      "time": "1 - 3 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "isLive": false
+    },
+    {
       "matchId": 4903525,
       "competitionId": "37",
       "tournamentEn": "🏆 French Cup",
@@ -1003,8 +1017,8 @@
       "matchEn": "Marseille Endoume v Bourg-Péronnas",
       "matchAr": "مرسيليا أندوم × بورغ بيرونا",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 0 (90+3')",
-      "rawMinute": 93,
+      "time": "1 - 0 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1017,24 +1031,10 @@
       "matchEn": "Fleury v Concarneau",
       "matchAr": "فلوري × كونكارنو",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 2 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4903812,
-      "competitionId": "37",
-      "tournamentEn": "🏆 French Cup",
-      "tournamentAr": "🏆 كأس فرنسا",
-      "matchEn": "Saint Omer v Besancon RC",
-      "matchAr": "سان أومير × بيزانسون آر سي",
-      "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 3 (90+4')",
+      "time": "1 - 2 (90+3')",
       "rawMinute": 94,
       "homeGoals": 1,
-      "awayGoals": 3,
+      "awayGoals": 2,
       "isLive": true
     },
     {
@@ -1059,8 +1059,8 @@
       "matchEn": "Al Shomooa v Al-Khmes",
       "matchAr": "الشموع × الخمس",
       "rawIsoTime": "2026-12-20T16:30:00+00:00",
-      "time": "1 - 0 (79')",
-      "rawMinute": 80,
+      "time": "1 - 0 (80')",
+      "rawMinute": 81,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -1073,8 +1073,8 @@
       "matchEn": "Ittihad Khemisset v Chabab Ben Guerir",
       "matchAr": "اتحاد الخميسات × شباب بن جرير",
       "rawIsoTime": "2026-12-20T17:00:00+00:00",
-      "time": "1 - 2 (64')",
-      "rawMinute": 64,
+      "time": "1 - 2 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -1101,8 +1101,8 @@
       "matchEn": "CR Khemis Zemamra v Kawkab Marrakech",
       "matchAr": "نهضة الزمامرة × الكوكب المراكشي",
       "rawIsoTime": "2026-12-20T18:00:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -1115,8 +1115,8 @@
       "matchEn": "KVC Westerlo v KAA Gent",
       "matchAr": "فيسترلو × جنت",
       "rawIsoTime": "2026-12-20T18:15:00+00:00",
-      "time": "0 - 0 (8')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
