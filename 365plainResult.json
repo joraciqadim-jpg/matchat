@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797803349643,
+  "timestamp": 1797803428401,
   "matches": [
     {
       "matchId": 4886673,
@@ -191,8 +191,8 @@
       "matchEn": "Deportivo La Coruña v Real Madrid",
       "matchAr": "ديبورتيفو لاكورونيا × ريال مدريد",
       "rawIsoTime": "2026-12-20T20:00:00+00:00",
-      "time": "0 - 3 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 3 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -345,10 +345,10 @@
       "matchEn": "Santa Clara v Guimarães",
       "matchAr": "سانتا كلارا × غيمارايش",
       "rawIsoTime": "2026-12-20T20:30:00+00:00",
-      "time": "0 - 0 (63')",
-      "rawMinute": 63,
+      "time": "0 - 1 (64')",
+      "rawMinute": 64,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
