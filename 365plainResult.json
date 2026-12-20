@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797782458523,
+  "timestamp": 1797782470428,
   "matches": [
     {
       "matchId": 4886673,
@@ -9,8 +9,8 @@
       "matchEn": "Colombe (Cameroon) v Orlando Pirates (South Africa)",
       "matchAr": "كولومب (الكاميرون) × أورلاندو بايرتس (جنوب أفريقيا)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -37,8 +37,8 @@
       "matchEn": "Real Bamako (Mali) v Black Bulls Maputo (Mozambique)",
       "matchAr": "ريال باماكو (مالي) × بلاك بولز مابوتو (موزمبيق)",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -766,7 +766,7 @@
       "matchAr": "الطلبة × مصافي الشمال",
       "rawIsoTime": "2026-12-20T14:15:00+00:00",
       "time": "2 - 1 (81')",
-      "rawMinute": 81,
+      "rawMinute": 82,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -779,7 +779,7 @@
       "matchEn": "Rangers v Hearts",
       "matchAr": "رينجرز × هارتس",
       "rawIsoTime": "2026-12-20T14:30:00+00:00",
-      "time": "4 - 0 (71')",
+      "time": "4 - 0 (72')",
       "rawMinute": 72,
       "homeGoals": 4,
       "awayGoals": 0,
@@ -821,8 +821,8 @@
       "matchEn": "Riadi Salmi v Wydad Fes",
       "matchAr": "الرياضي السالمي × الوداد الفاسي",
       "rawIsoTime": "2026-12-20T14:30:00+00:00",
-      "time": "0 - 1 (73')",
-      "rawMinute": 73,
+      "time": "0 - 1 (74')",
+      "rawMinute": 74,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -878,7 +878,7 @@
       "matchAr": "معيذر × قطر",
       "rawIsoTime": "2026-12-20T15:30:00+00:00",
       "time": "2 - 0 (31')",
-      "rawMinute": 31,
+      "rawMinute": 32,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -962,7 +962,7 @@
       "matchAr": "حسنية أكادير × النادي المكناسي",
       "rawIsoTime": "2026-12-20T16:00:00+00:00",
       "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
