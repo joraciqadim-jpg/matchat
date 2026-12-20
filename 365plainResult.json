@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797800120459,
+  "timestamp": 1797800173878,
   "matches": [
     {
       "matchId": 4886673,
@@ -65,11 +65,11 @@
       "matchEn": "USM Alger (Algeria) v CS Sfaxien (Tunisia)",
       "matchAr": "اتحاد الجزائر (الجزائر) × النادي الصفاقسي (تونس)",
       "rawIsoTime": "2026-12-20T19:00:00+00:00",
-      "time": "2 - 2 (90+7')",
-      "rawMinute": 97,
+      "time": "2 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741942,
@@ -303,8 +303,8 @@
       "matchEn": "Atalanta v Napoli",
       "matchAr": "أتلانتا × نابولي",
       "rawIsoTime": "2026-12-20T19:45:00+00:00",
-      "time": "1 - 2 (50')",
-      "rawMinute": 50,
+      "time": "1 - 2 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -345,7 +345,7 @@
       "matchEn": "Santa Clara v Guimarães",
       "matchAr": "سانتا كلارا × غيمارايش",
       "rawIsoTime": "2026-12-20T20:30:00+00:00",
-      "time": "0 - 0 (25')",
+      "time": "0 - 0 (26')",
       "rawMinute": 26,
       "homeGoals": 0,
       "awayGoals": 0,
