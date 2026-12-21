@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797884892869,
+  "timestamp": 1797884950961,
   "matches": [
     {
       "matchId": 4741947,
@@ -9,8 +9,8 @@
       "matchEn": "Chelsea v Aston Villa",
       "matchAr": "تشيلسي × أستون فيلا",
       "rawIsoTime": "2026-12-21T20:00:00+00:00",
-      "time": "0 - 1 (28')",
-      "rawMinute": 28,
+      "time": "0 - 1 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -23,8 +23,8 @@
       "matchEn": "Athletic Bilbao v Real Betis",
       "matchAr": "أتلتيك بلباو × ريال بيتيس",
       "rawIsoTime": "2026-12-21T20:00:00+00:00",
-      "time": "0 - 1 (27')",
-      "rawMinute": 27,
+      "time": "0 - 1 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -37,9 +37,9 @@
       "matchEn": "Rio Ave v Benfica",
       "matchAr": "ريو آفي × بنفيكا",
       "rawIsoTime": "2026-12-21T18:45:00+00:00",
-      "time": "1 - 4 (84')",
-      "rawMinute": 84,
-      "homeGoals": 1,
+      "time": "2 - 4 (85')",
+      "rawMinute": 85,
+      "homeGoals": 2,
       "awayGoals": 4,
       "isLive": true
     },
