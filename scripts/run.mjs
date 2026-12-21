@@ -8,7 +8,7 @@ function bytesToBase64(bytes) {
   }
   return btoa(bin);
 }
-
+ 
 function base64ToBytes(b64) {
   const bin = atob(b64);
   const bytes = new Uint8Array(bin.length);
