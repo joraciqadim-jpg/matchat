@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797875773190,
+  "timestamp": 1797875830505,
   "matches": [
     {
       "matchId": 4741947,
@@ -240,6 +240,20 @@
       "isLive": false
     },
     {
+      "matchId": 4895947,
+      "competitionId": "7184",
+      "tournamentEn": "🏆 Bahraini King's Cup",
+      "tournamentAr": "🏆 كأس ملك البحرين",
+      "matchEn": "Muharraq v Al Ahli Manama",
+      "matchAr": "المحرق × الأهلي المنامة",
+      "rawIsoTime": "2026-12-21T16:00:00+00:00",
+      "time": "3 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4895949,
       "competitionId": "7184",
       "tournamentEn": "🏆 Bahraini King's Cup",
@@ -252,20 +266,6 @@
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": false
-    },
-    {
-      "matchId": 4895947,
-      "competitionId": "7184",
-      "tournamentEn": "🏆 Bahraini King's Cup",
-      "tournamentAr": "🏆 كأس ملك البحرين",
-      "matchEn": "Muharraq v Al Ahli Manama",
-      "matchAr": "المحرق × الأهلي المنامة",
-      "rawIsoTime": "2026-12-21T16:00:00+00:00",
-      "time": "3 - 0 (90+2')",
-      "rawMinute": 92,
-      "homeGoals": 3,
-      "awayGoals": 0,
-      "isLive": true
     },
     {
       "matchId": 4764334,
