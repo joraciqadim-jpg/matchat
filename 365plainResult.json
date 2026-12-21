@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797873790284,
+  "timestamp": 1797873853312,
   "matches": [
     {
       "matchId": 4741947,
@@ -79,8 +79,8 @@
       "matchEn": "Ittihad Jeddah v Al Shabab",
       "matchAr": "اتحاد جدة × الشباب",
       "rawIsoTime": "2026-12-21T17:00:00+00:00",
-      "time": "1 - 1 (22')",
-      "rawMinute": 22,
+      "time": "1 - 1 (23')",
+      "rawMinute": 23,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -219,11 +219,11 @@
       "matchEn": "Mesaimeer v Al Arabi Doha",
       "matchAr": "مسيمير × العربي الدوحة",
       "rawIsoTime": "2026-12-21T15:30:00+00:00",
-      "time": "2 - 3 (90')",
+      "time": "2 - 3 (done)",
       "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4850815,
@@ -247,8 +247,8 @@
       "matchEn": "Muharraq v Al Ahli Manama",
       "matchAr": "المحرق × الأهلي المنامة",
       "rawIsoTime": "2026-12-21T16:00:00+00:00",
-      "time": "3 - 0 (59')",
-      "rawMinute": 59,
+      "time": "3 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Ittifaq Maqaba v Al Khalidiyah",
       "matchAr": "اتفاق مقابة × الخالدية",
       "rawIsoTime": "2026-12-21T16:00:00+00:00",
-      "time": "0 - 0 (66')",
-      "rawMinute": 66,
+      "time": "0 - 0 (67')",
+      "rawMinute": 67,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Trabzonspor v Kocaelispor",
       "matchAr": "طرابزون سبور × كوجالي سبور",
       "rawIsoTime": "2026-12-21T17:00:00+00:00",
-      "time": "0 - 0 (23')",
-      "rawMinute": 23,
+      "time": "0 - 0 (24')",
+      "rawMinute": 24,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -290,7 +290,7 @@
       "matchAr": "هام كام × كونغسفينغر",
       "rawIsoTime": "2026-12-21T17:00:00+00:00",
       "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
