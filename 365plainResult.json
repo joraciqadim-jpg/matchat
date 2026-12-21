@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797890470508,
+  "timestamp": 1797890533730,
   "matches": [
     {
       "matchId": 4741947,
@@ -23,11 +23,11 @@
       "matchEn": "Athletic Bilbao v Real Betis",
       "matchAr": "أتلتيك بلباو × ريال بيتيس",
       "rawIsoTime": "2026-12-21T20:00:00+00:00",
-      "time": "2 - 1 (90+8')",
-      "rawMinute": 98,
+      "time": "2 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4757238,
@@ -51,8 +51,8 @@
       "matchEn": "Famalicão v Porto",
       "matchAr": "فاماليكاو × بورتو",
       "rawIsoTime": "2026-12-21T20:45:00+00:00",
-      "time": "2 - 3 (53')",
-      "rawMinute": 53,
+      "time": "2 - 3 (54')",
+      "rawMinute": 54,
       "homeGoals": 2,
       "awayGoals": 3,
       "isLive": true
