@@ -211,8 +211,9 @@ function extractSatDegree(channelStr) {
 }
 
 async function encryptData(text, secretKeyStr) {
+  const cleanKey = (secretKeyStr || "").trim();
   const encoder = new TextEncoder();
-  const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(secretKeyStr));
+  const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(cleanKey));
   const cryptoKey = await crypto.subtle.importKey("raw", keyHash, { name: "AES-GCM" }, false, ["encrypt"]);
   const iv = crypto.getRandomValues(new Uint8Array(12));
   const encrypted = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, cryptoKey, encoder.encode(text));
@@ -223,15 +224,19 @@ async function encryptData(text, secretKeyStr) {
 }
 
 async function decryptData(encryptedB64, secretKeyStr) {
+  const cleanKey = (secretKeyStr || "").trim();
+  const cleanB64 = (encryptedB64 || "").replace(/\s+/g, "");
+
   const encoder = new TextEncoder();
-  const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(secretKeyStr));
+  const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(cleanKey));
   const cryptoKey = await crypto.subtle.importKey("raw", keyHash, { name: "AES-GCM" }, false, ["decrypt"]);
-  const combined = base64ToBytes(encryptedB64);
+  const combined = base64ToBytes(cleanB64);
   const iv = combined.slice(0, 12);
   const encrypted = combined.slice(12);
   const decrypted = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, cryptoKey, encrypted);
   return new TextDecoder().decode(decrypted);
 }
+
 
 async function checkAndSetCooldown(cfConfig, secretKey, cooldownMinutes = 2) {
   if (!cfConfig.ACCOUNT_ID || !cfConfig.NAMESPACE_ID || !cfConfig.API_TOKEN) return true;
