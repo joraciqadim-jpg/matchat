@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797865692801,
+  "timestamp": 1797865750491,
   "matches": [
     {
       "matchId": 4741947,
@@ -66,7 +66,7 @@
       "matchAr": "الرياض × الهلال",
       "rawIsoTime": "2026-12-21T14:45:00+00:00",
       "time": "0 - 0 (22')",
-      "rawMinute": 22,
+      "rawMinute": 23,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Mumbai City v Inter Kashi",
       "matchAr": "مومباي سيتي × إنتر كاشي",
       "rawIsoTime": "2026-12-21T14:00:00+00:00",
-      "time": "1 - 0 (51')",
-      "rawMinute": 51,
+      "time": "1 - 0 (52')",
+      "rawMinute": 52,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -191,11 +191,11 @@
       "matchEn": "Fanja v Sur",
       "matchAr": "فنجاء × صور",
       "rawIsoTime": "2026-12-21T15:10:00+00:00",
-      "time": "15:10",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4922193,
