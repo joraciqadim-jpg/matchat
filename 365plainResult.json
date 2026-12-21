@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797871093310,
+  "timestamp": 1797871150218,
   "matches": [
     {
       "matchId": 4741947,
@@ -65,11 +65,11 @@
       "matchEn": "Al Riyadh v Al Hilal",
       "matchAr": "الرياض × الهلال",
       "rawIsoTime": "2026-12-21T14:45:00+00:00",
-      "time": "0 - 4 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 4 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 4,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4876160,
@@ -191,8 +191,8 @@
       "matchEn": "Fanja v Sur",
       "matchAr": "فنجاء × صور",
       "rawIsoTime": "2026-12-21T15:10:00+00:00",
-      "time": "0 - 0 (71')",
-      "rawMinute": 72,
+      "time": "0 - 0 (73')",
+      "rawMinute": 73,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Al Shabab v Saham",
       "matchAr": "الشباب × صحم",
       "rawIsoTime": "2026-12-21T15:10:00+00:00",
-      "time": "2 - 1 (69')",
-      "rawMinute": 69,
+      "time": "2 - 1 (70')",
+      "rawMinute": 70,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -219,8 +219,8 @@
       "matchEn": "Mesaimeer v Al Arabi Doha",
       "matchAr": "مسيمير × العربي الدوحة",
       "rawIsoTime": "2026-12-21T15:30:00+00:00",
-      "time": "0 - 2 (50')",
-      "rawMinute": 50,
+      "time": "0 - 2 (51')",
+      "rawMinute": 51,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Lusail Sports v Al Gharafa",
       "matchAr": "لوسيل سبورتس × الغرافة",
       "rawIsoTime": "2026-12-21T15:30:00+00:00",
-      "time": "3 - 0 (48')",
-      "rawMinute": 48,
+      "time": "3 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Ittifaq Maqaba v Al Khalidiyah",
       "matchAr": "اتفاق مقابة × الخالدية",
       "rawIsoTime": "2026-12-21T16:00:00+00:00",
-      "time": "0 - 0 (37')",
-      "rawMinute": 37,
+      "time": "0 - 0 (38')",
+      "rawMinute": 38,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
