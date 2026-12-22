@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797931746680,
+  "timestamp": 1797945812285,
   "matches": [
     {
       "matchId": 4757236,
@@ -65,11 +65,11 @@
       "matchEn": "Bengaluru v Punjab",
       "matchAr": "بنغالورو × البنجاب",
       "rawIsoTime": "2026-12-22T11:30:00+00:00",
-      "time": "11:30",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (90+6')",
+      "rawMinute": 96,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908543,
@@ -79,11 +79,11 @@
       "matchEn": "Al Raed v Al-Jndal",
       "matchAr": "الرائد × الجندل",
       "rawIsoTime": "2026-12-22T12:15:00+00:00",
-      "time": "12:15",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (Halftime)",
+      "rawMinute": 45,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908544,
@@ -93,11 +93,11 @@
       "matchEn": "Zulfi v Al-Akhdoud",
       "matchAr": "الزلفي × الأخدود",
       "rawIsoTime": "2026-12-22T12:15:00+00:00",
-      "time": "12:15",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "2 - 1 (50')",
+      "rawMinute": 50,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isLive": true
     },
     {
       "matchId": 4922194,
@@ -107,11 +107,11 @@
       "matchEn": "Samail v Oman",
       "matchAr": "سمائل × عُمان",
       "rawIsoTime": "2026-12-22T12:45:00+00:00",
-      "time": "12:45",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (38')",
+      "rawMinute": 39,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4800281,
@@ -121,11 +121,11 @@
       "matchEn": "Esperance ST v Esperance Zarzis",
       "matchAr": "الترجي الرياضي × الترجي الجرجيسي",
       "rawIsoTime": "2026-12-22T13:00:00+00:00",
-      "time": "13:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (22')",
+      "rawMinute": 22,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4922195,
@@ -135,11 +135,11 @@
       "matchEn": "Dhofar Salalah v Bahla",
       "matchAr": "ظفار صلالة × بهلاء",
       "rawIsoTime": "2026-12-22T13:10:00+00:00",
-      "time": "13:10",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "1 - 0 (12')",
+      "rawMinute": 12,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4865196,
