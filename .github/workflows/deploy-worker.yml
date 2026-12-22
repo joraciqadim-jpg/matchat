@@ -17,3 +17,10 @@ jobs:
         with:
           apiToken: ${{ secrets.CF_API_TOKEN99 }}
           accountId: ${{ secrets.CF_ACCOUNT_ID99 }}
+          secrets: |
+            GITHUB_TOKEN
+            SECRET_KEY
+            CRON_SECRET
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
