@@ -1,0 +1,39 @@
+name: Deploy result2
+
+on:
+  push:
+    paths:
+      - "src/index.mjs"
+      - "wrangler.toml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CF_API_TOKEN99 }}
+          accountId: ${{ secrets.CF_ACCOUNT_ID99 }}
+
+      - name: Sync Worker Secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN99 }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID99 }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          set -e
+          for key in GITHUB_TOKEN SECRET_KEY CRON_SECRET; do
+            val="${!key}"
+            if [ -n "$val" ]; then
+              echo "Uploading $key..."
+              printf "%s" "$val" | npx --yes wrangler@3.90.0 secret put "$key"
+            else
+              echo "Skipping empty secret: $key"
+            fi
+          done
