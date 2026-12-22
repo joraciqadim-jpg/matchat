@@ -34,12 +34,11 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_NAMESPACE_ID: ${{ secrets.CF_NAMESPACE_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-        
-  MATCHAT1: ${{ secrets.MATCHAT1 }}
-  MATCHAT1D: ${{ secrets.MATCHAT1D }}
-  MATCHAT2: ${{ secrets.MATCHAT2 }}
-  MATCHAT2F: ${{ secrets.MATCHAT2F }}
-  MATCHAT3: ${{ secrets.MATCHAT3 }}
-  MATCHAT3R: ${{ secrets.MATCHAT3R }}
-
+          MATCHAT1: ${{ secrets.MATCHAT1 }}
+          MATCHAT1d: ${{ secrets.MATCHAT1D }}
+          MATCHAT2: ${{ secrets.MATCHAT2 }}
+          MATCHAT2f: ${{ secrets.MATCHAT2F }}
+          MATCHAT3: ${{ secrets.MATCHAT3 }}
+          MATCHAT3r: ${{ secrets.MATCHAT3R }}
         run: node scripts/run.mjs
+
