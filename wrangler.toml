@@ -1,0 +1,10 @@
+name = "matches-worker"
+main = "src/index.mjs"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "result_store"
+id = "08b13517961b4952be71db6de249ed9a"
