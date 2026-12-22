@@ -24,7 +24,7 @@ jobs:
       - run: npm ci || npm install
       - name: Run pipeline
         env:
-          scraperant1: ${{ secrets.SCRAPERANT1 }}
+          Scraperant1: ${{ secrets.SCRAPERANT1 }}
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -40,5 +40,22 @@ jobs:
           MATCHAT2f: ${{ secrets.MATCHAT2F }}
           MATCHAT3: ${{ secrets.MATCHAT3 }}
           MATCHAT3r: ${{ secrets.MATCHAT3R }}
+          CF_API_TOKEN1d: ${{ secrets.CF_API_TOKEN1D }}
+          CF_NAMESPACE_ID1d: ${{ secrets.CF_NAMESPACE_ID1D }}
+          CF_ACCOUNT_ID1d: ${{ secrets.CF_ACCOUNT_ID1D }}
+          CF_API_TOKEN2: ${{ secrets.CF_API_TOKEN2 }}
+          CF_NAMESPACE_ID2: ${{ secrets.CF_NAMESPACE_ID2 }}
+          CF_ACCOUNT_ID2: ${{ secrets.CF_ACCOUNT_ID2 }}
+          CF_API_TOKEN3: ${{ secrets.CF_API_TOKEN3 }}
+          CF_NAMESPACE_ID3: ${{ secrets.CF_NAMESPACE_ID3 }}
+          CF_ACCOUNT_ID3: ${{ secrets.CF_ACCOUNT_ID3 }}
+          CF_API_TOKEN2f: ${{ secrets.CF_API_TOKEN2F }}
+          CF_NAMESPACE_ID2f: ${{ secrets.CF_NAMESPACE_ID2F }}
+          CF_ACCOUNT_ID2f: ${{ secrets.CF_ACCOUNT_ID2F }}
+          CF_API_TOKEN3r: ${{ secrets.CF_API_TOKEN3R }}
+          CF_NAMESPACE_ID3r: ${{ secrets.CF_NAMESPACE_ID3R }}
+          CF_ACCOUNT_ID3r: ${{ secrets.CF_ACCOUNT_ID3R }}
+
+        
         run: node scripts/run.mjs
 
