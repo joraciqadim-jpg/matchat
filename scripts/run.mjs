@@ -599,10 +599,6 @@ async function main() {
     }
   });
 
-const testEnc = await encryptData("ok", SECRET_KEY);
-const testDec = await decryptData(testEnc, SECRET_KEY);
-console.log("🧪 Test crypto:", testDec, "| key len:", SECRET_KEY.trim().length);
-
   const teamsDict = await getTeamsDict(REPO_OWNER, REPO_NAME, SECRET_KEY);
   const cleanDict = {};
   for (const k in teamsDict) cleanDict[cleanKeyForDict(k)] = teamsDict[k];
