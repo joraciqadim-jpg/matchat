@@ -201,6 +201,16 @@ function stringToBase64(str) {
   return btoa(binary);
 }
 
+
+function bytesToBase64(bytes) {
+  let binary = "";
+  const chunkSize = 8192;
+  for (let i = 0; i < bytes.byteLength; i += chunkSize) {
+    binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+  }
+  return btoa(binary);
+}
+
 async function encryptData(text, secretKeyStr) {
   const encoder = new TextEncoder();
   const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(secretKeyStr));
@@ -210,8 +220,10 @@ async function encryptData(text, secretKeyStr) {
   const combined = new Uint8Array(iv.length + encrypted.byteLength);
   combined.set(iv, 0);
   combined.set(new Uint8Array(encrypted), iv.length);
-  return stringToBase64(String.fromCharCode(...combined));
+  return bytesToBase64(combined);
 }
+
+
 
 async function decryptData(encryptedBase64, secretKeyStr) {
   const binary = atob(encryptedBase64);
@@ -226,7 +238,7 @@ async function decryptData(encryptedBase64, secretKeyStr) {
   return new TextDecoder().decode(decrypted);
 }
 
-// ====== KV Helpers (قراءة فقط عند الدخول، وبدون كتابة أثناء المباشر) ======
+// ====== KV Helpers ======
 async function kvGetJSON(kv, key) {
   if (!kv) return null;
   try {
@@ -237,65 +249,36 @@ async function kvGetJSON(kv, key) {
 }
 
 async function kvSetJSON(kv, key, value) {
-  if (!kv) return false;
+  if (!kv) return;
   try {
     await kv.put(key, JSON.stringify(value));
-    return true;
-  } catch {
-    return false;
-  }
+  } catch {}
 }
 
-async function checkCooldown(kv, force = false) {
+async function checkAndSetCooldown(kv) {
   const blobKey = "matches_cooldown_v59";
   const state = await kvGetJSON(kv, blobKey);
-  if (force) return { allowed: true, state };
-
   const now = Date.now();
   const nowDate = new Date(now);
   const currentDateStr = nowDate.toISOString().split("T")[0];
 
   if (nowDate.getUTCHours() === 0 && nowDate.getUTCMinutes() < 5) {
-    return { allowed: true, state };
+    await kvSetJSON(kv, blobKey, { timestamp: now, cooldownSeconds: 0, dateStr: currentDateStr });
+    return true;
   }
 
   if (state && typeof state === "object" && state.timestamp) {
-    if (state.dateStr && state.dateStr !== currentDateStr) return { allowed: true, state };
+    if (state.dateStr && state.dateStr !== currentDateStr) return true;
     const diffSeconds = (now - state.timestamp) / 1000;
-    if (diffSeconds < (state.cooldownSeconds || 0)) return { allowed: false, state };
+    if (diffSeconds < (state.cooldownSeconds || 0)) return false;
   }
 
-  return { allowed: true, state };
+  await kvSetJSON(kv, blobKey, { timestamp: now, cooldownSeconds: 0, dateStr: currentDateStr });
+  return true;
 }
 
-async function updateCooldownState(kv, prevState, cooldownSeconds) {
+async function updateCooldownState(kv, cooldownSeconds) {
   const currentDateStr = new Date().toISOString().split("T")[0];
-
-  // في المباشر: لا كتابة في KV أصلًا، إلا لتصفير حجز قديم في نفس اليوم مرة واحدة
-  if (cooldownSeconds === 0) {
-    if (
-      prevState &&
-      Number(prevState.cooldownSeconds || 0) > 0 &&
-      prevState.dateStr === currentDateStr
-    ) {
-      await kvSetJSON(kv, "matches_cooldown_v59", {
-        timestamp: Date.now(),
-        cooldownSeconds: 0,
-        dateStr: currentDateStr,
-      });
-    }
-    return;
-  }
-
-  const prevCooldown = prevState ? Number(prevState.cooldownSeconds || 0) : null;
-  if (
-    prevState?.dateStr === currentDateStr &&
-    prevCooldown !== null &&
-    Math.abs(prevCooldown - cooldownSeconds) < 30
-  ) {
-    return;
-  }
-
   await kvSetJSON(kv, "matches_cooldown_v59", {
     timestamp: Date.now(),
     cooldownSeconds,
@@ -303,8 +286,11 @@ async function updateCooldownState(kv, prevState, cooldownSeconds) {
   });
 }
 
-function getNextToggleFile(now = Date.now()) {
-  const index = Math.floor(now / 60000) % 3;
+async function getNextToggleFile(kv) {
+  const key = "matches_file_toggle_v4";
+  const state = await kvGetJSON(kv, key);
+  const index = state && typeof state.index === "number" ? (state.index + 1) % 3 : 0;
+  await kvSetJSON(kv, key, { index });
   if (index === 0) return "today.json";
   if (index === 1) return "today2.json";
   return "today3.json";
@@ -445,12 +431,11 @@ async function fetchTeamCountriesWithAI(clubMatches, apiKey) {
 }
 
 // ====== Core Pipeline ======
-async function runPipeline(env, options = {}) {
-  const { force = false } = options;
+async function runPipeline(env) {
   const scriptStartTime = Date.now();
   const kv = env.result_store;
 
-  const { allowed: canRun, state: prevCooldownState } = await checkCooldown(kv, force);
+  const canRun = await checkAndSetCooldown(kv);
   if (!canRun) {
     return { status: 200, body: "Cooldown active - Skipped safely" };
   }
@@ -508,7 +493,7 @@ async function runPipeline(env, options = {}) {
     if (!homeEnSrc || !awayEnSrc || !homeId || !awayId) continue;
 
     const newMinute = parseInt(String(match.gameTime || "0").replace(/[^0-9]/g, ""), 10) || 0;
-    const { statusLabel: smartStatusLabel, isLive } = getSmartStatusLabel(match);
+    const { statusLabel: smartStatusLabel, isLive, isScheduled } = getSmartStatusLabel(match);
     const finalHomeGoals = homeObj.score ?? homeObj.currentScore ?? "";
     const finalAwayGoals = awayObj.score ?? awayObj.currentScore ?? "";
     const startTimeIso = match.startTime || match.date || "";
@@ -580,6 +565,7 @@ async function runPipeline(env, options = {}) {
     for (const [dictKey, aiPromptText] of wordsToTranslateMap.entries()) {
       const foundInKV = kvCache[dictKey]?.ar || kvCache[dictKey] || kvCache[aiPromptText]?.ar || kvCache[aiPromptText];
       if (foundInKV) {
+        newlyAddedEntries[dictKey] = { en: aiPromptText.trim(), ar: String(foundInKV).trim() };
         newTranslations[dictKey] = String(foundInKV).trim();
       } else {
         wordsStillMissing.push(aiPromptText);
@@ -599,7 +585,6 @@ async function runPipeline(env, options = {}) {
     }
 
     if (Object.keys(newlyAddedEntries).length > 0) {
-      // استبدال الكاش في KV بالدفعة الجديدة فقط (بدون كتابة إذا لم يضف AI شيئًا)
       await kvSetJSON(kv, "missing_translations_cache_365", newlyAddedEntries);
       const finalMissingDict = { ...newlyAddedEntries, ...oldMissingDict };
       await putGitHubFile(
@@ -719,7 +704,7 @@ async function runPipeline(env, options = {}) {
   optimizedMatches.sort((a, b) => getTournamentPriority(a.tournamentEn) - getTournamentPriority(b.tournamentEn));
   const matchesPayload = { timestamp: Date.now(), matches: optimizedMatches };
 
-  const targetFileName = getNextToggleFile(Date.now());
+  const targetFileName = await getNextToggleFile(kv);
   if (GITHUB_TOKEN && SECRET_KEY) {
     const encryptedString = await encryptData(JSON.stringify(matchesPayload), SECRET_KEY);
     const encPayload = JSON.stringify({ data: encryptedString });
@@ -748,28 +733,27 @@ async function runPipeline(env, options = {}) {
     }
   }
 
-  await updateCooldownState(kv, prevCooldownState, nextCooldown);
+  await updateCooldownState(kv, nextCooldown);
   const totalSec = ((Date.now() - scriptStartTime) / 1000).toFixed(2);
   return { status: 200, body: `✅ Done in ${totalSec}s. Cooldown: ${nextCooldown}s.` };
 }
 
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runPipeline(env, { force: false }));
+    ctx.waitUntil(runPipeline(env));
   },
   async fetch(req, env) {
     const url = new URL(req.url);
     const secret = url.searchParams.get("secret");
-    const force = url.searchParams.get("force") === "1";
     const authHeader = req.headers.get("Authorization") || "";
     const bearer = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
-    const expected = env.CRON_SECRET || "mySuperSecret123";
+    const expected = env.CRON_SECRET || "mySuperSecret124";
 
     if (secret !== expected && bearer !== expected) {
       return new Response("Unauthorized", { status: 401 });
     }
     try {
-      const res = await runPipeline(env, { force });
+      const res = await runPipeline(env);
       return new Response(res.body, { status: res.status });
     } catch (err) {
       return new Response("❌ Error: " + (err?.message || err), { status: 500 });
