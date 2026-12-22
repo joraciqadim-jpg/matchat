@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797973152384,
+  "timestamp": 1797973211753,
   "matches": [
     {
       "matchId": 4757236,
@@ -23,8 +23,8 @@
       "matchEn": "Sporting CP v Estoril",
       "matchAr": "سبورتينغ لشبونة × إستوريل",
       "rawIsoTime": "2026-12-22T20:45:00+00:00",
-      "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -205,11 +205,11 @@
       "matchEn": "CR Belouizdad v JS Kabylie",
       "matchAr": "شباب بلوزداد × شبيبة القبائل",
       "rawIsoTime": "2026-12-22T19:00:00+00:00",
-      "time": "1 - 1 (90+6')",
-      "rawMinute": 96,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
