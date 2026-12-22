@@ -1,0 +1,718 @@
+name: Yesterday Matches
+
+on:
+  schedule:
+    - cron: "1 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run yesterday matches pipeline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GITHUB_OWNER: joraciqadim-jpg
+          GITHUB_REPO: matchat
+          FORCE_RUN: "1"
+        run: |
+          node - <<'EOF'
+          import fs from "node:fs/promises";
+          import path from "node:path";
+
+          const allowedLeagueIds = new Set([
+            5582, 66, 143, 202, 7, 8, 9, 11, 13, 17, 20, 25, 28, 35, 37, 57, 59, 61, 63,
+            72, 73, 75, 78, 89, 95, 98, 102, 111, 113, 117, 119, 122, 129, 131, 141, 147,
+            150, 153, 167, 171, 389, 408, 549, 553, 554, 557, 558, 559, 560, 564, 565,
+            568, 570, 572, 573, 588, 618, 623, 624, 627, 639, 649, 5420, 5447, 5473, 5474,
+            5475, 5478, 5479, 5480, 5501, 5502, 5505, 5524, 5558, 5599, 5635, 5651, 5828,
+            5831, 5832, 5836, 6005, 6143, 6164, 6165, 6166, 6172, 6242, 6344, 6346, 6798,
+            6822, 6904, 7016, 7165, 7181, 7184, 7203, 7270, 7600, 7653, 7685, 862144,
+            871249, 892406, 886330, 852142,
+          ]);
+
+          const STATE_FILE = path.join(process.cwd(), ".cache", "yesterday_state.json");
+
+          function cleanUnicodeTags(text) {
+            if (!text) return "";
+            return text
+              .replace(/U\+[0-9A-Fa-f]{4,5}/gi, "")
+              .replace(/[\u{E0000}-\u{E007F}\u{1F1E6}-\u{1F1FF}\u{FE0F}]/gu, "")
+              .replace(/[\uE000-\uF8FF]|\uD83C[\uDF00-\uDFFF]|\uD83D[\uDC00-\uDE4F]/g, "")
+              .replace(/\s+/g, " ")
+              .trim();
+          }
+
+          function containsIsrael(text) {
+            if (!text) return false;
+            const lower = String(text).toLowerCase();
+            return lower.includes("israel") || String(text).includes("إسرائيل");
+          }
+
+          function formatTimeToHHMM(isoString) {
+            if (!isoString) return "";
+            try {
+              const date = new Date(isoString);
+              if (Number.isNaN(date.getTime())) return isoString;
+              const hh = date.getUTCHours().toString().padStart(2, "0");
+              const mm = date.getUTCMinutes().toString().padStart(2, "0");
+              return `${hh}:${mm}`;
+            } catch {
+              return isoString;
+            }
+          }
+
+          function removeAgeSuffix(text) {
+            if (!text) return "";
+            const isTournament =
+              /(كأس|دوري|تصفيات|بطولة|دوري أبطال|السوبر|كاس|الدوري|Cup|League|Championship)/i.test(text);
+            if (isTournament) {
+              return text.replace(/[\u200B-\uFEFF]/g, "").replace(/\s+/g, " ").trim();
+            }
+            return text
+              .replace(/\s*(تحت|U)\s*\d+\s*(سنة|عاما)?/gi, "")
+              .replace(/[\u200B-\uFEFF]/g, "")
+              .replace(/\s+/g, " ")
+              .trim();
+          }
+
+          function removeTeamSuffix(text) {
+            if (!text) return "";
+            return text
+              .replace(/\b(FC|SC|CF|FK|AS|AC|Club|S\.C\.|F\.C\.)\b/gi, "")
+              .replace(/[\u200B-\uFEFF]/g, "")
+              .replace(/\s+/g, " ")
+              .trim();
+          }
+
+          function formatTournamentForAI(tournamentName) {
+            if (!tournamentName) return "";
+            const countryToAdjective = {
+              England: "English", Spain: "Spanish", Italy: "Italian", Germany: "German",
+              France: "French", Morocco: "Moroccan", "Saudi Arabia": "Saudi", Egypt: "Egyptian",
+              Brazil: "Brazilian", Argentina: "Argentinean", Portugal: "Portuguese", Netherlands: "Dutch",
+              Belgium: "Belgian", Turkey: "Turkish", Algeria: "Algerian", Tunisia: "Tunisian",
+              UAE: "Emirates", Qatar: "Qatari", Iraq: "Iraqi", Jordan: "Jordanian",
+              Bahrain: "Bahraini", Oman: "Omani", Kuwait: "Kuwaiti", Lebanon: "Lebanese",
+              Libya: "Libyan", Syria: "Syrian", China: "Chinese", Japan: "Japanese",
+              "South Korea": "South Korean",
+            };
+            let formatted = tournamentName;
+            for (const [country, adj] of Object.entries(countryToAdjective)) {
+              if (formatted.startsWith(`${country} `)) {
+                formatted = `${adj} ${formatted.slice(country.length).trim()}`;
+                break;
+              }
+            }
+            return formatted;
+          }
+
+          function cleanSourceText(text) {
+            return removeAgeSuffix(text);
+          }
+
+          function cleanKeyForDict(text) {
+            if (!text) return "";
+            return removeAgeSuffix(cleanUnicodeTags(text)).replace(/\s+/g, " ").trim().toLowerCase();
+          }
+
+          function getSmartStatusLabel(item) {
+            const statusText = String(item.statusText || "").toLowerCase();
+            const shortStatusText = String(item.shortStatusText || "").toLowerCase();
+            const gameTimeDisplay = String(item.gameTimeDisplay || "").trim();
+            const gameTime = Number(item.gameTime || 0);
+            const justEnded = item.justEnded === true;
+
+            if (statusText.includes("cancelled") || statusText.includes("postponed") || statusText.includes("canceled")) {
+              return { statusLabel: "cancelled", isLive: false, isScheduled: false };
+            }
+            const isScheduled = statusText.includes("scheduled") || statusText.includes("not started") || statusText === "";
+            if (isScheduled && gameTime === 0 && !gameTimeDisplay && !statusText.includes("half")) {
+              return { statusLabel: "scheduled", isLive: false, isScheduled: true };
+            }
+            if (["ended", "ft", "after et", "after penalties", "pwn365"].includes(statusText) || justEnded) {
+              return { statusLabel: "done", isLive: false, isScheduled: false };
+            }
+            if (statusText.includes("halftime") || statusText.includes("half-time") || statusText.includes("بين الشوطين") || shortStatusText.includes("ht") || gameTimeDisplay.toLowerCase() === "ht") {
+              return { statusLabel: "Halftime", isLive: true, isScheduled: false };
+            }
+            const hasLiveIndicators = gameTime > 0 || Boolean(gameTimeDisplay) || statusText.includes("half") || shortStatusText.includes("half") || shortStatusText.includes("ht") || statusText.includes("1st") || statusText.includes("2nd") || shortStatusText.includes("1st") || shortStatusText.includes("2nd");
+            if (hasLiveIndicators) {
+              if (gameTimeDisplay) return { statusLabel: gameTimeDisplay, isLive: true, isScheduled: false };
+              if (gameTime > 0) return { statusLabel: `${gameTime}'`, isLive: true, isScheduled: false };
+              return { statusLabel: statusText || "Live", isLive: true, isScheduled: false };
+            }
+            return { statusLabel: statusText || "upcoming", isLive: false, isScheduled: true };
+          }
+
+          function getTournamentPriority(tournamentEn) {
+            if (!tournamentEn) return 100;
+            const nC = tournamentEn.toLowerCase().replace(/\s+\d{4}$/, "").trim();
+            if (nC.includes("uefa super cup") || nC.includes("uefa nations league")) return 0;
+            if (nC.includes("africa cup of nations") || nC.includes("champions league") || nC.includes("intercontinental cup")) return 1;
+            if (nC.includes("confederation cup") || nC.includes("europa league")) return 2;
+            if (nC.includes("conference league") || nC.includes("french super cup")) return 3;
+            if (nC.includes("english fa community shield")) return 4;
+            if (nC.includes("english premier league")) return 5;
+            if (nC.includes("spanish la liga 1")) return 6;
+            if (nC.includes("german bundesliga")) return 7;
+            if (nC.includes("french ligue 1")) return 8;
+            if (nC.includes("italian serie a")) return 9;
+            if (nC.includes("portuguese liga 1")) return 10;
+            if (nC.includes("dutch eredivisie")) return 11;
+            if (nC.includes("saudi pro league")) return 12;
+            if (nC.includes("friendly")) return 13;
+            if (nC.includes("english championship")) return 14;
+            if (nC.includes("brazilian série a")) return 15;
+            if (nC.includes("argentinean primera división")) return 16;
+            if (nC.includes("spanish la liga 2")) return 17;
+            if (nC.includes("english league cup")) return 18;
+            if (nC.includes("german cup") || nC.includes("dfb-pokal")) return 19;
+            if (nC.includes("italian cup") || nC.includes("coppa italia")) return 20;
+            if (nC.includes("trophée des champions")) return 21;
+            if (nC.includes("english league one")) return 22;
+            return 100;
+          }
+
+          function getTournamentPrefix(inputName) {
+            if (!inputName) return "🏁 ";
+            const name = cleanUnicodeTags(inputName).toLowerCase().trim();
+            if (["world cup", "champions league", "uefa youth league", "uefa european", "uefa nations league", "europa league", "conference league", "intercontinental", "euro ", "afcon", "copa america", "sudamericana", "libertadores", "caf", "afc"].some((k) => name.includes(k))) {
+              return "🛡️ ";
+            }
+            if (["cup", "pokal", "coppa", "copa"].some((k) => name.includes(k))) return "🏆 ";
+            if (name.includes("friendly") || name.includes("friendlies")) return "✨ ";
+
+            const flags = {
+              "algerian ": "🇩🇿 ", "austrian ": "🇦🇹 ", "russian ": "🇷🇺 ", "argentinean ": "🇦🇷 ",
+              "bahraini ": "🇧🇭 ", "belgian ": "🇧🇪 ", "brazilian ": "🇧🇷 ", "canadian ": "🇨🇦 ",
+              "chinese ": "🇨🇳 ", "croatian ": "🇭🇷 ", "czech ": "🇨🇿 ", "danish ": "🇩🇰 ",
+              "dutch ": "🇳🇱 ", "egyptian ": "🇪🇬 ", "emirati ": "🇦🇪 ", "english ": "🇬🇧 ",
+              "finnish ": "🇫🇮 ", "french ": "🇫🇷 ", "german ": "🇩🇪 ", "greek ": "🇬🇷 ",
+              "indian ": "🇮🇳 ", "iraqi ": "🇮🇶 ", "irish ": "🇮🇪 ", "italian ": "🇮🇹 ",
+              "japanese ": "🇯🇵 ", "jordanian ": "🇯🇴 ", "kuwaiti ": "🇰🇼 ", "lebanese ": "🇱🇧 ",
+              "libyan ": "🇱🇾 ", "major league soccer": "🇺🇸 ", "moroccan ": "🇲🇦 ", "mexican ": "🇲🇽 ",
+              "norwegian ": "🇳🇴 ", "omani ": "🇴🇲 ", "polish ": "🇵🇱 ", "portuguese ": "🇵🇹 ",
+              "qatari ": "🇶🇦 ", "romanian ": "🇷🇴 ", "saudi ": "🇸🇦 ", "scottish ": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 ",
+              "south korean ": "🇰🇷 ", "spanish ": "🇪🇸 ", "swiss ": "🇨🇭 ", "syrian ": "🇸🇾 ",
+              "swedish ": "🇸🇪 ", "ukrainian ": "🇺🇦 ", "tunisian ": "🇹🇳 ", "turkish ": "🇹🇷 ",
+            };
+            for (const key in flags) {
+              if (name.includes(key)) return flags[key];
+            }
+            return "🏁 ";
+          }
+
+          function findInDict(rawName, dict, field) {
+            if (!rawName || !dict) return null;
+            const targetKey = cleanKeyForDict(rawName);
+            if (!targetKey) return null;
+            const entry = dict[targetKey] || dict[targetKey.trim()] || dict[rawName];
+            if (!entry) return null;
+            if (typeof entry === "object") return entry[field] || entry.ar || entry.en || null;
+            return typeof entry === "string" ? entry : null;
+          }
+
+          function bytesToBase64(bytes) {
+            return Buffer.from(bytes).toString("base64");
+          }
+
+          function stringToBase64(str) {
+            return Buffer.from(str, "utf8").toString("base64");
+          }
+
+          async function encryptData(text, secretKeyStr) {
+            const encoder = new TextEncoder();
+            const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(secretKeyStr));
+            const cryptoKey = await crypto.subtle.importKey("raw", keyHash, { name: "AES-GCM" }, false, ["encrypt"]);
+            const iv = crypto.getRandomValues(new Uint8Array(12));
+            const encrypted = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, cryptoKey, encoder.encode(text));
+            const combined = new Uint8Array(iv.length + encrypted.byteLength);
+            combined.set(iv, 0);
+            combined.set(new Uint8Array(encrypted), iv.length);
+            return bytesToBase64(combined);
+          }
+
+          async function decryptData(encryptedBase64, secretKeyStr) {
+            const combined = new Uint8Array(Buffer.from(encryptedBase64, "base64"));
+            const iv = combined.subarray(0, 12);
+            const data = combined.subarray(12);
+            const encoder = new TextEncoder();
+            const keyHash = await crypto.subtle.digest("SHA-256", encoder.encode(secretKeyStr));
+            const cryptoKey = await crypto.subtle.importKey("raw", keyHash, { name: "AES-GCM" }, false, ["decrypt"]);
+            const decrypted = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, cryptoKey, data);
+            return new TextDecoder().decode(decrypted);
+          }
+
+          async function readLocalState() {
+            try {
+              const raw = await fs.readFile(STATE_FILE, "utf8");
+              return JSON.parse(raw);
+            } catch {
+              return { dateStr: "", lastRunAt: 0, translationCache: {} };
+            }
+          }
+
+          async function writeLocalState(state) {
+            await fs.mkdir(path.dirname(STATE_FILE), { recursive: true });
+            await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 2), "utf8");
+          }
+
+          async function getFileSha(url, token) {
+            try {
+              const res = await fetch(url, {
+                headers: { Authorization: `Bearer ${token}`, "User-Agent": "GitHub-Action" },
+              });
+              if (res.ok) return (await res.json()).sha;
+            } catch {}
+            return undefined;
+          }
+
+          async function putGitHubFile(filePath, contentBase64, message, token, repo) {
+            if (!token) return;
+            const url = `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
+            const sha = await getFileSha(url, token);
+            const res = await fetch(url, {
+              method: "PUT",
+              headers: {
+                Authorization: `Bearer ${token}`,
+                "Content-Type": "application/json",
+                "User-Agent": "GitHub-Action",
+              },
+              body: JSON.stringify({ message, content: contentBase64, sha, branch: "main" }),
+            });
+            if (!res.ok) {
+              const err = await res.text().catch(() => "");
+              throw new Error(`GitHub PUT ${filePath} failed (${res.status}): ${err.slice(0, 200)}`);
+            }
+          }
+
+          async function getTeamsDict(owner, repo, secretKey) {
+            try {
+              const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/teams_dict365.json`);
+              if (res.ok) {
+                const jsonData = await res.json();
+                if (jsonData?.data && secretKey) return JSON.parse(await decryptData(jsonData.data, secretKey));
+                return jsonData || {};
+              }
+            } catch {}
+            return {};
+          }
+
+          async function getMissingDict(owner, repo) {
+            try {
+              const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/missing_translations365.json?v=${Date.now()}`, { cache: "no-store" });
+              if (res.ok) return (await res.json()) || {};
+            } catch {}
+            return {};
+          }
+
+          async function getCountriesDict(owner, repo) {
+            try {
+              const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/countries365.json`);
+              if (res.ok) return (await res.json()) || {};
+            } catch {}
+            return {};
+          }
+
+          async function callLLM(messages, jsonMode = false) {
+            const apiKey = process.env.OPENAI_API_KEY || process.env.GITHUB_TOKEN;
+            const endpoint = process.env.OPENAI_API_KEY
+              ? "https://api.openai.com/v1/chat/completions"
+              : "https://models.inference.ai.azure.com/chat/completions";
+            const model = "gpt-4o-mini";
+
+            if (!apiKey) return "{}";
+            const body = { model, messages, temperature: 0 };
+            if (jsonMode) body.response_format = { type: "json_object" };
+
+            const res = await fetch(endpoint, {
+              method: "POST",
+              headers: {
+                Authorization: `Bearer ${apiKey}`,
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(body),
+            });
+            if (!res.ok) return "{}";
+            const data = await res.json().catch(() => null);
+            return data?.choices?.[0]?.message?.content || "{}";
+          }
+
+          async function translateBatchWithAI(wordsList) {
+            if (!wordsList.length) return {};
+            const content = await callLLM(
+              [
+                {
+                  role: "system",
+                  content:
+                    'أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}',
+                },
+                { role: "user", content: wordsList.join("\n") },
+              ],
+              false
+            );
+            const jsonMatch = content.match(/\{[\s\S]*\}/);
+            if (!jsonMatch) return {};
+            const parsed = JSON.parse(jsonMatch[0]);
+            const out = {};
+            for (const [k, v] of Object.entries(parsed)) out[k.trim()] = String(v).trim();
+            return out;
+          }
+
+          async function fetchTeamCountriesWithAI(clubMatches) {
+            if (!clubMatches?.length) return {};
+            const uniqueTeams = Array.from(new Map(clubMatches.map((item) => [item.teamId, item])).values());
+            const allResults = {};
+            const chunkSize = 15;
+
+            for (let i = 0; i < uniqueTeams.length; i += chunkSize) {
+              const chunk = uniqueTeams.slice(i, i + chunkSize);
+              const prompt = `You are a professional football database expert. For each team in the list, identify its home country in English and Arabic. Return ONLY a valid JSON object mapping each team's exact "teamId" to {"countryEn": "...", "countryAr": "..."}. Teams: ${JSON.stringify(
+                chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn }))
+              )}`;
+              const content = await callLLM([{ role: "user", content: prompt }], true);
+              try {
+                const parsed = JSON.parse(content);
+                for (const [key, val] of Object.entries(parsed)) {
+                  if (val && typeof val === "object") {
+                    allResults[key] = {
+                      countryEn: val.countryEn || val.countryen || "",
+                      countryAr: val.countryAr || val.countryar || "",
+                    };
+                  }
+                }
+              } catch {}
+            }
+            return allResults;
+          }
+
+          async function main() {
+            const start = Date.now();
+            const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
+            const SECRET_KEY = process.env.SECRET_KEY;
+            const REPO_OWNER = process.env.GITHUB_OWNER || "joraciqadim-jpg";
+            const REPO_NAME = process.env.GITHUB_REPO || "matchat";
+            const repoConfig = { OWNER: REPO_OWNER, NAME: REPO_NAME };
+            const force = process.env.FORCE_RUN === "1";
+
+            const state = await readLocalState();
+            const yesterday = new Date();
+            yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+            const yesterdayDateKey = yesterday.toISOString().slice(0, 10);
+
+            if (!force && state.dateStr === yesterdayDateKey && Date.now() - state.lastRunAt < 6 * 3600 * 1000) {
+              console.log("Already updated yesterday matches recently; skipping.");
+              return;
+            }
+
+            const yesterdayStr = [
+              String(yesterday.getUTCDate()).padStart(2, "0"),
+              String(yesterday.getUTCMonth() + 1).padStart(2, "0"),
+              yesterday.getUTCFullYear(),
+            ].join("/");
+
+            const apiUrl = `https://webws.365scores.com/web/games/?langId=1&timezoneName=UTC&sports=1&startDate=${yesterdayStr}&endDate=${yesterdayStr}`;
+            const res = await fetch(apiUrl, { headers: { "User-Agent": "Mozilla/5.0", Accept: "application/json" } });
+            if (!res.ok) throw new Error(`365Scores fetch failed: ${res.status}`);
+            const apiJsonData = await res.json();
+
+            const competitionsMap = new Map();
+            for (const comp of apiJsonData?.competitions || apiJsonData?.data?.competitions || []) {
+              competitionsMap.set(comp.id, comp);
+            }
+            const countriesMap = new Map();
+            for (const country of apiJsonData?.countries || apiJsonData?.data?.countries || []) {
+              countriesMap.set(country.id, country.name);
+            }
+
+            const matchesList = apiJsonData?.games || apiJsonData?.data?.games || (Array.isArray(apiJsonData) ? apiJsonData : []);
+            const matchesData = [];
+
+            for (const match of matchesList) {
+              const leagueId = match.competitionId;
+              if (!allowedLeagueIds.has(Number(leagueId))) continue;
+
+              const compObj = competitionsMap.get(leagueId);
+              const countryName = countriesMap.get(compObj?.countryId) || "";
+              let rawCompName = match.competitionDisplayName || match.competition?.name || compObj?.name || "";
+              if (rawCompName.includes("-")) rawCompName = rawCompName.split("-")[0].trim();
+
+              const combinedTournamentName =
+                countryName && !rawCompName.toLowerCase().includes(countryName.toLowerCase())
+                  ? `${countryName} ${rawCompName}`
+                  : rawCompName;
+              const tournamentEnRaw = cleanSourceText(combinedTournamentName);
+              if (!tournamentEnRaw) continue;
+
+              const homeObj = match.homeCompetitor || {};
+              const awayObj = match.awayCompetitor || {};
+              const homeId = String(homeObj.id || "");
+              const awayId = String(awayObj.id || "");
+              const homeEnSrc = cleanSourceText(homeObj.name || "");
+              const awayEnSrc = cleanSourceText(awayObj.name || "");
+              if (!homeEnSrc || !awayEnSrc || !homeId || !awayId) continue;
+
+              const newMinute = parseInt(String(match.gameTime || "0").replace(/[^0-9]/g, ""), 10) || 0;
+              const { statusLabel: smartStatusLabel, isLive, isScheduled } = getSmartStatusLabel(match);
+              const finalHomeGoals = homeObj.score ?? homeObj.currentScore ?? "";
+              const finalAwayGoals = awayObj.score ?? awayObj.currentScore ?? "";
+              const startTimeIso = match.startTime || match.date || "";
+              const hhmmTime = formatTimeToHHMM(startTimeIso);
+
+              let formattedTimeOrStatus = hhmmTime;
+              if (!isScheduled) {
+                if (smartStatusLabel === "done") {
+                  formattedTimeOrStatus = finalHomeGoals !== "" && finalAwayGoals !== "" ? `${finalHomeGoals} - ${finalAwayGoals} (done)` : "(done)";
+                } else if (smartStatusLabel === "Halftime") {
+                  formattedTimeOrStatus = `${finalHomeGoals} - ${finalAwayGoals} (Halftime)`;
+                } else if (smartStatusLabel === "cancelled") {
+                  formattedTimeOrStatus = `${hhmmTime} (cancelled)`;
+                } else if (isLive) {
+                  formattedTimeOrStatus = finalHomeGoals !== "" && finalAwayGoals !== "" ? `${finalHomeGoals} - ${finalAwayGoals} (${smartStatusLabel})` : `(${smartStatusLabel})`;
+                }
+              }
+
+              matchesData.push({
+                matchId: match.id || `${homeEnSrc}-${awayEnSrc}`,
+                competitionId: String(leagueId),
+                homeId,
+                awayId,
+                tournamentEn: tournamentEnRaw,
+                homeEn: homeEnSrc,
+                awayEn: awayEnSrc,
+                rawIsoTime: startTimeIso,
+                time: formattedTimeOrStatus,
+                rawMinute: newMinute,
+                homeGoals: finalHomeGoals,
+                awayGoals: finalAwayGoals,
+                isLive,
+              });
+            }
+
+            const teamsDict = await getTeamsDict(REPO_OWNER, REPO_NAME, SECRET_KEY);
+            const oldMissingDict = await getMissingDict(REPO_OWNER, REPO_NAME);
+            const combinedDict = { ...oldMissingDict, ...teamsDict };
+            const countriesDictRaw = await getCountriesDict(REPO_OWNER, REPO_NAME);
+
+            const wordsToTranslateMap = new Map();
+            const tempMatches = matchesData.map((m) => {
+              const homeEnClean = cleanUnicodeTags(m.homeEn);
+              const awayEnClean = cleanUnicodeTags(m.awayEn);
+              const tourEnClean = cleanUnicodeTags(m.tournamentEn);
+
+              const homeDictKey = cleanKeyForDict(homeEnClean);
+              const awayDictKey = cleanKeyForDict(awayEnClean);
+              const tourDictKey = cleanKeyForDict(tourEnClean);
+
+              if (homeDictKey && !findInDict(homeEnClean, combinedDict, "ar")) {
+                wordsToTranslateMap.set(homeDictKey, removeTeamSuffix(homeEnClean) || homeEnClean);
+              }
+              if (awayDictKey && !findInDict(awayEnClean, combinedDict, "ar")) {
+                wordsToTranslateMap.set(awayDictKey, removeTeamSuffix(awayEnClean) || awayEnClean);
+              }
+              if (tourDictKey && !findInDict(tourEnClean, combinedDict, "ar")) {
+                wordsToTranslateMap.set(tourDictKey, formatTournamentForAI(tourEnClean) || tourEnClean);
+              }
+              return { ...m, homeEnClean, awayEnClean, tourEnClean };
+            });
+
+            const newTranslations = {};
+            const newlyAddedEntries = {};
+
+            if (wordsToTranslateMap.size > 0) {
+              const localCache = state.translationCache || {};
+              const wordsStillMissing = [];
+              const dictKeyToAIPrompt = new Map();
+
+              for (const [dictKey, aiPromptText] of wordsToTranslateMap.entries()) {
+                const cached = localCache[dictKey]?.ar || localCache[dictKey] || null;
+                if (cached) {
+                  newTranslations[dictKey] = String(cached).trim();
+                } else {
+                  wordsStillMissing.push(aiPromptText);
+                  dictKeyToAIPrompt.set(dictKey, aiPromptText);
+                }
+              }
+
+              if (wordsStillMissing.length > 0) {
+                const aiRawResults = await translateBatchWithAI(Array.from(new Set(wordsStillMissing)));
+                for (const [dictKey, aiPromptText] of dictKeyToAIPrompt.entries()) {
+                  const arText = aiRawResults[aiPromptText] || aiRawResults[aiPromptText.trim()] || null;
+                  if (arText && !oldMissingDict[dictKey] && !teamsDict[dictKey]) {
+                    newlyAddedEntries[dictKey] = { en: aiPromptText.trim(), ar: String(arText).trim() };
+                    newTranslations[dictKey] = String(arText).trim();
+                  }
+                }
+              }
+
+              if (Object.keys(newlyAddedEntries).length > 0) {
+                state.translationCache = newlyAddedEntries;
+                const finalMissingDict = { ...newlyAddedEntries, ...oldMissingDict };
+                await putGitHubFile(
+                  "missing_translations365.json",
+                  stringToBase64(JSON.stringify(finalMissingDict, null, 2)),
+                  "تحديث المفقودات",
+                  GITHUB_TOKEN,
+                  repoConfig
+                );
+              }
+            }
+
+            const clubContinentalMatchesToFetch = [];
+            for (const m of tempMatches) {
+              const t = m.tourEnClean.toLowerCase();
+              const isNational = t.includes("world cup") || t.includes("euro ") || t.includes("afcon") || t.includes("copa america");
+              const isClubContinental =
+                !isNational &&
+                ["champions league", "europa", "conference", "confederation cup", "afc challenge league", "club world cup", "intercontinental", "sudamericana", "libertadores"].some((k) => t.includes(k));
+              if (isClubContinental) {
+                if (m.homeId) clubContinentalMatchesToFetch.push({ teamId: m.homeId, teamEn: m.homeEnClean });
+                if (m.awayId) clubContinentalMatchesToFetch.push({ teamId: m.awayId, teamEn: m.awayEnClean });
+              }
+            }
+
+            const resolvedTeamCountries = {};
+            const teamsToFetchFromAI = [];
+            for (const item of clubContinentalMatchesToFetch) {
+              if (countriesDictRaw[item.teamId]) {
+                const entry = countriesDictRaw[item.teamId];
+                resolvedTeamCountries[item.teamId] = {
+                  countryEn: entry.countryEn || entry.countryen || "",
+                  countryAr: entry.countryAr || entry.countryar || "",
+                };
+              } else {
+                teamsToFetchFromAI.push(item);
+              }
+            }
+
+            if (teamsToFetchFromAI.length > 0) {
+              const aiFetched = await fetchTeamCountriesWithAI(teamsToFetchFromAI);
+              const newlyAddedCountries = {};
+              for (const item of teamsToFetchFromAI) {
+                const info = aiFetched[item.teamId];
+                if (info) {
+                  newlyAddedCountries[item.teamId] = {
+                    nameEn: item.teamEn,
+                    countryEn: info.countryEn || "",
+                    countryAr: info.countryAr || "",
+                  };
+                  resolvedTeamCountries[item.teamId] = {
+                    countryEn: info.countryEn || "",
+                    countryAr: info.countryAr || "",
+                  };
+                }
+              }
+              if (Object.keys(newlyAddedCountries).length > 0 && GITHUB_TOKEN) {
+                await putGitHubFile(
+                  "countries365.json",
+                  stringToBase64(JSON.stringify({ ...newlyAddedCountries, ...countriesDictRaw }, null, 2)),
+                  "تحديث الدول",
+                  GITHUB_TOKEN,
+                  repoConfig
+                );
+              }
+            }
+
+            const optimizedMatches = [];
+            for (const m of tempMatches) {
+              const homeKey = cleanKeyForDict(m.homeEnClean);
+              const awayKey = cleanKeyForDict(m.awayEnClean);
+              const tourKey = cleanKeyForDict(m.tourEnClean);
+
+              const homeAr = findInDict(m.homeEnClean, teamsDict, "ar") || findInDict(m.homeEnClean, oldMissingDict, "ar") || newTranslations[homeKey] || m.homeEn;
+              const awayAr = findInDict(m.awayEnClean, teamsDict, "ar") || findInDict(m.awayEnClean, oldMissingDict, "ar") || newTranslations[awayKey] || m.awayEn;
+              const tourAr = findInDict(m.tourEnClean, teamsDict, "ar") || findInDict(m.tourEnClean, oldMissingDict, "ar") || newTranslations[tourKey] || m.tournamentEn;
+
+              const homeEnSource = findInDict(m.homeEnClean, teamsDict, "en") || findInDict(m.homeEnClean, oldMissingDict, "en") || removeTeamSuffix(m.homeEnClean) || m.homeEnClean;
+              const awayEnSource = findInDict(m.awayEnClean, teamsDict, "en") || findInDict(m.awayEnClean, oldMissingDict, "en") || removeTeamSuffix(m.awayEnClean) || m.awayEnClean;
+              const tourEnSource = findInDict(m.tourEnClean, teamsDict, "en") || findInDict(m.tourEnClean, oldMissingDict, "en") || formatTournamentForAI(m.tourEnClean) || m.tourEnClean;
+
+              const tCheck = tourEnSource.toLowerCase();
+              const isNational = tCheck.includes("world cup") || tCheck.includes("euro ") || tCheck.includes("afcon") || tCheck.includes("copa america");
+              const isClubContinental =
+                !isNational &&
+                ["champions league", "europa", "conference", "confederation cup", "afc challenge league", "club world cup", "intercontinental", "sudamericana", "libertadores"].some((k) => tCheck.includes(k));
+
+              let finalHomeEn = removeAgeSuffix(homeEnSource);
+              let finalAwayEn = removeAgeSuffix(awayEnSource);
+              let finalHomeAr = removeAgeSuffix(homeAr);
+              let finalAwayAr = removeAgeSuffix(awayAr);
+
+              const homeCountryInfo = isClubContinental ? resolvedTeamCountries[m.homeId] || countriesDictRaw[m.homeId] : null;
+              const awayCountryInfo = isClubContinental ? resolvedTeamCountries[m.awayId] || countriesDictRaw[m.awayId] : null;
+
+              if (homeCountryInfo) {
+                finalHomeEn = `${finalHomeEn} (${homeCountryInfo.countryEn || homeCountryInfo.countryen || ""})`;
+                finalHomeAr = `${finalHomeAr} (${homeCountryInfo.countryAr || homeCountryInfo.countryar || ""})`;
+              }
+              if (awayCountryInfo) {
+                finalAwayEn = `${finalAwayEn} (${awayCountryInfo.countryEn || awayCountryInfo.countryen || ""})`;
+                finalAwayAr = `${finalAwayAr} (${awayCountryInfo.countryAr || awayCountryInfo.countryar || ""})`;
+              }
+
+              const shouldExclude = [
+                m.homeEnClean, homeEnSource, homeAr, homeCountryInfo?.countryEn, homeCountryInfo?.countryAr,
+                m.awayEnClean, awayEnSource, awayAr, awayCountryInfo?.countryEn, awayCountryInfo?.countryAr,
+              ].some(containsIsrael);
+              if (shouldExclude) continue;
+
+              const pureTournamentEn = cleanUnicodeTags(tourEnSource).replace(/^[\p{Extended_Pictographic}\s]+/gu, "").trim();
+              const pureTournamentAr = cleanUnicodeTags(tourAr).replace(/^[\p{Extended_Pictographic}\s]+/gu, "").trim();
+              const prefix = getTournamentPrefix(pureTournamentEn);
+
+              optimizedMatches.push({
+                matchId: m.matchId,
+                competitionId: m.competitionId,
+                tournamentEn: `${prefix}${pureTournamentEn}`,
+                tournamentAr: `${prefix}${pureTournamentAr}`,
+                matchEn: `${finalHomeEn} v ${finalAwayEn}`,
+                matchAr: `${finalHomeAr} × ${finalAwayAr}`,
+                rawIsoTime: m.rawIsoTime,
+                time: m.time,
+                rawMinute: m.rawMinute,
+                homeGoals: m.homeGoals,
+                awayGoals: m.awayGoals,
+                isLive: m.isLive === true,
+              });
+            }
+
+            optimizedMatches.sort((a, b) => getTournamentPriority(a.tournamentEn) - getTournamentPriority(b.tournamentEn));
+            const matchesPayload = { timestamp: Date.now(), matches: optimizedMatches };
+
+            if (GITHUB_TOKEN && SECRET_KEY) {
+              const encryptedString = await encryptData(JSON.stringify(matchesPayload), SECRET_KEY);
+              const encPayload = JSON.stringify({ data: encryptedString });
+              await putGitHubFile("yesterday.json", stringToBase64(encPayload), "تحديث الأمس", GITHUB_TOKEN, repoConfig);
+            }
+            await putGitHubFile(
+              "365plainResult.json",
+              stringToBase64(JSON.stringify(matchesPayload, null, 2)),
+              "تحديث تلقائي لملف المباريات غير المشفر",
+              GITHUB_TOKEN,
+              repoConfig
+            );
+
+            state.dateStr = yesterdayDateKey;
+            state.lastRunAt = Date.now();
+            await writeLocalState(state);
+            console.log(`Done in ${((Date.now() - start) / 1000).toFixed(2)}s (${optimizedMatches.length} matches).`);
+          }
+
+          main().catch((err) => {
+            console.error("CRITICAL ERROR:", err?.message || err);
+            process.exit(1);
+          });
+          EOF
