@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797960131356,
+  "timestamp": 1797960191255,
   "matches": [
     {
       "matchId": 4757236,
@@ -163,11 +163,11 @@
       "matchEn": "Jeddah v Al Anwar",
       "matchAr": "جدة × الأنوار",
       "rawIsoTime": "2026-12-22T15:25:00+00:00",
-      "time": "2 - 1 (90')",
+      "time": "2 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4922196,
@@ -191,8 +191,8 @@
       "matchEn": "Al Ittihad Aleppo v Tishreen",
       "matchAr": "الاتحاد حلب × تشرين",
       "rawIsoTime": "2026-12-22T16:00:00+00:00",
-      "time": "1 - 0 (48')",
-      "rawMinute": 48,
+      "time": "1 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
