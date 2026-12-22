@@ -11,6 +11,8 @@ const allowedLeagueIds = new Set([
   7184, 7203, 7270, 7600, 7653, 7685,
 ]);
 
+const CF_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+
 function cleanUnicodeTags(text) {
   if (!text) return "";
   return text
@@ -191,8 +193,7 @@ function findInDict(rawName, dict, field) {
   return typeof entry === "string" ? entry : null;
 }
 
-function stringToBase64(str) {
-  const bytes = new TextEncoder().encode(str);
+function bytesToBase64(bytes) {
   let binary = "";
   const chunkSize = 8192;
   for (let i = 0; i < bytes.byteLength; i += chunkSize) {
@@ -201,14 +202,8 @@ function stringToBase64(str) {
   return btoa(binary);
 }
 
-
-function bytesToBase64(bytes) {
-  let binary = "";
-  const chunkSize = 8192;
-  for (let i = 0; i < bytes.byteLength; i += chunkSize) {
-    binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
-  }
-  return btoa(binary);
+function stringToBase64(str) {
+  return bytesToBase64(new TextEncoder().encode(str));
 }
 
 async function encryptData(text, secretKeyStr) {
@@ -223,8 +218,6 @@ async function encryptData(text, secretKeyStr) {
   return bytesToBase64(combined);
 }
 
-
-
 async function decryptData(encryptedBase64, secretKeyStr) {
   const binary = atob(encryptedBase64);
   const combined = new Uint8Array(binary.length);
@@ -238,7 +231,7 @@ async function decryptData(encryptedBase64, secretKeyStr) {
   return new TextDecoder().decode(decrypted);
 }
 
-// ====== KV Helpers ======
+// ====== KV Helpers (قراءة فقط عند الدخول، وبدون كتابة أثناء المباشر) ======
 async function kvGetJSON(kv, key) {
   if (!kv) return null;
   try {
@@ -249,36 +242,65 @@ async function kvGetJSON(kv, key) {
 }
 
 async function kvSetJSON(kv, key, value) {
-  if (!kv) return;
+  if (!kv) return false;
   try {
     await kv.put(key, JSON.stringify(value));
-  } catch {}
+    return true;
+  } catch {
+    return false;
+  }
 }
 
-async function checkAndSetCooldown(kv) {
+async function checkCooldown(kv, force = false) {
   const blobKey = "matches_cooldown_v59";
   const state = await kvGetJSON(kv, blobKey);
+  if (force) return { allowed: true, state };
+
   const now = Date.now();
   const nowDate = new Date(now);
   const currentDateStr = nowDate.toISOString().split("T")[0];
 
   if (nowDate.getUTCHours() === 0 && nowDate.getUTCMinutes() < 5) {
-    await kvSetJSON(kv, blobKey, { timestamp: now, cooldownSeconds: 0, dateStr: currentDateStr });
-    return true;
+    return { allowed: true, state };
   }
 
   if (state && typeof state === "object" && state.timestamp) {
-    if (state.dateStr && state.dateStr !== currentDateStr) return true;
+    if (state.dateStr && state.dateStr !== currentDateStr) return { allowed: true, state };
     const diffSeconds = (now - state.timestamp) / 1000;
-    if (diffSeconds < (state.cooldownSeconds || 0)) return false;
+    if (diffSeconds < (state.cooldownSeconds || 0)) return { allowed: false, state };
   }
 
-  await kvSetJSON(kv, blobKey, { timestamp: now, cooldownSeconds: 0, dateStr: currentDateStr });
-  return true;
+  return { allowed: true, state };
 }
 
-async function updateCooldownState(kv, cooldownSeconds) {
+async function updateCooldownState(kv, prevState, cooldownSeconds) {
   const currentDateStr = new Date().toISOString().split("T")[0];
+
+  // في المباشر: لا كتابة في KV أصلًا، إلا لتصفير حجز قديم في نفس اليوم مرة واحدة
+  if (cooldownSeconds === 0) {
+    if (
+      prevState &&
+      Number(prevState.cooldownSeconds || 0) > 0 &&
+      prevState.dateStr === currentDateStr
+    ) {
+      await kvSetJSON(kv, "matches_cooldown_v59", {
+        timestamp: Date.now(),
+        cooldownSeconds: 0,
+        dateStr: currentDateStr,
+      });
+    }
+    return;
+  }
+
+  const prevCooldown = prevState ? Number(prevState.cooldownSeconds || 0) : null;
+  if (
+    prevState?.dateStr === currentDateStr &&
+    prevCooldown !== null &&
+    Math.abs(prevCooldown - cooldownSeconds) < 30
+  ) {
+    return;
+  }
+
   await kvSetJSON(kv, "matches_cooldown_v59", {
     timestamp: Date.now(),
     cooldownSeconds,
@@ -286,11 +308,8 @@ async function updateCooldownState(kv, cooldownSeconds) {
   });
 }
 
-async function getNextToggleFile(kv) {
-  const key = "matches_file_toggle_v4";
-  const state = await kvGetJSON(kv, key);
-  const index = state && typeof state.index === "number" ? (state.index + 1) % 3 : 0;
-  await kvSetJSON(kv, key, { index });
+function getNextToggleFile(now = Date.now()) {
+  const index = Math.floor(now / 60000) % 3;
   if (index === 0) return "today.json";
   if (index === 1) return "today2.json";
   return "today3.json";
@@ -350,30 +369,22 @@ async function getCountriesDict(owner, repo) {
   return {};
 }
 
-// ====== OpenAI Helpers (REST) ======
-async function translateBatchWithAI(wordsList, apiKey) {
-  if (!wordsList.length || !apiKey) return {};
+// ====== Cloudflare Workers AI Helpers (env.AI) ======
+async function translateBatchWithAI(wordsList, aiBinding) {
+  if (!wordsList.length || !aiBinding) return {};
   const allTranslations = {};
   try {
-    const response = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        model: "gpt-4o-mini",
-        messages: [
-          {
-            role: "system",
-            content: 'أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}',
-          },
-          { role: "user", content: wordsList.join("\n") },
-        ],
-      }),
+    const res = await aiBinding.run(CF_AI_MODEL, {
+      messages: [
+        {
+          role: "system",
+          content:
+            'أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}',
+        },
+        { role: "user", content: wordsList.join("\n") },
+      ],
     });
-    const data = await response.json();
-    const content = data?.choices?.[0]?.message?.content || "{}";
+    const content = res?.response || "";
     const jsonMatch = content.match(/\{[\s\S]*\}/);
     if (jsonMatch) {
       const parsed = JSON.parse(jsonMatch[0]);
@@ -385,8 +396,8 @@ async function translateBatchWithAI(wordsList, apiKey) {
   return allTranslations;
 }
 
-async function fetchTeamCountriesWithAI(clubMatches, apiKey) {
-  if (!clubMatches?.length || !apiKey) return {};
+async function fetchTeamCountriesWithAI(clubMatches, aiBinding) {
+  if (!clubMatches?.length || !aiBinding) return {};
   const uniqueTeams = Array.from(new Map(clubMatches.map((item) => [item.teamId, item])).values());
   const allResults = {};
   const chunkSize = 15;
@@ -398,44 +409,42 @@ async function fetchTeamCountriesWithAI(clubMatches, apiKey) {
       chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn }))
     )}`;
 
-    tasks.push((async () => {
-      try {
-        const response = await fetch("https://api.openai.com/v1/chat/completions", {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${apiKey}`,
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            model: "gpt-4o-mini",
-            response_format: { type: "json_object" },
+    tasks.push(
+      (async () => {
+        try {
+          const res = await aiBinding.run(CF_AI_MODEL, {
             messages: [{ role: "user", content: prompt }],
-          }),
-        });
-        const data = await response.json();
-        const parsed = JSON.parse(data?.choices?.[0]?.message?.content || "{}");
-        for (const key in parsed) {
-          const val = parsed[key];
-          if (val && typeof val === "object") {
-            allResults[key] = {
-              countryEn: val.countryEn || val.countryen || "",
-              countryAr: val.countryAr || val.countryar || "",
-            };
+          });
+          const content = res?.response || "{}";
+          const jsonMatch = content.match(/\{[\s\S]*\}/);
+          if (jsonMatch) {
+            const parsed = JSON.parse(jsonMatch[0]);
+            for (const key in parsed) {
+              const val = parsed[key];
+              if (val && typeof val === "object") {
+                allResults[key] = {
+                  countryEn: val.countryEn || val.countryen || "",
+                  countryAr: val.countryAr || val.countryar || "",
+                };
+              }
+            }
           }
-        }
-      } catch {}
-    })());
+        } catch {}
+      })()
+    );
   }
   await Promise.all(tasks);
   return allResults;
 }
 
 // ====== Core Pipeline ======
-async function runPipeline(env) {
+async function runPipeline(env, options = {}) {
+  const { force = false } = options;
   const scriptStartTime = Date.now();
   const kv = env.result_store;
+  const ai = env.AI;
 
-  const canRun = await checkAndSetCooldown(kv);
+  const { allowed: canRun, state: prevCooldownState } = await checkCooldown(kv, force);
   if (!canRun) {
     return { status: 200, body: "Cooldown active - Skipped safely" };
   }
@@ -444,7 +453,6 @@ async function runPipeline(env) {
   const REPO_OWNER = "joraciqadim-jpg";
   const REPO_NAME = "matchat";
   const SECRET_KEY = env.SECRET_KEY;
-  const OPENAI_API_KEY = env.OPENAI_API_KEY;
   const repoConfig = { OWNER: REPO_OWNER, NAME: REPO_NAME };
 
   const apiUrl = "https://webws.365scores.com/web/games/allscores/?langId=1&timezoneName=UTC&sports=1";
@@ -493,7 +501,7 @@ async function runPipeline(env) {
     if (!homeEnSrc || !awayEnSrc || !homeId || !awayId) continue;
 
     const newMinute = parseInt(String(match.gameTime || "0").replace(/[^0-9]/g, ""), 10) || 0;
-    const { statusLabel: smartStatusLabel, isLive, isScheduled } = getSmartStatusLabel(match);
+    const { statusLabel: smartStatusLabel, isLive } = getSmartStatusLabel(match);
     const finalHomeGoals = homeObj.score ?? homeObj.currentScore ?? "";
     const finalAwayGoals = awayObj.score ?? awayObj.currentScore ?? "";
     const startTimeIso = match.startTime || match.date || "";
@@ -565,7 +573,6 @@ async function runPipeline(env) {
     for (const [dictKey, aiPromptText] of wordsToTranslateMap.entries()) {
       const foundInKV = kvCache[dictKey]?.ar || kvCache[dictKey] || kvCache[aiPromptText]?.ar || kvCache[aiPromptText];
       if (foundInKV) {
-        newlyAddedEntries[dictKey] = { en: aiPromptText.trim(), ar: String(foundInKV).trim() };
         newTranslations[dictKey] = String(foundInKV).trim();
       } else {
         wordsStillMissing.push(aiPromptText);
@@ -574,7 +581,7 @@ async function runPipeline(env) {
     }
 
     if (wordsStillMissing.length > 0) {
-      const aiRawResults = await translateBatchWithAI(Array.from(new Set(wordsStillMissing)), OPENAI_API_KEY);
+      const aiRawResults = await translateBatchWithAI(Array.from(new Set(wordsStillMissing)), ai);
       for (const [dictKey, aiPromptText] of dictKeyToAIPrompt.entries()) {
         const arText = aiRawResults[aiPromptText] || aiRawResults[aiPromptText.trim()] || null;
         if (arText && !oldMissingDict[dictKey] && !teamsDict[dictKey]) {
@@ -620,7 +627,7 @@ async function runPipeline(env) {
   }
 
   if (teamsToFetchFromAI.length > 0) {
-    const aiFetched = await fetchTeamCountriesWithAI(teamsToFetchFromAI, OPENAI_API_KEY);
+    const aiFetched = await fetchTeamCountriesWithAI(teamsToFetchFromAI, ai);
     const newlyAddedCountries = {};
     for (const item of teamsToFetchFromAI) {
       const info = aiFetched[item.teamId];
@@ -704,7 +711,7 @@ async function runPipeline(env) {
   optimizedMatches.sort((a, b) => getTournamentPriority(a.tournamentEn) - getTournamentPriority(b.tournamentEn));
   const matchesPayload = { timestamp: Date.now(), matches: optimizedMatches };
 
-  const targetFileName = await getNextToggleFile(kv);
+  const targetFileName = getNextToggleFile(Date.now());
   if (GITHUB_TOKEN && SECRET_KEY) {
     const encryptedString = await encryptData(JSON.stringify(matchesPayload), SECRET_KEY);
     const encPayload = JSON.stringify({ data: encryptedString });
@@ -733,27 +740,28 @@ async function runPipeline(env) {
     }
   }
 
-  await updateCooldownState(kv, nextCooldown);
+  await updateCooldownState(kv, prevCooldownState, nextCooldown);
   const totalSec = ((Date.now() - scriptStartTime) / 1000).toFixed(2);
   return { status: 200, body: `✅ Done in ${totalSec}s. Cooldown: ${nextCooldown}s.` };
 }
 
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runPipeline(env));
+    ctx.waitUntil(runPipeline(env, { force: false }));
   },
   async fetch(req, env) {
     const url = new URL(req.url);
     const secret = url.searchParams.get("secret");
+    const force = url.searchParams.get("force") === "1";
     const authHeader = req.headers.get("Authorization") || "";
     const bearer = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
-    const expected = env.CRON_SECRET || "mySuperSecret124";
+    const expected = env.CRON_SECRET || "mySuperSecret123";
 
     if (secret !== expected && bearer !== expected) {
       return new Response("Unauthorized", { status: 401 });
     }
     try {
-      const res = await runPipeline(env);
+      const res = await runPipeline(env, { force });
       return new Response(res.body, { status: res.status });
     } catch (err) {
       return new Response("❌ Error: " + (err?.message || err), { status: 500 });
