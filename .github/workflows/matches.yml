@@ -24,7 +24,7 @@ jobs:
       - run: npm ci || npm install
       - name: Run pipeline
         env:
-          Scraperant1: ${{ secrets.SCRAPERANT1 }}
+          scraperant1: ${{ secrets.SCRAPERANT1 }}
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
