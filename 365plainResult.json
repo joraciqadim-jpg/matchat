@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797952211452,
+  "timestamp": 1797952272044,
   "matches": [
     {
       "matchId": 4757236,
@@ -135,11 +135,11 @@
       "matchEn": "Dhofar Salalah v Bahla",
       "matchAr": "ظفار صلالة × بهلاء",
       "rawIsoTime": "2026-12-22T13:10:00+00:00",
-      "time": "3 - 3 (90')",
+      "time": "3 - 3 (done)",
       "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4865196,
@@ -149,10 +149,10 @@
       "matchEn": "Goa v Mohun Bagan",
       "matchAr": "غوا × موهون باغان",
       "rawIsoTime": "2026-12-22T14:00:00+00:00",
-      "time": "2 - 0 (51')",
-      "rawMinute": 51,
+      "time": "2 - 1 (52')",
+      "rawMinute": 52,
       "homeGoals": 2,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
