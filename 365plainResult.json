@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797953051630,
+  "timestamp": 1797953112697,
   "matches": [
     {
       "matchId": 4757236,
@@ -149,8 +149,8 @@
       "matchEn": "Goa v Mohun Bagan",
       "matchAr": "غوا × موهون باغان",
       "rawIsoTime": "2026-12-22T14:00:00+00:00",
-      "time": "2 - 1 (65')",
-      "rawMinute": 65,
+      "time": "2 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -163,11 +163,11 @@
       "matchEn": "Jeddah v Al Anwar",
       "matchAr": "جدة × الأنوار",
       "rawIsoTime": "2026-12-22T15:25:00+00:00",
-      "time": "15:25",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4922196,
