@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797947952248,
+  "timestamp": 1797948011543,
   "matches": [
     {
       "matchId": 4757236,
@@ -79,8 +79,8 @@
       "matchEn": "Al Raed v Al-Jndal",
       "matchAr": "الرائد × الجندل",
       "rawIsoTime": "2026-12-22T12:15:00+00:00",
-      "time": "1 - 1 (79')",
-      "rawMinute": 79,
+      "time": "1 - 1 (80')",
+      "rawMinute": 80,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -93,8 +93,8 @@
       "matchEn": "Zulfi v Al-Akhdoud",
       "matchAr": "الزلفي × الأخدود",
       "rawIsoTime": "2026-12-22T12:15:00+00:00",
-      "time": "3 - 1 (85')",
-      "rawMinute": 85,
+      "time": "3 - 1 (86')",
+      "rawMinute": 86,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -107,9 +107,9 @@
       "matchEn": "Samail v Oman",
       "matchAr": "سمائل × عُمان",
       "rawIsoTime": "2026-12-22T12:45:00+00:00",
-      "time": "0 - 0 (53')",
-      "rawMinute": 53,
-      "homeGoals": 0,
+      "time": "1 - 0 (54')",
+      "rawMinute": 54,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -149,11 +149,11 @@
       "matchEn": "Goa v Mohun Bagan",
       "matchAr": "غوا × موهون باغان",
       "rawIsoTime": "2026-12-22T14:00:00+00:00",
-      "time": "14:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4908545,
