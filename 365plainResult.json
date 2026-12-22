@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797955872116,
+  "timestamp": 1797955931714,
   "matches": [
     {
       "matchId": 4757236,
@@ -163,7 +163,7 @@
       "matchEn": "Jeddah v Al Anwar",
       "matchAr": "جدة × الأنوار",
       "rawIsoTime": "2026-12-22T15:25:00+00:00",
-      "time": "1 - 0 (45')",
+      "time": "1 - 0 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
@@ -177,8 +177,8 @@
       "matchEn": "Mussanah v Al Seeb",
       "matchAr": "المصنعة × السيب",
       "rawIsoTime": "2026-12-22T15:30:00+00:00",
-      "time": "0 - 1 (44')",
-      "rawMinute": 44,
+      "time": "0 - 1 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -192,7 +192,7 @@
       "matchAr": "الاتحاد حلب × تشرين",
       "rawIsoTime": "2026-12-22T16:00:00+00:00",
       "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
