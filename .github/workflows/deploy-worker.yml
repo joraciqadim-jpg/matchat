@@ -1,0 +1,19 @@
+name: Deploy Matches Worker
+
+on:
+  push:
+    paths:
+      - "src/index.mjs"
+      - "wrangler.toml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CF_API_TOKEN99 }}
+          accountId: ${{ secrets.CF_ACCOUNT_ID99 }}
