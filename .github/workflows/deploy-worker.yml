@@ -20,7 +20,6 @@ jobs:
           secrets: |
             GITHUB_TOKEN
             SECRET_KEY
-            CRON_SECRET
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
