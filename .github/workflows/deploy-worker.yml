@@ -1,4 +1,4 @@
-name: Deploy Matches Worker
+name: Deploy result
 
 on:
   push:
