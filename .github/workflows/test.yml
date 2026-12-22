@@ -1,4 +1,4 @@
-name: Deploy result2
+name: Deploy result_ts
 
 on:
   push:
