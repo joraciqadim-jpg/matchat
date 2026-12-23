@@ -1,7 +1,7 @@
-name: guidetv
+name: tvguide
 
 on:
-  
+ 
   workflow_dispatch:
 
 jobs:
@@ -21,15 +21,16 @@ jobs:
       - name: Install Deno dependencies
         run: deno install
 
-      - name: Install Playwright Chromium with all system dependencies
+      - name: Install Playwright Chromium with system dependencies
         run: npx playwright install --with-deps chromium
 
       - name: Run Scraper
         env:
-          TARGET_URL: ${{ secrets.URL2 }}
+          TARGET_URL: ${{ secrets.TARGET_URL }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          SCRAPINGBEE_KEY: ${{ secrets.SCRAPINGBEE_KEY }}
           CF_ACCOUNT_ID4: ${{ secrets.CF_ACCOUNT_ID4 }}
           CF_NAMESPACE_ID4: ${{ secrets.CF_NAMESPACE_ID4 }}
           CF_API_TOKEN4: ${{ secrets.CF_API_TOKEN4 }}
@@ -47,4 +48,15 @@ jobs:
           MATCHAT5: ${{ secrets.MATCHAT5 }}
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
-        run: deno run --allow-all guide.ts
+        run: deno run --allow-all scraper.ts
+
+      - name: Upload Debug Screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-screenshots
+          path: |
+            turnstile-debug.png
+            cf-debug-screenshot.png
+            error-screenshot.png
+          retention-days: 7
