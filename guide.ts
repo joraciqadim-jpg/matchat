@@ -615,27 +615,78 @@ export async function handler() {
   const COUNTRIES_FILE_PATH = "countries.json";
 
   // --- تجاوز Cloudflare باستخدام Playwright الأصلي ---
+// --- تجاوز Cloudflare باستخدام Playwright ---
   let html = "";
   let successFetch = false;
   console.log("🌐 إطلاق متصفح خفي لتجاوز حماية Cloudflare...");
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    args: [
+      "--no-sandbox",
+      "--disable-setuid-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu",
+      "--disable-web-security",
+      "--disable-features=IsolateOrigins,site-per-process",
+    ],
+  });
+
   const context = await browser.newContext({
     viewport: { width: 1920, height: 1080 },
-    userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    userAgent:
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     locale: "ar-SA",
     timezoneId: "Asia/Riyadh",
+    extraHTTPHeaders: {
+      "Accept-Language": "ar-SA,ar;q=0.9,en-US;q=0.8,en;q=0.7",
+    },
   });
+
   const page = await context.newPage();
 
+  // حجب الإعلانات والتتبع لتسريع التحميل
+  await page.route("**/*.{png,jpg,jpeg,gif,svg,mp4,webm}", (route) =>
+    route.abort()
+  );
+  await page.route("**/ads/**", (route) => route.abort());
+  await page.route("**/analytics/**", (route) => route.abort());
+  await page.route("**/tracking/**", (route) => route.abort());
+
   try {
-    await page.goto(TARGET_URL, { waitUntil: "networkidle", timeout: 60000 });
-    await page.waitForSelector(".sch-match[data-match-card]", { timeout: 30000 }).catch(() => console.warn("⚠️ لم تظهر البطاقات خلال 30 ثانية، سنحاول تحليل HTML الحالي."));
+    console.log("📡 جاري الاتصال بالموقع...");
+    // استخدام domcontentloaded بدلاً من networkidle
+    await page.goto(TARGET_URL, {
+      waitUntil: "domcontentloaded",
+      timeout: 45000,
+    });
+    console.log("✅ تم تحميل DOM الأساسي.");
+
+    // انتظار ظهور بطاقات المباريات (الهدف الحقيقي)
+    try {
+      await page.waitForSelector(".sch-match[data-match-card]", {
+        timeout: 20000,
+      });
+      console.log("✅ ظهرت بطاقات المباريات.");
+    } catch {
+      console.warn(
+        "⚠️ لم تظهر بطاقات المباريات خلال 20 ثانية، سنستخدم HTML الحالي."
+      );
+    }
+
+    // انتظار إضافي قصير لضمان اكتمال الـ JS
+    await page.waitForTimeout(3000);
+
     html = await page.content();
     successFetch = true;
-    console.log("✅ تم تجاوز الحماية وجلب HTML بنجاح!");
+    console.log("✅ تم جلب HTML بنجاح! الحجم:", html.length, "بايت");
   } catch (err: any) {
     console.error("💥 فشل تجاوز Cloudflare:", err.message || err);
+    // التقاط screenshot للـ debugging
+    try {
+      await page.screenshot({ path: "error-screenshot.png", fullPage: true });
+      console.log("📸 تم حفظ screenshot في error-screenshot.png");
+    } catch {}
   } finally {
     await browser.close();
   }
