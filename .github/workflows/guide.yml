@@ -48,7 +48,7 @@ jobs:
           MATCHAT5: ${{ secrets.MATCHAT5 }}
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
-        run: deno run --allow-all scraper.ts
+        run: deno run --allow-all guide.ts
 
       - name: Upload Debug Screenshot
         if: always()
