@@ -5,6 +5,7 @@
     "cheerio": "npm:cheerio@1.0.0-rc.12"
   },
   "tasks": {
-    "start": "deno run --allow-all scraper.ts"
-  }
+    "start": "deno run --allow-all guide.ts"
+  },
+  "nodeModulesDir": "auto"
 }
