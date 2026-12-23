@@ -894,7 +894,7 @@ export async function handler() {
         console.log(`📡 ScrapingBee status: ${response.status}`);
         if (response.ok) {
           html = await response.text();
-          const $sb = load(html);
+         
           const $sb = load(html);
 console.log("SB TITLE:", $sb("title").text().trim());
 console.log("SB fk-challenge:", Boolean($sb("#fk-challenge").length));
