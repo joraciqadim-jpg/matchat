@@ -831,78 +831,50 @@ export async function handler() {
       Object.defineProperty(navigator, "languages", { get: () => ["ar-SA", "ar", "en-US", "en"] });
     });
 
+    page.on("response", (res) => {
+      if (res.url().includes("/api/key/session")) {
+        console.log(`🔐 /api/key/session -> ${res.status()}`);
+      }
+    });
+
     await page.goto(TARGET_URL, { waitUntil: "domcontentloaded", timeout: 30000 });
 
-    let turnstileAppeared = false;
-    try {
-      await page.waitForSelector(
-        "iframe[src*='challenges.cloudflare.com'], #lf-human-check, .lf-widget",
-        { timeout: 20000 },
-      );
-      turnstileAppeared = true;
-    } catch {
-      console.log("ℹ️ لم يظهر Turnstile خلال 20 ثانية.");
-    }
-
-    if (turnstileAppeared) {
-      await page.waitForTimeout(3000);
-      let clicked = false;
-
-      for (const frame of page.frames()) {
-        if (frame.url().includes("challenges.cloudflare.com")) {
-          try {
-            const checkbox = await frame.waitForSelector(
-              "input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox'], .t-ic",
-              { timeout: 5000 },
-            );
-            if (checkbox) {
-              await checkbox.click();
-              clicked = true;
-              break;
-            }
-          } catch (err) {
-            console.warn("⚠️ تعذر النقر داخل iframe:", getErrorMessage(err));
-          }
-        }
+    const sessionState = await page.evaluate(async () => {
+      const challenge =
+        document.querySelector('meta[id="fk-challenge"]')?.getAttribute("content") || "";
+      const sitekey =
+        document.querySelector('meta[id="lf-turnstile-key"]')?.getAttribute("content") || "";
+      let probeStatus = -1;
+      try {
+        const r = await fetch("/api/key/session", {
+          method: "POST",
+          cache: "no-store",
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ challenge, token: "" }),
+        });
+        probeStatus = r.status;
+      } catch {
+        probeStatus = -2;
       }
-
-      if (!clicked) {
-        try {
-          const iframe = await page.$("iframe[src*='challenges.cloudflare.com']");
-          const box = iframe ? await iframe.boundingBox() : null;
-          if (box) {
-            await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-            clicked = true;
-          }
-        } catch (err) {
-          console.warn("⚠️ فشل النقر البديل:", getErrorMessage(err));
-        }
-      }
-
-      if (clicked) {
-        try {
-          await Promise.race([
-            page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 }),
-            page.waitForSelector("#lf-human-check", { state: "detached", timeout: 15000 }),
-          ]);
-        } catch {
-          console.warn("⚠️ انتهاء مهلة حل التحدي.");
-        }
-      }
-    }
+      return { hasChallenge: Boolean(challenge), hasSitekey: Boolean(sitekey), probeStatus };
+    });
+    console.log("🧪 Session probe:", JSON.stringify(sessionState));
 
     try {
-      await page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 });
+      await page.waitForSelector(".sch-match[data-match-card], [data-server-date]", {
+        timeout: 12000,
+      });
     } catch {
-      console.warn("⚠️ لم تظهر بطاقات المباريات خلال 15 ثانية.");
+      console.warn("ℹ️ لم تظهر بطاقات المباريات (غالباً بانتظار جلسة/تحقق).");
     }
 
-    await page.waitForTimeout(3000);
+    await page.waitForTimeout(2000);
     html = await page.content();
 
     console.log("TITLE:", await page.title());
     console.log("URL:", page.url());
-    console.log("BODY_SNIPPET:", html.replace(/\s+/g, " ").slice(0, 1200));
+    console.log("BODY_SNIPPET:", html.replace(/\s+/g, " ").slice(0, 800));
 
     const $check = load(html);
     const detectedCards = $check("article.sch-match[data-match-card], .sch-match[data-match-card]").length;
@@ -913,17 +885,21 @@ export async function handler() {
       successFetch = true;
     } else {
       const SCRAPINGBEE_KEY = Deno.env.get("SCRAPINGBEE_KEY");
-      if (SCRAPINGBEE_KEY) {
+      if (!SCRAPINGBEE_KEY) {
+        console.warn("⚠️ SCRAPINGBEE_KEY غير مضبوط؛ تعذر تجاوز تحدي الجلسة.");
+      } else {
         console.log("🔄 استخدام ScrapingBee كبديل...");
-        const response = await fetch(
-          `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true`,
-        );
+        const sbUrl = `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true&wait=5000`;
+        const response = await fetch(sbUrl);
+        console.log(`📡 ScrapingBee status: ${response.status}`);
         if (response.ok) {
           html = await response.text();
           const $sb = load(html);
-          const sbCards = $sb("article.sch-match[data-match-card], .sch-match[data-match-card]").length;
+          const sbCards = $sb("article.sch-match[data-match-card], .sch-match[data-match-card], [data-server-date]").length;
           console.log(`📦 ScrapingBee بطاقات: ${sbCards}`);
           successFetch = sbCards > 0;
+        } else {
+          console.warn("⚠️ ScrapingBee body:", (await response.text()).slice(0, 300));
         }
       }
     }
