@@ -1,10 +1,8 @@
 // scraper.ts
 import { load } from "npm:cheerio";
-import { OpenAI } from "https://esm.town/v/std/openai";
 import { chromium } from "npm:playwright-extra@4.3.6";
 import stealthPlugin from "npm:puppeteer-extra-plugin-stealth@2.11.2";
 
-// تفعيل إضافة التخفي لتجاوز بصمات المتصفح الآلي وتحديات كلودفلير
 chromium.use(stealthPlugin());
 
 // ==========================================
@@ -57,8 +55,8 @@ function timeToMinutes(timeStr: string): number {
 }
 
 interface AdjustedDateTime {
-  date: string; // YYYY-MM-DD
-  time: string; // HH:mm
+  date: string;
+  time: string;
 }
 
 function getAdjustedServerDateTime($el: any): AdjustedDateTime | null {
@@ -271,7 +269,7 @@ function processAndFilterChannels(rawChannels: string[]): string[] {
 }
 
 // ==========================================
-// دوال التشفير والتخزين (Cloudflare KV & GitHub)
+// دوال التشفير والتخزين
 // ==========================================
 async function encryptData(text: string, secretKeyStr: string): Promise<string> {
   const encoder = new TextEncoder();
@@ -352,7 +350,7 @@ async function uploadToMultipleCloudflare(keyName: string, data: any, secretKey:
   const payload = JSON.stringify({ data: encryptedString });
   const uploadPromises = cfConfigs.map(async (cf, index) => {
     if (!cf.ACCOUNT_ID || !cf.NAMESPACE_ID || !cf.API_TOKEN) return;
-    const cfUrl = `https://api.cloudflare.com/client/v4/accounts/${cf.ACCOUNT_ID}/storage/kv/namespaces/${cf.NAMESPACE_ID}/values/${keyName}`;
+    const cfUrl = `https://api.cloudflare.com/client/v4/accounts/${cfConfig.ACCOUNT_ID}/storage/kv/namespaces/${cfConfig.NAMESPACE_ID}/values/${keyName}`;
     try {
       const response = await fetch(cfUrl, { method: "PUT", headers: { Authorization: `Bearer ${cf.API_TOKEN}`, "Content-Type": "application/json" }, body: payload });
       if (response.ok) console.log(`🚀 [Cloudflare #${index + 1}] تم التحديث بنجاح!`);
@@ -467,61 +465,110 @@ async function uploadMissingDictToGitHub(filePath: string, data: Record<string, 
 }
 
 // ==========================================
-// دوال الذكاء الاصطناعي والترجمة
+// دوال الذكاء الاصطناعي عبر Groq مباشرة
 // ==========================================
-const openai = new OpenAI();
-
-async function translateWithGroqFallback(emptyStructure: Record<string, any>, systemPrompt: string, groqApiKey: string): Promise<Record<string, any>> {
-  console.log("🔄 استخدام Groq كخيار احتياطي...");
-  const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${groqApiKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ model: "openai/gpt-oss-120b", messages: [{ role: "system", content: systemPrompt }, { role: "user", content: JSON.stringify(emptyStructure) }], temperature: 0.0, response_format: { type: "json_object" } }),
-  });
-  if (!response.ok) throw new Error(`خطأ من Groq: ${response.status} - ${await response.text()}`);
-  const result = await response.json();
-  return JSON.parse(result.choices[0].message.content);
-}
-
 async function translateBatchWithAI(texts: string[], groqApiKey?: string): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
   const emptyStructure: Record<string, any> = {};
   texts.forEach((text) => { emptyStructure[text] = { en: "", ar: "" }; });
+
   const systemPrompt = `You are an expert Arabic sports translator for football. Fill out the JSON object with corrected English ("en") and standard Arabic ("ar"). RULES: 1. Standard Arabic ONLY (No Persian chars). 2. UAE -> "الإمارات". 3. Clean Club Names (No FC, SC, نادي prefixes). EXCEPTION: "St." -> "سانت". 4. Commentary Names: "CSKA" -> "سيسكا". 5. League Divisions: "Serie A" -> "الممتاز", "Primera Division" -> "الممتاز". Return ONLY valid JSON.`;
-  let parsed: Record<string, any> = {};
+
+  if (!groqApiKey) {
+    console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي الترجمة.");
+    return {};
+  }
+
   try {
-    console.log("🤖 الترجمة عبر Val Town/OpenAI...");
-    const response = await openai.chat.completions.create({ model: "gpt-4o-mini", messages: [{ role: "system", content: systemPrompt }, { role: "user", content: JSON.stringify(emptyStructure) }], response_format: { type: "json_object" } });
-    parsed = JSON.parse(response.choices[0]?.message?.content || "{}");
-    console.log("✅ تمت الترجمة بنجاح.");
-  } catch (error: any) {
-    console.warn("⚠️ فشل Val Town:", error?.message);
-    if (groqApiKey) {
-      try { parsed = await translateWithGroqFallback(emptyStructure, systemPrompt, groqApiKey); console.log("✅ تمت الترجمة عبر Groq."); }
-      catch (groqError: any) { console.error("❌ فشل Groq أيضاً:", groqError?.message); return {}; }
-    } else { return {}; }
-  }
-  for (const key in parsed) {
-    if (parsed[key] && parsed[key].ar) {
-      let arClean = cleanUnicodeTags(parsed[key].ar).replace(/پ/g, "ب").replace(/ڤ/g, "ف").replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "").replace(/\s+/g, " ").trim();
-      parsed[key].ar = cleanArabicClubPrefixes(arClean);
+    console.log("🤖 الترجمة عبر Groq مباشرة...");
+    const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${groqApiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        model: "llama-3.3-70b-versatile",
+        messages: [
+          { role: "system", content: systemPrompt },
+          { role: "user", content: JSON.stringify(emptyStructure) },
+        ],
+        temperature: 0.0,
+        response_format: { type: "json_object" },
+      }),
+    });
+
+    if (!response.ok) {
+      const errText = await response.text();
+      throw new Error(`Groq HTTP ${response.status}: ${errText}`);
     }
+
+    const result = await response.json();
+    const parsed = JSON.parse(result.choices[0].message.content);
+    console.log("✅ تمت الترجمة بنجاح عبر Groq.");
+
+    for (const key in parsed) {
+      if (parsed[key] && parsed[key].ar) {
+        let arClean = cleanUnicodeTags(parsed[key].ar)
+          .replace(/پ/g, "ب")
+          .replace(/ڤ/g, "ف")
+          .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
+          .replace(/\s+/g, " ")
+          .trim();
+        parsed[key].ar = cleanArabicClubPrefixes(arClean);
+      }
+    }
+    return parsed;
+  } catch (error: any) {
+    console.error("❌ فشل Groq:", error?.message || error);
+    return {};
   }
-  return parsed;
 }
 
-async function fetchTeamCountriesWithAI(clubMatches: { teamEn: string; teamAr: string; tournament: string; countryHint?: string }[]): Promise<Record<string, { countryEn: string; countryAr: string }>> {
+async function fetchTeamCountriesWithAI(
+  clubMatches: { teamEn: string; teamAr: string; tournament: string; countryHint?: string }[],
+  groqApiKey?: string,
+): Promise<Record<string, { countryEn: string; countryAr: string }>> {
   if (!clubMatches || clubMatches.length === 0) return {};
+  if (!groqApiKey) {
+    console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي استخراج الدول.");
+    return {};
+  }
+
   const uniqueTeamsMap = new Map<string, { teamEn: string; teamAr: string; tournament: string; countryHint?: string }>();
-  for (const item of clubMatches) { if (!uniqueTeamsMap.has(item.teamEn)) uniqueTeamsMap.set(item.teamEn, item); }
+  for (const item of clubMatches) {
+    if (!uniqueTeamsMap.has(item.teamEn)) uniqueTeamsMap.set(item.teamEn, item);
+  }
   const uniqueTeams = Array.from(uniqueTeamsMap.values());
+
   const prompt = `Identify the correct home COUNTRY (sovereign state only) for each team. FORBIDDEN: Continents/Regions (Africa, Asia, Europe, CAF, AFC, Middle East). If unsure, return empty strings. UAE -> "الإمارات". Use both En/Ar names + tournament context. Input:\n${JSON.stringify(uniqueTeams, null, 2)}`;
+
   try {
-    const response = await openai.chat.completions.create({ model: "gpt-4o-mini", messages: [{ role: "system", content: "Extract correct team countries into valid JSON. Never return continents." }, { role: "user", content: prompt }], response_format: { type: "json_object" }, temperature: 1 });
-    const content = response.choices[0]?.message?.content || "{}";
-    const parsed: Record<string, { countryEn: string; countryAr: string }> = JSON.parse(content);
+    console.log("🌍 استخراج دول الأندية عبر Groq...");
+    const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${groqApiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        model: "llama-3.3-70b-versatile",
+        messages: [
+          { role: "system", content: "Extract correct team countries into valid JSON. Never return continents." },
+          { role: "user", content: prompt },
+        ],
+        response_format: { type: "json_object" },
+        temperature: 0.1,
+      }),
+    });
+
+    if (!response.ok) throw new Error(`Groq HTTP ${response.status}`);
+    const result = await response.json();
+    const parsed: Record<string, { countryEn: string; countryAr: string }> = JSON.parse(result.choices[0].message.content);
+
     const cleanedResult: Record<string, { countryEn: string; countryAr: string }> = {};
     const invalidCountries = ["africa", "asia", "europe", "south america", "north america", "oceania", "middle east", "caf", "afc", "uefa", "conmebol", "concacaf", "ofc"];
+
     for (const key in parsed) {
       if (parsed[key]) {
         let countryEn = cleanUnicodeTags(parsed[key].countryEn || "").trim();
@@ -531,19 +578,20 @@ async function fetchTeamCountriesWithAI(clubMatches: { teamEn: string; teamAr: s
         if (countryEn) cleanedResult[key] = { countryEn, countryAr };
       }
     }
+    console.log(`✅ تم استخراج دول ${Object.keys(cleanedResult).length} نادي.`);
     return cleanedResult;
   } catch (err: any) {
-    console.warn("⚠️ تعذر استخراج دول الأندية عبر AI:", err?.message);
+    console.warn("⚠️ تعذر استخراج دول الأندية:", err?.message);
     return {};
   }
 }
 
 // ==========================================
-// الدالة الرئيسية للبرنامج
+// الدالة الرئيسية
 // ==========================================
 export async function handler() {
   console.log("🚀 انطلاق سكريبت جلب البيانات عبر GitHub Actions...");
-  
+
   const TARGET_URL = Deno.env.get("TARGET_URL")!;
   const GITHUB_TOKEN = Deno.env.get("GITHUB_TOKEN")!;
   const REPO_OWNER = "joraciqadim-jpg";
@@ -573,17 +621,16 @@ export async function handler() {
   let html = "";
   let successFetch = false;
   console.log("🌐 إطلاق متصفح خفي لتجاوز حماية Cloudflare...");
-  
+
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
     viewport: { width: 1920, height: 1080 },
     userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
   });
   const page = await context.newPage();
-  
+
   try {
     await page.goto(TARGET_URL, { waitUntil: "networkidle", timeout: 60000 });
-    // انتظار ظهور بطاقات المباريات للتأكد من حل التحدي وتحميل JS
     await page.waitForSelector(".sch-match[data-match-card]", { timeout: 30000 }).catch(() => console.warn("⚠️ لم تظهر البطاقات خلال 30 ثانية، سنحاول تحليل HTML الحالي."));
     html = await page.content();
     successFetch = true;
@@ -794,7 +841,7 @@ export async function handler() {
 
     let aiFetchedTeamCountries: Record<string, { countryEn: string; countryAr: string }> = {};
     if (teamsToFetchFromAI.length > 0) {
-      aiFetchedTeamCountries = await fetchTeamCountriesWithAI(teamsToFetchFromAI);
+      aiFetchedTeamCountries = await fetchTeamCountriesWithAI(teamsToFetchFromAI, GROQ_API_KEY);
       let hasNewCountries = false;
       const newlyAddedCountries: Record<string, any> = {};
       for (const teamEnKey in aiFetchedTeamCountries) {
@@ -937,5 +984,4 @@ export async function handler() {
   }
 }
 
-// تشغيل الدالة عند تنفيذ السكريبت مباشرة
 await handler();
