@@ -1,7 +1,6 @@
 {
   "imports": {
-    "playwright-extra": "npm:playwright-extra@4.3.6",
-    "puppeteer-extra-plugin-stealth": "npm:puppeteer-extra-plugin-stealth@2.11.2",
+    "playwright": "npm:playwright@1.49.0",
     "cheerio": "npm:cheerio@1.0.0-rc.12"
   },
   "tasks": {
