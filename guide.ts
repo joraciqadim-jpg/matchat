@@ -889,7 +889,7 @@ export async function handler() {
         console.warn("⚠️ SCRAPINGBEE_KEY غير مضبوط؛ تعذر تجاوز تحدي الجلسة.");
       } else {
         console.log("🔄 استخدام ScrapingBee كبديل...");
-        const sbUrl = `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true&wait=5000`;
+        const sbUrl = `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&render_js=true&wait=5000`;
         const response = await fetch(sbUrl);
         console.log(`📡 ScrapingBee status: ${response.status}`);
         if (response.ok) {
