@@ -1,12 +1,14 @@
-name: Fetch & Update Matches
+name: guideTV
 
 on:
-
+  schedule:
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repository
@@ -17,18 +19,42 @@ jobs:
         with:
           deno-version: v2.x
 
-      - name: Cache Playwright Browsers
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: ${{ runner.os }}-playwright-${{ hashFiles('**/deno.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-playwright-
+      - name: Install Deno dependencies
+        run: deno install
 
-      - name: Install Playwright Browsers
-        run: npx playwright install chromium --with-deps
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium
 
-      - name: Install Dependencies & Run Scraper
+      - name: Install system dependencies for Playwright
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libnss3 \
+            libnspr4 \
+            libatk1.0-0 \
+            libatk-bridge2.0-0 \
+            libcups2 \
+            libdrm2 \
+            libdbus-1-3 \
+            libxkbcommon0 \
+            libatspi2.0-0 \
+            libxcomposite1 \
+            libxdamage1 \
+            libxfixes3 \
+            libxrandr2 \
+            libgbm1 \
+            libpango-1.0-0 \
+            libcairo2 \
+            libasound2
+
+      - name: Verify Playwright installation
+        run: |
+          echo "Checking Playwright browsers path..."
+          ls -la ~/.cache/ms-playwright/ || echo "No browsers in default path"
+          npx playwright install --dry-run || true
+          echo "PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright" >> $GITHUB_ENV
+
+      - name: Run Scraper
         env:
           TARGET_URL: ${{ secrets.TARGET_URL }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
@@ -51,6 +77,5 @@ jobs:
           MATCHAT5: ${{ secrets.MATCHAT5 }}
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
-        run: |
-          deno install
-          deno run --allow-all guide.ts
+          PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.cache/ms-playwright
+        run: deno run --allow-all guide.ts
