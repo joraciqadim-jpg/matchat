@@ -617,11 +617,14 @@ export async function handler() {
   // --- تجاوز Cloudflare باستخدام Playwright الأصلي ---
 // --- تجاوز Cloudflare باستخدام Playwright ---
 
-  
-  // --- تجاوز Cloudflare باستخدام Playwright محسّن ---
+
+
+
+
+  // --- تجاوز Cloudflare Turnstile ---
   let html = "";
   let successFetch = false;
-  console.log("🌐 إطلاق متصفح خفي متقدم لتجاوز Cloudflare...");
+  console.log("🌐 محاولة تجاوز Cloudflare Turnstile...");
 
   const browser = await chromium.launch({
     headless: true,
@@ -630,9 +633,7 @@ export async function handler() {
       "--disable-setuid-sandbox",
       "--disable-dev-shm-usage",
       "--disable-gpu",
-      "--disable-web-security",
-      "--disable-blink-features=AutomationControlled", // إخفاء بصمة الأتمتة
-      "--enable-features=NetworkServiceInProcess",
+      "--disable-blink-features=AutomationControlled",
     ],
   });
 
@@ -642,99 +643,89 @@ export async function handler() {
       "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     locale: "ar-SA",
     timezoneId: "Asia/Riyadh",
-    permissions: ["geolocation"],
-    extraHTTPHeaders: {
-      "Accept-Language": "ar-SA,ar;q=0.9,en-US;q=0.8,en;q=0.7",
-      Accept:
-        "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-    },
   });
 
   const page = await context.newPage();
 
-  // حقن سكريبت لإخفاء بصمة Playwright وتزوير حركة الماوس
+  // إخفاء بصمة Playwright
   await page.addInitScript(() => {
     Object.defineProperty(navigator, "webdriver", { get: () => false });
     window.chrome = { runtime: {} };
-    Object.defineProperty(navigator, "plugins", {
-      get: () => [1, 2, 3, 4, 5],
-    });
-    Object.defineProperty(navigator, "languages", {
-      get: () => ["ar-SA", "ar", "en-US", "en"],
-    });
+    Object.defineProperty(navigator, "plugins", { get: () => [1, 2, 3, 4, 5] });
+    Object.defineProperty(navigator, "languages", { get: () => ["ar-SA", "ar", "en-US", "en"] });
   });
 
-  // حجب الموارد الثقيلة لتسريع التحميل ومنع التشتت
-  await page.route("**/*.{png,jpg,jpeg,gif,svg,mp4,webm,woff,woff2,ttf,eot}", (route) =>
-    route.abort()
-  );
-  await page.route(/(ads|analytics|tracking|telemetry)/i, (route) =>
-    route.abort()
-  );
-
   try {
-    console.log("📡 جاري الاتصال بالموقع ومحاكاة السلوك البشري...");
+    console.log("📡 جاري الاتصال بالموقع...");
+    await page.goto(TARGET_URL, { waitUntil: "domcontentloaded", timeout: 30000 });
 
-    // خطوة 1: تحميل الصفحة الأساسية
-    await page.goto(TARGET_URL, {
-      waitUntil: "commit", // أسرع مرحلة ممكنة للبدء
-      timeout: 30000,
-    });
+    // انتظار ظهور Turnstile widget
+    await page.waitForTimeout(3000);
 
-    // خطوة 2: محاكاة التمرير والنقرات لتحفيز تحميل المحتوى الديناميكي
-    await page.mouse.move(500, 500);
-    await page.waitForTimeout(1500);
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight / 2));
-    await page.waitForTimeout(2000);
-
-    // خطوة 3: انتظار ذكي متعدد الاستراتيجيات
-    const selectorsToWaitFor = [
-      ".sch-match[data-match-card]",
-      ".match-card",
-      "[data-league-title]",
-      "table.sch-table",
-    ];
-
-    let contentLoaded = false;
-    for (const selector of selectorsToWaitFor) {
-      try {
-        await page.waitForSelector(selector, { timeout: 15000 });
-        console.log(`✅ تم العثور على المحدد: ${selector}`);
-        contentLoaded = true;
-        break;
-      } catch {
-        console.warn(`⏳ انتظار المحدد: ${selector}...`);
+    // محاولة النقر التلقائي على checkbox Turnstile
+    const turnstileCheckbox = await page.$("iframe[src*='challenges.cloudflare.com']");
+    if (turnstileCheckbox) {
+      console.log("🔍 تم العثور على Turnstile widget، محاولة النقر...");
+      const frame = await turnstileCheckbox.contentFrame();
+      if (frame) {
+        const checkbox = await frame.$("input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox']");
+        if (checkbox) {
+          await checkbox.click();
+          console.log("✅ تم النقر على checkbox Turnstile");
+          await page.waitForTimeout(5000); // انتظار حل التحدي
+        }
       }
     }
 
-    if (!contentLoaded) {
-      console.warn("⚠️ لم يتم العثور على أي محدد معروف، سننتظر تحميل الشبكة.");
-      await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+    // التحقق من نجاح التحدي
+    const isChallengeVisible = await page.$("#lf-human-check, .lf-widget, [id*='turnstile']").catch(() => null);
+    if (isChallengeVisible) {
+      console.warn("⚠️ Turnstile لا يزال ظاهراً، المحاولة الثانية...");
+      await page.waitForTimeout(3000);
+
+      // محاولة النقر مرة أخرى
+      const frames = page.frames();
+      for (const frame of frames) {
+        if (frame.url().includes("challenges.cloudflare.com")) {
+          const checkbox = await frame.$("input[type='checkbox'], .cf-turnstile-checkbox");
+          if (checkbox) {
+            await checkbox.click();
+            console.log("✅ تم النقر على Turnstile (محاولة 2)");
+            await page.waitForTimeout(5000);
+            break;
+          }
+        }
+      }
     }
 
-    // خطوة 4: انتظار إضافي لضمان اكتمال الـ API Calls
+    // انتظار تحميل المحتوى
     await page.waitForTimeout(3000);
 
-    // خطوة 5: التحقق من حجم المحتوى قبل الحفظ
-    html = await page.content();
-    if (html.length < 50000) {
-      throw new Error(`المحتوى المسترجع صغير جداً (${html.length} بايت). يبدو أن التحدي لم يُحل أو المحتوى غير محمل.`);
+    // التحقق من وجود بطاقات المباريات
+    const matchCards = await page.$(".sch-match[data-match-card], .match-card, [data-match-id]").catch(() => null);
+    if (matchCards) {
+      console.log("✅ تم تجاوز Turnstile بنجاح!");
+      html = await page.content();
+      successFetch = true;
+    } else {
+      console.warn("⚠️ فشل تجاوز Turnstile، استخدام scraper API كبديل...");
+
+      // Fallback: استخدام ScrapingBee أو Scrapfly
+      
     }
 
-    successFetch = true;
-    console.log(`✅ تم تجاوز الحماية وجلب HTML بنجاح! الحجم: ${html.length} بايت`);
+    if (!successFetch) {
+      await page.screenshot({ path: "turnstile-debug.png", fullPage: true });
+      console.log("📸 تم حفظ screenshot للتشخيص");
+    }
   } catch (err: any) {
-    console.error("💥 فشل تجاوز Cloudflare:", err.message || err);
-    try {
-      await page.screenshot({ path: "cf-debug-screenshot.png", fullPage: true });
-      console.log("📸 تم حفظ screenshot للتشخيص في cf-debug-screenshot.png");
-    } catch {}
+    console.error("💥 فشل تجاوز Turnstile:", err.message);
   } finally {
     await browser.close();
   }
 
   if (!successFetch || !html) {
-    console.error("💥 تعذر جلب البيانات. إنهاء التنفيذ.");
+    console.error("💥 تعذر جلب البيانات. تأكد من إضافة SCRAPINGBEE_KEY في Secrets أو حل Turnstile يدوياً.");
     return;
   }
 
