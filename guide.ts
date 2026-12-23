@@ -621,7 +621,7 @@ export async function handler() {
 
 
 
-  // --- تجاوز Cloudflare Turnstile ---
+// --- تجاوز Cloudflare Turnstile مع انتظار ذكي ---
   let html = "";
   let successFetch = false;
   console.log("🌐 محاولة تجاوز Cloudflare Turnstile...");
@@ -658,60 +658,135 @@ export async function handler() {
   try {
     console.log("📡 جاري الاتصال بالموقع...");
     await page.goto(TARGET_URL, { waitUntil: "domcontentloaded", timeout: 30000 });
+    console.log("✅ تم تحميل DOM الأساسي.");
 
-    // انتظار ظهور Turnstile widget
-    await page.waitForTimeout(3000);
+    // ============================================
+    // 🎯 المرحلة 1: الانتظار الذكي حتى ظهور Turnstile
+    // ============================================
+    console.log("⏳ انتظار ظهور Turnstile (حتى 20 ثانية)...");
+    let turnstileAppeared = false;
 
-    // محاولة النقر التلقائي على checkbox Turnstile
-    const turnstileCheckbox = await page.$("iframe[src*='challenges.cloudflare.com']");
-    if (turnstileCheckbox) {
-      console.log("🔍 تم العثور على Turnstile widget، محاولة النقر...");
-      const frame = await turnstileCheckbox.contentFrame();
-      if (frame) {
-        const checkbox = await frame.$("input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox']");
-        if (checkbox) {
-          await checkbox.click();
-          console.log("✅ تم النقر على checkbox Turnstile");
-          await page.waitForTimeout(5000); // انتظار حل التحدي
-        }
-      }
+    try {
+      // انتظر حتى يظهر iframe الخاص بـ Cloudflare Turnstile
+      await page.waitForSelector(
+        "iframe[src*='challenges.cloudflare.com'], #lf-human-check, .lf-widget",
+        { timeout: 20000 }
+      );
+      turnstileAppeared = true;
+      console.log("✅ ظهر Turnstile widget!");
+    } catch {
+      console.log("ℹ️ لم يظهر Turnstile خلال 20 ثانية - ربما تم تجاوزه تلقائياً.");
     }
 
-    // التحقق من نجاح التحدي
-    const isChallengeVisible = await page.$("#lf-human-check, .lf-widget, [id*='turnstile']").catch(() => null);
-    if (isChallengeVisible) {
-      console.warn("⚠️ Turnstile لا يزال ظاهراً، المحاولة الثانية...");
+    // ============================================
+    // 🎯 المرحلة 2: إذا ظهر Turnstile، انتظر حتى يصبح قابلاً للنقر ثم انقر
+    // ============================================
+    if (turnstileAppeared) {
+      console.log("⏳ انتظار 3 ثوانٍ إضافية حتى يصبح Turnstile تفاعلياً...");
       await page.waitForTimeout(3000);
 
-      // محاولة النقر مرة أخرى
+      // البحث عن iframe Turnstile والنقر داخله
       const frames = page.frames();
+      let clicked = false;
+
       for (const frame of frames) {
         if (frame.url().includes("challenges.cloudflare.com")) {
-          const checkbox = await frame.$("input[type='checkbox'], .cf-turnstile-checkbox");
-          if (checkbox) {
-            await checkbox.click();
-            console.log("✅ تم النقر على Turnstile (محاولة 2)");
-            await page.waitForTimeout(5000);
-            break;
+          console.log("🔍 تم العثور على iframe Cloudflare...");
+          try {
+            // محاولة النقر على checkbox
+            const checkbox = await frame.waitForSelector(
+              "input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox'], .t-ic",
+              { timeout: 5000 }
+            );
+            if (checkbox) {
+              await checkbox.click();
+              console.log("✅ تم النقر على checkbox Turnstile!");
+              clicked = true;
+              break;
+            }
+          } catch (err) {
+            console.warn("⚠️ لم يتم العثور على checkbox داخل iframe:", err.message);
           }
         }
       }
+
+      if (!clicked) {
+        // محاولة بديلة: النقر على الـ iframe نفسه
+        try {
+          const iframe = await page.$("iframe[src*='challenges.cloudflare.com']");
+          if (iframe) {
+            const box = await iframe.boundingBox();
+            if (box) {
+              await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+              console.log("✅ تم النقر على iframe Turnstile مباشرة!");
+              clicked = true;
+            }
+          }
+        } catch (err) {
+          console.warn("⚠️ فشل النقر البديل:", err.message);
+        }
+      }
+
+      if (clicked) {
+        console.log("⏳ انتظار حل التحدي (حتى 15 ثانية)...");
+        try {
+          // انتظر حتى يختفي Turnstile أو تظهر المباريات
+          await Promise.race([
+            page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 }),
+            page.waitForSelector("#lf-human-check", { state: "detached", timeout: 15000 }),
+          ]);
+          console.log("✅ تم حل التحدي!");
+        } catch {
+          console.warn("⚠️ انتهاء مهلة حل التحدي.");
+        }
+      }
     }
 
-    // انتظار تحميل المحتوى
+    // ============================================
+    // 🎯 المرحلة 3: انتظار ظهور المباريات
+    // ============================================
+    console.log("⏳ انتظار ظهور بطاقات المباريات...");
+    try {
+      await page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 });
+      console.log("✅ ظهرت بطاقات المباريات!");
+    } catch {
+      console.warn("⚠️ لم تظهر بطاقات المباريات خلال 15 ثانية.");
+    }
+
+    // انتظار إضافي قصير
     await page.waitForTimeout(3000);
 
-    // التحقق من وجود بطاقات المباريات
-    const matchCards = await page.$(".sch-match[data-match-card], .match-card, [data-match-id]").catch(() => null);
-    if (matchCards) {
-      console.log("✅ تم تجاوز Turnstile بنجاح!");
-      html = await page.content();
-      successFetch = true;
-    } else {
-      console.warn("⚠️ فشل تجاوز Turnstile، استخدام scraper API كبديل...");
+    // ============================================
+    // 🎯 المرحلة 4: جلب HTML والتحقق
+    // ============================================
+    html = await page.content();
+    console.log(`📦 حجم HTML: ${html.length} بايت`);
 
-      // Fallback: استخدام ScrapingBee أو Scrapfly
-      
+    const hasTurnstile = html.includes("lf-human-check") || html.includes("turnstile");
+    const hasMatches = html.includes("sch-match") || html.includes("match-card");
+
+    console.log(`🔍 Turnstile موجود: ${hasTurnstile ? "❌ (لم يُحل)" : "✅ (تم التجاوز)"}`);
+    console.log(`🔍 مباريات موجودة: ${hasMatches ? "✅ نعم" : "❌ لا"}`);
+
+    if (hasMatches && html.length > 100000) {
+      successFetch = true;
+      console.log("✅ تم جلب البيانات بنجاح!");
+    } else {
+      console.warn("⚠️ المحتوى غير كافٍ، محاولة fallback...");
+
+      // Fallback إلى ScrapingBee
+      const SCRAPINGBEE_KEY = Deno.env.get("SCRAPINGBEE_KEY");
+      if (SCRAPINGBEE_KEY) {
+        console.log("🔄 استخدام ScrapingBee كبديل...");
+        const response = await fetch(
+          `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true`
+        );
+        if (response.ok) {
+          html = await response.text();
+          successFetch = true;
+          console.log(`✅ ScrapingBee: ${html.length} بايت`);
+        }
+      }
     }
 
     if (!successFetch) {
@@ -725,9 +800,10 @@ export async function handler() {
   }
 
   if (!successFetch || !html) {
-    console.error("💥 تعذر جلب البيانات. تأكد من إضافة SCRAPINGBEE_KEY في Secrets أو حل Turnstile يدوياً.");
+    console.error("💥 تعذر جلب البيانات.");
     return;
   }
+  
 
 
   
