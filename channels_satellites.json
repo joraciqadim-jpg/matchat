@@ -1,4 +1,840 @@
 {
+  "Kuwait Sport HD": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 8.0W",
+        "frequency": "11054 V 27500"
+      },
+      {
+        "satellite": "Badr 26.0E",
+        "frequency": "12523 H 27500"
+      }
+    ]
+  },
+  "TV6 Algérie HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11680 H 27500"
+      }
+    ]
+  },
+  "MBC MENA HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11219 H 27500"
+      }
+    ]
+  },
+  "Sport Live Dansk HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "10934 V 25000"
+      }
+    ]
+  },
+  "Sport 2 Lithuania HD [$]": {
+    "satellites": [
+      {
+        "satellite": "Astra 31.5E",
+        "frequency": "12070 H 30000"
+      }
+    ]
+  },
+  "Sky Sport 259 Italia HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "12418 V 29900"
+      }
+    ]
+  },
+  "France 3 Auvergne": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Rhône-Alpes": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Bretagne": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Pays de la Loire": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Bourgogne": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Franche-Comté": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 Paris IdF": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "10972 V 29950"
+      }
+    ]
+  },
+  "France 3 HD": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "11554 V 29950"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12168 V 29700"
+      }
+    ]
+  },
+  "SÝN Sport 4 Ísland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SuperSport Swahili HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SÝN Sport 3 Ísland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SÝN Sport 2 Ísland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SuperSport OTT 3": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Premier Sport 2 Slovakia HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11977 H 30000"
+      }
+    ]
+  },
+  "Nova Sports 1 League HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "12130 H 30000"
+      }
+    ]
+  },
+  "TSN Canada 1 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Sport 24 Extra HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "NBA TV USA HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "M+ LaLiga 2 HDR": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10818 V 22000"
+      }
+    ]
+  },
+  "ON Sport HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11977 V 27500"
+      }
+    ]
+  },
+  "beIN Sports Indonesia 1 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "beIN Sports Philippines 1 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "beIN Sports Thailand 1 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "beIN Sports US 6": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "beIN Sports US 7": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "ProSiebenSat.1 4K UHD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11347 V 22000"
+      }
+    ]
+  },
+  "SAT.1 Deutschland HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11347 V 22000"
+      }
+    ]
+  },
+  "SAT.1 Schweiz HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11526 H 27500"
+      }
+    ]
+  },
+  "SAT.1 Österreich HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11347 V 22000"
+      }
+    ]
+  },
+  "Ketnet Belgium HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Khabar TV HD": {
+    "satellites": [
+      {
+        "satellite": "Kazsat 58.5E",
+        "frequency": "10804 V 30000"
+      }
+    ]
+  },
+  "M6 Suisse HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11526 H 27500"
+      }
+    ]
+  },
+  "TLN Canada": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Suspilne Sport HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "12437 V 30000"
+      }
+    ]
+  },
+  "Suspilne Uzhhorod": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "NRK 1 Norge HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11727 V 28000"
+      }
+    ]
+  },
+  "SuperSport OTT 4": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "TSN Canada 4 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Varzish TV Sport HD (tjk)": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Nova Sports 2 League HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "12130 H 30000"
+      }
+    ]
+  },
+  "beIN Sports Philippines 2 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Fox Sports 2 Brazil HD": {
+    "satellites": [
+      {
+        "satellite": "Star One 70.0W",
+        "frequency": "11780 H 29900"
+      }
+    ]
+  },
+  "Fox Sports HD Colombia": {
+    "satellites": [
+      {
+        "satellite": "Star One 70.0W",
+        "frequency": "11780 H 29900"
+      }
+    ]
+  },
+  "beIN Sports MENA Global HD": {
+    "satellites": [
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10850 V 27500"
+      }
+    ]
+  },
+  "ORTM 1 Mali": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Medeniyyet TV HD": {
+    "satellites": [
+      {
+        "satellite": "Turksat 42.0E",
+        "frequency": "12207 H 27500"
+      }
+    ]
+  },
+  "Sky Sports HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "Sport TV Uzbekistan": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SPOTV Malaysia 2 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Nitro Österreich": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11347 V 22000"
+      }
+    ]
+  },
+  "beIN Sports MENA News HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "12604 H 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10810 V 27500"
+      }
+    ]
+  },
+  "Caracol Nacional": {
+    "satellites": [
+      {
+        "satellite": "Star One 70.0W",
+        "frequency": "11780 H 29900"
+      }
+    ]
+  },
+  "DR1 Dansk HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "10934 V 25000"
+      }
+    ]
+  },
+  "RUV Sjonvarpid": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Sky Showcase DE HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11914 H 27500"
+      }
+    ]
+  },
+  "TSN Canada 3 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Al Kass 8 HD": {
+    "satellites": [
+      {
+        "satellite": "Badr 26.0E",
+        "frequency": "12418 H 27500"
+      }
+    ]
+  },
+  "Al Kass 3 HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11919 H 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10770 V 27500"
+      }
+    ]
+  },
+  "SportsNet World HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Sky Sport 24 HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "12418 V 29900"
+      }
+    ]
+  },
+  "Sky Sports News UK HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "TVCG 1 HD": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16.0E",
+        "frequency": "11366 V 30000"
+      }
+    ]
+  },
+  "SVT 1 Sverige HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11216 V 25000"
+      }
+    ]
+  },
+  "CBS USA": {
+    "satellites": [
+      {
+        "satellite": "Galaxy 91.0W",
+        "frequency": "4020 V 31250"
+      }
+    ]
+  },
+  "NPO 1 Nederland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "BBC Two HD (exc wales)": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10847 V 23000"
+      }
+    ]
+  },
+  "W9 Suisse HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11526 H 27500"
+      }
+    ]
+  },
+  "Futbol TV Tajikistan": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "ESPN 2 USA": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal Sur Andalucía": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11009 V 23500"
+      }
+    ]
+  },
+  "Astro Premier League 6 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Extra 9 Polska HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11449 H 27500"
+      }
+    ]
+  },
+  "Sky Sports NFL HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "SÝN Sport Island 2 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "SÝN Sport 5 Ísland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Extra 4 Polska HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11449 H 27500"
+      }
+    ]
+  },
+  "SÝN Sport Island 3 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Sport 360 HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11278 V 27500"
+      }
+    ]
+  },
+  "Sky Sports F1 UK HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "Sky Sports F1 UK UHD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "SÝN Sport Island 4 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Extra 8 Polska HD": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11449 H 27500"
+      }
+    ]
+  },
+  "Sky Sport 10 Deutsch HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11914 H 27500"
+      }
+    ]
+  },
+  "Sky Sports Tennis HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10964 H 23000"
+      }
+    ]
+  },
+  "SÝN Sport 6 Ísland HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Al Kass 9 HD": {
+    "satellites": [
+      {
+        "satellite": "Badr 26.0E",
+        "frequency": "12418 H 27500"
+      }
+    ]
+  },
+  "RCN TV HD2": {
+    "satellites": [
+      {
+        "satellite": "Star One 70.0W",
+        "frequency": "11780 H 29900"
+      }
+    ]
+  },
+  "RTL 4K UHD": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11347 V 22000"
+      }
+    ]
+  },
+  "TV4 Motor HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11727 V 28000"
+      }
+    ]
+  },
+  "TV4 Tennis HD": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11727 V 28000"
+      }
+    ]
+  },
+  "2+2 Ukraine": {
+    "satellites": [
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "12073 H 30000"
+      }
+    ]
+  },
+  "Al Kass 10 HD": {
+    "satellites": [
+      {
+        "satellite": "Badr 26.0E",
+        "frequency": "12418 H 27500"
+      }
+    ]
+  },
+  "France 4 HD": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 5.0W",
+        "frequency": "11554 V 29950"
+      }
+    ]
+  },
+  "VOOsport World 1 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "VOOsport World 2 HD": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Foot UHD HDR": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12012 V 29700"
+      }
+    ]
+  },
+  "RIK HD Cyprus": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13.0E",
+        "frequency": "11179 H 27500"
+      }
+    ]
+  },
+  "BBC Three HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10847 V 23000"
+      }
+    ]
+  },
+  "Suspilne Kyiv HD": {
+    "satellites": [
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "12073 H 30000"
+      }
+    ]
+  },
+  "Al Iraqiya Sport HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11996 V 27500"
+      }
+    ]
+  },
+  "BBC Two HD (england only)": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "10847 V 23000"
+      }
+    ]
+  },
+
   "Univision USA": {
     "satellites": [
       {
