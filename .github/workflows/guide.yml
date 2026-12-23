@@ -26,7 +26,7 @@ jobs:
 
       - name: Run Scraper
         env:
-          TARGET_URL: ${{ secrets.TARGET_URL }}
+          TARGET_URL: ${{ secrets.URL2 }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
