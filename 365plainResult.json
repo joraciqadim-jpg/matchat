@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798063031807,
+  "timestamp": 1798063091990,
   "matches": [
     {
       "matchId": 4908546,
@@ -261,11 +261,11 @@
       "matchEn": "Far Rabat v Amal Tiznit",
       "matchAr": "الجيش الملكي × أمل تزنيت",
       "rawIsoTime": "2026-12-23T20:00:00+00:00",
-      "time": "2 - 0 (90+6')",
-      "rawMinute": 96,
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
