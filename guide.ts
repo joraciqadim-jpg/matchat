@@ -1,9 +1,6 @@
 // scraper.ts
 import { load } from "npm:cheerio";
-import { chromium } from "npm:playwright-extra@4.3.6";
-import stealthPlugin from "npm:puppeteer-extra-plugin-stealth@2.11.2";
-
-chromium.use(stealthPlugin());
+import { chromium } from "npm:playwright@1.49.0"; // استخدام playwright الأصلي بدلاً من extra
 
 // ==========================================
 // ثوابت وقوائم التصفية الأساسية
@@ -350,7 +347,7 @@ async function uploadToMultipleCloudflare(keyName: string, data: any, secretKey:
   const payload = JSON.stringify({ data: encryptedString });
   const uploadPromises = cfConfigs.map(async (cf, index) => {
     if (!cf.ACCOUNT_ID || !cf.NAMESPACE_ID || !cf.API_TOKEN) return;
-    const cfUrl = `https://api.cloudflare.com/client/v4/accounts/${cfConfig.ACCOUNT_ID}/storage/kv/namespaces/${cfConfig.NAMESPACE_ID}/values/${keyName}`;
+    const cfUrl = `https://api.cloudflare.com/client/v4/accounts/${cf.ACCOUNT_ID}/storage/kv/namespaces/${cf.NAMESPACE_ID}/values/${keyName}`;
     try {
       const response = await fetch(cfUrl, { method: "PUT", headers: { Authorization: `Bearer ${cf.API_TOKEN}`, "Content-Type": "application/json" }, body: payload });
       if (response.ok) console.log(`🚀 [Cloudflare #${index + 1}] تم التحديث بنجاح!`);
@@ -617,7 +614,7 @@ export async function handler() {
   const MISSING_FILE_PATH = "missing_translations.json";
   const COUNTRIES_FILE_PATH = "countries.json";
 
-  // --- تجاوز Cloudflare باستخدام Playwright Stealth ---
+  // --- تجاوز Cloudflare باستخدام Playwright الأصلي ---
   let html = "";
   let successFetch = false;
   console.log("🌐 إطلاق متصفح خفي لتجاوز حماية Cloudflare...");
@@ -626,6 +623,8 @@ export async function handler() {
   const context = await browser.newContext({
     viewport: { width: 1920, height: 1080 },
     userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    locale: "ar-SA",
+    timezoneId: "Asia/Riyadh",
   });
   const page = await context.newPage();
 
