@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798043231525,
+  "timestamp": 1798043292117,
   "matches": [
     {
       "matchId": 4908546,
@@ -149,11 +149,11 @@
       "matchEn": "Hajer v Damac",
       "matchAr": "هجر × ضمك",
       "rawIsoTime": "2026-12-23T14:35:00+00:00",
-      "time": "0 - 3 (90')",
+      "time": "0 - 3 (done)",
       "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4866882,
@@ -177,8 +177,8 @@
       "matchEn": "Al Hussein v Shabab Al Urdon",
       "matchAr": "الحسين × شباب الأردن",
       "rawIsoTime": "2026-12-23T16:00:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "RSB Berkane v Wydad Temara",
       "matchAr": "نهضة بركان × وداد تمارة",
       "rawIsoTime": "2026-12-23T16:00:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -205,8 +205,8 @@
       "matchEn": "Al Ahli v Al Nassr",
       "matchAr": "الأهلي × النصر",
       "rawIsoTime": "2026-12-23T16:00:00+00:00",
-      "time": "0 - 1 (28')",
-      "rawMinute": 28,
+      "time": "0 - 1 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
