@@ -895,6 +895,17 @@ export async function handler() {
         if (response.ok) {
           html = await response.text();
           const $sb = load(html);
+          const $sb = load(html);
+console.log("SB TITLE:", $sb("title").text().trim());
+console.log("SB fk-challenge:", Boolean($sb("#fk-challenge").length));
+console.log("SB lf-human-check:", Boolean($sb("#lf-human-check").length));
+console.log(
+  "SB classes sample:",
+  [...new Set($sb("[class]").toArray().flatMap((el) => ($sb(el).attr("class") || "").split(/\s+/)))]
+    .filter((c) => /match|sch|card|league|tv|event|row/i.test(c))
+    .slice(0, 25),
+);
+
           const sbCards = $sb("article.sch-match[data-match-card], .sch-match[data-match-card], [data-server-date]").length;
           console.log(`📦 ScrapingBee بطاقات: ${sbCards}`);
           successFetch = sbCards > 0;
