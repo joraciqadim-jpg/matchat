@@ -1,0 +1,53 @@
+name: Fetch & Update Matches
+
+on:
+  workflow_dispatch: # إمكانية التشغيل اليدوي من واجهة GitHub
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Cache Playwright Browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('**/deno.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-playwright-
+
+      - name: Install Playwright Browsers
+        run: npx playwright install chromium --with-deps
+
+      - name: Run Scraper Script
+        env:
+          TARGET_URL: ${{ secrets.URL2 }}
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CF_ACCOUNT_ID4: ${{ secrets.CF_ACCOUNT_ID4 }}
+          CF_NAMESPACE_ID4: ${{ secrets.CF_NAMESPACE_ID4 }}
+          CF_API_TOKEN4: ${{ secrets.CF_API_TOKEN4 }}
+          CF_ACCOUNT_ID5: ${{ secrets.CF_ACCOUNT_ID5 }}
+          CF_NAMESPACE_ID5: ${{ secrets.CF_NAMESPACE_ID5 }}
+          CF_API_TOKEN5: ${{ secrets.CF_API_TOKEN5 }}
+          CF_ACCOUNT_ID7: ${{ secrets.CF_ACCOUNT_ID7 }}
+          CF_NAMESPACE_ID7: ${{ secrets.CF_NAMESPACE_ID7 }}
+          CF_API_TOKEN7: ${{ secrets.CF_API_TOKEN7 }}
+          CF_ACCOUNT_ID8: ${{ secrets.CF_ACCOUNT_ID8 }}
+          CF_NAMESPACE_ID8: ${{ secrets.CF_NAMESPACE_ID8 }}
+          CF_API_TOKEN8: ${{ secrets.CF_API_TOKEN8 }}
+          PURGE_SECRET: ${{ secrets.PURGE_SECRET }}
+          MATCHAT4: ${{ secrets.MATCHAT4 }}
+          MATCHAT5: ${{ secrets.MATCHAT5 }}
+          MATCHAT7: ${{ secrets.MATCHAT7 }}
+          MATCHAT8: ${{ secrets.MATCHAT8 }}
+        run: deno run --allow-all guide.ts
