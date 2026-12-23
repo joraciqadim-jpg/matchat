@@ -1,16 +1,16 @@
 // scraper.ts
 import { load } from "npm:cheerio";
-import { chromium } from "npm:playwright@1.49.0"; // استخدام playwright الأصلي بدلاً من extra
+import { chromium } from "npm:playwright@1.49.0";
 
 // ==========================================
-// ثوابت وقوائم التصفية الأساسية
+// ثوابت وقوائم التصفية
 // ==========================================
 const blacklist = [
   "iptv", "web", "player", "app", "stream", "test", "adult", "stream_off",
 ];
 
 // ==========================================
-// دوال مساعدة لتنظيف ومعالجة النصوص والوقت
+// دوال مساعدة لتنظيف ومعالجة النصوص
 // ==========================================
 function convertArabicToEnglishDigits(str: string): string {
   if (!str) return "";
@@ -49,26 +49,6 @@ function timeToMinutes(timeStr: string): number {
   const h = parseInt(parts[0], 10);
   const m = parseInt(parts[1], 10);
   return isNaN(h) || isNaN(m) ? -1 : h * 60 + m;
-}
-
-interface AdjustedDateTime {
-  date: string;
-  time: string;
-}
-
-function getAdjustedServerDateTime($el: any): AdjustedDateTime | null {
-  const serverDate = $el.attr("data-server-date");
-  const serverTime = $el.attr("data-server-time");
-  if (!serverDate || !serverTime) return null;
-  const dt = new Date(`${serverDate}T${serverTime}:00Z`);
-  if (isNaN(dt.getTime())) return null;
-  dt.setTime(dt.getTime() - 3 * 60 * 60 * 1000);
-  const year = dt.getUTCFullYear();
-  const month = String(dt.getUTCMonth() + 1).padStart(2, "0");
-  const day = String(dt.getUTCDate()).padStart(2, "0");
-  const hours = String(dt.getUTCHours()).padStart(2, "0");
-  const minutes = String(dt.getUTCMinutes()).padStart(2, "0");
-  return { date: `${year}-${month}-${day}`, time: `${hours}:${minutes}` };
 }
 
 function isMatchToday($el: any): boolean {
@@ -462,56 +442,33 @@ async function uploadMissingDictToGitHub(filePath: string, data: Record<string, 
 }
 
 // ==========================================
-// دوال الذكاء الاصطناعي عبر Groq مباشرة
+// دوال الذكاء الاصطناعي عبر Groq
 // ==========================================
 async function translateBatchWithAI(texts: string[], groqApiKey?: string): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
   const emptyStructure: Record<string, any> = {};
   texts.forEach((text) => { emptyStructure[text] = { en: "", ar: "" }; });
-
   const systemPrompt = `You are an expert Arabic sports translator for football. Fill out the JSON object with corrected English ("en") and standard Arabic ("ar"). RULES: 1. Standard Arabic ONLY (No Persian chars). 2. UAE -> "الإمارات". 3. Clean Club Names (No FC, SC, نادي prefixes). EXCEPTION: "St." -> "سانت". 4. Commentary Names: "CSKA" -> "سيسكا". 5. League Divisions: "Serie A" -> "الممتاز", "Primera Division" -> "الممتاز". Return ONLY valid JSON.`;
-
-  if (!groqApiKey) {
-    console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي الترجمة.");
-    return {};
-  }
-
+  if (!groqApiKey) { console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي الترجمة."); return {}; }
   try {
     console.log("🤖 الترجمة عبر Groq مباشرة...");
     const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
-      headers: {
-        Authorization: `Bearer ${groqApiKey}`,
-        "Content-Type": "application/json",
-      },
+      headers: { Authorization: `Bearer ${groqApiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         model: "llama-3.3-70b-versatile",
-        messages: [
-          { role: "system", content: systemPrompt },
-          { role: "user", content: JSON.stringify(emptyStructure) },
-        ],
+        messages: [{ role: "system", content: systemPrompt }, { role: "user", content: JSON.stringify(emptyStructure) }],
         temperature: 0.0,
         response_format: { type: "json_object" },
       }),
     });
-
-    if (!response.ok) {
-      const errText = await response.text();
-      throw new Error(`Groq HTTP ${response.status}: ${errText}`);
-    }
-
+    if (!response.ok) throw new Error(`Groq HTTP ${response.status}: ${await response.text()}`);
     const result = await response.json();
     const parsed = JSON.parse(result.choices[0].message.content);
     console.log("✅ تمت الترجمة بنجاح عبر Groq.");
-
     for (const key in parsed) {
       if (parsed[key] && parsed[key].ar) {
-        let arClean = cleanUnicodeTags(parsed[key].ar)
-          .replace(/پ/g, "ب")
-          .replace(/ڤ/g, "ف")
-          .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
-          .replace(/\s+/g, " ")
-          .trim();
+        let arClean = cleanUnicodeTags(parsed[key].ar).replace(/پ/g, "ب").replace(/ڤ/g, "ف").replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "").replace(/\s+/g, " ").trim();
         parsed[key].ar = cleanArabicClubPrefixes(arClean);
       }
     }
@@ -527,45 +484,28 @@ async function fetchTeamCountriesWithAI(
   groqApiKey?: string,
 ): Promise<Record<string, { countryEn: string; countryAr: string }>> {
   if (!clubMatches || clubMatches.length === 0) return {};
-  if (!groqApiKey) {
-    console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي استخراج الدول.");
-    return {};
-  }
-
+  if (!groqApiKey) { console.warn("⚠️ لا يوجد GROQ_API_KEY، تخطي استخراج الدول."); return {}; }
   const uniqueTeamsMap = new Map<string, { teamEn: string; teamAr: string; tournament: string; countryHint?: string }>();
-  for (const item of clubMatches) {
-    if (!uniqueTeamsMap.has(item.teamEn)) uniqueTeamsMap.set(item.teamEn, item);
-  }
+  for (const item of clubMatches) { if (!uniqueTeamsMap.has(item.teamEn)) uniqueTeamsMap.set(item.teamEn, item); }
   const uniqueTeams = Array.from(uniqueTeamsMap.values());
-
   const prompt = `Identify the correct home COUNTRY (sovereign state only) for each team. FORBIDDEN: Continents/Regions (Africa, Asia, Europe, CAF, AFC, Middle East). If unsure, return empty strings. UAE -> "الإمارات". Use both En/Ar names + tournament context. Input:\n${JSON.stringify(uniqueTeams, null, 2)}`;
-
   try {
     console.log("🌍 استخراج دول الأندية عبر Groq...");
     const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
-      headers: {
-        Authorization: `Bearer ${groqApiKey}`,
-        "Content-Type": "application/json",
-      },
+      headers: { Authorization: `Bearer ${groqApiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         model: "llama-3.3-70b-versatile",
-        messages: [
-          { role: "system", content: "Extract correct team countries into valid JSON. Never return continents." },
-          { role: "user", content: prompt },
-        ],
+        messages: [{ role: "system", content: "Extract correct team countries into valid JSON. Never return continents." }, { role: "user", content: prompt }],
         response_format: { type: "json_object" },
         temperature: 0.1,
       }),
     });
-
     if (!response.ok) throw new Error(`Groq HTTP ${response.status}`);
     const result = await response.json();
     const parsed: Record<string, { countryEn: string; countryAr: string }> = JSON.parse(result.choices[0].message.content);
-
     const cleanedResult: Record<string, { countryEn: string; countryAr: string }> = {};
     const invalidCountries = ["africa", "asia", "europe", "south america", "north america", "oceania", "middle east", "caf", "afc", "uefa", "conmebol", "concacaf", "ofc"];
-
     for (const key in parsed) {
       if (parsed[key]) {
         let countryEn = cleanUnicodeTags(parsed[key].countryEn || "").trim();
@@ -614,14 +554,9 @@ export async function handler() {
   const MISSING_FILE_PATH = "missing_translations.json";
   const COUNTRIES_FILE_PATH = "countries.json";
 
-  // --- تجاوز Cloudflare باستخدام Playwright الأصلي ---
-// --- تجاوز Cloudflare باستخدام Playwright ---
-
-
-
-
-
-// --- تجاوز Cloudflare Turnstile مع انتظار ذكي ---
+  // ============================================
+  // 🌐 المرحلة 1: تجاوز Cloudflare Turnstile
+  // ============================================
   let html = "";
   let successFetch = false;
   console.log("🌐 محاولة تجاوز Cloudflare Turnstile...");
@@ -639,15 +574,13 @@ export async function handler() {
 
   const context = await browser.newContext({
     viewport: { width: 1920, height: 1080 },
-    userAgent:
-      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     locale: "ar-SA",
     timezoneId: "Asia/Riyadh",
   });
 
   const page = await context.newPage();
 
-  // إخفاء بصمة Playwright
   await page.addInitScript(() => {
     Object.defineProperty(navigator, "webdriver", { get: () => false });
     window.chrome = { runtime: {} };
@@ -660,44 +593,27 @@ export async function handler() {
     await page.goto(TARGET_URL, { waitUntil: "domcontentloaded", timeout: 30000 });
     console.log("✅ تم تحميل DOM الأساسي.");
 
-    // ============================================
-    // 🎯 المرحلة 1: الانتظار الذكي حتى ظهور Turnstile
-    // ============================================
     console.log("⏳ انتظار ظهور Turnstile (حتى 20 ثانية)...");
     let turnstileAppeared = false;
-
     try {
-      // انتظر حتى يظهر iframe الخاص بـ Cloudflare Turnstile
-      await page.waitForSelector(
-        "iframe[src*='challenges.cloudflare.com'], #lf-human-check, .lf-widget",
-        { timeout: 20000 }
-      );
+      await page.waitForSelector("iframe[src*='challenges.cloudflare.com'], #lf-human-check, .lf-widget", { timeout: 20000 });
       turnstileAppeared = true;
       console.log("✅ ظهر Turnstile widget!");
     } catch {
       console.log("ℹ️ لم يظهر Turnstile خلال 20 ثانية - ربما تم تجاوزه تلقائياً.");
     }
 
-    // ============================================
-    // 🎯 المرحلة 2: إذا ظهر Turnstile، انتظر حتى يصبح قابلاً للنقر ثم انقر
-    // ============================================
     if (turnstileAppeared) {
       console.log("⏳ انتظار 3 ثوانٍ إضافية حتى يصبح Turnstile تفاعلياً...");
       await page.waitForTimeout(3000);
 
-      // البحث عن iframe Turnstile والنقر داخله
       const frames = page.frames();
       let clicked = false;
-
       for (const frame of frames) {
         if (frame.url().includes("challenges.cloudflare.com")) {
           console.log("🔍 تم العثور على iframe Cloudflare...");
           try {
-            // محاولة النقر على checkbox
-            const checkbox = await frame.waitForSelector(
-              "input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox'], .t-ic",
-              { timeout: 5000 }
-            );
+            const checkbox = await frame.waitForSelector("input[type='checkbox'], .cf-turnstile-checkbox, [role='checkbox'], .t-ic", { timeout: 5000 });
             if (checkbox) {
               await checkbox.click();
               console.log("✅ تم النقر على checkbox Turnstile!");
@@ -711,7 +627,6 @@ export async function handler() {
       }
 
       if (!clicked) {
-        // محاولة بديلة: النقر على الـ iframe نفسه
         try {
           const iframe = await page.$("iframe[src*='challenges.cloudflare.com']");
           if (iframe) {
@@ -730,7 +645,6 @@ export async function handler() {
       if (clicked) {
         console.log("⏳ انتظار حل التحدي (حتى 15 ثانية)...");
         try {
-          // انتظر حتى يختفي Turnstile أو تظهر المباريات
           await Promise.race([
             page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 }),
             page.waitForSelector("#lf-human-check", { state: "detached", timeout: 15000 }),
@@ -742,9 +656,6 @@ export async function handler() {
       }
     }
 
-    // ============================================
-    // 🎯 المرحلة 3: انتظار ظهور المباريات
-    // ============================================
     console.log("⏳ انتظار ظهور بطاقات المباريات...");
     try {
       await page.waitForSelector(".sch-match[data-match-card]", { timeout: 15000 });
@@ -753,18 +664,12 @@ export async function handler() {
       console.warn("⚠️ لم تظهر بطاقات المباريات خلال 15 ثانية.");
     }
 
-    // انتظار إضافي قصير
     await page.waitForTimeout(3000);
-
-    // ============================================
-    // 🎯 المرحلة 4: جلب HTML والتحقق
-    // ============================================
     html = await page.content();
     console.log(`📦 حجم HTML: ${html.length} بايت`);
 
     const hasTurnstile = html.includes("lf-human-check") || html.includes("turnstile");
     const hasMatches = html.includes("sch-match") || html.includes("match-card");
-
     console.log(`🔍 Turnstile موجود: ${hasTurnstile ? "❌ (لم يُحل)" : "✅ (تم التجاوز)"}`);
     console.log(`🔍 مباريات موجودة: ${hasMatches ? "✅ نعم" : "❌ لا"}`);
 
@@ -773,14 +678,10 @@ export async function handler() {
       console.log("✅ تم جلب البيانات بنجاح!");
     } else {
       console.warn("⚠️ المحتوى غير كافٍ، محاولة fallback...");
-
-      // Fallback إلى ScrapingBee
       const SCRAPINGBEE_KEY = Deno.env.get("SCRAPINGBEE_KEY");
       if (SCRAPINGBEE_KEY) {
         console.log("🔄 استخدام ScrapingBee كبديل...");
-        const response = await fetch(
-          `https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true`
-        );
+        const response = await fetch(`https://app.scrapingbee.com/api/v1/?api_key=${SCRAPINGBEE_KEY}&url=${encodeURIComponent(TARGET_URL)}&stealth_proxy=true&js_render=true`);
         if (response.ok) {
           html = await response.text();
           successFetch = true;
@@ -803,13 +704,85 @@ export async function handler() {
     console.error("💥 تعذر جلب البيانات.");
     return;
   }
-  
 
-
-  
+  // ============================================
+  // 🔍 المرحلة 2: تشخيص بنية HTML
+  // ============================================
   try {
     const $ = load(html);
     const matchesData: any[] = [];
+
+    console.log("\n========== 🔍 تشخيص بنية HTML ==========");
+    console.log(`📊 حجم HTML: ${html.length} بايت`);
+
+    const diagnosticSelectors = [
+      "article.sch-match[data-match-card]",
+      ".sch-match[data-match-card]",
+      ".sch-match",
+      "[data-match-card]",
+      "[data-match-id]",
+      ".match-card",
+      "article.match",
+      "div.match",
+    ];
+
+    for (const selector of diagnosticSelectors) {
+      const count = $(selector).length;
+      if (count > 0) {
+        console.log(`✅ وجد ${count} عنصر بـ: ${selector}`);
+        const firstEl = $(selector).first();
+        console.log(`   └─ HTML: ${firstEl.html()?.substring(0, 300) || "empty"}`);
+        console.log(`   └─ Attributes: ${JSON.stringify(firstEl[0]?.attribs || {})}`);
+      }
+    }
+
+    const elementsWithDate = $("[data-server-date]").length;
+    console.log(`\n📅 عناصر بـ data-server-date: ${elementsWithDate}`);
+    if (elementsWithDate > 0) {
+      $("[data-server-date]").slice(0, 3).each((i, el) => {
+        const date = $(el).attr("data-server-date");
+        const time = $(el).attr("data-server-time");
+        console.log(`   └─ [${i}] date="${date}" time="${time}"`);
+      });
+    }
+
+    const elementsWithLeague = $("[data-league-title]").length;
+    console.log(`\n🏆 عناصر بـ data-league-title: ${elementsWithLeague}`);
+    if (elementsWithLeague > 0) {
+      $("[data-league-title]").slice(0, 3).each((i, el) => {
+        const title = $(el).attr("data-league-title");
+        console.log(`   └─ [${i}] league="${title}"`);
+      });
+    }
+
+    const now = new Date();
+    const todayUTC = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, "0")}-${String(now.getUTCDate()).padStart(2, "0")}`;
+    const todayAdjusted = new Date(now.getTime() - 3 * 60 * 60 * 1000);
+    const todayAdjustedStr = `${todayAdjusted.getUTCFullYear()}-${String(todayAdjusted.getUTCMonth() + 1).padStart(2, "0")}-${String(todayAdjusted.getUTCDate()).padStart(2, "0")}`;
+    console.log(`\n📅 تاريخ اليوم (UTC): ${todayUTC}`);
+    console.log(`📅 تاريخ اليوم (بعد طرح 3 ساعات): ${todayAdjustedStr}`);
+
+    console.log("\n🧪 اختبار isMatchToday على أول 5 عناصر:");
+    $("[data-server-date]").slice(0, 5).each((i, el) => {
+      const $el = $(el);
+      const serverDate = $el.attr("data-server-date");
+      const serverTime = $el.attr("data-server-time");
+      const result = isMatchToday($el);
+      console.log(`   └─ [${i}] date="${serverDate}" time="${serverTime}" → isMatchToday: ${result}`);
+    });
+
+    console.log("==========================================\n");
+
+    // ============================================
+    // 🎯 المرحلة 3: معالجة المباريات
+    // ============================================
+    const matchCards = $("article.sch-match[data-match-card], .sch-match[data-match-card]");
+    console.log(`📦 إجمالي بطاقات المباريات: ${matchCards.length}`);
+
+    if (matchCards.length === 0) {
+      console.error("❌ لم يتم العثور على أي بطاقات مباريات بالمحددات الأصلية!");
+      return;
+    }
 
     const parseSatDetailsFromFullChannels = (fullChannelsAttr: string): Map<string, string[]> => {
       const channelSatMap = new Map<string, string[]>();
@@ -870,34 +843,40 @@ export async function handler() {
       return channelSatMap;
     };
 
-    const matchCards = $("article.sch-match[data-match-card], .sch-match[data-match-card]");
     matchCards.each((_, el) => {
       const $el = $(el);
       if (!isMatchToday($el)) return;
+
       const $leagueHeader = $el.closest(".sch-league");
       const $compFlagImg = $leagueHeader.find(".sch-competition-flag img");
       const flagCountryOrComp = cleanUnicodeTags($compFlagImg.attr("title") || $compFlagImg.attr("alt") || "").trim();
       const rawLeagueTitle = cleanUnicodeTags($el.attr("data-league-title") || $leagueHeader.find(".sch-league-left .sch-i18n-name").attr("data-i18n-en") || $leagueHeader.find(".sch-league-left .sch-i18n-name").text().trim() || "Unknown Tournament").trim();
       let currentTournament = rawLeagueTitle;
       if (flagCountryOrComp && !rawLeagueTitle.toLowerCase().includes(flagCountryOrComp.toLowerCase())) currentTournament = `${flagCountryOrComp} ${rawLeagueTitle}`;
+
       const serverTime = $el.attr("data-server-time") || "";
       const displayTime = $el.find(".sch-time").first().text().trim();
       const rawTime = serverTime || displayTime;
       const cleanTime = subtract3Hours(rawTime);
+
       const $home = $el.find(".sch-compact-team-home .sch-i18n-name").first();
       const $away = $el.find(".sch-compact-team-away .sch-i18n-name").first();
       const homeEn = cleanUnicodeTags($home.attr("data-i18n-en") || $home.text().trim() || "");
       const awayEn = cleanUnicodeTags($away.attr("data-i18n-en") || $away.text().trim() || "");
       const homeArRaw = cleanUnicodeTags($home.attr("data-i18n-ar") || $home.text().trim() || "");
       const awayArRaw = cleanUnicodeTags($away.attr("data-i18n-ar") || $away.text().trim() || "");
+
       if (!homeEn || !awayEn) return;
       const matchName = `${homeEn} v ${awayEn}`;
       let country1En = flagCountryOrComp;
       let country2En = flagCountryOrComp;
+
       if (country1En.toLowerCase().includes("israel") || country2En.toLowerCase().includes("israel") || homeEn.toLowerCase().includes("israel") || awayEn.toLowerCase().includes("israel")) return;
+
       const fullChannelsAttr = $el.attr("data-full-channels") || "";
       const channelSatMap = parseSatDetailsFromFullChannels(fullChannelsAttr);
       const rawChannelsList: string[] = [];
+
       channelSatMap.forEach((satDetailsList, channelName) => {
         if (!channelName || channelName.length < 1 || channelName.toLowerCase().includes("live ($/geo/r)") || blacklist.some((badWord) => channelName.toLowerCase().includes(badWord))) return;
         for (let satDetails of satDetailsList) {
@@ -907,13 +886,23 @@ export async function handler() {
           if (!rawChannelsList.includes(entry)) rawChannelsList.push(entry);
         }
       });
+
       const cleanSatelliteChannels = processAndFilterChannels(rawChannelsList);
       if (cleanSatelliteChannels.length > 0) {
         matchesData.push({ tournament: currentTournament, match: matchName, homeEn, awayEn, homeArRaw, awayArRaw, time: cleanTime, channels: cleanSatelliteChannels, country1En, country2En });
+        console.log(`✅ تمت إضافة مباراة: ${matchName} - ${currentTournament}`);
       }
     });
 
-    // تجهيز القواميس
+    console.log(`\n📊 إجمالي المباريات المعالجة: ${matchesData.length}`);
+    if (matchesData.length === 0) {
+      console.log("ℹ️ لا توجد مباريات لليوم بعد الفلترة.");
+      return;
+    }
+
+    // ============================================
+    // 📚 المرحلة 4: الترجمة والتخزين
+    // ============================================
     const teamsDict = await getTeamsDict(REPO_OWNER, REPO_NAME, SECRET_KEY!);
     const cleanDict: Record<string, any> = {};
     for (const key in teamsDict) cleanDict[cleanKeyForDict(key)] = teamsDict[key];
@@ -950,7 +939,6 @@ export async function handler() {
       if (hasNewTranslations && GITHUB_TOKEN) await uploadMissingDictToGitHub(MISSING_FILE_PATH, cleanMissingDict, GITHUB_TOKEN, repoConfig);
     }
 
-    // تجهيز الأندية القارية
     const clubContinentalMatchesToFetch: { teamEn: string; teamAr: string; tournament: string; countryHint?: string }[] = [];
     for (const m of matchesData) {
       const tournamentEn = processTournamentName(m.tournament);
