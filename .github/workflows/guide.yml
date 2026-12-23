@@ -1,4 +1,4 @@
-name: Fetch & Update Matches
+name: guidetv
 
 on:
   workflow_dispatch: # إمكانية التشغيل اليدوي من واجهة GitHub
