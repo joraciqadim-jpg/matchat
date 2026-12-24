@@ -10,7 +10,7 @@ const WIN_FREQUENCIES_URL =
   `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/winfrequencies.json`;
 const WIN_MISSING_FREQ_PATH = "winmissfreqencies.json";
 
-const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || "llama-3.3-70b-versatile";
+const GROQ_MODEL = "llama-3.3-70b-versatile";
 
 const allowedLeagueIds = new Set([
   7, 8, 9, 11, 13, 17, 20, 25, 28, 35, 37, 57, 59, 61, 63, 72, 73, 75, 78, 89,
@@ -95,17 +95,20 @@ function normalizeChannelKey(name: string): string {
   return stripParentheses(name).toLowerCase().replace(/\s+/g, " ").trim();
 }
 
+function normalizeTeamName(s: string): string {
+  return cleanUnicodeTags(s)
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, "")
+    .replace(/\b(fc|sc|cf|fk|as|ac|club|al-|el-)\b/gi, " ")
+    .replace(/[\u0640]/g, "") // إزالة التطويل
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function normalizePairKey(a: string, b: string): string {
-  const clean = (s: string) =>
-    cleanUnicodeTags(s)
-      .toLowerCase()
-      .replace(/\([^)]*\)/g, "")
-      .replace(/\b(fc|sc|cf|fk|as|ac|club)\b/gi, "")
-      .replace(/[^a-z0-9\u0600-\u06ff]+/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-  const x = clean(a);
-  const y = clean(b);
+  const x = normalizeTeamName(a);
+  const y = normalizeTeamName(b);
   if (!x || !y) return "";
   return [x, y].sort().join("::");
 }
@@ -342,7 +345,7 @@ async function decryptData(encryptedB64: string, secretKeyStr: string): Promise<
   return new TextDecoder().decode(decrypted);
 }
 
-// ====== دوال الرفع المأخوذة من السكريبت الثاني ======
+// ====== دوال الرفع ======
 
 async function purgeAndWarmAllWorkers(workerUrls: string[], purgeSecret: string) {
   console.log("🔄 جاري تفريغ وتسخين الكاش لجميع الـ Workers...");
@@ -354,11 +357,8 @@ async function purgeAndWarmAllWorkers(workerUrls: string[], purgeSecret: string)
         method: "POST",
         headers: { "X-Purge-Secret": purgeSecret },
       });
-      if (res.ok) {
-        console.log(`🔥 [نجاح] تم تسخين الكاش لـ Worker #${index + 1}`);
-      } else {
-        console.warn(`⚠️ [فشل] لم يتم تسخين الكاش لـ Worker #${index + 1}`);
-      }
+      if (res.ok) console.log(`🔥 [نجاح] تم تسخين الكاش لـ Worker #${index + 1}`);
+      else console.warn(`⚠️ [فشل] لم يتم تسخين الكاش لـ Worker #${index + 1}`);
     } catch {
       console.error(`❌ [خطأ] تعذر الاتصال بـ Worker #${index + 1}`);
     }
@@ -388,9 +388,7 @@ async function uploadToMultipleCloudflare(
         },
         body: payload,
       });
-      if (response.ok) {
-        console.log(`🚀 [Cloudflare #${index + 1}] تم تحديث المفتاح المشفر بنجاح!`);
-      }
+      if (response.ok) console.log(`🚀 [Cloudflare #${index + 1}] تم تحديث المفتاح المشفر بنجاح!`);
     } catch (err: any) {
       console.error(`💥 [Cloudflare #${index + 1}] خطأ أثناء الرفع:`, err.message);
     }
@@ -398,28 +396,21 @@ async function uploadToMultipleCloudflare(
   await Promise.all(uploadPromises);
 }
 
-async function uploadEncryptedToGitHub(
+async function uploadGitHubFile(
   filePath: string,
-  data: any,
+  contentStr: string,
+  message: string,
   token: string,
-  secretKey: string,
-  repo: any,
+  repo: { OWNER: string; NAME: string },
 ) {
-  const jsonString = JSON.stringify(data);
-  const encryptedString = await encryptData(jsonString, secretKey);
-  const payload = JSON.stringify({ data: encryptedString });
-  const base64Content = btoa(unescape(encodeURIComponent(payload)));
-
+  const base64Content = btoa(unescape(encodeURIComponent(contentStr)));
   const url = `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
   let sha = "";
   try {
     const getRes = await fetch(url, {
       headers: { Authorization: `Bearer ${token}`, "User-Agent": "Mozilla/5.0" },
     });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
+    if (getRes.ok) sha = (await getRes.json()).sha || "";
   } catch {}
   const response = await fetch(url, {
     method: "PUT",
@@ -428,134 +419,27 @@ async function uploadEncryptedToGitHub(
       "Content-Type": "application/json",
       "User-Agent": "Mozilla/5.0",
     },
-    body: JSON.stringify({
-      message: "🤖 تحديث تلقائي للماتشات المشفرة من السيرفر",
-      content: base64Content,
-      sha: sha || undefined,
-    }),
+    body: JSON.stringify({ message, content: base64Content, sha: sha || undefined }),
   });
-  if (response.ok) {
-    console.log(`🚀 [GitHub] تم تحديث الملف المشفر (${filePath}) بنجاح!`);
-  } else {
-    console.error(`❌ فشل رفع GitHub: ${await response.text()}`);
-  }
+  if (response.ok) console.log(`✅ [GitHub] تم تحديث ${filePath}`);
+  else console.error(`❌ [GitHub] فشل رفع ${filePath}: ${await response.text()}`);
 }
 
-async function uploadPlainDataToGitHub(
-  filePath: string,
-  data: any,
-  token: string,
-  repo: any,
-) {
-  const jsonString = JSON.stringify(data, null, 2);
-  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-  const url = `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
-  let sha = "";
-  try {
-    const getRes = await fetch(url, {
-      headers: { Authorization: `Bearer ${token}`, "User-Agent": "Mozilla/5.0" },
-    });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
-  } catch {}
-  const response = await fetch(url, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-      "User-Agent": "Mozilla/5.0",
-    },
-    body: JSON.stringify({
-      message: "📄 تحديث تلقائي لملف المباريات غير المشفر",
-      content: base64Content,
-      sha: sha || undefined,
-    }),
-  });
-  if (response.ok) {
-    console.log(`📄 [GitHub] تم رفع الملف غير المشفر (${filePath}) بنجاح!`);
-  } else {
-    console.error(`💥 [GitHub] فشل رفع الملف: ${await response.text()}`);
-  }
+async function uploadEncryptedToGitHub(filePath: string, data: any, token: string, secretKey: string, repo: any) {
+  const payload = JSON.stringify({ data: await encryptData(JSON.stringify(data), secretKey) });
+  await uploadGitHubFile(filePath, payload, "🤖 تحديث تلقائي للماتشات المشفرة من السيرفر", token, repo);
 }
 
-async function uploadMissingDictToGitHub(
-  filePath: string,
-  data: Record<string, any>,
-  token: string,
-  repo: any,
-) {
-  const jsonString = JSON.stringify(data, null, 2);
-  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-  const url = `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
-  let sha = "";
-  try {
-    const getRes = await fetch(url, {
-      headers: { Authorization: `Bearer ${token}`, "User-Agent": "Mozilla/5.0" },
-    });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
-  } catch {}
-  const response = await fetch(url, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-      "User-Agent": "Mozilla/5.0",
-    },
-    body: JSON.stringify({
-      message: `📋 تحديث تلقائي لملف المفقودات (${filePath})`,
-      content: base64Content,
-      sha: sha || undefined,
-    }),
-  });
-  if (response.ok) {
-    console.log(`📋 [GitHub] تم تحديث ملف المفقودات (${filePath}) بنجاح!`);
-  } else {
-    console.error(`💥 [GitHub] فشل تحديث ملف المفقودات (${filePath}): ${await response.text()}`);
-  }
+async function uploadPlainDataToGitHub(filePath: string, data: any, token: string, repo: any) {
+  await uploadGitHubFile(filePath, JSON.stringify(data, null, 2), "📄 تحديث تلقائي لملف المباريات غير المشفر", token, repo);
 }
 
-async function uploadCountriesDictToGitHub(
-  filePath: string,
-  data: Record<string, any>,
-  token: string,
-  repo: any,
-) {
-  const jsonString = JSON.stringify(data, null, 2);
-  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-  const url = `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
-  let sha = "";
-  try {
-    const getRes = await fetch(url, {
-      headers: { Authorization: `Bearer ${token}`, "User-Agent": "Mozilla/5.0" },
-    });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
-  } catch {}
-  const response = await fetch(url, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-      "User-Agent": "Mozilla/5.0",
-    },
-    body: JSON.stringify({
-      message: "🌍 تحديث وتوسيع قاموس الدول (countries365.json)",
-      content: base64Content,
-      sha: sha || undefined,
-    }),
-  });
-  if (response.ok) {
-    console.log(`🌍 [GitHub] تم تحديث ملف الدول (${filePath}) بنجاح!`);
-  } else {
-    console.error(`💥 [GitHub] فشل تحديث ملف الدول: ${await response.text()}`);
-  }
+async function uploadMissingDictToGitHub(filePath: string, data: Record<string, any>, token: string, repo: any) {
+  await uploadGitHubFile(filePath, JSON.stringify(data, null, 2), `📋 تحديث تلقائي لملف المفقودات (${filePath})`, token, repo);
+}
+
+async function uploadCountriesDictToGitHub(filePath: string, data: Record<string, any>, token: string, repo: any) {
+  await uploadGitHubFile(filePath, JSON.stringify(data, null, 2), "🌍 تحديث وتوسيع قاموس الدول (countries365.json)", token, repo);
 }
 
 // ====== القواميس ======
@@ -591,7 +475,7 @@ async function getCountriesDict(): Promise<Record<string, any>> {
   return {};
 }
 
-// ====== WinWin القنوات والترددات ======
+// ====== WinWin القنوات والترددات (يعتمد على matchChannels) ======
 
 async function getWinFrequenciesDict(): Promise<Record<string, string>> {
   try {
@@ -634,50 +518,28 @@ async function getWinMissingFreqDict(): Promise<Record<string, string>> {
   }
 }
 
-function extractWinWinMatches(apiJson: any): any[] {
-  if (Array.isArray(apiJson)) return apiJson;
-  const direct =
-    apiJson?.matches || apiJson?.games || apiJson?.data?.matches ||
-    apiJson?.data?.games || apiJson?.component_data?.matches;
-  if (Array.isArray(direct)) return direct;
-
-  const groups =
-    apiJson?.competitions || apiJson?.tournaments ||
-    apiJson?.data?.competitions || apiJson?.data?.tournaments || [];
-  if (Array.isArray(groups)) {
-    const flat: any[] = [];
-    for (const g of groups) {
-      const items = g?.matches || g?.games || [];
-      if (Array.isArray(items)) {
-        for (const m of items) {
-          flat.push({
-            ...m,
-            homeEn: m?.home_team_en || m?.homeTeamEn || m?.home?.name_en || "",
-            awayEn: m?.away_team_en || m?.awayTeamEn || m?.away?.name_en || "",
-            homeAr: m?.home_team_ar || m?.homeTeamAr || m?.home?.name_ar || "",
-            awayAr: m?.away_team_ar || m?.awayTeamAr || m?.away?.name_ar || "",
-            time: formatTimeToHHMM(
-              m?.start_time || m?.startTime || m?.match_time || m?.date_utc || m?.kickoff || m?.time || "",
-            ),
-          });
-        }
-      }
-    }
-    return flat;
+function collectWinWinMatchesRecursive(node: any, out: any[] = []): any[] {
+  if (!node || typeof node !== "object") return out;
+  if (Array.isArray(node)) {
+    for (const item of node) collectWinWinMatchesRecursive(item, out);
+    return out;
   }
-  return [];
+  if (Array.isArray(node.matchChannels)) {
+    out.push(node);
+  }
+  for (const val of Object.values(node)) {
+    if (val && typeof val === "object") collectWinWinMatchesRecursive(val, out);
+  }
+  return out;
 }
 
-function extractRawChannels(match: any): string[] {
-  const candidates =
-    match?.channels || match?.tv_channels || match?.broadcasts ||
-    match?.broadcasters || match?.tvChannels || [];
-  if (!Array.isArray(candidates)) return [];
+function extractMatchChannelsNames(match: any): string[] {
   const list: string[] = [];
-  for (const ch of candidates) {
+  if (!Array.isArray(match?.matchChannels)) return list;
+  for (const ch of match.matchChannels) {
     if (typeof ch === "string") list.push(ch);
     else if (ch && typeof ch === "object") {
-      const name = ch.name || ch.title || ch.channel_name || ch.channelName || "";
+      const name = ch.name || ch.title || ch.channel_name || "";
       if (name) list.push(String(name));
     }
   }
@@ -707,7 +569,7 @@ async function fetchWinWinChannelsMap(
   }
 
   const apiJson = await apiRes.json();
-  const rawMatches = extractWinWinMatches(apiJson);
+  const rawMatches = collectWinWinMatchesRecursive(apiJson);
 
   const updatedMissing: Record<string, string> = { ...missingDict };
   const existingNormKeys = new Set(Object.keys(updatedMissing).map((k) => normalizeChannelKey(k)));
@@ -717,7 +579,7 @@ async function fetchWinWinChannelsMap(
     const seenInMatch = new Set<string>();
     const channels: string[] = [];
 
-    for (const rawCh of extractRawChannels(m)) {
+    for (const rawCh of extractMatchChannelsNames(m)) {
       const cleanName = stripParentheses(rawCh);
       const normKey = normalizeChannelKey(cleanName);
       if (!normKey || seenInMatch.has(normKey)) continue;
@@ -736,9 +598,18 @@ async function fetchWinWinChannelsMap(
       }
     }
 
-    const pairEn = normalizePairKey(m.homeEn || "", m.awayEn || "");
-    const pairAr = normalizePairKey(m.homeAr || "", m.awayAr || "");
-    const entry = { time: m.time || "", channels };
+    const homeEn = m?.home_team_en || m?.homeTeamEn || m?.home?.name_en || m?.homeTeam?.name_en || "";
+    const awayEn = m?.away_team_en || m?.awayTeamEn || m?.away?.name_en || m?.awayTeam?.name_en || "";
+    const homeAr = m?.home_team_ar || m?.homeTeamAr || m?.home?.name_ar || m?.homeTeam?.name_ar || "";
+    const awayAr = m?.away_team_ar || m?.awayTeamAr || m?.away?.name_ar || m?.awayTeam?.name_ar || "";
+
+    const time = formatTimeToHHMM(
+      m?.start_time || m?.startTime || m?.match_time || m?.date_utc || m?.kickoff || m?.time || "",
+    );
+
+    const entry = { time, channels };
+    const pairEn = normalizePairKey(homeEn, awayEn);
+    const pairAr = normalizePairKey(homeAr, awayAr);
     if (pairEn) byPairKey.set(pairEn, entry);
     if (pairAr) byPairKey.set(pairAr, entry);
   }
@@ -755,13 +626,9 @@ async function fetchWinWinChannelsMap(
 async function callGroqJson(systemPrompt: string, userContent: string): Promise<any> {
   const apiKey = Deno.env.get("GROQ_API_KEY");
   if (!apiKey) return {};
-
   const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
     method: "POST",
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      "Content-Type": "application/json",
-    },
+    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       model: GROQ_MODEL,
       temperature: 0.0,
@@ -772,12 +639,7 @@ async function callGroqJson(systemPrompt: string, userContent: string): Promise<
       ],
     }),
   });
-
-  if (!res.ok) {
-    console.warn(`⚠️ Groq API error: ${res.status} ${await res.text()}`);
-    return {};
-  }
-
+  if (!res.ok) return {};
   const data = await res.json();
   const content = data?.choices?.[0]?.message?.content || "{}";
   try {
@@ -792,11 +654,9 @@ async function translateBatchWithAI(wordsList: string[]): Promise<Record<string,
   if (wordsList.length === 0 || !Deno.env.get("GROQ_API_KEY")) return {};
   const allTranslations: Record<string, string> = {};
   const systemPrompt =
-    `أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}`;
-
+    `أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى. أرجع JSON فقط: {"English Name": "الاسم بالعربية"}`;
   for (let i = 0; i < wordsList.length; i += 40) {
-    const chunk = wordsList.slice(i, i + 40);
-    const parsed = await callGroqJson(systemPrompt, chunk.join("\n"));
+    const parsed = await callGroqJson(systemPrompt, wordsList.slice(i, i + 40).join("\n"));
     for (const [k, v] of Object.entries(parsed)) {
       if (v) allTranslations[k.trim()] = String(v).trim();
     }
@@ -809,19 +669,16 @@ async function fetchTeamCountriesWithAI(clubMatches: any[]) {
   const uniqueTeams = Array.from(new Map(clubMatches.map((item) => [item.teamId, item])).values());
   const allResults: Record<string, { countryEn: string; countryAr: string }> = {};
   const systemPrompt =
-    `You are a professional football database expert. Identify each team's home country in English and Arabic. Return ONLY valid JSON mapping each exact "teamId" to {"countryEn": "...", "countryAr": "..."}. Never return continents/regions.`;
-
+    `Identify each team's home country in English and Arabic. Return ONLY valid JSON mapping exact "teamId" to {"countryEn": "...", "countryAr": "..."}.`;
   const promises = [];
   for (let i = 0; i < uniqueTeams.length; i += 15) {
     const chunk = uniqueTeams.slice(i, i + 15);
-    const userContent = JSON.stringify(
-      chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn })),
-      null,
-      2,
-    );
     promises.push(
       (async () => {
-        const parsed = await callGroqJson(systemPrompt, userContent);
+        const parsed = await callGroqJson(
+          systemPrompt,
+          JSON.stringify(chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn })), null, 2),
+        );
         for (const key in parsed) {
           const val = parsed[key];
           if (val && typeof val === "object") {
@@ -849,26 +706,10 @@ async function main() {
   const SECRET_KEY = Deno.env.get("SECRET_KEY");
 
   const cfConfigs = [
-    {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID4"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID4"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN4"),
-    },
-    {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID5"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID5"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN5"),
-    },
-    {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID7"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID7"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN7"),
-    },
-    {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID8"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID8"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN8"),
-    },
+    { ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID4"), NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID4"), API_TOKEN: Deno.env.get("CF_API_TOKEN4") },
+    { ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID5"), NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID5"), API_TOKEN: Deno.env.get("CF_API_TOKEN5") },
+    { ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID7"), NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID7"), API_TOKEN: Deno.env.get("CF_API_TOKEN7") },
+    { ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID8"), NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID8"), API_TOKEN: Deno.env.get("CF_API_TOKEN8") },
   ];
 
   const targetDateUtc = resolveTargetDate(Deno.env.get("TARGET_DATE"));
@@ -887,15 +728,10 @@ async function main() {
   const apiJsonData = await res365.json();
 
   const competitionsMap = new Map();
-  for (const comp of apiJsonData?.competitions || apiJsonData?.data?.competitions || []) {
-    competitionsMap.set(comp.id, comp);
-  }
+  for (const comp of apiJsonData?.competitions || apiJsonData?.data?.competitions || []) competitionsMap.set(comp.id, comp);
   const countriesMap = new Map();
-  for (const c of apiJsonData?.countries || apiJsonData?.data?.countries || []) {
-    countriesMap.set(c.id, c.name);
-  }
-  const matchesList = apiJsonData?.games || apiJsonData?.data?.games ||
-    (Array.isArray(apiJsonData) ? apiJsonData : []);
+  for (const c of apiJsonData?.countries || apiJsonData?.data?.countries || []) countriesMap.set(c.id, c.name);
+  const matchesList = apiJsonData?.games || apiJsonData?.data?.games || (Array.isArray(apiJsonData) ? apiJsonData : []);
 
   const matchesData: any[] = [];
   for (const match of matchesList) {
@@ -948,19 +784,13 @@ async function main() {
     }
 
     matchesData.push({
-      matchId: match.id || `${homeEnSrc}-${awayEnSrc}`,
       homeId,
       awayId,
       tournamentEn: tournamentEnRaw,
       homeEn: homeEnSrc,
       awayEn: awayEnSrc,
-      rawIsoTime: startTimeIso,
       time: formattedTimeOrStatus,
       kickoffTime: hhmmTime,
-      rawMinute: parseInt(String(match.gameTime || "0").replace(/[^0-9]/g, ""), 10) || 0,
-      homeGoals: finalHomeGoals,
-      awayGoals: finalAwayGoals,
-      isLive,
     });
   }
 
@@ -997,25 +827,15 @@ async function main() {
   const newlyAddedEntries: Record<string, any> = {};
 
   if (wordsToTranslateMap.size > 0) {
-    const wordsStillMissing: string[] = [];
-    const dictKeyToPrompt = new Map<string, string>();
-
+    const wordsStillMissing = Array.from(new Set(wordsToTranslateMap.values()));
+    const aiResults = await translateBatchWithAI(wordsStillMissing);
     for (const [dictKey, promptText] of wordsToTranslateMap.entries()) {
-      wordsStillMissing.push(promptText);
-      dictKeyToPrompt.set(dictKey, promptText);
-    }
-
-    if (wordsStillMissing.length > 0) {
-      const aiResults = await translateBatchWithAI(Array.from(new Set(wordsStillMissing)));
-      for (const [dictKey, promptText] of dictKeyToPrompt.entries()) {
-        const arText = aiResults[promptText] || aiResults[promptText.trim()] || null;
-        if (arText && !oldMissingDict[dictKey] && !teamsDict[dictKey]) {
-          newlyAddedEntries[dictKey] = { en: promptText.trim(), ar: String(arText).trim() };
-          newTranslations[dictKey] = String(arText).trim();
-        }
+      const arText = aiResults[promptText] || aiResults[promptText.trim()] || null;
+      if (arText && !oldMissingDict[dictKey] && !teamsDict[dictKey]) {
+        newlyAddedEntries[dictKey] = { en: promptText.trim(), ar: String(arText).trim() };
+        newTranslations[dictKey] = String(arText).trim();
       }
     }
-
     if (Object.keys(newlyAddedEntries).length > 0 && GITHUB_TOKEN) {
       await uploadMissingDictToGitHub(
         "missing_translations365.json",
@@ -1076,7 +896,6 @@ async function main() {
     }
   }
 
-  // بناء الصيغ النهائية + دمج قنوات WinWin
   const optimizedMatches = [];
   for (const m of tempMatches) {
     const homeKey = cleanKeyForDict(m.homeEnClean);
@@ -1134,17 +953,11 @@ async function main() {
     const winMatch = pairKey ? winWinData.byPairKey.get(pairKey) : undefined;
 
     optimizedMatches.push({
-      matchId: m.matchId,
       tournamentEn: `${prefix}${pureTournamentEn}`,
       tournamentAr: `${prefix}${pureTournamentAr}`,
       matchEn: `${finalHomeEn} v ${finalAwayEn}`,
       matchAr: `${finalHomeAr} × ${finalAwayAr}`,
-      rawIsoTime: m.rawIsoTime,
       time: winMatch?.time || m.kickoffTime || m.time,
-      rawMinute: m.rawMinute,
-      homeGoals: m.homeGoals,
-      awayGoals: m.awayGoals,
-      isLive: m.isLive === true,
       channels: winMatch?.channels || [],
     });
   }
@@ -1161,15 +974,11 @@ async function main() {
     return;
   }
 
-  const KEY_NAME = "matches";
-  const ENCRYPTED_FILE_PATH = "matches2.json";
-  const PLAIN_FILE_PATH = "matches_plain.json";
-
-  await uploadToMultipleCloudflare(KEY_NAME, data, SECRET_KEY!, cfConfigs);
+  await uploadToMultipleCloudflare("matches", data, SECRET_KEY!, cfConfigs);
 
   if (GITHUB_TOKEN) {
-    await uploadEncryptedToGitHub(ENCRYPTED_FILE_PATH, data, GITHUB_TOKEN, SECRET_KEY!, REPO_CONFIG);
-    await uploadPlainDataToGitHub(PLAIN_FILE_PATH, data, GITHUB_TOKEN, REPO_CONFIG);
+    await uploadEncryptedToGitHub("matches2.json", data, GITHUB_TOKEN, SECRET_KEY!, REPO_CONFIG);
+    await uploadPlainDataToGitHub("matches_plain.json", data, GITHUB_TOKEN, REPO_CONFIG);
   }
 
   const WORKERS_LIST = [
@@ -1179,8 +988,7 @@ async function main() {
     Deno.env.get("MATCHAT8") || "",
   ].filter(Boolean);
 
-  const PURGE_SECRET = Deno.env.get("PURGE_SECRET") || "";
-  await purgeAndWarmAllWorkers(WORKERS_LIST, PURGE_SECRET);
+  await purgeAndWarmAllWorkers(WORKERS_LIST, Deno.env.get("PURGE_SECRET") || "");
 
   const totalSec = ((Date.now() - scriptStartTime) / 1000).toFixed(2);
   console.log(`🏆 اكتملت جميع العمليات في ${totalSec}s | Missing channels added: ${winWinData.missingAdded}`);
