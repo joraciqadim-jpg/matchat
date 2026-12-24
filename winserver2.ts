@@ -1,5 +1,4 @@
 // scripts/natijat.ts
-import OpenAI from "npm:openai";
 
 // ====== إعدادات والثوابت ======
 
@@ -10,6 +9,8 @@ const BRANCH = "main";
 const WIN_FREQUENCIES_URL =
   `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/winfrequencies.json`;
 const WIN_MISSING_FREQ_PATH = "winmissfreqencies.json";
+
+const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || "llama-3.3-70b-versatile";
 
 const allowedLeagueIds = new Set([
   7, 8, 9, 11, 13, 17, 20, 25, 28, 35, 37, 57, 59, 61, 63, 72, 73, 75, 78, 89,
@@ -749,70 +750,87 @@ async function fetchWinWinChannelsMap(
   return { byPairKey, missingAdded };
 }
 
-// ====== OpenAI الترجمة والدول ======
+// ====== Groq الترجمة والدول ======
+
+async function callGroqJson(systemPrompt: string, userContent: string): Promise<any> {
+  const apiKey = Deno.env.get("GROQ_API_KEY");
+  if (!apiKey) return {};
+
+  const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      temperature: 0.0,
+      response_format: { type: "json_object" },
+      messages: [
+        { role: "system", content: systemPrompt },
+        { role: "user", content: userContent },
+      ],
+    }),
+  });
+
+  if (!res.ok) {
+    console.warn(`⚠️ Groq API error: ${res.status} ${await res.text()}`);
+    return {};
+  }
+
+  const data = await res.json();
+  const content = data?.choices?.[0]?.message?.content || "{}";
+  try {
+    return JSON.parse(content);
+  } catch {
+    const match = content.match(/\{[\s\S]*\}/);
+    return match ? JSON.parse(match[0]) : {};
+  }
+}
 
 async function translateBatchWithAI(wordsList: string[]): Promise<Record<string, string>> {
-  const apiKey = Deno.env.get("OPENAI_API_KEY");
-  if (wordsList.length === 0 || !apiKey) return {};
-  const openai = new OpenAI({ apiKey });
+  if (wordsList.length === 0 || !Deno.env.get("GROQ_API_KEY")) return {};
   const allTranslations: Record<string, string> = {};
-  try {
-    const response = await openai.chat.completions.create({
-      model: "gpt-4o-mini",
-      messages: [
-        {
-          role: "system",
-          content:
-            `أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}`,
-        },
-        { role: "user", content: wordsList.join("\n") },
-      ],
-    });
-    const content = response.choices[0]?.message?.content || "{}";
-    const jsonMatch = content.match(/\{[\s\S]*\}/);
-    if (jsonMatch) {
-      const parsed = JSON.parse(jsonMatch[0]);
-      for (const [k, v] of Object.entries(parsed)) {
-        allTranslations[k.trim()] = String(v).trim();
-      }
+  const systemPrompt =
+    `أنت نظام ذكاء اصطناعي متخصص حصرياً في ترجمة أسماء أندية كرة القدم والبطولات من الإنجليزية إلى العربية الفصحى بدقة واحترافية. أرجع النتيجة كـ JSON نقي فقط بالشكل التالي:\n{\n  "English Name": "الاسم بالعربية"\n}`;
+
+  for (let i = 0; i < wordsList.length; i += 40) {
+    const chunk = wordsList.slice(i, i + 40);
+    const parsed = await callGroqJson(systemPrompt, chunk.join("\n"));
+    for (const [k, v] of Object.entries(parsed)) {
+      if (v) allTranslations[k.trim()] = String(v).trim();
     }
-  } catch {}
+  }
   return allTranslations;
 }
 
 async function fetchTeamCountriesWithAI(clubMatches: any[]) {
-  const apiKey = Deno.env.get("OPENAI_API_KEY");
-  if (!clubMatches?.length || !apiKey) return {};
+  if (!clubMatches?.length || !Deno.env.get("GROQ_API_KEY")) return {};
   const uniqueTeams = Array.from(new Map(clubMatches.map((item) => [item.teamId, item])).values());
   const allResults: Record<string, { countryEn: string; countryAr: string }> = {};
-  const openai = new OpenAI({ apiKey });
-  const promises = [];
+  const systemPrompt =
+    `You are a professional football database expert. Identify each team's home country in English and Arabic. Return ONLY valid JSON mapping each exact "teamId" to {"countryEn": "...", "countryAr": "..."}. Never return continents/regions.`;
 
+  const promises = [];
   for (let i = 0; i < uniqueTeams.length; i += 15) {
     const chunk = uniqueTeams.slice(i, i + 15);
-    const prompt =
-      `You are a professional football database expert. For each team in the list, identify its home country in English and Arabic. Return ONLY a valid JSON object mapping each team's exact "teamId" to {"countryEn": "...", "countryAr": "..."}. Teams: ${
-        JSON.stringify(chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn })), null, 2)
-      }`;
+    const userContent = JSON.stringify(
+      chunk.map((t) => ({ teamId: t.teamId, teamEn: t.teamEn })),
+      null,
+      2,
+    );
     promises.push(
       (async () => {
-        try {
-          const response = await openai.chat.completions.create({
-            model: "gpt-4o-mini",
-            messages: [{ role: "user", content: prompt }],
-            response_format: { type: "json_object" },
-          });
-          const parsed = JSON.parse(response.choices[0]?.message?.content || "{}");
-          for (const key in parsed) {
-            const val = parsed[key];
-            if (val && typeof val === "object") {
-              allResults[key] = {
-                countryEn: val.countryEn || val.countryen || "",
-                countryAr: val.countryAr || val.countryar || "",
-              };
-            }
+        const parsed = await callGroqJson(systemPrompt, userContent);
+        for (const key in parsed) {
+          const val = parsed[key];
+          if (val && typeof val === "object") {
+            allResults[key] = {
+              countryEn: val.countryEn || val.countryen || "",
+              countryAr: val.countryAr || val.countryar || "",
+            };
           }
-        } catch {}
+        }
       })(),
     );
   }
