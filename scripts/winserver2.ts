@@ -1024,6 +1024,9 @@ async function callGroqJson(
 }
 
 /** ترجمة دفعة من النصوص عبر Groq (الأساسي الوحيد) */
+
+
+/** ترجمة دفعة من النصوص (من العربية إلى الإنجليزية) عبر Groq */
 async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
@@ -1033,19 +1036,21 @@ async function translateBatchWithAI(
     return {};
   }
 
-  const emptyStructure: Record<string, any> = {};
-  texts.forEach((text) => {
-    emptyStructure[text] = { en: "", ar: "" };
-  });
-
   const systemPrompt =
-    `You are an expert Arabic sports translator for football. Your task: Fill out the JSON object for each key with a corrected, formatted English translation name ("en") and a sports-standard Arabic translation ("ar"). TRANSLATION RULES (STRICT): 1. Standard Arabic Characters: Use standard Arabic text ONLY (No Persian characters like 'پ' or 'ڤ'). 2. Country Names Rule: Always translate "United Arab Emirates" / "UAE" to "الإمارات" (NOT "الإمارات العربية المتحدة"). 3. Clean Club Names: Do NOT include prefixes/suffixes like "FC", "SC", "إف سي", "نادي", "سي إف" in the Arabic translation. EXCEPTION: "St." -> "سانت". 4. Commentary Sports Names (No Letter Spelling): "CSKA" -> "سيسكا", "FCSB" -> "ستيوا بوخاريست". 5. League Divisions & Competition Names (CRITICAL): "Serie A" -> "الممتاز", "Serie B" -> "الدرجة 2", "Primera Division" / "Liga 1" -> "الممتاز" / "الدرجة 1". Always use proper sports commentary terms. Return ONLY valid JSON.`;
+    `You are an expert football sports translator.
+The input is a JSON object where keys are Arabic football club names or tournament names.
+Your task: For each key, fill in:
+- "en": the official, standard English name of the club or tournament.
+- "ar": the clean standard Arabic sports name (keep it concise, remove club prefixes like "نادي" / "إف سي" / "سي إف", and always write "الإمارات" instead of "الإمارات العربية المتحدة").
+
+Rules:
+- Return ONLY a valid JSON object matching the exact input keys.
+- No markdown, no explanations, no extra text.`;
 
   console.log(`🤖 جاري الترجمة عبر Groq (${texts.length} عنصر)...`);
-  let parsed: Record<string, any> = {};
+  const parsed: Record<string, any> = {};
 
-  // دفعات صغيرة لتجنب تجاوز حدود السياق
-  const batchSize = 30;
+  const batchSize = texts.length <= 40 ? texts.length : 30;
   for (let i = 0; i < texts.length; i += batchSize) {
     const batch = texts.slice(i, i + batchSize);
     const batchStructure: Record<string, any> = {};
@@ -1053,17 +1058,18 @@ async function translateBatchWithAI(
       batchStructure[t] = { en: "", ar: "" };
     });
 
-    const result = await callGroqJson(
-      systemPrompt,
-      JSON.stringify(batchStructure),
-      0.0,
-    );
+    const userContent =
+      `Translate these Arabic football names to English and return ONLY valid JSON:\n${
+        JSON.stringify(batchStructure)
+      }`;
+
+    const result = await callGroqJson(systemPrompt, userContent, 0.0);
     Object.assign(parsed, result);
   }
 
   for (const key in parsed) {
     if (parsed[key] && parsed[key].ar) {
-      let arClean = cleanUnicodeTags(parsed[key].ar)
+      const arClean = cleanUnicodeTags(parsed[key].ar)
         .replace(/پ/g, "ب")
         .replace(/ڤ/g, "ف")
         .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
@@ -1079,6 +1085,9 @@ async function translateBatchWithAI(
   console.log("✅ تمت الترجمة عبر Groq.");
   return parsed;
 }
+
+
+
 
 /**
  * استخراج دول الأندية عبر Groq مع الحماية من إرجاع القارات
