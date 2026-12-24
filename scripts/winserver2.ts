@@ -853,7 +853,7 @@ async function getTeamsDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/teams_dict.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/arteams_dict.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
@@ -889,7 +889,7 @@ async function getMissingDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/missing_translations.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/armissing_translations.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
@@ -909,11 +909,11 @@ async function getCountriesDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/countries.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/arcountries.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
-      console.log("🌍 تم جلب قاموس الدول (countries.json) بنجاح.");
+      console.log("🌍 تم جلب قاموس الدول (arcountries.json) بنجاح.");
 
       const normalizedDict: Record<string, any> = {};
       for (const key in data) {
@@ -925,7 +925,7 @@ async function getCountriesDict(
       return normalizedDict;
     }
   } catch (e) {
-    console.log("ℹ️ لم يتم العثور على ملف countries.json أو أنه فارغ.");
+    console.log("ℹ️ لم يتم العثور على ملف arcountries.json أو أنه فارغ.");
   }
   return {};
 }
@@ -962,7 +962,7 @@ async function uploadCountriesDictToGitHub(
       "User-Agent": "Mozilla/5.0",
     },
     body: JSON.stringify({
-      message: "🌍 تحديث وتوسيع قاموس الدول (countries.json)",
+      message: "🌍 تحديث وتوسيع قاموس الدول (arcountries.json)",
       content: base64Content,
       sha: sha || undefined,
     }),
@@ -1348,8 +1348,8 @@ async function main() {
   const KEY_NAME = "matches";
   const ENCRYPTED_FILE_PATH = "matches2.json";
   const PLAIN_FILE_PATH = "matches_plain.json";
-  const MISSING_FILE_PATH = "missing_translations.json";
-  const COUNTRIES_FILE_PATH = "countries.json";
+  const MISSING_FILE_PATH = "armissing_translations.json";
+  const COUNTRIES_FILE_PATH = "arcountries.json";
 
   // ===== جلب البيانات من WinWin API بتوقيت اليوم الديناميكي =====
   const { dateParam, fromIso, toIso, dateStr } = getTodayDateParams();
@@ -1688,7 +1688,7 @@ async function main() {
 
         if (countryEn) {
           console.log(
-            `✅ تم العثور على الفريق "${item.teamEn}" في countries.json بنجاح! → ${countryEn}`,
+            `✅ تم العثور على الفريق "${item.teamEn}" في arcountries.json بنجاح! → ${countryEn}`,
           );
           const countryObj = { countryEn, countryAr };
           resolvedTeamCountries[item.teamEn] = countryObj;
@@ -1708,7 +1708,7 @@ async function main() {
         }
       } else {
         console.log(
-          `ℹ️ الفريق "${item.teamEn}" غير موجود في countries.json، سيتم إرساله للذكاء الاصطناعي.`,
+          `ℹ️ الفريق "${item.teamEn}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
         );
         teamsToFetchFromAI.push(item);
       }
@@ -1771,7 +1771,7 @@ async function main() {
           repoConfig,
         );
         console.log(
-          "🌍 تم تحديث ورفع ملف countries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
+          "🌍 تم تحديث ورفع ملف arcountries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
         );
       }
 
@@ -1801,7 +1801,7 @@ async function main() {
         let oldFailed: Record<string, any> = {};
         try {
           const oldRes = await fetch(
-            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/missing_countries.json`,
+            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/armissing_countries.json`,
           );
           if (oldRes.ok) {
             oldFailed = await oldRes.json() || {};
@@ -1826,7 +1826,7 @@ async function main() {
 
         const mergedFailed = { ...failedCountryTeams, ...cleanedOld };
         await uploadMissingDictToGitHub(
-          "missing_countries.json",
+          "armissing_countries.json",
           mergedFailed,
           GITHUB_TOKEN,
           repoConfig,
@@ -1834,7 +1834,7 @@ async function main() {
         console.log(
           `📋 تم رفع ${
             Object.keys(failedCountryTeams).length
-          } فريق قاري بدون دولة إلى missing_countries.json`,
+          } فريق قاري بدون دولة إلى armissing_countries.json`,
         );
       }
     }
