@@ -1,4 +1,47 @@
 {
+  "DAZN 1 esp": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10788 V 22000"
+      }
+    ]
+  },
+  "DAZN 3 esp": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10979 V 22000"
+      }
+    ]
+  },
+  "DAZN 4 esp": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10979 V 22000"
+      }
+    ]
+  },
+  "الشارقة الرياضية 1": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7.0W",
+        "frequency": "11012 H 27500"
+      },
+      {
+        "satellite": "Arabsat",
+        "frequency": "11862 V 27500"
+      }
+    ]
+  },
+  "DAZN Switzerland": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "Afrique SuperSport OTT 4": {
     "satellites": [
       {
