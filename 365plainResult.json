@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798142831292,
+  "timestamp": 1798142892268,
   "matches": [
     {
       "matchId": 4892090,
@@ -191,11 +191,11 @@
       "matchEn": "Raja Casablanca v Wydad",
       "matchAr": "الرجاء الرياضي × الوداد",
       "rawIsoTime": "2026-12-24T18:00:00+00:00",
-      "time": "3 - 2 (90+5')",
-      "rawMinute": 95,
+      "time": "3 - 2 (done)",
+      "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 2,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
