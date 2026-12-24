@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798113611822,
+  "timestamp": 1798116611898,
   "matches": [
     {
       "matchId": 4892090,
@@ -9,11 +9,11 @@
       "matchEn": "Al Jazeera v Al Arabi",
       "matchAr": "الجزيرة × العربي",
       "rawIsoTime": "2026-12-24T12:00:00+00:00",
-      "time": "12:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 1 (Halftime)",
+      "rawMinute": 45,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": true
     },
     {
       "matchId": 4866885,
@@ -23,11 +23,11 @@
       "matchEn": "Al Nasr v Khor Fakkan",
       "matchAr": "النصر × خورفكان",
       "rawIsoTime": "2026-12-24T12:50:00+00:00",
-      "time": "12:50",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4800282,
