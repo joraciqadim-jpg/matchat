@@ -17,14 +17,19 @@ const blacklist = [
 /**
  * نماذج Groq المتاحة حالياً (ديسمبر 2026)
  * llama-3.3-70b-versatile و llama-3.1-8b-instant أُوقفا عن free/Developer منذ أغسطس 2026
- * المتاح: openai/gpt-oss-120b | openai/gpt-oss-20b | qwen/qwen3.8-27b
+ * الترتيب: الأسرع/الأقل استهلاكاً للـ TPM أولاً لتفادي 429
  */
 const GROQ_MODELS = [
+  "openai/gpt-oss-20b", // أسرع + TPM أعلى نسبياً → الافتراضي
   "openai/gpt-oss-120b",
-  "openai/gpt-oss-20b",
   "qwen/qwen3.8-27b",
 ];
 const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
+
+/** انتظار بالميلي ثانية */
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 /** تحويل الأرقام العربية/الشرقية إلى أرقام إنجليزية */
 function convertArabicToEnglishDigits(str: string): string {
@@ -207,7 +212,7 @@ function getTournamentPrefix(inputName: string): string {
     "spanish ": "🇪🇸 ",
     "swedish ": "🇸🇪 ",
     "swiss ": "🇨🇭 ",
-    "tunisia ": "🇹🇳 ",
+    "tunisian ": "🇹🇳 ",
     "turkey ": "🇹🇷 ",
     "uae ": "🇦🇪 ",
     "ukrainian ": "🇺🇦 ",
@@ -1077,46 +1082,77 @@ async function callGroqJson(
     return { ok: true as const, status: 200, errText: "", content };
   };
 
-  for (const model of modelsToTry) {
-    // 1) JSON mode
-    let res = await doRequest(model, true, systemPrompt);
-    if (res.ok && res.content) {
-      const parsed = safeParseJsonObject(res.content);
-      if (Object.keys(parsed).length > 0) {
-        if (model !== preferred) {
-          console.log(`✅ نجح النموذج البديل: ${model}`);
-        }
-        return parsed;
-      }
-    } else if (!res.ok) {
-      const isModelDead =
-        res.status === 404 ||
-        /decommissioned|not found|model_not_found|does not exist/i.test(
-          res.errText,
-        );
-      console.warn(
-        `⚠️ Groq [${model}] JSON mode فشل (${res.status}): ${
-          res.errText.slice(0, 180)
-        }`,
-      );
-      if (isModelDead) continue; // جرّب النموذج التالي فوراً
+  /** استخراج ثواني الانتظار من رسالة 429 إن وُجدت */
+  const parseRetryAfterSec = (errText: string): number => {
+    const m =
+      errText.match(/try again in\s+([\d.]+)s/i) ||
+      errText.match(/Please try again in\s+([\d.]+)\s*s/i) ||
+      errText.match(/retry.after[^\d]*([\d.]+)/i);
+    if (m) {
+      const sec = Math.ceil(parseFloat(m[1]));
+      return Math.min(Math.max(sec, 2), 60);
     }
+    return 8;
+  };
 
-    // 2) بدون response_format
-    res = await doRequest(model, false, fallbackSystem);
-    if (res.ok && res.content) {
-      const parsed = safeParseJsonObject(res.content);
-      if (Object.keys(parsed).length > 0) {
-        if (model !== preferred) {
-          console.log(`✅ نجح النموذج البديل (بدون json mode): ${model}`);
+  for (const model of modelsToTry) {
+    for (const forceJson of [true, false]) {
+      const sys = forceJson ? systemPrompt : fallbackSystem;
+      let attempts = 0;
+      const maxAttempts = 3;
+
+      while (attempts < maxAttempts) {
+        attempts++;
+        const res = await doRequest(model, forceJson, sys);
+
+        if (res.ok && res.content) {
+          const parsed = safeParseJsonObject(res.content);
+          if (Object.keys(parsed).length > 0) {
+            if (model !== preferred) {
+              console.log(`✅ نجح النموذج: ${model}`);
+            }
+            return parsed;
+          }
+          // رد فارغ/غير JSON → لا تعِد كثيراً على نفس الوضع
+          if (!forceJson) {
+            console.warn(`⚠️ [${model}] رد بدون JSON قابل للتحليل.`);
+          }
+          break;
         }
-        return parsed;
+
+        if (!res.ok) {
+          const isModelDead =
+            res.status === 404 ||
+            /decommissioned|not found|model_not_found|does not exist/i.test(
+              res.errText,
+            );
+          const isRateLimit = res.status === 429 ||
+            /rate limit|tokens per minute|TPM/i.test(res.errText);
+
+          if (isModelDead) {
+            console.warn(`⚠️ النموذج غير متاح: ${model}`);
+            break; // النموذج التالي
+          }
+
+          if (isRateLimit) {
+            const waitSec = parseRetryAfterSec(res.errText) * attempts;
+            console.warn(
+              `⏳ Rate limit على ${model} — انتظار ${waitSec}ث (محاولة ${attempts}/${maxAttempts})...`,
+            );
+            await sleep(waitSec * 1000);
+            continue;
+          }
+
+          console.warn(
+            `⚠️ Groq [${model}] فشل (${res.status}): ${
+              res.errText.slice(0, 180)
+            }`,
+          );
+          break;
+        }
+
+        break;
       }
-      console.warn(`⚠️ [${model}] رد بدون JSON قابل للتحليل.`);
-    } else if (!res.ok) {
-      console.warn(
-        `⚠️ Groq [${model}] فشل (${res.status}): ${res.errText.slice(0, 180)}`,
-      );
     }
   }
 
@@ -1167,8 +1203,9 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
   console.log(`🤖 جاري الترجمة عبر Groq من العربية→الإنجليزية (${texts.length} عنصر)...`);
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 12; // أصغر = JSON أكثر استقراراً
+  const batchSize = 6; // صغير لتقليل استهلاك TPM وتفادي 429
   for (let i = 0; i < texts.length; i += batchSize) {
+    if (i > 0) await sleep(1500); // فاصل بين الدفعات
     const batch = texts.slice(i, i + batchSize);
     const numbered = batch.map((t, idx) => ({
       id: idx,
@@ -1318,8 +1355,9 @@ async function fetchTeamCountriesWithAI(
     "ofc",
   ];
 
-  const batchSize = 15;
+  const batchSize = 6;
   for (let i = 0; i < uniqueTeams.length; i += batchSize) {
+    if (i > 0) await sleep(1500);
     const chunk = uniqueTeams.slice(i, i + batchSize);
     const prompt = `You are a professional football database expert.
 Given the following list of teams with their English name, Arabic name, tournament context, and country hint, identify the correct home country for each team in both English and standard Arabic.
