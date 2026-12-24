@@ -15,7 +15,7 @@
       "tournamentEn": "🏁 Tunisian Ligue Professionnelle 1",
       "tournamentAr": "🏁 الدوري التونسي للمحترفين",
       "matchEn": "Olympique Béja v Club Sportif Sfaxien",
-      "matchAr": "الأولمبي الباجي × الصفاقسي الرياضي",
+      "matchAr": "الأولمبي الباجي × النادي الرياضي الصفاقسي",
       "time": "13:00",
       "channels": [
         "📺 الوطنية التونسية 1 [Nilesat 7.0W 10873 V 27500]"
@@ -23,7 +23,7 @@
     },
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Al Ittihad Alexandria v Zed",
       "matchAr": "الاتحاد السكندري × زد",
       "time": "15:00",
@@ -33,9 +33,9 @@
     },
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Suez Petrojet v Modern Sport",
-      "matchAr": "بتروجت السويس × مودرن سبورت",
+      "matchAr": "منتخب السويس بتروجت × مودرن سبورت",
       "time": "18:00",
       "channels": [
         "📺 On sport Max [Nilesat 7.0W 11977 V 27500]"
@@ -43,9 +43,9 @@
     },
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Ceramica Cleopatra v Al Ahly",
-      "matchAr": "سيراميكا كليوباترا × الأهلي المصري",
+      "matchAr": "سيراميكا كليوباترا × الأهلي",
       "time": "18:00",
       "channels": [
         "📺 On Sport 1 [Nilesat 7.0W 11977 V 27500]"
@@ -55,7 +55,7 @@
       "tournamentEn": "🏁 Jordanian Pro League",
       "tournamentAr": "🏁 الدوري الأردني للمحترفين",
       "matchEn": "Al-Jazeera v Al-Arabi",
-      "matchAr": "الجزيرة الأردني × العربي الأردني",
+      "matchAr": "الجزيرة × العربي",
       "time": "12:00",
       "channels": [
         "📺 القناة الرياضية الأردنية HD [Nilesat 7.0W 12035 H 27500]",
@@ -108,7 +108,7 @@
     {
       "tournamentEn": "🇦🇪 UAE Pro League",
       "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
-      "matchEn": "Sharjah v Al Ain",
+      "matchEn": "Al Sharjah v Al Ain",
       "matchAr": "الشارقة × العين",
       "time": "15:35",
       "channels": [
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "tournamentEn": "🏆 Turkey Cup",
+      "tournamentEn": "🏆 Turkish Cup",
       "tournamentAr": "🏆 كأس تركيا",
       "matchEn": "Trabzonspor v Sivasspor",
       "matchAr": "طرابزون سبور × سيفاسبور",
@@ -130,9 +130,9 @@
       ]
     },
     {
-      "tournamentEn": "🏆 Turkey Cup",
+      "tournamentEn": "🏆 Turkish Cup",
       "tournamentAr": "🏆 كأس تركيا",
-      "matchEn": "Beşiktaş v İskenderunspor",
+      "matchEn": "Besiktas v Iskenderunspor",
       "matchAr": "بيشكتاش × إسكيشهيرسبور",
       "time": "17:30",
       "channels": [
