@@ -15,7 +15,7 @@ const blacklist = [
 ];
 
 /** نموذج Groq المستخدم للترجمة واستخراج الدول */
-const GROQ_MODEL = "llama-3.3-70b-versatile";
+const GROQ_MODEL = "openai/gpt-oss-20b";
 
 /** تحويل الأرقام العربية/الشرقية إلى أرقام إنجليزية */
 function convertArabicToEnglishDigits(str: string): string {
