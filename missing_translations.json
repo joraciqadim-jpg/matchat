@@ -1,337 +1,469 @@
 {
-  "Balikesirspor": {
+  "البطولة المغربية الاحترافية إنوي": {
+    "en": "Botola Pro",
+    "ar": "البطولة المغربية الاحترافية"
+  },
+  "الرجاء الرياضي": {
+    "en": "Raja Club Athletic",
+    "ar": "الرجاء الرياضي"
+  },
+  "الوداد الرياضي": {
+    "en": "Wydad Athletic Club",
+    "ar": "الوداد الرياضي"
+  },
+  "الدوري التونسي للمحترفين": {
+    "en": "Tunisian Ligue Professionnelle 1",
+    "ar": "الدوري التونسي للمحترفين"
+  },
+  "الأولمبي الباجي": {
+    "en": "Olympique Béja",
+    "ar": "الأولمبي الباجي"
+  },
+  "النادي الرياضي الصفاقسي": {
+    "en": "Club Sportif Sfaxien",
+    "ar": "النادي الرياضي الصفاقسي"
+  },
+  "الدوري المصري": {
+    "en": "Egyptian Premier League",
+    "ar": "الدوري المصري"
+  },
+  "الاتحاد السكندري": {
+    "en": "Al Ittihad Alexandria",
+    "ar": "الاتحاد السكندري"
+  },
+  "زد": {
+    "en": "Zed",
+    "ar": "زد"
+  },
+  "منتخب السويس بتروجت": {
+    "en": "Suez Petrojet",
+    "ar": "منتخب السويس بتروجت"
+  },
+  "مودرن سبورت": {
+    "en": "Modern Sport",
+    "ar": "مودرن سبورت"
+  },
+  "سيراميكا كليوباترا": {
+    "en": "Ceramica Cleopatra",
+    "ar": "سيراميكا كليوباترا"
+  },
+  "الأهلي المصري": {
+    "en": "Al Ahly",
+    "ar": "الأهلي"
+  },
+  "الدوري الأردني للمحترفين": {
+    "en": "Jordanian Pro League",
+    "ar": "الدوري الأردني للمحترفين"
+  },
+  "الجزيرة الأردني": {
+    "en": "Al-Jazeera",
+    "ar": "الجزيرة"
+  },
+  "العربي الأردني": {
+    "en": "Al-Arabi",
+    "ar": "العربي"
+  },
+  "دوري نجوم العراق": {
+    "en": "Iraq Stars League",
+    "ar": "دوري نجوم العراق"
+  },
+  "الكهرباء": {
+    "en": "Al-Kahraba",
+    "ar": "الكهرباء"
+  },
+  "الموصل": {
+    "en": "Al-Mosul",
+    "ar": "الموصل"
+  },
+  "الطلبة": {
+    "en": "Al-Talaba",
+    "ar": "الطلبة"
+  },
+  "أربيل": {
+    "en": "Erbil",
+    "ar": "أربيل"
+  },
+  "كربلاء": {
+    "en": "Karbala",
+    "ar": "كربلاء"
+  },
+  "ديالى": {
+    "en": "Diyala",
+    "ar": "ديالى"
+  },
+  "الدوري الإماراتي للمحترفين": {
+    "en": "UAE Pro League",
+    "ar": "الدوري الإماراتي للمحترفين"
+  },
+  "النصر الإماراتي": {
+    "en": "Al Nasr",
+    "ar": "النصر"
+  },
+  "خورفكان": {
+    "en": "Khor Fakkan",
+    "ar": "خورفكان"
+  },
+  "الشارقة": {
+    "en": "Al Sharjah",
+    "ar": "الشارقة"
+  },
+  "العين": {
+    "en": "Al Ain",
+    "ar": "العين"
+  },
+  "كأس تركيا": {
+    "en": "Turkish Cup",
+    "ar": "كأس تركيا"
+  },
+  "طرابزون سبور": {
+    "en": "Trabzonspor",
+    "ar": "طرابزون سبور"
+  },
+  "سيبات جينجليك سبور": {
+    "en": "Sivasspor",
+    "ar": "سيفاسبور"
+  },
+  "بشكتاش": {
+    "en": "Besiktas",
+    "ar": "بيشكتاش"
+  },
+  "إسكيشهيرسبور": {
+    "en": "Iskenderunspor",
+    "ar": "إسكيشهيرسبور"
+  },
+  "balikesirspor": {
     "en": "Balikesirspor",
     "ar": "بالكيشيسيرسبور"
   },
-  "Sebatspor": {
+  "sebatspor": {
     "en": "Sebatspor",
     "ar": "سباتسبور"
   },
-  "Eskisehirspor": {
+  "eskisehirspor": {
     "en": "Eskisehirspor",
     "ar": "إسكيشهيرسبور"
   },
-  "Laçi": {
+  "lai": {
     "en": "Laci",
     "ar": "لاشي"
   },
-  "1461 Trabzon": {
+  "1461 trabzon": {
     "en": "1461 Trabzon",
     "ar": "1461 طرابزون"
   },
-  "Malatya Yesilyurtspor": {
+  "malatya yesilyurtspor": {
     "en": "Malatya Yeşilyurtspor",
     "ar": "مالاتيا يشيل يورت سبور"
   },
-  "Adana 01 FK": {
+  "adana 01 fk": {
     "en": "Adana 01 FK",
     "ar": "أضنة 01"
   },
-  "24 Erzincanspor": {
+  "24 erzincanspor": {
     "en": "24 Erzincanspor",
     "ar": "24 أرزينجان سبور"
   },
-  "Italian Super Cup (Supercoppa)": {
+  "italian super cup": {
     "en": "Italian Super Cup",
     "ar": "كأس السوبر الإيطالي"
   },
-  "Azerbaijan Premier League": {
+  "azerbaijan premier league": {
     "en": "Azerbaijan Premier League",
     "ar": "الدوري الأذربيجاني الممتاز"
   },
-  "Imishli": {
+  "imishli": {
     "en": "Imishli",
     "ar": "إيميشلي"
   },
-  "Sabah": {
+  "sabah": {
     "en": "Sabah",
     "ar": "صباح"
   },
-  "Türkiye 1. Lig": {
+  "trkiye 1 lig": {
     "en": "Türkiye 1. Lig",
     "ar": "الدوري التركي الدرجة الأولى"
   },
-  "Mardin 1969": {
+  "mardin 1969": {
     "en": "Mardin 1969",
     "ar": "ماردين 1969"
   },
-  "Pendikspor": {
+  "pendikspor": {
     "en": "Pendikspor",
     "ar": "بنديكسبور"
   },
-  "Shafa Baku": {
+  "shafa baku": {
     "en": "Shafa Baku",
     "ar": "شافة باكو"
   },
-  "Qarabagh": {
+  "qarabagh": {
     "en": "Qarabagh",
     "ar": "قرباغ"
   },
-  "Al Riyadh": {
+  "al riyadh": {
     "en": "Al Riyadh",
     "ar": "الرياض"
   },
-  "Al Hilal": {
+  "al hilal": {
     "en": "Al Hilal",
     "ar": "الهلال"
   },
-  "Türkiye Süper Lig": {
+  "trkiye sper lig": {
     "en": "Türkiye Süper Lig",
     "ar": "الدوري التركي الممتاز"
   },
-  "Trabzonspor": {
+  "trabzonspor": {
     "en": "Trabzonspor",
     "ar": "ترابزون سبور"
   },
-  "Kocaelispor": {
+  "kocaelispor": {
     "en": "Kocaelispor",
     "ar": "كوجالي سبور"
   },
-  "Manisa FK": {
+  "manisa fk": {
     "en": "Manisa",
     "ar": "مانيسا"
   },
-  "Sariyer": {
+  "sariyer": {
     "en": "Sariyer",
     "ar": "ساريير"
   },
-  "Al Ittihad": {
+  "al ittihad": {
     "en": "Al Ittihad",
     "ar": "الاتحاد"
   },
-  "Al Shabab": {
+  "al shabab": {
     "en": "Al Shabab",
     "ar": "الشباب"
   },
-  "Romanian Superliga": {
+  "romanian superliga": {
     "en": "Romanian Superliga",
     "ar": "الدوري الروماني الممتاز"
   },
-  "Otelul Galati": {
+  "otelul galati": {
     "en": "Otelul Galati",
     "ar": "أوتيلول جالاتي"
   },
-  "Rio Ave": {
+  "rio ave": {
     "en": "Rio Ave",
     "ar": "ريو أفي"
   },
-  "Benfica": {
+  "benfica": {
     "en": "Benfica",
     "ar": "بنفيكا"
   },
-  "Spanish La Liga 2": {
+  "spanish la liga 2": {
     "en": "Spanish La Liga 2",
     "ar": "الدوري الإسباني الدرجة الثانية"
   },
-  "Celta Vigo II": {
+  "celta vigo ii": {
     "en": "Celta Vigo 2",
     "ar": "سلتا فيغو 2"
   },
-  "Eldense": {
+  "eldense": {
     "en": "Eldense",
     "ar": "إلدينسي"
   },
-  "English Premier League": {
+  "english premier league": {
     "en": "English Premier League",
     "ar": "الدوري الإنجليزي الممتاز"
   },
-  "Chelsea": {
+  "chelsea": {
     "en": "Chelsea",
     "ar": "تشيلسي"
   },
-  "Aston Villa": {
+  "aston villa": {
     "en": "Aston Villa",
     "ar": "أستون فيلا"
   },
-  "Spanish La Liga (Primera)": {
+  "spanish la liga": {
     "en": "Spanish La Liga 1",
     "ar": "الدوري الإسباني الممتاز"
   },
-  "Athletic Bilbao": {
+  "athletic bilbao": {
     "en": "Athletic Bilbao",
     "ar": "أثليتيك بيلباو"
   },
-  "Real Betis": {
+  "real betis": {
     "en": "Real Betis",
     "ar": "ريال بيتيس"
   },
-  "Famalicão": {
+  "famalico": {
     "en": "Famalicão",
     "ar": "فاماليكاو"
   },
-  "FC Porto": {
+  "fc porto": {
     "en": "Porto",
     "ar": "بورتو"
   },
-  "HamKam": {
+  "hamkam": {
     "en": "HamKam",
     "ar": "هام كام"
   },
-  "Kongsvinger": {
+  "kongsvinger": {
     "en": "Kongsvinger",
     "ar": "كونغسفينغر"
   },
-  "Sablé-sur-Sarthe": {
+  "sablsursarthe": {
     "en": "Sablé-sur-Sarthe",
     "ar": "سابليه سور سارث"
   },
-  "Castanet": {
+  "castanet": {
     "en": "Castanet",
     "ar": "كاستانيه"
   },
-  "Valenciennes": {
+  "valenciennes": {
     "en": "Valenciennes",
     "ar": "فالنسيان"
   },
-  "Marseille Endoume": {
+  "marseille endoume": {
     "en": "Marseille Endoume",
     "ar": "مارسيليا أندووم"
   },
-  "Bourg-en-Bresse": {
+  "bourgenbresse": {
     "en": "Bourg-en-Bresse",
     "ar": "بورغ أون بريس"
   },
-  "Riviera": {
+  "riviera": {
     "en": "Riviera",
     "ar": "ريفييرا"
   },
-  "Concarneau": {
+  "concarneau": {
     "en": "Concarneau",
     "ar": "كونكارنو"
   },
-  "Bressuire": {
+  "bressuire": {
     "en": "Bressuire",
     "ar": "بريسوير"
   },
-  "Genêts d´Anglet": {
+  "gents danglet": {
     "en": "Genêts d'Anglet",
     "ar": "جينيه دانغليه"
   },
-  "US Saint-Omer": {
+  "us saintomer": {
     "en": "Saint-Omer",
     "ar": "سان أومير"
   },
-  "Racing Besançon": {
+  "racing besanon": {
     "en": "Racing Besançon",
     "ar": "راسينغ بيزانسون"
   },
-  "Reipertswiller": {
+  "reipertswiller": {
     "en": "Reipertswiller",
     "ar": "رايبرتسفيلر"
   },
-  "Les Ulis": {
+  "les ulis": {
     "en": "Les Ulis",
     "ar": "ليه أوليس"
   },
-  "St Ouen l´Aumône": {
+  "st ouen laumne": {
     "en": "St Ouen l'Aumône",
     "ar": "سانت وان لومون"
   },
-  "La Tamponnaise": {
+  "la tamponnaise": {
     "en": "La Tamponnaise",
     "ar": "لا تامبونيز"
   },
-  "Chambly": {
+  "chambly": {
     "en": "Chambly",
     "ar": "شامبلي"
   },
-  "Epinal": {
+  "epinal": {
     "en": "Épinal",
     "ar": "إبينال"
   },
-  "St Pryvé St Hilaire": {
+  "st pryv st hilaire": {
     "en": "St Pryvé St Hilaire",
     "ar": "سانت بريف سانت إيلير"
   },
-  "Orléans": {
+  "orlans": {
     "en": "Orléans",
     "ar": "أورليان"
   },
-  "Thaon": {
+  "thaon": {
     "en": "Thaon",
     "ar": "تاون"
   },
-  "Quevilly-Rouen": {
+  "quevillyrouen": {
     "en": "Quevilly-Rouen",
     "ar": "كويي روان"
   },
-  "Limonest": {
+  "limonest": {
     "en": "Limonest",
     "ar": "ليمونيه"
   },
-  "Saudi Super Cup": {
+  "saudi super cup": {
     "en": "Saudi Super Cup",
     "ar": "كأس السوبر السعودي"
   },
-  "UCS Cosne": {
+  "ucs cosne": {
     "en": "UCS Cosne",
     "ar": "كوزن"
   },
-  "St Paul-en-Jarez": {
+  "st paulenjarez": {
     "en": "St Paul-en-Jarez",
     "ar": "سانت بول أون جارّيه"
   },
-  "Châteaubriant": {
+  "chteaubriant": {
     "en": "Châteaubriant",
     "ar": "شاتوبريان"
   },
-  "Lannion": {
+  "lannion": {
     "en": "Lannion",
     "ar": "لانيون"
   },
-  "Racing CFF": {
+  "racing cff": {
     "en": "Racing CFF",
     "ar": "راسينغ"
   },
-  "Saint-Pierre Milizac": {
+  "saintpierre milizac": {
     "en": "Saint-Pierre Milizac",
     "ar": "سان بيير ميليزاك"
   },
-  "Argentinean Trofeo de Campeones": {
+  "argentinean trofeo de campeones": {
     "en": "Argentine Trofeo de Campeones",
     "ar": "كأس الأبطال الأرجنتيني"
   },
-  "El Sekka El Hadid": {
+  "el sekka el hadid": {
     "en": "El Sekka El Hadid",
     "ar": "السكة الحديد"
   },
-  "Tersana": {
+  "tersana": {
     "en": "Tersana",
     "ar": "الترسانة"
   },
-  "French Cup (Coupe de France)": {
+  "french cup": {
     "en": "French Cup",
     "ar": "كأس فرنسا"
   },
-  "Nîmes": {
+  "nmes": {
     "en": "Nimes",
     "ar": "نيم"
   },
-  "Cannes": {
+  "cannes": {
     "en": "Cannes",
     "ar": "كان"
   },
-  "Rouen": {
+  "rouen": {
     "en": "Rouen",
     "ar": "روان"
   },
-  "Oberlauterbach": {
+  "oberlauterbach": {
     "en": "Oberlauterbach",
     "ar": "أوبرلوتر باخ"
   },
-  "Versailles": {
+  "versailles": {
     "en": "Versailles",
     "ar": "فرساي"
   },
-  "Bayonne": {
+  "bayonne": {
     "en": "Bayonne",
     "ar": "بايون"
   },
-  "Stade Bordelais": {
+  "stade bordelais": {
     "en": "Stade Bordelais",
     "ar": "ستاد بوردليه"
   },
-  "Pontarlier": {
+  "pontarlier": {
     "en": "Pontarlier",
     "ar": "بونتارلييه"
   },
