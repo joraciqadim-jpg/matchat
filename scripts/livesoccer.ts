@@ -48,6 +48,20 @@ const HEADERS = {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+function decodeHtmlEntities(str: string): string {
+  return str
+    .replace(/&hellip;/gi, "…")
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/\u00a0/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function normalizeTournamentKey(name: string): string {
   return (name || "")
     .toLowerCase()
@@ -129,7 +143,7 @@ function parseSchedule(
     if (/sortable_comp/i.test(rowHtml)) {
       const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
         rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
-      currentTournament = (compMatch?.[1] || "").replace(/\s+/g, " ").trim();
+      currentTournament = decodeHtmlEntities(compMatch?.[1] || "");
       currentAllowed = isAllowedTournament(currentTournament);
       continue;
     }
@@ -150,8 +164,7 @@ function parseSchedule(
     const url = href.startsWith("http")
       ? href
       : `https://www.livesoccertv.com${href}`;
-    const matchName = linkMatch[2].replace(/<[^>]+>/g, "").replace(/\s+/g, " ")
-      .trim();
+    const matchName = decodeHtmlEntities(linkMatch[2].replace(/<[^>]+>/g, ""));
     const time = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
       koAttr.slice(11, 16) ||
       "";
@@ -173,7 +186,7 @@ function parseSchedule(
 }
 
 function extractChannelsFromJsonLd(html: string): string[] {
-  const channels = new Set<string>();
+  const channels: string[] = [];
   const scriptRegex =
     /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
 
@@ -188,7 +201,7 @@ function extractChannelsFromJsonLd(html: string): string[] {
         if (obj?.["@type"] === "BroadcastEvent") {
           const name = obj?.publishedOn?.name;
           if (typeof name === "string" && name.trim()) {
-            channels.add(name.trim());
+            channels.push(name.trim());
           }
         }
       }
@@ -196,32 +209,65 @@ function extractChannelsFromJsonLd(html: string): string[] {
       for (const match of raw.matchAll(
         /"publishedOn"\s*:\s*\{[^}]*"name"\s*:\s*"([^"]+)"/g,
       )) {
-        if (match[1]?.trim()) channels.add(match[1].trim());
+        if (match[1]?.trim()) channels.push(match[1].trim());
       }
     }
   }
-  return Array.from(channels);
+  return channels;
 }
 
 function extractChannelsFallbackHtml(html: string): string[] {
-  const channels = new Set<string>();
+  const channels: string[] = [];
   for (const match of html.matchAll(
     /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
   )) {
-    const name = match[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
-    if (name && name.length <= 80 && !/^(channel|country|tv)$/i.test(name)) {
-      channels.add(name);
+    const name = decodeHtmlEntities(match[1].replace(/<[^>]+>/g, ""));
+    if (name && name.length <= 80) {
+      channels.push(name);
     }
   }
-  return Array.from(channels);
+  return channels;
+}
+
+function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
+  const decoded = rawChannels
+    .map((c) => decodeHtmlEntities(c))
+    .filter(Boolean);
+
+  // Use the last "All Channels" marker so header/sidebar menus before it are dropped.
+  let markerIndex = -1;
+  for (let i = 0; i < decoded.length; i++) {
+    if (/^all channels$/i.test(decoded[i])) {
+      markerIndex = i;
+    }
+  }
+
+  const sliced = markerIndex >= 0 ? decoded.slice(markerIndex + 1) : decoded;
+
+  const seen = new Set<string>();
+  const result: string[] = [];
+
+  for (const ch of sliced) {
+    if (ch.includes("…") || /\.\.\.$/.test(ch)) continue;
+    if (/^(channels|all channels|country|tv|live stream)$/i.test(ch)) continue;
+
+    const key = ch.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(ch);
+  }
+
+  return result;
 }
 
 async function fetchMatchChannels(url: string): Promise<string[]> {
   const html = await fetchHtml(url);
+  const fallbackChannels = extractChannelsFallbackHtml(html);
+  const cleanedFallback = cleanChannelsAfterAllChannels(fallbackChannels);
+  if (cleanedFallback.length > 0) return cleanedFallback;
+
   const jsonLdChannels = extractChannelsFromJsonLd(html);
-  return jsonLdChannels.length > 0
-    ? jsonLdChannels
-    : extractChannelsFallbackHtml(html);
+  return cleanChannelsAfterAllChannels(jsonLdChannels);
 }
 
 async function uploadJsonToGitHubMain(
