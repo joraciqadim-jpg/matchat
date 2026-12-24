@@ -862,7 +862,7 @@ async function getTeamsDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/arteams_dict.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/teams_dict.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
@@ -922,7 +922,7 @@ async function getCountriesDict(
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
-      console.log("🌍 تم جلب قاموس الدول (countries.json) بنجاح.");
+      console.log("🌍 تم جلب قاموس الدول (arcountries.json) بنجاح.");
 
       const normalizedDict: Record<string, any> = {};
       for (const key in data) {
@@ -934,7 +934,7 @@ async function getCountriesDict(
       return normalizedDict;
     }
   } catch (e) {
-    console.log("ℹ️ لم يتم العثور على ملف countries.json أو أنه فارغ.");
+    console.log("ℹ️ لم يتم العثور على ملف arcountries.json أو أنه فارغ.");
   }
   return {};
 }
@@ -1468,22 +1468,77 @@ async function uploadMissingDictToGitHub(
   }
 }
 
-/** حساب تاريخ اليوم بشكل ديناميكي (UTC) لبناء رابط الـ API */
+/**
+ * تحليل تاريخ يدوي من TARGET_DATE
+ * يدعم: YYYYMMDD | YYYY-MM-DD | DD/MM/YYYY | DD-MM-YYYY
+ */
+function parseOverrideDate(raw?: string | null): Date | null {
+  if (!raw) return null;
+  const s = raw.trim();
+  if (!s) return null;
+
+  // YYYYMMDD
+  if (/^\d{8}$/.test(s)) {
+    const y = Number(s.slice(0, 4));
+    const m = Number(s.slice(4, 6)) - 1;
+    const d = Number(s.slice(6, 8));
+    const dt = new Date(Date.UTC(y, m, d, 0, 0, 0));
+    return isNaN(dt.getTime()) ? null : dt;
+  }
+
+  // YYYY-MM-DD
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) {
+    const [y, m, d] = s.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d, 0, 0, 0));
+    return isNaN(dt.getTime()) ? null : dt;
+  }
+
+  // DD/MM/YYYY أو DD-MM-YYYY
+  const m1 = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+  if (m1) {
+    const d = Number(m1[1]);
+    const m = Number(m1[2]) - 1;
+    const y = Number(m1[3]);
+    const dt = new Date(Date.UTC(y, m, d, 0, 0, 0));
+    return isNaN(dt.getTime()) ? null : dt;
+  }
+
+  console.warn(`⚠️ صيغة تاريخ غير معروفة: "${s}" — سيتم استخدام تاريخ اليوم UTC`);
+  return null;
+}
+
+/** حساب تاريخ اليوم أو التاريخ اليدوي (TARGET_DATE) لبناء رابط الـ API */
 function getTodayDateParams(): {
   dateParam: string; // YYYYMMDD
   fromIso: string; // YYYY-MM-DDT00:00:00Z
   toIso: string; // next day
   dateStr: string; // YYYY-MM-DD
 } {
-  const now = new Date();
-  const year = now.getUTCFullYear();
-  const month = String(now.getUTCMonth() + 1).padStart(2, "0");
-  const day = String(now.getUTCDate()).padStart(2, "0");
+  const override = Deno.env.get("TARGET_DATE") || Deno.env.get("INPUT_DATE") ||
+    "";
+  const parsed = parseOverrideDate(override);
+
+  let year: number;
+  let month: string;
+  let day: string;
+
+  if (parsed) {
+    year = parsed.getUTCFullYear();
+    month = String(parsed.getUTCMonth() + 1).padStart(2, "0");
+    day = String(parsed.getUTCDate()).padStart(2, "0");
+    console.log(`📅 تم استخدام التاريخ اليدوي (TARGET_DATE): ${year}-${month}-${day}`);
+  } else {
+    const now = new Date();
+    year = now.getUTCFullYear();
+    month = String(now.getUTCMonth() + 1).padStart(2, "0");
+    day = String(now.getUTCDate()).padStart(2, "0");
+  }
+
   const dateStr = `${year}-${month}-${day}`;
   const dateParam = `${year}${month}${day}`;
 
-  // اليوم التالي لـ to
-  const tomorrow = new Date(now);
+  const start = new Date(Date.UTC(year, Number(month) - 1, Number(day)));
+  const tomorrow = new Date(start);
   tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
   const tYear = tomorrow.getUTCFullYear();
   const tMonth = String(tomorrow.getUTCMonth() + 1).padStart(2, "0");
@@ -1546,7 +1601,11 @@ async function main() {
   const apiUrl =
     `https://www.winwin.com/api/component_data/match_landing_section/82053?path=/matches&v=01&date=${dateParam}&from=${fromIso}&to=${toIso}`;
 
-  console.log(`📅 تاريخ اليوم (UTC): ${dateStr}`);
+  const targetEnv = Deno.env.get("TARGET_DATE") || "";
+  console.log(
+    `📅 التاريخ المستخدم (UTC): ${dateStr}` +
+      (targetEnv.trim() ? ` [يدوي: ${targetEnv.trim()}]` : " [تلقائي: اليوم]"),
+  );
   console.log(`🔗 رابط الـ API: ${apiUrl}`);
 
   let apiData: any[] = [];
@@ -1878,7 +1937,7 @@ async function main() {
 
         if (countryEn) {
           console.log(
-            `✅ تم العثور على الفريق "${item.teamEn}" في countries.json بنجاح! → ${countryEn}`,
+            `✅ تم العثور على الفريق "${item.teamEn}" في arcountries.json بنجاح! → ${countryEn}`,
           );
           const countryObj = { countryEn, countryAr };
           resolvedTeamCountries[item.teamEn] = countryObj;
@@ -1898,7 +1957,7 @@ async function main() {
         }
       } else {
         console.log(
-          `ℹ️ الفريق "${item.teamEn}" غير موجود في countries.json، سيتم إرساله للذكاء الاصطناعي.`,
+          `ℹ️ الفريق "${item.teamEn}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
         );
         teamsToFetchFromAI.push(item);
       }
@@ -1961,7 +2020,7 @@ async function main() {
           repoConfig,
         );
         console.log(
-          "🌍 تم تحديث ورفع ملف countries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
+          "🌍 تم تحديث ورفع ملف arcountries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
         );
       }
 
@@ -1991,7 +2050,7 @@ async function main() {
         let oldFailed: Record<string, any> = {};
         try {
           const oldRes = await fetch(
-            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/armissing_countries.json`,
+            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/missing_arcountries.json`,
           );
           if (oldRes.ok) {
             oldFailed = await oldRes.json() || {};
@@ -2016,7 +2075,7 @@ async function main() {
 
         const mergedFailed = { ...failedCountryTeams, ...cleanedOld };
         await uploadMissingDictToGitHub(
-          "armissing_countries.json",
+          "missing_arcountries.json",
           mergedFailed,
           GITHUB_TOKEN,
           repoConfig,
@@ -2024,7 +2083,7 @@ async function main() {
         console.log(
           `📋 تم رفع ${
             Object.keys(failedCountryTeams).length
-          } فريق قاري بدون دولة إلى armissing_countries.json`,
+          } فريق قاري بدون دولة إلى missing_arcountries.json`,
         );
       }
     }
