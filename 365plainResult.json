@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798135572254,
+  "timestamp": 1798135631631,
   "matches": [
     {
       "matchId": 4892090,
@@ -177,8 +177,8 @@
       "matchEn": "Kuwait v Fahaheel",
       "matchAr": "الكويت × الفحيحيل",
       "rawIsoTime": "2026-12-24T16:45:00+00:00",
-      "time": "2 - 0 (62')",
-      "rawMinute": 62,
+      "time": "2 - 0 (63')",
+      "rawMinute": 63,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -191,11 +191,11 @@
       "matchEn": "Raja Casablanca v Wydad",
       "matchAr": "الرجاء الرياضي × الوداد",
       "rawIsoTime": "2026-12-24T18:00:00+00:00",
-      "time": "18:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     }
   ]
 }
