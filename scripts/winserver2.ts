@@ -14,8 +14,17 @@ const blacklist = [
   "live ($/geo/r)",
 ];
 
-/** نموذج Groq المستخدم للترجمة واستخراج الدول */
-const GROQ_MODEL = "openai/gpt-oss-20b";
+/**
+ * نماذج Groq المتاحة حالياً (ديسمبر 2026)
+ * llama-3.3-70b-versatile و llama-3.1-8b-instant أُوقفا عن free/Developer منذ أغسطس 2026
+ * المتاح: openai/gpt-oss-120b | openai/gpt-oss-20b | qwen/qwen3.8-27b
+ */
+const GROQ_MODELS = [
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "qwen/qwen3.8-27b",
+];
+const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
 
 /** تحويل الأرقام العربية/الشرقية إلى أرقام إنجليزية */
 function convertArabicToEnglishDigits(str: string): string {
@@ -853,7 +862,7 @@ async function getTeamsDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/arteams_dict.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/teams_dict.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
@@ -889,7 +898,7 @@ async function getMissingDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/armissing_translations.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/missing_translations.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
@@ -909,11 +918,11 @@ async function getCountriesDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/arcountries.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/countries.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
-      console.log("🌍 تم جلب قاموس الدول (arcountries.json) بنجاح.");
+      console.log("🌍 تم جلب قاموس الدول (countries.json) بنجاح.");
 
       const normalizedDict: Record<string, any> = {};
       for (const key in data) {
@@ -925,7 +934,7 @@ async function getCountriesDict(
       return normalizedDict;
     }
   } catch (e) {
-    console.log("ℹ️ لم يتم العثور على ملف arcountries.json أو أنه فارغ.");
+    console.log("ℹ️ لم يتم العثور على ملف countries.json أو أنه فارغ.");
   }
   return {};
 }
@@ -962,7 +971,7 @@ async function uploadCountriesDictToGitHub(
       "User-Agent": "Mozilla/5.0",
     },
     body: JSON.stringify({
-      message: "🌍 تحديث وتوسيع قاموس الدول (arcountries.json)",
+      message: "🌍 تحديث وتوسيع قاموس الدول (countries.json)",
       content: base64Content,
       sha: sha || undefined,
     }),
@@ -975,7 +984,34 @@ async function uploadCountriesDictToGitHub(
   }
 }
 
-/** استدعاء عام لـ Groq يعيد كائن JSON */
+/** محاولة استخراج JSON من نص قد يحتوي markdown أو ضوضاء */
+function safeParseJsonObject(content: string): Record<string, any> {
+  if (!content) return {};
+  const cleaned = content
+    .replace(/```json\s*/gi, "")
+    .replace(/```\s*/g, "")
+    .trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    // ابحث عن أول كائن JSON متوازن تقريباً
+    const match = cleaned.match(/\{[\s\S]*\}/);
+    if (match) {
+      try {
+        return JSON.parse(match[0]);
+      } catch {
+        /* ignore */
+      }
+    }
+  }
+  return {};
+}
+
+/**
+ * استدعاء Groq مع:
+ * - تجربة عدة نماذج (إن فشل الأول)
+ * - json_object أولاً ثم بدونها
+ */
 async function callGroqJson(
   systemPrompt: string,
   userContent: string,
@@ -987,46 +1023,119 @@ async function callGroqJson(
     return {};
   }
 
-  const response = await fetch(
-    "https://api.groq.com/openai/v1/chat/completions",
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
+  // ابدأ بالنموذج المختار ثم الباقي
+  const preferred = Deno.env.get("GROQ_MODEL") || GROQ_MODEL;
+  const modelsToTry = [
+    preferred,
+    ...GROQ_MODELS.filter((m) => m !== preferred),
+  ];
+
+  const fallbackSystem =
+    systemPrompt +
+    "\n\nIMPORTANT: Reply with ONLY a valid JSON object. No markdown, no explanation, no code fences.";
+
+  const doRequest = async (
+    model: string,
+    forceJson: boolean,
+    sys: string,
+  ) => {
+    const body: Record<string, any> = {
+      model,
+      messages: [
+        { role: "system", content: sys },
+        { role: "user", content: userContent },
+      ],
+      temperature,
+    };
+    if (forceJson) {
+      body.response_format = { type: "json_object" };
+    }
+
+    const response = await fetch(
+      "https://api.groq.com/openai/v1/chat/completions",
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(body),
       },
-      body: JSON.stringify({
-        model: GROQ_MODEL,
-        messages: [
-          { role: "system", content: systemPrompt },
-          { role: "user", content: userContent },
-        ],
-        temperature,
-        response_format: { type: "json_object" },
-      }),
-    },
-  );
+    );
 
-  if (!response.ok) {
-    const errText = await response.text();
-    console.error(`❌ خطأ من Groq: ${response.status} - ${errText}`);
-    return {};
+    if (!response.ok) {
+      const errText = await response.text();
+      return {
+        ok: false as const,
+        status: response.status,
+        errText,
+        content: "",
+      };
+    }
+    const result = await response.json();
+    const content = result?.choices?.[0]?.message?.content || "";
+    return { ok: true as const, status: 200, errText: "", content };
+  };
+
+  for (const model of modelsToTry) {
+    // 1) JSON mode
+    let res = await doRequest(model, true, systemPrompt);
+    if (res.ok && res.content) {
+      const parsed = safeParseJsonObject(res.content);
+      if (Object.keys(parsed).length > 0) {
+        if (model !== preferred) {
+          console.log(`✅ نجح النموذج البديل: ${model}`);
+        }
+        return parsed;
+      }
+    } else if (!res.ok) {
+      const isModelDead =
+        res.status === 404 ||
+        /decommissioned|not found|model_not_found|does not exist/i.test(
+          res.errText,
+        );
+      console.warn(
+        `⚠️ Groq [${model}] JSON mode فشل (${res.status}): ${
+          res.errText.slice(0, 180)
+        }`,
+      );
+      if (isModelDead) continue; // جرّب النموذج التالي فوراً
+    }
+
+    // 2) بدون response_format
+    res = await doRequest(model, false, fallbackSystem);
+    if (res.ok && res.content) {
+      const parsed = safeParseJsonObject(res.content);
+      if (Object.keys(parsed).length > 0) {
+        if (model !== preferred) {
+          console.log(`✅ نجح النموذج البديل (بدون json mode): ${model}`);
+        }
+        return parsed;
+      }
+      console.warn(`⚠️ [${model}] رد بدون JSON قابل للتحليل.`);
+    } else if (!res.ok) {
+      console.warn(
+        `⚠️ Groq [${model}] فشل (${res.status}): ${res.errText.slice(0, 180)}`,
+      );
+    }
   }
 
-  const result = await response.json();
-  const content = result?.choices?.[0]?.message?.content || "{}";
-  try {
-    return JSON.parse(content);
-  } catch {
-    const match = content.match(/\{[\s\S]*\}/);
-    return match ? JSON.parse(match[0]) : {};
-  }
+  console.error("❌ فشلت كل نماذج Groq المتاحة.");
+  return {};
 }
 
-/** ترجمة دفعة من النصوص عبر Groq (الأساسي الوحيد) */
+/** هل النص عربي غالباً؟ */
+function isMostlyArabic(text: string): boolean {
+  const arabic = (text.match(/[\u0600-\u06FF]/g) || []).length;
+  const latin = (text.match(/[a-zA-Z]/g) || []).length;
+  return arabic > 0 && arabic >= latin;
+}
 
-
-/** ترجمة دفعة من النصوص (من العربية إلى الإنجليزية) عبر Groq */
+/**
+ * ترجمة دفعة عبر Groq
+ * الاتجاه الأساسي: العربية → الإنجليزية
+ * الناتج: { [originalKey]: { en, ar } }
+ */
 async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
@@ -1036,58 +1145,130 @@ async function translateBatchWithAI(
     return {};
   }
 
-  const systemPrompt =
-    `You are an expert football sports translator.
-The input is a JSON object where keys are Arabic football club names or tournament names.
-Your task: For each key, fill in:
-- "en": the official, standard English name of the club or tournament.
-- "ar": the clean standard Arabic sports name (keep it concise, remove club prefixes like "نادي" / "إف سي" / "سي إف", and always write "الإمارات" instead of "الإمارات العربية المتحدة").
+  const systemPrompt = `You are an expert football (soccer) translator specializing in Arabic ↔ English sports names.
 
-Rules:
-- Return ONLY a valid JSON object matching the exact input keys.
-- No markdown, no explanations, no extra text.`;
+TASK: For each input name, produce English and Arabic standard sports names.
 
-  console.log(`🤖 جاري الترجمة عبر Groq (${texts.length} عنصر)...`);
-  const parsed: Record<string, any> = {};
+DIRECTION (CRITICAL):
+- Input is often ARABIC (from WinWin). Translate Arabic → correct English sports name.
+- If input is already English, keep/fix it and provide the standard Arabic name.
+- Always fill BOTH "en" and "ar".
 
-  const batchSize = texts.length <= 40 ? texts.length : 30;
+RULES:
+1. Arabic must use standard Arabic only (no Persian پ/ڤ).
+2. UAE / United Arab Emirates → countryAr = "الإمارات" (never "الإمارات العربية المتحدة").
+3. Do NOT put FC/SC/CF/نادي/إف سي in Arabic club names. Exception: "St." → "سانت".
+4. Commentary style: CSKA → "سيسكا", FCSB → "ستيوا بوخاريست".
+5. League names: Serie A → ar "الممتاز", Serie B → "الدرجة 2", Primera/Liga 1 → "الممتاز"/"الدرجة 1".
+6. Output MUST be valid JSON only, shape:
+{"items":[{"id":0,"en":"English Name","ar":"الاسم العربي"},{"id":1,"en":"...","ar":"..."}]}
+Use the same id numbers given in the user list. No extra keys, no markdown.`;
+
+  console.log(`🤖 جاري الترجمة عبر Groq من العربية→الإنجليزية (${texts.length} عنصر)...`);
+  const finalMap: Record<string, any> = {};
+
+  const batchSize = 12; // أصغر = JSON أكثر استقراراً
   for (let i = 0; i < texts.length; i += batchSize) {
     const batch = texts.slice(i, i + batchSize);
-    const batchStructure: Record<string, any> = {};
-    batch.forEach((t) => {
-      batchStructure[t] = { en: "", ar: "" };
-    });
+    const numbered = batch.map((t, idx) => ({
+      id: idx,
+      text: t,
+      hint: isMostlyArabic(t) ? "ar_to_en" : "en_to_ar",
+    }));
 
     const userContent =
-      `Translate these Arabic football names to English and return ONLY valid JSON:\n${
-        JSON.stringify(batchStructure)
-      }`;
+      `Translate this list. Return JSON with "items" array matching each id.\n` +
+      JSON.stringify({ list: numbered }, null, 2);
 
     const result = await callGroqJson(systemPrompt, userContent, 0.0);
-    Object.assign(parsed, result);
-  }
 
-  for (const key in parsed) {
-    if (parsed[key] && parsed[key].ar) {
-      const arClean = cleanUnicodeTags(parsed[key].ar)
+    // أشكال محتملة للرد
+    let items: any[] = [];
+    if (Array.isArray(result.items)) {
+      items = result.items;
+    } else if (Array.isArray(result.translations)) {
+      items = result.translations;
+    } else if (Array.isArray(result)) {
+      items = result;
+    } else {
+      // ربما أرجع خريطة id -> {en,ar} أو النص الأصلي كمفتاح
+      for (const k of Object.keys(result)) {
+        const v = result[k];
+        if (v && typeof v === "object" && (v.en || v.ar)) {
+          const idNum = parseInt(k, 10);
+          if (!isNaN(idNum) && batch[idNum] !== undefined) {
+            items.push({ id: idNum, en: v.en, ar: v.ar });
+          } else {
+            // مفتاح = النص الأصلي
+            const src = batch.find((b) => b === k) || k;
+            finalMap[src] = {
+              en: cleanUnicodeTags(String(v.en || "")).trim(),
+              ar: cleanArabicClubPrefixes(
+                cleanUnicodeTags(String(v.ar || ""))
+                  .replace(/پ/g, "ب")
+                  .replace(/ڤ/g, "ف")
+                  .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
+                  .replace(/\s+/g, " ")
+                  .trim(),
+              ),
+            };
+          }
+        }
+      }
+    }
+
+    for (const item of items) {
+      const id = typeof item.id === "number" ? item.id : parseInt(item.id, 10);
+      const src = !isNaN(id) && batch[id] !== undefined
+        ? batch[id]
+        : (item.text || item.src || item.original || "");
+      if (!src) continue;
+
+      let en = cleanUnicodeTags(String(item.en || item.english || "")).trim();
+      let ar = cleanUnicodeTags(String(item.ar || item.arabic || "")).trim()
         .replace(/پ/g, "ب")
         .replace(/ڤ/g, "ف")
         .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
         .replace(/\s+/g, " ")
         .trim();
-      parsed[key].ar = cleanArabicClubPrefixes(arClean);
+      ar = cleanArabicClubPrefixes(ar);
+
+      // إن فشل أحد الحقلين: احتفظ بالأصل في الاتجاه المناسب
+      if (!en && isMostlyArabic(src)) {
+        // لم تُترجم — اترك en فارغاً مؤقتاً
+        en = "";
+      } else if (!en) {
+        en = src;
+      }
+      if (!ar && isMostlyArabic(src)) {
+        ar = cleanArabicClubPrefixes(src);
+      }
+
+      if (en || ar) {
+        finalMap[src] = { en: en || src, ar: ar || en || src };
+      }
     }
-    if (parsed[key] && parsed[key].en) {
-      parsed[key].en = cleanUnicodeTags(String(parsed[key].en)).trim();
+
+    // ضمان وجود مفتاح لكل عنصر في الدفعة حتى لو فشل الـ AI جزئياً
+    for (const t of batch) {
+      if (!finalMap[t]) {
+        if (isMostlyArabic(t)) {
+          finalMap[t] = { en: t, ar: cleanArabicClubPrefixes(t) };
+        } else {
+          finalMap[t] = { en: t, ar: t };
+        }
+      }
     }
   }
 
-  console.log("✅ تمت الترجمة عبر Groq.");
-  return parsed;
+  const okCount = Object.values(finalMap).filter(
+    (v: any) => v && v.en && v.ar && v.en !== v.ar,
+  ).length;
+  console.log(
+    `✅ تمت الترجمة عبر Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات مفيدة تقريباً: ${okCount}`,
+  );
+  return finalMap;
 }
-
-
-
 
 /**
  * استخراج دول الأندية عبر Groq مع الحماية من إرجاع القارات
@@ -1357,8 +1538,8 @@ async function main() {
   const KEY_NAME = "matches";
   const ENCRYPTED_FILE_PATH = "matches2.json";
   const PLAIN_FILE_PATH = "matches_plain.json";
-  const MISSING_FILE_PATH = "armissing_translations.json";
-  const COUNTRIES_FILE_PATH = "arcountries.json";
+  const MISSING_FILE_PATH = "missing_translations.json";
+  const COUNTRIES_FILE_PATH = "countries.json";
 
   // ===== جلب البيانات من WinWin API بتوقيت اليوم الديناميكي =====
   const { dateParam, fromIso, toIso, dateStr } = getTodayDateParams();
@@ -1697,7 +1878,7 @@ async function main() {
 
         if (countryEn) {
           console.log(
-            `✅ تم العثور على الفريق "${item.teamEn}" في arcountries.json بنجاح! → ${countryEn}`,
+            `✅ تم العثور على الفريق "${item.teamEn}" في countries.json بنجاح! → ${countryEn}`,
           );
           const countryObj = { countryEn, countryAr };
           resolvedTeamCountries[item.teamEn] = countryObj;
@@ -1717,7 +1898,7 @@ async function main() {
         }
       } else {
         console.log(
-          `ℹ️ الفريق "${item.teamEn}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
+          `ℹ️ الفريق "${item.teamEn}" غير موجود في countries.json، سيتم إرساله للذكاء الاصطناعي.`,
         );
         teamsToFetchFromAI.push(item);
       }
@@ -1780,7 +1961,7 @@ async function main() {
           repoConfig,
         );
         console.log(
-          "🌍 تم تحديث ورفع ملف arcountries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
+          "🌍 تم تحديث ورفع ملف countries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
         );
       }
 
@@ -1810,7 +1991,7 @@ async function main() {
         let oldFailed: Record<string, any> = {};
         try {
           const oldRes = await fetch(
-            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/armissing_countries.json`,
+            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/missing_countries.json`,
           );
           if (oldRes.ok) {
             oldFailed = await oldRes.json() || {};
@@ -1835,7 +2016,7 @@ async function main() {
 
         const mergedFailed = { ...failedCountryTeams, ...cleanedOld };
         await uploadMissingDictToGitHub(
-          "armissing_countries.json",
+          "missing_countries.json",
           mergedFailed,
           GITHUB_TOKEN,
           repoConfig,
@@ -1843,7 +2024,7 @@ async function main() {
         console.log(
           `📋 تم رفع ${
             Object.keys(failedCountryTeams).length
-          } فريق قاري بدون دولة إلى armissing_countries.json`,
+          } فريق قاري بدون دولة إلى missing_countries.json`,
         );
       }
     }
