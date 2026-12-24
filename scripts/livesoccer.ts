@@ -37,6 +37,39 @@ const ALLOWED_TOURNAMENTS = [
   "botola pro",
 ];
 
+const NOISE_CHANNELS = new Set([
+  "apple tv",
+  "peacock",
+  "paramount+",
+  "espn+",
+  "bein sports",
+  "nbc",
+  "cbs sports network",
+  "fox soccer plus",
+  "espn deportes",
+  "fox sports 2",
+  "bein sports en español",
+  "fubotv",
+  "usa network",
+  "dazn usa",
+  "nbcsn",
+  "telemundo",
+  "universo",
+  "fox deportes",
+  "cbs sports golazo",
+  "city+",
+  "dctv",
+  "fandango",
+  "fox one",
+  "si tv",
+  "triller tv+",
+  "unbeaten",
+  "vix",
+  "yahoo sports usa",
+  "all channels",
+  "channels",
+]);
+
 const HEADERS = {
   "User-Agent":
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -185,6 +218,24 @@ function parseSchedule(
   return results;
 }
 
+function sliceBroadcastSection(html: string): string {
+  const tableMatch = html.match(
+    /<table[^>]*(?:id|class)=["'][^"']*channel[^"']*["'][^>]*>[\s\S]*?<\/table>/i,
+  );
+  if (tableMatch) return tableMatch[0];
+
+  const startIdx = html.search(
+    /all\s+channels|tv\s+listings|broadcast\s+channels/i,
+  );
+  const endIdx = html.search(
+    /<footer|id=["']footer["']|class=["'][^"']*footer/i,
+  );
+  if (startIdx >= 0) {
+    return html.slice(startIdx, endIdx > startIdx ? endIdx : undefined);
+  }
+  return html;
+}
+
 function extractChannelsFromJsonLd(html: string): string[] {
   const channels: string[] = [];
   const scriptRegex =
@@ -217,14 +268,15 @@ function extractChannelsFromJsonLd(html: string): string[] {
 }
 
 function extractChannelsFallbackHtml(html: string): string[] {
+  const section = sliceBroadcastSection(html);
   const channels: string[] = [];
-  for (const match of html.matchAll(
+  for (const match of section.matchAll(
     /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
   )) {
     const name = decodeHtmlEntities(match[1].replace(/<[^>]+>/g, ""));
-    if (name && name.length <= 80) {
-      channels.push(name);
-    }
+    if (!name || name.length > 80) continue;
+    if (NOISE_CHANNELS.has(name.toLowerCase())) continue;
+    channels.push(name);
   }
   return channels;
 }
@@ -234,7 +286,6 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
     .map((c) => decodeHtmlEntities(c))
     .filter(Boolean);
 
-  // Use the last "All Channels" marker so header/sidebar menus before it are dropped.
   let markerIndex = -1;
   for (let i = 0; i < decoded.length; i++) {
     if (/^all channels$/i.test(decoded[i])) {
@@ -249,9 +300,9 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
 
   for (const ch of sliced) {
     if (ch.includes("…") || /\.\.\.$/.test(ch)) continue;
-    if (/^(channels|all channels|country|tv|live stream)$/i.test(ch)) continue;
-
     const key = ch.toLowerCase();
+    if (NOISE_CHANNELS.has(key)) continue;
+    if (/^(channels|all channels|country|tv|live stream)$/i.test(ch)) continue;
     if (seen.has(key)) continue;
     seen.add(key);
     result.push(ch);
