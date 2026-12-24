@@ -1,12 +1,13 @@
 {
-  "timestamp": 1798098169068,
+  "timestamp": 1798113611822,
   "matches": [
     {
       "matchId": 4892090,
+      "competitionId": "565",
       "tournamentEn": "🇯🇴 Jordanian Pro League",
       "tournamentAr": "🇯🇴 الدوري الأردني للمحترفين",
-      "matchEn": "Al Jazeera v Arabi Irbid",
-      "matchAr": "الجزيرة × العربي إربد",
+      "matchEn": "Al Jazeera v Al Arabi",
+      "matchAr": "الجزيرة × العربي",
       "rawIsoTime": "2026-12-24T12:00:00+00:00",
       "time": "12:00",
       "rawMinute": 1,
@@ -16,8 +17,9 @@
     },
     {
       "matchId": 4866885,
-      "tournamentEn": "🏁 Emirati Pro League",
-      "tournamentAr": "🏁 الدوري الإماراتي للمحترفين",
+      "competitionId": "549",
+      "tournamentEn": "🇦🇪 Emirati Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Al Nasr v Khor Fakkan",
       "matchAr": "النصر × خورفكان",
       "rawIsoTime": "2026-12-24T12:50:00+00:00",
@@ -29,10 +31,11 @@
     },
     {
       "matchId": 4800282,
+      "competitionId": "554",
       "tournamentEn": "🇹🇳 Tunisian League",
       "tournamentAr": "🇹🇳 الدوري التونسي",
-      "matchEn": "Olympique Béja v Sportif Sfaxien",
-      "matchAr": "الأولمبي الباجي × الصفاقسي الرياضي",
+      "matchEn": "Olympique Béja v CS Sfaxien",
+      "matchAr": "الأولمبي الباجي × النادي الصفاقسي",
       "rawIsoTime": "2026-12-24T13:00:00+00:00",
       "time": "13:00",
       "rawMinute": 1,
@@ -42,6 +45,7 @@
     },
     {
       "matchId": 4806908,
+      "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
       "tournamentAr": "🇮🇶 الدوري العراقي",
       "matchEn": "Al Kahrabaa v Al Mosoul",
@@ -55,6 +59,7 @@
     },
     {
       "matchId": 4923350,
+      "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
       "tournamentAr": "🇱🇾 الدوري الليبي",
       "matchEn": "Darnes v Al Akhdar",
@@ -68,6 +73,7 @@
     },
     {
       "matchId": 4923351,
+      "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
       "tournamentAr": "🇱🇾 الدوري الليبي",
       "matchEn": "Al Taawun v Military Union",
@@ -81,6 +87,7 @@
     },
     {
       "matchId": 4919215,
+      "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
       "tournamentAr": "🇱🇾 الدوري الليبي",
       "matchEn": "Al Ahli Tripoli v Al Madina",
@@ -94,8 +101,9 @@
     },
     {
       "matchId": 4919275,
-      "tournamentEn": "🏆 Kuwaiti Emir Cup - Semi Finals",
-      "tournamentAr": "🏆 كأس أمير الكويت - نصف النهائي",
+      "competitionId": "6344",
+      "tournamentEn": "🏆 Kuwaiti Emir Cup",
+      "tournamentAr": "🏆 كأس أمير الكويت",
       "matchEn": "Khaitan v Tadamon",
       "matchAr": "خيطان × التضامن",
       "rawIsoTime": "2026-12-24T14:25:00+00:00",
@@ -107,6 +115,7 @@
     },
     {
       "matchId": 4806911,
+      "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
       "tournamentAr": "🇮🇶 الدوري العراقي",
       "matchEn": "Karbalaa v Diyala",
@@ -120,6 +129,7 @@
     },
     {
       "matchId": 4806913,
+      "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
       "tournamentAr": "🇮🇶 الدوري العراقي",
       "matchEn": "Al Talaba v Erbil",
@@ -133,8 +143,9 @@
     },
     {
       "matchId": 4866881,
-      "tournamentEn": "🏁 Emirati Pro League",
-      "tournamentAr": "🏁 الدوري الإماراتي للمحترفين",
+      "competitionId": "549",
+      "tournamentEn": "🇦🇪 Emirati Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Sharjah v Al Ain",
       "matchAr": "الشارقة × العين",
       "rawIsoTime": "2026-12-24T15:35:00+00:00",
@@ -146,6 +157,7 @@
     },
     {
       "matchId": 4923352,
+      "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
       "tournamentAr": "🇱🇾 الدوري الليبي",
       "matchEn": "Tahaddy Benghazi v Al Butnan",
@@ -159,8 +171,9 @@
     },
     {
       "matchId": 4919274,
-      "tournamentEn": "🏆 Kuwaiti Emir Cup - Semi Finals",
-      "tournamentAr": "🏆 كأس أمير الكويت - نصف النهائي",
+      "competitionId": "6344",
+      "tournamentEn": "🏆 Kuwaiti Emir Cup",
+      "tournamentAr": "🏆 كأس أمير الكويت",
       "matchEn": "Kuwait v Fahaheel",
       "matchAr": "الكويت × الفحيحيل",
       "rawIsoTime": "2026-12-24T16:45:00+00:00",
@@ -172,10 +185,11 @@
     },
     {
       "matchId": 4922878,
+      "competitionId": "557",
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
       "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "Raja Athletic de Casablanca v Wydad Athletic",
-      "matchAr": "الرجاء الرياضي البيضاوي × الوداد الرياضي",
+      "matchEn": "Raja Casablanca v Wydad",
+      "matchAr": "الرجاء الرياضي × الوداد",
       "rawIsoTime": "2026-12-24T18:00:00+00:00",
       "time": "18:00",
       "rawMinute": 1,
