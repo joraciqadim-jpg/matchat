@@ -1,5 +1,3 @@
-import { parse } from "npm:node-html-parser@6";
-
 interface ScheduleMatch {
   tournament: string;
   matchId: string;
@@ -21,8 +19,12 @@ const OUTPUT_FILE = "livesoccertv_test.json";
 // معطّل للتجربة: السماح بكل البطولات
 const ALLOW_ALL_TOURNAMENTS = true;
 
-// معطّل للتجربة: فعّله بـ FILTER_BY_DATE=true إذا أردت حصر اليوم فقط
-const FILTER_BY_DATE = (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
+// معطّل للتجربة: فعّله بـ FILTER_BY_DATE=true لحصر مباريات التاريخ المستهدف فقط
+const FILTER_BY_DATE =
+  (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
+
+// حد أقصى لعدد المباريات التي يدخل لرابطها في التجربة (0 = بدون حد)
+const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
 
 const ALLOWED_TOURNAMENTS = [
   "premier league",
@@ -102,61 +104,88 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
   throw new Error(`Failed after ${retries} retries: ${url}`);
 }
 
+function logScheduleDiagnostics(html: string): void {
+  const koMatches = [...html.matchAll(/data-ko="([^"]+)"/g)];
+  const tables = [...html.matchAll(/<table[^>]*class="([^"]*)"[^>]*>/gi)];
+  console.log(
+    "📊 tables:",
+    tables.map((t) => t[1]).slice(0, 12),
+  );
+  console.log(
+    "📊 data-ko count:",
+    koMatches.length,
+    koMatches.slice(0, 5).map((m) => m[1]),
+  );
+}
+
 function parseSchedule(
   html: string,
   targetDate: string,
   filterByDate: boolean,
 ): ScheduleMatch[] {
-  const root = parse(html);
   const results: ScheduleMatch[] = [];
   const seenDates = new Set<string>();
+
+  const tokenRegex =
+    /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>|<tr[^>]*data-ko="[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
 
   let currentTournament = "";
   let currentAllowed = true;
 
-  for (const row of root.querySelectorAll("table.schedules tr")) {
-    if (row.classList.contains("sortable_comp")) {
-      currentTournament =
-        row.querySelector(".r_complink")?.text.replace(/\s+/g, " ").trim() ||
-        "";
+  for (const m of html.matchAll(tokenRegex)) {
+    const rowHtml = m[0];
+
+    if (/sortable_comp/i.test(rowHtml)) {
+      const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
+        rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
+      currentTournament = (compMatch?.[1] || "").replace(/\s+/g, " ").trim();
       currentAllowed = isAllowedTournament(currentTournament);
       continue;
     }
 
     if (!currentAllowed) continue;
 
-    const koAttr = row.getAttribute("data-ko") || "";
-    const dvAttr = row.querySelector("span.ts")?.getAttribute("dv") || "";
+    const koAttr = rowHtml.match(/data-ko="([^"]*)"/i)?.[1] || "";
+    const dvAttr = rowHtml.match(/class="ts"[^>]*dv="([^"]*)"/i)?.[1] || "";
     const matchDate = extractKoDateYmd(koAttr, dvAttr);
     if (matchDate) seenDates.add(matchDate);
 
     if (filterByDate && matchDate !== targetDate) continue;
 
-    const linkEl = row.querySelector("td.matchcol a[href*='/match/']");
-    if (!linkEl) continue;
+    const linkMatch = rowHtml.match(
+      /<a[^>]*href="([^"]*\/match\/[^"]*)"[^>]*>([\s\S]*?)<\/a>/i,
+    );
+    if (!linkMatch) continue;
 
-    const href = linkEl.getAttribute("href") || "";
+    const href = linkMatch[1].trim();
     const url = href.startsWith("http")
       ? href
       : `https://www.livesoccertv.com${href}`;
 
-    const time = row.querySelector("span.ts")?.text.trim() ||
+    const matchName = linkMatch[2]
+      .replace(/<[^>]+>/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    const time = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
       koAttr.slice(11, 16) ||
       "";
 
     results.push({
       tournament: currentTournament,
-      matchId: row.getAttribute("id") || "",
+      matchId: rowHtml.match(/<tr[^>]*id="([^"]*)"/i)?.[1] || "",
       koUtc: koAttr,
       time,
-      match: linkEl.text.replace(/\s+/g, " ").trim(),
+      match: matchName,
       url,
-      team1Id: row.getAttribute("data-t1") || "",
-      team2Id: row.getAttribute("data-t2") || "",
+      team1Id: rowHtml.match(/data-t1="([^"]*)"/i)?.[1] || "",
+      team2Id: rowHtml.match(/data-t2="([^"]*)"/i)?.[1] || "",
     });
   }
 
-  console.log("🗓️ التواريخ الظاهرة في الجدول:", Array.from(seenDates).slice(0, 8));
+  console.log(
+    "🗓️ التواريخ الظاهرة في الجدول:",
+    Array.from(seenDates).slice(0, 8),
+  );
   return results;
 }
 
@@ -193,12 +222,11 @@ function extractChannelsFromJsonLd(html: string): string[] {
 }
 
 function extractChannelsFallbackHtml(html: string): string[] {
-  const root = parse(html);
   const channels = new Set<string>();
-  for (const el of root.querySelectorAll(
-    "#channels_table td:first-child, table.channels tr td:first-child, .mchannels a",
+  for (const match of html.matchAll(
+    /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
   )) {
-    const name = el.text.replace(/\s+/g, " ").trim();
+    const name = match[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
     if (name && name.length <= 80 && !/^(channel|country|tv)$/i.test(name)) {
       channels.add(name);
     }
@@ -215,13 +243,21 @@ async function fetchMatchChannels(url: string): Promise<string[]> {
 
 async function main() {
   const targetDate = getTargetDateYmd();
-  console.log(`📅 التاريخ المستهدف (UTC): ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE}`);
+  console.log(
+    `📅 التاريخ المستهدف (UTC): ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+  );
 
   const scheduleHtml = await fetchHtml(SCHEDULE_URL);
   console.log(`📄 طول HTML المجلوب: ${scheduleHtml.length}`);
+  logScheduleDiagnostics(scheduleHtml);
 
-  const matches = parseSchedule(scheduleHtml, targetDate, FILTER_BY_DATE);
-  console.log(`🎯 عدد المباريات للتجربة: ${matches.length}`);
+  let matches = parseSchedule(scheduleHtml, targetDate, FILTER_BY_DATE);
+  console.log(`🎯 إجمالي المباريات المستخرجة: ${matches.length}`);
+
+  if (MAX_MATCHES > 0 && matches.length > MAX_MATCHES) {
+    matches = matches.slice(0, MAX_MATCHES);
+    console.log(`✂️ تم الاكتفاء بأول ${matches.length} مباريات للتجربة.`);
+  }
 
   const concurrency = 3;
   const delayMs = 700;
@@ -234,9 +270,12 @@ async function main() {
         try {
           await sleep(delayMs);
           const channels = await fetchMatchChannels(m.url);
+          console.log(`📺 ${m.match}: ${channels.length} قناة`);
           return { ...m, channels };
         } catch (err: any) {
-          console.warn(`⚠️ فشل (${m.matchId}) ${m.match}: ${err?.message || err}`);
+          console.warn(
+            `⚠️ فشل (${m.matchId}) ${m.match}: ${err?.message || err}`,
+          );
           return { ...m, channels: [] };
         }
       }),
