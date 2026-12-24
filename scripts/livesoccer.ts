@@ -15,15 +15,12 @@ interface MatchResult extends ScheduleMatch {
 
 const SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
 const OUTPUT_FILE = "livesoccertv_test.json";
+const REPO_OWNER = "joraciqadim-jpg";
+const REPO_NAME = "matchat";
 
-// معطّل للتجربة: السماح بكل البطولات
 const ALLOW_ALL_TOURNAMENTS = true;
-
-// معطّل للتجربة: فعّله بـ FILTER_BY_DATE=true لحصر مباريات التاريخ المستهدف فقط
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
-
-// حد أقصى لعدد المباريات التي يدخل لرابطها في التجربة (0 = بدون حد)
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
 
 const ALLOWED_TOURNAMENTS = [
@@ -76,14 +73,13 @@ function getTargetDateYmd(overrideDate?: string): string {
     return `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
   }
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
-  return new Date().toISOString().slice(0, 10); // UTC
+  return new Date().toISOString().slice(0, 10);
 }
 
 function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
   const ko = (koAttr || "").trim();
   const m = ko.match(/^(\d{4}-\d{2}-\d{2})/);
   if (m) return m[1];
-
   const dv = Number(dvAttr);
   if (Number.isFinite(dv) && dv > 0) {
     return new Date(dv).toISOString().slice(0, 10);
@@ -107,10 +103,7 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
 function logScheduleDiagnostics(html: string): void {
   const koMatches = [...html.matchAll(/data-ko="([^"]+)"/g)];
   const tables = [...html.matchAll(/<table[^>]*class="([^"]*)"[^>]*>/gi)];
-  console.log(
-    "📊 tables:",
-    tables.map((t) => t[1]).slice(0, 12),
-  );
+  console.log("📊 tables:", tables.map((t) => t[1]).slice(0, 12));
   console.log(
     "📊 data-ko count:",
     koMatches.length,
@@ -125,7 +118,6 @@ function parseSchedule(
 ): ScheduleMatch[] {
   const results: ScheduleMatch[] = [];
   const seenDates = new Set<string>();
-
   const tokenRegex =
     /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>|<tr[^>]*data-ko="[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
 
@@ -134,7 +126,6 @@ function parseSchedule(
 
   for (const m of html.matchAll(tokenRegex)) {
     const rowHtml = m[0];
-
     if (/sortable_comp/i.test(rowHtml)) {
       const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
         rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
@@ -142,14 +133,12 @@ function parseSchedule(
       currentAllowed = isAllowedTournament(currentTournament);
       continue;
     }
-
     if (!currentAllowed) continue;
 
     const koAttr = rowHtml.match(/data-ko="([^"]*)"/i)?.[1] || "";
     const dvAttr = rowHtml.match(/class="ts"[^>]*dv="([^"]*)"/i)?.[1] || "";
     const matchDate = extractKoDateYmd(koAttr, dvAttr);
     if (matchDate) seenDates.add(matchDate);
-
     if (filterByDate && matchDate !== targetDate) continue;
 
     const linkMatch = rowHtml.match(
@@ -161,10 +150,7 @@ function parseSchedule(
     const url = href.startsWith("http")
       ? href
       : `https://www.livesoccertv.com${href}`;
-
-    const matchName = linkMatch[2]
-      .replace(/<[^>]+>/g, "")
-      .replace(/\s+/g, " ")
+    const matchName = linkMatch[2].replace(/<[^>]+>/g, "").replace(/\s+/g, " ")
       .trim();
     const time = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
       koAttr.slice(11, 16) ||
@@ -182,10 +168,7 @@ function parseSchedule(
     });
   }
 
-  console.log(
-    "🗓️ التواريخ الظاهرة في الجدول:",
-    Array.from(seenDates).slice(0, 8),
-  );
+  console.log("🗓️ التواريخ الظاهرة في الجدول:", Array.from(seenDates).slice(0, 8));
   return results;
 }
 
@@ -217,7 +200,6 @@ function extractChannelsFromJsonLd(html: string): string[] {
       }
     }
   }
-
   return Array.from(channels);
 }
 
@@ -237,26 +219,69 @@ function extractChannelsFallbackHtml(html: string): string[] {
 async function fetchMatchChannels(url: string): Promise<string[]> {
   const html = await fetchHtml(url);
   const jsonLdChannels = extractChannelsFromJsonLd(html);
-  if (jsonLdChannels.length > 0) return jsonLdChannels;
-  return extractChannelsFallbackHtml(html);
+  return jsonLdChannels.length > 0
+    ? jsonLdChannels
+    : extractChannelsFallbackHtml(html);
+}
+
+async function uploadJsonToGitHubMain(
+  filePath: string,
+  jsonContent: string,
+  token: string,
+) {
+  const url =
+    `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${filePath}`;
+  let sha = "";
+  try {
+    const getRes = await fetch(url, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "User-Agent": "Mozilla/5.0",
+      },
+    });
+    if (getRes.ok) {
+      const oldData = await getRes.json();
+      sha = oldData.sha || "";
+    }
+  } catch (_) {}
+
+  const base64Content = btoa(unescape(encodeURIComponent(jsonContent)));
+  const putRes = await fetch(url, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0",
+    },
+    body: JSON.stringify({
+      message: `test: update ${filePath} from LiveSoccerTV`,
+      content: base64Content,
+      sha: sha || undefined,
+    }),
+  });
+
+  if (putRes.ok) {
+    console.log(`🚀 تم رفع ${filePath} إلى main بنجاح.`);
+  } else {
+    console.error(`❌ فشل رفع ${filePath}:`, await putRes.text());
+  }
 }
 
 async function main() {
   const targetDate = getTargetDateYmd();
   console.log(
-    `📅 التاريخ المستهدف (UTC): ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `📅 UTC: ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
 
   const scheduleHtml = await fetchHtml(SCHEDULE_URL);
-  console.log(`📄 طول HTML المجلوب: ${scheduleHtml.length}`);
+  console.log(`📄 HTML length: ${scheduleHtml.length}`);
   logScheduleDiagnostics(scheduleHtml);
 
   let matches = parseSchedule(scheduleHtml, targetDate, FILTER_BY_DATE);
-  console.log(`🎯 إجمالي المباريات المستخرجة: ${matches.length}`);
+  console.log(`🎯 Matches found: ${matches.length}`);
 
   if (MAX_MATCHES > 0 && matches.length > MAX_MATCHES) {
     matches = matches.slice(0, MAX_MATCHES);
-    console.log(`✂️ تم الاكتفاء بأول ${matches.length} مباريات للتجربة.`);
   }
 
   const concurrency = 3;
@@ -270,12 +295,10 @@ async function main() {
         try {
           await sleep(delayMs);
           const channels = await fetchMatchChannels(m.url);
-          console.log(`📺 ${m.match}: ${channels.length} قناة`);
+          console.log(`📺 ${m.match}: ${channels.length}`);
           return { ...m, channels };
         } catch (err: any) {
-          console.warn(
-            `⚠️ فشل (${m.matchId}) ${m.match}: ${err?.message || err}`,
-          );
+          console.warn(`⚠️ ${m.match}: ${err?.message || err}`);
           return { ...m, channels: [] };
         }
       }),
@@ -283,21 +306,30 @@ async function main() {
     results.push(...batchRes);
   }
 
-  await Deno.writeTextFile(
-    OUTPUT_FILE,
-    JSON.stringify(
-      {
-        dateUtc: targetDate,
-        filterByDate: FILTER_BY_DATE,
-        totalMatches: results.length,
-        matches: results,
-      },
-      null,
-      2,
-    ),
+  const outputJson = JSON.stringify(
+    {
+      dateUtc: targetDate,
+      filterByDate: FILTER_BY_DATE,
+      totalMatches: results.length,
+      matches: results,
+    },
+    null,
+    2,
   );
 
-  console.log(`✅ تم حفظ ${results.length} مباراة في ${OUTPUT_FILE}`);
+  await Deno.writeTextFile(OUTPUT_FILE, outputJson);
+  console.log(`✅ Saved locally: ${OUTPUT_FILE} (${results.length})`);
+
+  const ghToken = Deno.env.get("GITHUB_TOKEN") ||
+    Deno.env.get("GH_TOKEN") ||
+    Deno.env.get("GH_PAT") ||
+    "";
+
+  if (ghToken) {
+    await uploadJsonToGitHubMain(OUTPUT_FILE, outputJson, ghToken);
+  } else {
+    console.warn("⚠️ GITHUB_TOKEN missing; skipped main upload.");
+  }
 }
 
 if (import.meta.main) {
