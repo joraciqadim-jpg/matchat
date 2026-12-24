@@ -916,7 +916,7 @@ async function getMissingDict(
   return {};
 }
 
-/** جلب قاموس الدول والبحث بالمفتاح فقط */
+/** جلب قاموس الدول والبحث بالـ id فقط */
 async function getCountriesDict(
   owner: string,
   repo: string,
@@ -928,15 +928,7 @@ async function getCountriesDict(
     if (res.ok) {
       const data = await res.json();
       console.log("🌍 تم جلب قاموس الدول (arcountries.json) بنجاح.");
-
-      const normalizedDict: Record<string, any> = {};
-      for (const key in data) {
-        const cleanK = cleanKeyForDict(key);
-        if (cleanK) {
-          normalizedDict[cleanK] = data[key];
-        }
-      }
-      return normalizedDict;
+      return data || {};
     }
   } catch (e) {
     console.log("ℹ️ لم يتم العثور على ملف arcountries.json أو أنه فارغ.");
@@ -1308,10 +1300,11 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
 }
 
 /**
- * استخراج دول الأندية عبر Groq مع الحماية من إرجاع القارات
+ * استخراج دول الأندية عبر Groq مع الحماية من إرجاع القارات (المفتاح = id)
  */
 async function fetchTeamCountriesWithAI(
   clubMatches: {
+    teamId?: string;
     teamEn: string;
     teamAr: string;
     tournament: string;
@@ -1323,17 +1316,26 @@ async function fetchTeamCountriesWithAI(
 
   const uniqueTeamsMap = new Map<
     string,
-    { teamEn: string; teamAr: string; tournament: string; countryHint?: string }
+    {
+      teamId: string;
+      teamEn: string;
+      teamAr: string;
+      tournament: string;
+      countryHint?: string;
+    }
   >();
   for (const item of clubMatches) {
-    if (!uniqueTeamsMap.has(item.teamEn)) {
-      uniqueTeamsMap.set(item.teamEn, item);
+    const idKey = (item.teamId || "").trim();
+    if (!idKey) continue;
+    if (!uniqueTeamsMap.has(idKey)) {
+      uniqueTeamsMap.set(idKey, { ...item, teamId: idKey });
     }
   }
   const uniqueTeams = Array.from(uniqueTeamsMap.values());
+  if (uniqueTeams.length === 0) return {};
 
   const systemPrompt =
-    "You are a specialized sports database assistant. Extract correct team countries into valid JSON format. Never return continent or region names.";
+    "You are a specialized sports database assistant. Extract correct team countries into valid JSON format keyed by each team's exact id. Never return continent or region names.";
 
   const cleanedResult: Record<
     string,
@@ -1360,7 +1362,7 @@ async function fetchTeamCountriesWithAI(
     if (i > 0) await sleep(1500);
     const chunk = uniqueTeams.slice(i, i + batchSize);
     const prompt = `You are a professional football database expert.
-Given the following list of teams with their English name, Arabic name, tournament context, and country hint, identify the correct home country for each team in both English and standard Arabic.
+Given the following list of teams with their id, English name, Arabic name, tournament context, and country hint, identify the correct home country for each team in both English and standard Arabic.
 
 CRITICAL RULES (MUST FOLLOW STRICTLY):
 1. COUNTRY ONLY — NEVER CONTINENTS OR REGIONS: You MUST return a specific sovereign country name only (e.g., "Egypt", "Libya", "Ethiopia", "Tanzania", "Rwanda"). 
@@ -1370,7 +1372,7 @@ CRITICAL RULES (MUST FOLLOW STRICTLY):
    Examples: "ZED" / "زد" → Egypt, "Azam" / "عزام" → Tanzania, "APR" → Rwanda, "Zamalek" → Egypt, "Welwalo Adigrat" → Ethiopia, "Al-Ahli Tripoli" → Libya.
 3. Ignore countryHint if it is a continent or region name. Always prefer the real home country of the club.
 4. UAE RULE: For UAE / United Arab Emirates, ALWAYS use "الإمارات" as countryAr (NEVER "الإمارات العربية المتحدة").
-5. OUTPUT FORMAT: Return ONLY a valid JSON object. Each key must be the exact "teamEn" value, mapped to { "countryEn": "...", "countryAr": "..." }.
+5. OUTPUT FORMAT: Return ONLY a valid JSON object. Each key MUST be the exact "teamId" string value, mapped to { "countryEn": "...", "countryAr": "..." }.
 
 Teams Input:
 ${JSON.stringify(chunk, null, 2)}
@@ -1378,13 +1380,15 @@ ${JSON.stringify(chunk, null, 2)}
 
     try {
       const parsed = await callGroqJson(systemPrompt, prompt, 0.2);
-      for (const key in parsed) {
-        if (parsed[key]) {
+      for (const item of chunk) {
+        const idKey = item.teamId;
+        const entry = parsed[idKey];
+        if (entry && typeof entry === "object") {
           let countryEn = cleanUnicodeTags(
-            parsed[key].countryEn || parsed[key].countryen || "",
+            entry.countryEn || entry.countryen || "",
           ).trim();
           let countryAr = cleanUnicodeTags(
-            parsed[key].countryAr || parsed[key].countryar || "",
+            entry.countryAr || entry.countryar || "",
           ).trim();
 
           if (
@@ -1399,7 +1403,7 @@ ${JSON.stringify(chunk, null, 2)}
             .trim();
 
           if (countryEn) {
-            cleanedResult[key] = { countryEn, countryAr };
+            cleanedResult[idKey] = { countryEn, countryAr };
           }
         }
       }
@@ -1718,6 +1722,13 @@ async function main() {
 
         if (!homeAr || !awayAr) continue;
 
+        const homeId = m.team1?.id !== undefined && m.team1?.id !== null
+          ? String(m.team1.id).trim()
+          : "";
+        const awayId = m.team2?.id !== undefined && m.team2?.id !== null
+          ? String(m.team2.id).trim()
+          : "";
+
         // الأسماء الإنجليزية مبدئياً نفس العربية (سيتم ترجمتها لاحقاً عبر القاموس/AI)
         const homeEn = homeAr;
         const awayEn = awayAr;
@@ -1750,6 +1761,8 @@ async function main() {
         matchesData.push({
           tournament: tournamentName,
           match: matchName,
+          homeId,
+          awayId,
           homeEn: homeEn,
           awayEn: awayEn,
           homeArRaw: homeAr,
@@ -1851,6 +1864,7 @@ async function main() {
 
     // 2. تجهيز الأندية القارية للحصول على الاسم الإنجليزي القياسي
     const clubContinentalMatchesToFetch: {
+      teamId?: string;
       teamEn: string;
       teamAr: string;
       tournament: string;
@@ -1896,12 +1910,14 @@ async function main() {
         const awayArClean = cleanArabicClubPrefixes(m.awayArRaw);
 
         clubContinentalMatchesToFetch.push({
+          teamId: m.homeId || "",
           teamEn: team1EnFixed,
           teamAr: homeArClean,
           tournament: tournamentEn,
           countryHint: m.country1En || "",
         });
         clubContinentalMatchesToFetch.push({
+          teamId: m.awayId || "",
           teamEn: team2EnFixed,
           teamAr: awayArClean,
           tournament: tournamentEn,
@@ -1910,7 +1926,7 @@ async function main() {
       }
     }
 
-    // 3. جلب القاموس والبحث بالمفتاح فقط
+    // 3. جلب القاموس والبحث بالـ id فقط
     const countriesDict = await getCountriesDict(REPO_OWNER, REPO_NAME);
 
     const teamsToFetchFromAI: typeof clubContinentalMatchesToFetch = [];
@@ -1919,37 +1935,14 @@ async function main() {
       { countryEn: string; countryAr: string }
     > = {};
 
-    const findCountryEntry = (teamEn: string): any | null => {
-      const baseKey = cleanKeyForDict(teamEn);
-      if (!baseKey) return null;
-
-      if (countriesDict[baseKey]) return countriesDict[baseKey];
-
-      const withoutSuffix = baseKey
-        .replace(/\s+(fc|sc|cf|ac|afc|caf)\b/g, "")
-        .trim();
-      if (withoutSuffix && countriesDict[withoutSuffix]) {
-        return countriesDict[withoutSuffix];
-      }
-
-      const withFc = `${baseKey} fc`;
-      if (countriesDict[withFc]) return countriesDict[withFc];
-
-      if (baseKey.length <= 6) {
-        for (const k of Object.keys(countriesDict)) {
-          if (
-            k === baseKey || k.startsWith(baseKey + " ") ||
-            k.endsWith(" " + baseKey)
-          ) {
-            return countriesDict[k];
-          }
-        }
-      }
-      return null;
+    const findCountryEntry = (teamId?: string): any | null => {
+      const idKey = (teamId || "").trim();
+      if (!idKey) return null;
+      return countriesDict[idKey] || null;
     };
 
     for (const item of clubContinentalMatchesToFetch) {
-      const entry = findCountryEntry(item.teamEn);
+      const entry = findCountryEntry(item.teamId);
 
       if (entry) {
         let countryEn =
@@ -1975,27 +1968,18 @@ async function main() {
 
         if (countryEn) {
           console.log(
-            `✅ تم العثور على الفريق "${item.teamEn}" في arcountries.json بنجاح! → ${countryEn}`,
+            `✅ تم العثور على الفريق بالـ id "${item.teamId}" في arcountries.json بنجاح! → ${countryEn}`,
           );
-          const countryObj = { countryEn, countryAr };
-          resolvedTeamCountries[item.teamEn] = countryObj;
-          const cleanEn = cleanKeyForDict(item.teamEn);
-          if (cleanEn && cleanEn !== item.teamEn) {
-            resolvedTeamCountries[cleanEn] = countryObj;
-          }
-          if (item.teamAr) {
-            const cleanAr = cleanKeyForDict(item.teamAr);
-            if (cleanAr) resolvedTeamCountries[cleanAr] = countryObj;
-          }
+          resolvedTeamCountries[item.teamId!] = { countryEn, countryAr };
         } else {
           console.log(
-            `ℹ️ الفريق "${item.teamEn}" موجود لكن الدولة غير صالحة، سيتم إرساله للذكاء الاصطناعي.`,
+            `ℹ️ الفريق بالـ id "${item.teamId}" موجود لكن الدولة غير صالحة، سيتم إرساله للذكاء الاصطناعي.`,
           );
           teamsToFetchFromAI.push(item);
         }
       } else {
         console.log(
-          `ℹ️ الفريق "${item.teamEn}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
+          `ℹ️ الفريق بالـ id "${item.teamId}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
         );
         teamsToFetchFromAI.push(item);
       }
@@ -2014,39 +1998,24 @@ async function main() {
       let hasNewCountries = false;
       const newlyAddedCountries: Record<string, any> = {};
 
-      for (const teamEnKey in aiFetchedTeamCountries) {
-        const info = aiFetchedTeamCountries[teamEnKey];
-        if (!info.countryEn || !info.countryEn.trim()) {
+      for (const item of teamsToFetchFromAI) {
+        const idKey = (item.teamId || "").trim();
+        if (!idKey) continue;
+
+        const info = aiFetchedTeamCountries[idKey];
+        if (!info || !info.countryEn || !info.countryEn.trim()) {
           console.log(
-            `⚠️ تخطي إضافة "${teamEnKey}" لأن الدولة رجعت فارغة من الـ AI`,
+            `⚠️ تخطي إضافة id "${idKey}" لأن الدولة رجعت فارغة من الـ AI`,
           );
           continue;
         }
-        const cleanKey = cleanKeyForDict(teamEnKey);
-        const originalItem = teamsToFetchFromAI.find(
-          (t) => t.teamEn === teamEnKey,
-        );
 
-        newlyAddedCountries[cleanKey] = {
-          en: teamEnKey,
-          ar: originalItem?.teamAr || teamEnKey,
+        newlyAddedCountries[idKey] = {
+          ar: item.teamAr || item.teamEn,
           countryen: info.countryEn,
           countryar: info.countryAr,
         };
         hasNewCountries = true;
-
-        const countryObj = {
-          countryEn: info.countryEn,
-          countryAr: info.countryAr,
-        };
-        aiFetchedTeamCountries[teamEnKey] = countryObj;
-        if (cleanKey && cleanKey !== teamEnKey) {
-          aiFetchedTeamCountries[cleanKey] = countryObj;
-        }
-        if (originalItem?.teamAr) {
-          const cleanAr = cleanKeyForDict(originalItem.teamAr);
-          if (cleanAr) aiFetchedTeamCountries[cleanAr] = countryObj;
-        }
       }
 
       if (hasNewCountries && GITHUB_TOKEN) {
@@ -2064,8 +2033,8 @@ async function main() {
 
       const failedCountryTeams: Record<string, any> = {};
       for (const item of teamsToFetchFromAI) {
-        const result = aiFetchedTeamCountries[item.teamEn] ||
-          aiFetchedTeamCountries[cleanKeyForDict(item.teamEn)];
+        const idKey = (item.teamId || "").trim();
+        const result = idKey ? aiFetchedTeamCountries[idKey] : null;
 
         const hasValidCountry = result && result.countryEn &&
           result.countryEn.trim() &&
@@ -2074,7 +2043,7 @@ async function main() {
           );
 
         if (!hasValidCountry) {
-          const key = cleanKeyForDict(item.teamEn) || item.teamEn.toLowerCase();
+          const key = idKey || cleanKeyForDict(item.teamEn) || item.teamEn.toLowerCase();
           failedCountryTeams[key] = {
             en: item.teamEn,
             ar: item.teamAr || "",
@@ -2193,37 +2162,15 @@ async function main() {
             tournamentLowerCheck.includes("كونفدرالية");
 
           if (isClubContinental) {
-            const lookupCountry = (
-              enFixed: string,
-              enRaw: string,
-              arName: string,
-            ) => {
-              const keysToTry = [
-                enFixed,
-                enRaw,
-                cleanKeyForDict(enFixed),
-                cleanKeyForDict(enRaw),
-                cleanKeyForDict(arName),
-                arName,
-              ].filter(Boolean);
-
-              for (const k of keysToTry) {
-                const found = aiFetchedTeamCountriesFinal[k];
-                if (found && found.countryEn) return found;
-              }
-              return null;
+            const lookupCountry = (teamId: string) => {
+              const idKey = (teamId || "").trim();
+              if (!idKey) return null;
+              const found = aiFetchedTeamCountriesFinal[idKey];
+              return found && found.countryEn ? found : null;
             };
 
-            const team1AiCountry = lookupCountry(
-              team1EnFixed,
-              team1Raw,
-              team1Ar,
-            );
-            const team2AiCountry = lookupCountry(
-              team2EnFixed,
-              team2Raw,
-              team2Ar,
-            );
+            const team1AiCountry = lookupCountry(m.homeId || "");
+            const team2AiCountry = lookupCountry(m.awayId || "");
 
             const invalidCountryNames = [
               "africa",
