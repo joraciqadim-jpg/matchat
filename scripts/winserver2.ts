@@ -439,14 +439,14 @@ async function uploadMissingDictToGitHub(filePath: string, data: Record<string, 
 }
 
 async function uploadCountriesDictToGitHub(filePath: string, data: Record<string, any>, token: string, repo: any) {
-  await uploadGitHubFile(filePath, JSON.stringify(data, null, 2), "🌍 تحديث وتوسيع قاموس الدول (countries365.json)", token, repo);
+  await uploadGitHubFile(filePath, JSON.stringify(data, null, 2), "🌍 تحديث وتوسيع قاموس الدول (countries.json)", token, repo);
 }
 
 // ====== القواميس ======
 
 async function getTeamsDict(secretKey?: string): Promise<Record<string, any>> {
   try {
-    const res = await fetch(`https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/teams_dict365.json`);
+    const res = await fetch(`https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/teams_dict.json`);
     if (res.ok) {
       const jsonData = JSON.parse(await res.text());
       if (jsonData?.data && secretKey) return JSON.parse(await decryptData(jsonData.data, secretKey));
@@ -459,7 +459,7 @@ async function getTeamsDict(secretKey?: string): Promise<Record<string, any>> {
 async function getMissingDict(): Promise<Record<string, any>> {
   try {
     const res = await fetch(
-      `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/missing_translations365.json?v=${Date.now()}`,
+      `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/missing_translations.json?v=${Date.now()}`,
       { cache: "no-store" },
     );
     if (res.ok) return (await res.json()) || {};
@@ -469,7 +469,7 @@ async function getMissingDict(): Promise<Record<string, any>> {
 
 async function getCountriesDict(): Promise<Record<string, any>> {
   try {
-    const res = await fetch(`https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/countries365.json`);
+    const res = await fetch(`https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/countries.json`);
     if (res.ok) return (await res.json()) || {};
   } catch {}
   return {};
@@ -552,6 +552,7 @@ async function fetchWinWinChannelsMap(
   repoConfig: { OWNER: string; NAME: string },
 ): Promise<{
   byPairKey: Map<string, { time: string; channels: string[] }>;
+  rawMatches: any[];
   missingAdded: number;
 }> {
   const byPairKey = new Map<string, { time: string; channels: string[] }>();
@@ -565,7 +566,7 @@ async function fetchWinWinChannelsMap(
 
   if (!apiRes.ok) {
     console.warn(`⚠️ WinWin API failed: ${apiRes.status}`);
-    return { byPairKey, missingAdded: 0 };
+    return { byPairKey, rawMatches: [], missingAdded: 0 };
   }
 
   const apiJson = await apiRes.json();
@@ -618,7 +619,7 @@ async function fetchWinWinChannelsMap(
     await uploadMissingDictToGitHub(WIN_MISSING_FREQ_PATH, updatedMissing, githubToken, repoConfig);
   }
 
-  return { byPairKey, missingAdded };
+  return { byPairKey, rawMatches, missingAdded };
 }
 
 // ====== Groq الترجمة والدول ======
@@ -713,35 +714,14 @@ async function main() {
   ];
 
   const targetDateUtc = resolveTargetDate(Deno.env.get("TARGET_DATE"));
-  const dateStr365 = formatDateDDMMYYYY(targetDateUtc);
-  const compsParam = Array.from(allowedLeagueIds).join(",");
-
-  const apiUrl365 =
-    `https://webws.365scores.com/web/games/allscores/?langId=1&timezoneName=UTC&sports=1&onlyMajorGames=false&competitions=${compsParam}&startDate=${dateStr365}&endDate=${dateStr365}`;
-
-  const [res365, winWinData] = await Promise.all([
-    fetch(apiUrl365, { headers: { "User-Agent": "Mozilla/5.0", Accept: "application/json" } }),
-    fetchWinWinChannelsMap(targetDateUtc, GITHUB_TOKEN, REPO_CONFIG),
-  ]);
-
-  if (!res365.ok) throw new Error(`365Scores API failed: ${res365.status}`);
-  const apiJsonData = await res365.json();
-
-  const competitionsMap = new Map();
-  for (const comp of apiJsonData?.competitions || apiJsonData?.data?.competitions || []) competitionsMap.set(comp.id, comp);
-  const countriesMap = new Map();
-  for (const c of apiJsonData?.countries || apiJsonData?.data?.countries || []) countriesMap.set(c.id, c.name);
-  const matchesList = apiJsonData?.games || apiJsonData?.data?.games || (Array.isArray(apiJsonData) ? apiJsonData : []);
+  const winWinData = await fetchWinWinChannelsMap(targetDateUtc, GITHUB_TOKEN, REPO_CONFIG);
+  const matchesList = winWinData.rawMatches;
 
   const matchesData: any[] = [];
   for (const match of matchesList) {
-    const leagueId = match.competitionId;
-    const sportId = match.sportId || match.competition?.sportId;
-    if (sportId !== 1 || !allowedLeagueIds.has(Number(leagueId))) continue;
-
-    const compObj = competitionsMap.get(leagueId);
-    const countryName = countriesMap.get(compObj?.countryId) || "";
-    let rawCompName = match.competitionDisplayName || match.competition?.name || compObj?.name || "";
+    const compObj = match.competition || match.tournament || {};
+    const countryName = match.country_name || match.countryName || compObj?.country || "";
+    let rawCompName = match.competitionDisplayName || match.competition_name || compObj?.name || match.tournamentName || "";
     if (rawCompName.includes("-")) rawCompName = rawCompName.split("-")[0].trim();
 
     const combinedTournamentName =
@@ -749,22 +729,25 @@ async function main() {
         ? `${countryName} ${rawCompName}`
         : rawCompName;
 
-    const tournamentEnRaw = cleanSourceText(combinedTournamentName);
-    if (!tournamentEnRaw) continue;
+    const tournamentEnRaw = cleanSourceText(combinedTournamentName) || "WinWin";
 
-    const homeObj = match.homeCompetitor || {};
-    const awayObj = match.awayCompetitor || {};
-    const homeId = String(homeObj.id || "");
-    const awayId = String(awayObj.id || "");
-    const homeEnSrc = cleanSourceText(homeObj.name || "");
-    const awayEnSrc = cleanSourceText(awayObj.name || "");
-    if (!homeEnSrc || !awayEnSrc || !homeId || !awayId) continue;
+    const homeObj = match.homeCompetitor || match.home || match.homeTeam || {};
+    const awayObj = match.awayCompetitor || match.away || match.awayTeam || {};
+    const homeId = String(homeObj.id || match.home_id || "");
+    const awayId = String(awayObj.id || match.away_id || "");
+    const homeEnSrc = cleanSourceText(
+      match.home_team_en || match.homeTeamEn || homeObj.name_en || homeObj.name || match.home_team_ar || "",
+    );
+    const awayEnSrc = cleanSourceText(
+      match.away_team_en || match.awayTeamEn || awayObj.name_en || awayObj.name || match.away_team_ar || "",
+    );
+    if (!homeEnSrc || !awayEnSrc) continue;
 
-    const startTimeIso = match.startTime || match.date || "";
+    const startTimeIso = match.startTime || match.start_time || match.date_utc || match.kickoff || match.time || "";
     const hhmmTime = formatTimeToHHMM(startTimeIso);
     const { statusLabel, isLive, isScheduled } = getSmartStatusLabel(match);
-    const finalHomeGoals = homeObj.score ?? homeObj.currentScore ?? "";
-    const finalAwayGoals = awayObj.score ?? awayObj.currentScore ?? "";
+    const finalHomeGoals = homeObj.score ?? homeObj.currentScore ?? match.home_score ?? "";
+    const finalAwayGoals = awayObj.score ?? awayObj.currentScore ?? match.away_score ?? "";
 
     let formattedTimeOrStatus = hhmmTime;
     if (!isScheduled) {
@@ -838,7 +821,7 @@ async function main() {
     }
     if (Object.keys(newlyAddedEntries).length > 0 && GITHUB_TOKEN) {
       await uploadMissingDictToGitHub(
-        "missing_translations365.json",
+        "missing_translations.json",
         { ...newlyAddedEntries, ...oldMissingDict },
         GITHUB_TOKEN,
         REPO_CONFIG,
@@ -888,7 +871,7 @@ async function main() {
     }
     if (Object.keys(newlyAddedCountries).length > 0 && GITHUB_TOKEN) {
       await uploadCountriesDictToGitHub(
-        "countries365.json",
+        "countries.json",
         { ...newlyAddedCountries, ...countriesDictRaw },
         GITHUB_TOKEN,
         REPO_CONFIG,
