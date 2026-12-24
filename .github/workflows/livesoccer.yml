@@ -49,4 +49,4 @@ jobs:
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
           PURGE_SECRET: ${{ secrets.PURGE_SECRET }}
-        run: deno run --allow-net --allow-env scripts/livesoccer.ts
+        run: deno run --allow-net --allow-env --allow-write scripts/livesoccer.ts
