@@ -18,6 +18,12 @@ interface MatchResult extends ScheduleMatch {
 const SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
 const OUTPUT_FILE = "livesoccertv_test.json";
 
+// معطّل للتجربة: السماح بكل البطولات
+const ALLOW_ALL_TOURNAMENTS = true;
+
+// معطّل للتجربة: فعّله بـ FILTER_BY_DATE=true إذا أردت حصر اليوم فقط
+const FILTER_BY_DATE = (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
+
 const ALLOWED_TOURNAMENTS = [
   "premier league",
   "la liga",
@@ -53,6 +59,7 @@ function normalizeTournamentKey(name: string): string {
 }
 
 function isAllowedTournament(tournamentName: string): boolean {
+  if (ALLOW_ALL_TOURNAMENTS) return true;
   const key = normalizeTournamentKey(tournamentName);
   if (!key) return false;
   if (key.includes("la liga 2") || key.includes("segunda")) return false;
@@ -95,15 +102,17 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
   throw new Error(`Failed after ${retries} retries: ${url}`);
 }
 
-function parseTodayAllowedSchedule(
+function parseSchedule(
   html: string,
   targetDate: string,
+  filterByDate: boolean,
 ): ScheduleMatch[] {
   const root = parse(html);
   const results: ScheduleMatch[] = [];
+  const seenDates = new Set<string>();
 
   let currentTournament = "";
-  let currentAllowed = false;
+  let currentAllowed = true;
 
   for (const row of root.querySelectorAll("table.schedules tr")) {
     if (row.classList.contains("sortable_comp")) {
@@ -119,8 +128,9 @@ function parseTodayAllowedSchedule(
     const koAttr = row.getAttribute("data-ko") || "";
     const dvAttr = row.querySelector("span.ts")?.getAttribute("dv") || "";
     const matchDate = extractKoDateYmd(koAttr, dvAttr);
+    if (matchDate) seenDates.add(matchDate);
 
-    if (matchDate !== targetDate) continue;
+    if (filterByDate && matchDate !== targetDate) continue;
 
     const linkEl = row.querySelector("td.matchcol a[href*='/match/']");
     if (!linkEl) continue;
@@ -146,6 +156,7 @@ function parseTodayAllowedSchedule(
     });
   }
 
+  console.log("🗓️ التواريخ الظاهرة في الجدول:", Array.from(seenDates).slice(0, 8));
   return results;
 }
 
@@ -204,18 +215,20 @@ async function fetchMatchChannels(url: string): Promise<string[]> {
 
 async function main() {
   const targetDate = getTargetDateYmd();
-  console.log(`📅 التاريخ المستهدف (UTC): ${targetDate}`);
+  console.log(`📅 التاريخ المستهدف (UTC): ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE}`);
 
   const scheduleHtml = await fetchHtml(SCHEDULE_URL);
-  const todayMatches = parseTodayAllowedSchedule(scheduleHtml, targetDate);
-  console.log(`🎯 عدد مباريات اليوم المسموحة: ${todayMatches.length}`);
+  console.log(`📄 طول HTML المجلوب: ${scheduleHtml.length}`);
+
+  const matches = parseSchedule(scheduleHtml, targetDate, FILTER_BY_DATE);
+  console.log(`🎯 عدد المباريات للتجربة: ${matches.length}`);
 
   const concurrency = 3;
   const delayMs = 700;
   const results: MatchResult[] = [];
 
-  for (let i = 0; i < todayMatches.length; i += concurrency) {
-    const batch = todayMatches.slice(i, i + concurrency);
+  for (let i = 0; i < matches.length; i += concurrency) {
+    const batch = matches.slice(i, i + concurrency);
     const batchRes = await Promise.all(
       batch.map(async (m) => {
         try {
@@ -236,6 +249,7 @@ async function main() {
     JSON.stringify(
       {
         dateUtc: targetDate,
+        filterByDate: FILTER_BY_DATE,
         totalMatches: results.length,
         matches: results,
       },
