@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798133471981,
+  "timestamp": 1798133531415,
   "matches": [
     {
       "matchId": 4892090,
@@ -114,6 +114,20 @@
       "isLive": false
     },
     {
+      "matchId": 4806911,
+      "competitionId": "6822",
+      "tournamentEn": "🇮🇶 Iraqi League",
+      "tournamentAr": "🇮🇶 الدوري العراقي",
+      "matchEn": "Karbalaa v Diyala",
+      "matchAr": "كربلاء × ديالى",
+      "rawIsoTime": "2026-12-24T15:30:00+00:00",
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4806913,
       "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
@@ -142,20 +156,6 @@
       "isLive": false
     },
     {
-      "matchId": 4806911,
-      "competitionId": "6822",
-      "tournamentEn": "🇮🇶 Iraqi League",
-      "tournamentAr": "🇮🇶 الدوري العراقي",
-      "matchEn": "Karbalaa v Diyala",
-      "matchAr": "كربلاء × ديالى",
-      "rawIsoTime": "2026-12-24T15:30:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
       "matchId": 4866881,
       "competitionId": "549",
       "tournamentEn": "🇦🇪 Emirati Pro League",
@@ -163,8 +163,8 @@
       "matchEn": "Sharjah v Al Ain",
       "matchAr": "الشارقة × العين",
       "rawIsoTime": "2026-12-24T15:35:00+00:00",
-      "time": "1 - 2 (90+1')",
-      "rawMinute": 91,
+      "time": "1 - 2 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Kuwait v Fahaheel",
       "matchAr": "الكويت × الفحيحيل",
       "rawIsoTime": "2026-12-24T16:45:00+00:00",
-      "time": "1 - 0 (45+1')",
-      "rawMinute": 46,
+      "time": "1 - 0 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
