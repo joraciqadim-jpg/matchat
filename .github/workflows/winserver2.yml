@@ -1,0 +1,55 @@
+name: winserver2 
+
+on:
+  schedule:
+    # يعمل مرة واحدة يومياً الساعة 00:01 بتوقيت UTC
+    - cron: "1 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional date (YYYYMMDD or DD/MM/YYYY), defaults to today UTC"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  update-matches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Run natijat script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ secrets.GROQ_MODEL }}
+          TARGET_DATE: ${{ inputs.date }}
+          CF_ACCOUNT_ID4: ${{ secrets.CF_ACCOUNT_ID4 }}
+          CF_NAMESPACE_ID4: ${{ secrets.CF_NAMESPACE_ID4 }}
+          CF_API_TOKEN4: ${{ secrets.CF_API_TOKEN4 }}
+          CF_ACCOUNT_ID5: ${{ secrets.CF_ACCOUNT_ID5 }}
+          CF_NAMESPACE_ID5: ${{ secrets.CF_NAMESPACE_ID5 }}
+          CF_API_TOKEN5: ${{ secrets.CF_API_TOKEN5 }}
+          CF_ACCOUNT_ID7: ${{ secrets.CF_ACCOUNT_ID7 }}
+          CF_NAMESPACE_ID7: ${{ secrets.CF_NAMESPACE_ID7 }}
+          CF_API_TOKEN7: ${{ secrets.CF_API_TOKEN7 }}
+          CF_ACCOUNT_ID8: ${{ secrets.CF_ACCOUNT_ID8 }}
+          CF_NAMESPACE_ID8: ${{ secrets.CF_NAMESPACE_ID8 }}
+          CF_API_TOKEN8: ${{ secrets.CF_API_TOKEN8 }}
+          MATCHAT4: ${{ secrets.MATCHAT4 }}
+          MATCHAT5: ${{ secrets.MATCHAT5 }}
+          MATCHAT7: ${{ secrets.MATCHAT7 }}
+          MATCHAT8: ${{ secrets.MATCHAT8 }}
+          PURGE_SECRET: ${{ secrets.PURGE_SECRET }}
+        run: deno run --allow-net --allow-env scripts/winserver2.ts
