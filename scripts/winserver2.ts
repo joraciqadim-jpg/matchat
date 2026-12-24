@@ -923,15 +923,15 @@ async function getCountriesDict(
 ): Promise<Record<string, any>> {
   try {
     const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/arcountries.json`;
+      `https://raw.githubusercontent.com/${owner}/${repo}/main/wincountries.json`;
     const res = await fetch(rawUrl);
     if (res.ok) {
       const data = await res.json();
-      console.log("🌍 تم جلب قاموس الدول (arcountries.json) بنجاح.");
+      console.log("🌍 تم جلب قاموس الدول (wincountries.json) بنجاح.");
       return data || {};
     }
   } catch (e) {
-    console.log("ℹ️ لم يتم العثور على ملف arcountries.json أو أنه فارغ.");
+    console.log("ℹ️ لم يتم العثور على ملف wincountries.json أو أنه فارغ.");
   }
   return {};
 }
@@ -968,7 +968,7 @@ async function uploadCountriesDictToGitHub(
       "User-Agent": "Mozilla/5.0",
     },
     body: JSON.stringify({
-      message: "🌍 تحديث وتوسيع قاموس الدول (arcountries.json)",
+      message: "🌍 تحديث وتوسيع قاموس الدول (wincountries.json)",
       content: base64Content,
       sha: sha || undefined,
     }),
@@ -1636,7 +1636,7 @@ async function main() {
   const ENCRYPTED_FILE_PATH = "matches2.json";
   const PLAIN_FILE_PATH = "matches_plain.json";
   const MISSING_FILE_PATH = "armissing_translations.json";
-  const COUNTRIES_FILE_PATH = "arcountries.json";
+  const COUNTRIES_FILE_PATH = "wincountries.json";
 
   // ===== جلب البيانات من WinWin API بتوقيت اليوم الديناميكي =====
   const { dateParam, fromIso, toIso, dateStr } = getTodayDateParams();
@@ -1968,7 +1968,7 @@ async function main() {
 
         if (countryEn) {
           console.log(
-            `✅ تم العثور على الفريق بالـ id "${item.teamId}" في arcountries.json بنجاح! → ${countryEn}`,
+            `✅ تم العثور على الفريق بالـ id "${item.teamId}" في wincountries.json بنجاح! → ${countryEn}`,
           );
           resolvedTeamCountries[item.teamId!] = { countryEn, countryAr };
         } else {
@@ -1979,7 +1979,7 @@ async function main() {
         }
       } else {
         console.log(
-          `ℹ️ الفريق بالـ id "${item.teamId}" غير موجود في arcountries.json، سيتم إرساله للذكاء الاصطناعي.`,
+          `ℹ️ الفريق بالـ id "${item.teamId}" غير موجود في wincountries.json، سيتم إرساله للذكاء الاصطناعي.`,
         );
         teamsToFetchFromAI.push(item);
       }
@@ -2027,7 +2027,7 @@ async function main() {
           repoConfig,
         );
         console.log(
-          "🌍 تم تحديث ورفع ملف arcountries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
+          "🌍 تم تحديث ورفع ملف wincountries.json بالإضافات الجديدة في أعلى القاموس بنجاح.",
         );
       }
 
@@ -2057,7 +2057,7 @@ async function main() {
         let oldFailed: Record<string, any> = {};
         try {
           const oldRes = await fetch(
-            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/missing_arcountries.json`,
+            `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/main/missing_wincountries.json`,
           );
           if (oldRes.ok) {
             oldFailed = await oldRes.json() || {};
@@ -2082,7 +2082,7 @@ async function main() {
 
         const mergedFailed = { ...failedCountryTeams, ...cleanedOld };
         await uploadMissingDictToGitHub(
-          "missing_arcountries.json",
+          "missing_wincountries.json",
           mergedFailed,
           GITHUB_TOKEN,
           repoConfig,
@@ -2090,7 +2090,7 @@ async function main() {
         console.log(
           `📋 تم رفع ${
             Object.keys(failedCountryTeams).length
-          } فريق قاري بدون دولة إلى missing_arcountries.json`,
+          } فريق قاري بدون دولة إلى missing_wincountries.json`,
         );
       }
     }
