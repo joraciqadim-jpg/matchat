@@ -24,7 +24,7 @@ const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS =
-  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "false").toLowerCase() === "true";
+  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "true").toLowerCase() === "true";
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
