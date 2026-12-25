@@ -1,104 +1,67 @@
 {
   "dateUtc": "2026-12-25",
-  "allowAllTournaments": true,
-  "filterByDate": false,
+  "scheduleUrl": "https://www.livesoccertv.com/schedules/2026-12-25/",
+  "usedFallback": false,
+  "allowAllTournaments": false,
+  "filterByDate": true,
   "totalMatches": 4,
   "matches": [
     {
-      "tournament": "albania - kategoria superiore",
-      "matchId": "301",
-      "koUtc": "2026-12-24 12:30:00",
-      "time": "12:30",
-      "match": "dinamo city 1 - 0 tirana",
-      "url": "https://www.livesoccertv.com/match/tirana-vs-dinamo-city/eh85k#5688695",
-      "team1Id": "3493",
-      "team2Id": "3480",
-      "channels": [
-        "rtsh 2",
-        "rtsh app",
-        "klani im",
-        "dazn spain",
-        "dazn france",
-        "dazn australia",
-        "dazn austria",
-        "dazn belgium",
-        "dazn brasil",
-        "dazn canada",
-        "fubotv canada",
-        "dazn germany",
-        "dazn uk",
-        "dazn international",
-        "dazn israel",
-        "dazn italia",
-        "dazn japan",
-        "dazn new zealand",
-        "dazn portugal",
-        "dazn switzerland"
-      ]
-    },
-    {
-      "tournament": "albania - kategoria superiore",
-      "matchId": "301",
-      "koUtc": "2026-12-24 12:30:00",
-      "time": "12:30",
-      "match": "teuta durrës 3 - 0 egnatia rrogozhinë",
-      "url": "https://www.livesoccertv.com/match/teuta-durres-vs-egnatia-rrogozhine/25tuf7#5688698",
-      "team1Id": "3481",
-      "team2Id": "12687",
-      "channels": [
-        "rtsh sport",
-        "rtsh app",
-        "klani im",
-        "dazn spain",
-        "dazn france",
-        "dazn australia",
-        "dazn austria",
-        "dazn belgium",
-        "dazn brasil",
-        "dazn canada",
-        "fubotv canada",
-        "dazn germany",
-        "dazn uk",
-        "dazn international",
-        "dazn israel",
-        "dazn italia",
-        "dazn japan",
-        "tv vala kosovo telecom",
-        "dazn new zealand",
-        "dazn portugal",
-        "dazn switzerland"
-      ]
-    },
-    {
       "tournament": "united arab emirates - uae pro league",
       "matchId": "181",
-      "koUtc": "2026-12-24 07:50:00",
+      "koUtc": "2026-12-25 07:50:00",
       "time": "07:50",
-      "match": "al nasr 3 - 1 khor fakkan",
-      "url": "https://www.livesoccertv.com/match/al-nasr-vs-khor-fakkan/b9r7x#5815503",
-      "team1Id": "1823",
-      "team2Id": "4329",
+      "match": "al jazira vs al dhafra",
+      "url": "https://www.livesoccertv.com/match/al-dhafra-vs-al-jazira/3yayw#5815504",
+      "team1Id": "1822",
+      "team2Id": "1821",
       "channels": [
         "starzplay",
         "pro play",
-        "abu dhabi sports 1",
-        "abu dhabi sports 2"
+        "abu dhabi sports 1"
       ]
     },
     {
       "tournament": "united arab emirates - uae pro league",
       "matchId": "181",
-      "koUtc": "2026-12-24 10:35:00",
+      "koUtc": "2026-12-25 10:35:00",
       "time": "10:35",
-      "match": "al sharjah 1 - 2 al ain",
-      "url": "https://www.livesoccertv.com/match/al-ain-vs-al-sharjah/3ym83#5815507",
-      "team1Id": "1827",
-      "team2Id": "1820",
+      "match": "shabab al ahli vs al wahda",
+      "url": "https://www.livesoccertv.com/match/shabab-al-ahli-vs-al-wahda/3yds7#5815505",
+      "team1Id": "1819",
+      "team2Id": "1825",
       "channels": [
         "starzplay",
         "pro play",
-        "abu dhabi sports 1",
-        "sharjah sports"
+        "abu dhabi sports 1"
+      ]
+    },
+    {
+      "tournament": "united arab emirates - uae first division league",
+      "matchId": "340",
+      "koUtc": "2026-12-25 07:45:00",
+      "time": "07:45",
+      "match": "emirates vs dibba al hisn",
+      "url": "https://www.livesoccertv.com/match/emirates-vs-dibba-al-hisn/swv2g#5815699",
+      "team1Id": "2935",
+      "team2Id": "6919",
+      "channels": [
+        "dazn canada",
+        "fubotv canada"
+      ]
+    },
+    {
+      "tournament": "united arab emirates - uae first division league",
+      "matchId": "340",
+      "koUtc": "2026-12-25 07:50:00",
+      "time": "07:50",
+      "match": "al arabi vs forte virtus",
+      "url": "https://www.livesoccertv.com/match/al-arabi-vs-forte-virtus/boi95q#5815700",
+      "team1Id": "6921",
+      "team2Id": "30662",
+      "channels": [
+        "dazn canada",
+        "fubotv canada"
       ]
     }
   ]
