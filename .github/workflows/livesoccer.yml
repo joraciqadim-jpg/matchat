@@ -1,20 +1,13 @@
-name: livesoccer
+name: livesoccer 
 
 on:
+ 
   workflow_dispatch:
     inputs:
       date:
-        description: "Optional date (YYYYMMDD or YYYY-MM-DD), defaults to today UTC"
+        description: "Optional date (YYYYMMDD or DD/MM/YYYY), defaults to today UTC"
         required: false
         default: ""
-      max_matches:
-        description: "Max matches to process (0 = all)"
-        required: false
-        default: "10"
-      headless:
-        description: "Run browser headless (true/false)"
-        required: false
-        default: "true"
 
 permissions:
   contents: write
@@ -22,8 +15,7 @@ permissions:
 jobs:
   update-matches:
     runs-on: ubuntu-latest
-    # Browser + expand + channel fetches needs more than 5 min
-    timeout-minutes: 20
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repository
@@ -34,37 +26,12 @@ jobs:
         with:
           deno-version: v2.x
 
-      # System libs Chromium needs on Ubuntu
-      - name: Install Chromium system dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 \
-            libcups2 libdrm2 libxkbcommon0 libxcomposite1 \
-            libxdamage1 libxfixes3 libxrandr2 libgbm1 \
-            libasound2t64 libpango-1.0-0 libcairo2 \
-            fonts-liberation libxshmfence1
-
-      - name: Cache Playwright browsers
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('scripts/livesoccer.ts') }}
-          restore-keys: |
-            playwright-${{ runner.os }}-
-
-      - name: Install Playwright Chromium
-        run: deno run -A npm:playwright install chromium
-
-      - name: Run livesoccer script
+      - name: Run natijat script
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TARGET_DATE: ${{ inputs.date }}
-          MAX_MATCHES: ${{ inputs.max_matches }}
-          FILTER_BY_DATE: "true"
-          HEADLESS: ${{ inputs.headless }}
           CF_ACCOUNT_ID4: ${{ secrets.CF_ACCOUNT_ID4 }}
           CF_NAMESPACE_ID4: ${{ secrets.CF_NAMESPACE_ID4 }}
           CF_API_TOKEN4: ${{ secrets.CF_API_TOKEN4 }}
@@ -82,5 +49,4 @@ jobs:
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
           PURGE_SECRET: ${{ secrets.PURGE_SECRET }}
-        # -A needed for Playwright (run browser, net, env, write, read)
-        run: deno run -A --node-modules-dir npm:playwright scripts/livesoccer.ts
+        run: deno run --allow-net --allow-env --allow-write scripts/livesoccer.ts
