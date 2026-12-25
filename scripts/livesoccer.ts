@@ -25,7 +25,7 @@ const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS =
-  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "true").toLowerCase() === "true";
+  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "false").toLowerCase() === "true";
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
@@ -196,6 +196,10 @@ function toAbsoluteUrl(href: string): string {
   }
 }
 
+function stripHash(url: string): string {
+  return (url || "").split("#")[0].trim();
+}
+
 function toLowerClean(str: string): string {
   return (str || "")
     .replace(/&hellip;/gi, "…")
@@ -266,17 +270,19 @@ function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
   return "";
 }
 
-async function fetchHtml(url: string, retries = 3): Promise<string> {
+async function fetchHtml(url: string, retries = 4): Promise<string> {
+  const cleanUrl = stripHash(url);
   for (let i = 0; i < retries; i++) {
-    const res = await fetch(url, { headers: HEADERS });
+    const res = await fetch(cleanUrl, { headers: HEADERS });
     if (res.ok) return await res.text();
     if (res.status === 429 || res.status === 403 || res.status >= 500) {
-      await sleep(2000 * (i + 1));
+      const backoff = 3500 * (i + 1) + Math.floor(Math.random() * 1000);
+      await sleep(backoff);
       continue;
     }
-    throw new Error(`HTTP ${res.status} for ${url}`);
+    throw new Error(`HTTP ${res.status} for ${cleanUrl}`);
   }
-  throw new Error(`Failed after ${retries} retries: ${url}`);
+  throw new Error(`Failed after ${retries} retries: ${cleanUrl}`);
 }
 
 async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
@@ -298,6 +304,47 @@ async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
   }
 }
 
+async function loadPreviousChannelsMap(token?: string): Promise> {
+  const map = new Map<string, string[]>();
+  const ingest = (rawText: string) => {
+    try {
+      const parsed = JSON.parse(rawText);
+      const list = Array.isArray(parsed?.matches) ? parsed.matches : [];
+      for (const item of list) {
+        const cleanUrl = stripHash(item?.url || "");
+        const channels = Array.isArray(item?.channels)
+          ? item.channels.map((c: unknown) => toLowerClean(String(c))).filter(Boolean)
+          : [];
+        if (cleanUrl && channels.length > 0 && !map.has(cleanUrl)) {
+          map.set(cleanUrl, channels);
+        }
+      }
+    } catch (_) {}
+  };
+
+  try {
+    const localText = await Deno.readTextFile(OUTPUT_FILE);
+    ingest(localText);
+  } catch (_) {}
+
+  const apiUrl =
+    `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${OUTPUT_FILE}?ref=main`;
+  try {
+    const headers: Record<string, string> = { "User-Agent": "Mozilla/5.0" };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const res = await fetch(apiUrl, { headers });
+    if (res.ok) {
+      const data = await res.json();
+      if (typeof data?.content === "string") {
+        const decoded = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ""))));
+        ingest(decoded);
+      }
+    }
+  } catch (_) {}
+
+  return map;
+}
+
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
 
@@ -313,7 +360,9 @@ function extractTournamentLinks(html: string): TournamentLink[] {
     const name = toLowerClean(compNameMatch?.[1] || "");
     if (!name || !isAllowedTournament(name)) continue;
 
-    const hrefMatch = block.match(/<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i);
+    const hrefMatch = block.match(
+      /<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i,
+    );
     if (!hrefMatch) continue;
 
     const url = toAbsoluteUrl(hrefMatch[1]);
@@ -339,15 +388,19 @@ function parseMatchesFromHtml(
 
   const rowRegex = /<tr\b[^>]*>[\s\S]*?(?=<tr\b|<\/tbody>|<\/table>)/gi;
 
-  let currentTournament = forcedTournament || "unknown";
+  const isCompetitionPage = Boolean(forcedTournament);
+  let currentTournament = toLowerClean(forcedTournament) || "unknown";
   let currentAllowed = ALLOW_ALL_TOURNAMENTS
     ? true
-    : (forcedTournament ? isAllowedTournament(forcedTournament) : false);
+    : (forcedTournament ? isAllowedTournament(currentTournament) : false);
 
   for (const m of html.matchAll(rowRegex)) {
     const rowHtml = m[0];
 
-    if (/sortable_comp|comp_row|competition_row|competition/i.test(rowHtml)) {
+    if (
+      !isCompetitionPage &&
+      /sortable_comp|comp_row|competition_row|competition/i.test(rowHtml)
+    ) {
       const compMatch =
         rowHtml.match(/class="[^"]*r_compname[^"]*"[^>]*>([^<]+)</i) ||
         rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
@@ -493,7 +546,8 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
 }
 
 async function fetchMatchChannels(url: string): Promise<string[]> {
-  const html = await fetchHtml(url);
+  const cleanUrl = stripHash(url);
+  const html = await fetchHtml(cleanUrl);
   const fallbackChannels = extractChannelsFallbackHtml(html);
   const cleanedFallback = cleanChannelsAfterAllChannels(fallbackChannels);
   if (cleanedFallback.length > 0) return cleanedFallback;
@@ -546,11 +600,19 @@ async function uploadJsonToGitHubMain(
 }
 
 async function main() {
+  const ghToken = Deno.env.get("GITHUB_TOKEN") ||
+    Deno.env.get("GH_TOKEN") ||
+    Deno.env.get("GH_PAT") ||
+    "";
+
   const now = new Date();
   const targetDate = getTargetDateYmd();
   console.log(
     `🕒 now=${now.toISOString()} | targetDate=${targetDate} | ALLOW_ALL_TOURNAMENTS=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
+
+  const prevChannelsMap = await loadPreviousChannelsMap(ghToken);
+  console.log(`💾 previous cached matches with channels: ${prevChannelsMap.size}`);
 
   const { html: scheduleHtml, usedUrl, usedFallback } =
     await fetchScheduleHtmlWithFallback(targetDate);
@@ -559,7 +621,7 @@ async function main() {
   for (
     const m of parseMatchesFromHtml(scheduleHtml, targetDate, FILTER_BY_DATE)
   ) {
-    matchMap.set(m.url, m);
+    matchMap.set(stripHash(m.url), m);
   }
 
   const tournamentLinks = extractTournamentLinks(scheduleHtml);
@@ -567,7 +629,7 @@ async function main() {
 
   for (const comp of tournamentLinks) {
     try {
-      await sleep(500);
+      await sleep(800);
       const compHtml = await fetchHtml(comp.url);
       const compMatches = parseMatchesFromHtml(
         compHtml,
@@ -576,7 +638,8 @@ async function main() {
         comp.name,
       );
       for (const m of compMatches) {
-        if (!matchMap.has(m.url)) matchMap.set(m.url, m);
+        const key = stripHash(m.url);
+        if (!matchMap.has(key)) matchMap.set(key, m);
       }
       console.log(`📂 ${comp.name}: ${compMatches.length} matches`);
     } catch (err: any) {
@@ -593,22 +656,31 @@ async function main() {
     matches = matches.slice(0, MAX_MATCHES);
   }
 
-  const concurrency = 3;
-  const delayMs = 700;
+  const concurrency = 2;
+  const delayMs = 1500;
   const results: MatchResult[] = [];
 
   for (let i = 0; i < matches.length; i += concurrency) {
     const batch = matches.slice(i, i + concurrency);
     const batchRes = await Promise.all(
       batch.map(async (m) => {
+        const cleanUrl = stripHash(m.url);
         try {
           await sleep(delayMs);
-          const channels = await fetchMatchChannels(m.url);
-          console.log(`📺 ${m.match}: ${channels.length}`);
-          return { ...m, channels };
+          const channels = await fetchMatchChannels(cleanUrl);
+          if (channels.length > 0) {
+            console.log(`📺 ${m.match}: ${channels.length}`);
+            return { ...m, url: cleanUrl, channels };
+          }
+          const cached = prevChannelsMap.get(cleanUrl) || [];
+          console.log(`💾 ${m.match}: 0 live -> fallback ${cached.length}`);
+          return { ...m, url: cleanUrl, channels: cached };
         } catch (err: any) {
-          console.warn(`⚠️ ${m.match}: ${err?.message || err}`);
-          return { ...m, channels: [] };
+          const cached = prevChannelsMap.get(cleanUrl) || [];
+          console.warn(
+            `⚠️ ${m.match}: ${err?.message || err} -> fallback ${cached.length}`,
+          );
+          return { ...m, url: cleanUrl, channels: cached };
         }
       }),
     );
@@ -631,11 +703,6 @@ async function main() {
 
   await Deno.writeTextFile(OUTPUT_FILE, outputJson);
   console.log(`✅ saved locally: ${OUTPUT_FILE} (${results.length})`);
-
-  const ghToken = Deno.env.get("GITHUB_TOKEN") ||
-    Deno.env.get("GH_TOKEN") ||
-    Deno.env.get("GH_PAT") ||
-    "";
 
   if (ghToken) {
     await uploadJsonToGitHubMain(OUTPUT_FILE, outputJson, ghToken);
