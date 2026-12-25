@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798219572095,
+  "timestamp": 1798219631258,
   "matches": [
     {
       "matchId": 4806914,
@@ -275,8 +275,8 @@
       "matchEn": "Shabab Al Ahly v Al-Wahda",
       "matchAr": "شباب الأهلي × الوحدة",
       "rawIsoTime": "2026-12-25T15:35:00+00:00",
-      "time": "1 - 2 (90+3')",
-      "rawMinute": 94,
+      "time": "1 - 2 (90+4')",
+      "rawMinute": 95,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -289,8 +289,22 @@
       "matchEn": "Al-Nasr Salalah v Fanja",
       "matchAr": "النصر صلالة × فنجاء",
       "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "0 - 0 (80')",
-      "rawMinute": 80,
+      "time": "0 - 0 (81')",
+      "rawMinute": 81,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
+    },
+    {
+      "matchId": 4922879,
+      "competitionId": "557",
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 الدوري المغربي",
+      "matchEn": "Kawkab Marrakech v FUS Rabat",
+      "matchAr": "الكوكب المراكشي × الفتح الرباطي",
+      "rawIsoTime": "2026-12-25T16:00:00+00:00",
+      "time": "0 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -303,24 +317,10 @@
       "matchEn": "Al Ahli Benghazi v Al Sadaqa",
       "matchAr": "الأهلي بنغازي × الصداقة",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "2 - 1 (58')",
-      "rawMinute": 58,
+      "time": "2 - 1 (59')",
+      "rawMinute": 59,
       "homeGoals": 2,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4922879,
-      "competitionId": "557",
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "Kawkab Marrakech v FUS Rabat",
-      "matchAr": "الكوكب المراكشي × الفتح الرباطي",
-      "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "0 - 0 (64')",
-      "rawMinute": 64,
-      "homeGoals": 0,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -331,9 +331,9 @@
       "matchEn": "USM Alger v MC Alger",
       "matchAr": "اتحاد الجزائر × مولودية الجزائر",
       "rawIsoTime": "2026-12-25T17:00:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
-      "homeGoals": 0,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     }
