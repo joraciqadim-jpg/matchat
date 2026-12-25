@@ -1,39 +1,6 @@
 {
   "dateUtc": "2026-12-25",
-  "filterByDate": false,
-  "totalMatches": 2,
-  "matches": [
-    {
-      "tournament": "united arab emirates - uae pro league",
-      "matchId": "181",
-      "koUtc": "2026-12-24 07:50:00",
-      "time": "07:50",
-      "match": "al nasr 3 - 1 khor fakkan",
-      "url": "https://www.livesoccertv.com/match/al-nasr-vs-khor-fakkan/b9r7x#5815503",
-      "team1Id": "1823",
-      "team2Id": "4329",
-      "channels": [
-        "starzplay",
-        "pro play",
-        "abu dhabi sports 1",
-        "abu dhabi sports 2"
-      ]
-    },
-    {
-      "tournament": "united arab emirates - uae pro league",
-      "matchId": "181",
-      "koUtc": "2026-12-24 10:35:00",
-      "time": "10:35",
-      "match": "al sharjah 1 - 2 al ain",
-      "url": "https://www.livesoccertv.com/match/al-ain-vs-al-sharjah/3ym83#5815507",
-      "team1Id": "1827",
-      "team2Id": "1820",
-      "channels": [
-        "starzplay",
-        "pro play",
-        "abu dhabi sports 1",
-        "sharjah sports"
-      ]
-    }
-  ]
+  "filterByDate": true,
+  "totalMatches": 0,
+  "matches": []
 }
