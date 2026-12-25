@@ -1,10 +1,10 @@
 {
   "matches": [
     {
-      "tournamentEn": "🏁 United Arab Emirates",
-      "tournamentAr": "🏁 الإمارات",
+      "tournamentEn": "🇦🇪 UAE Pro League",
+      "tournamentAr": "🇦🇪 دوري الإمارات للمحترفين",
       "matchEn": "Al Jazira v Al Dhafra",
-      "matchAr": "الجازيرا × الدهفرا",
+      "matchAr": "الجزيـرة × الظفرة",
       "time": "07:50",
       "channels": [
         "📺 abu dhabi sports 1 [Nilesat 7W 11411 H 30000]",
@@ -12,8 +12,8 @@
       ]
     },
     {
-      "tournamentEn": "🏁 United Arab Emirates",
-      "tournamentAr": "🏁 الإمارات",
+      "tournamentEn": "🇦🇪 UAE Pro League",
+      "tournamentAr": "🇦🇪 دوري الإمارات للمحترفين",
       "matchEn": "Shabab Al Ahli v Al Wahda",
       "matchAr": "شباب الأهلي × الوحدة",
       "time": "10:35",
@@ -23,10 +23,10 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Algeria",
-      "tournamentAr": "🏁 الجزائر",
+      "tournamentEn": "🏁 Algerian Ligue 1",
+      "tournamentAr": "🏁 الدوري الجزائري الممتاز",
       "matchEn": "USM Alger v MC Alger",
-      "matchAr": "الأسـمـة × المدرسة",
+      "matchAr": "يو إس إم الجزائر × مس الجزائر",
       "time": "12:00",
       "channels": [
         "📺 entv [Nilesat 7W 11680 H 27500]",
@@ -35,9 +35,9 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Iraq",
-      "tournamentAr": "🏁 العراق",
-      "matchEn": "Al Shorta v Al Quwa Al Jawiya",
+      "tournamentEn": "🏁 Iraqi Premier League",
+      "tournamentAr": "🏁 الدوري العراقي الممتاز",
+      "matchEn": "Al-Shorta v Al-Quwa Al-Jawiya",
       "matchAr": "الشرطة × القوة الجوية",
       "time": "06:00",
       "channels": [
@@ -45,40 +45,40 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Iraq",
-      "tournamentAr": "🏁 العراق",
-      "matchEn": "Ghaz Al Shamal v Naft",
-      "matchAr": "غاز الشمال × نفت",
+      "tournamentEn": "🏁 Iraqi Premier League",
+      "tournamentAr": "🏁 الدوري العراقي الممتاز",
+      "matchEn": "Ghaz Al-Shamal v Naft",
+      "matchAr": "غز الشمال × نفت",
       "time": "07:30",
       "channels": [
         "📺 iraqia syriac [Nilesat 7W 12562 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🏁 Iraq",
-      "tournamentAr": "🏁 العراق",
-      "matchEn": "Al Zawraa v Al Karma",
-      "matchAr": "الزوراء × الكرمة",
+      "tournamentEn": "🏁 Iraqi Premier League",
+      "tournamentAr": "🏁 الدوري العراقي الممتاز",
+      "matchEn": "Al-Zawraa v Al-Karma",
+      "matchAr": "الزوراء × الكَرمة",
       "time": "08:30",
       "channels": [
         "📺 al iraqiya sports [Nilesat 7W 12562 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🏁 Iraq",
-      "tournamentAr": "🏁 العراق",
-      "matchEn": "Al-Minaa Basra v Al Golan",
-      "matchAr": "الميناء البصرة × الغلان",
+      "tournamentEn": "🏁 Iraqi Premier League",
+      "tournamentAr": "🏁 الدوري العراقي الممتاز",
+      "matchEn": "Al-Minaa v Al-Golan",
+      "matchAr": "الميناء × الجولان",
       "time": "10:00",
       "channels": [
         "📺 al iraqiya sports [Nilesat 7W 12562 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🏁 Jordan",
-      "tournamentAr": "🏁 الأردن",
-      "matchEn": "Al Ramtha v Al Wihdat",
-      "matchAr": "الرامطة × الوحدة",
+      "tournamentEn": "🏁 Jordan League",
+      "tournamentAr": "🏁 الدوري الأردني",
+      "matchEn": "Al-Ramtha v Al-Wehda",
+      "matchAr": "الرمثا × الوحدة",
       "time": "09:00",
       "channels": [
         "📺 jordan tv sport [Nilesat 7W 11958 H 27500]",
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Morocco",
-      "tournamentAr": "🏁 المغرب",
-      "matchEn": "Kawkab Marrakech v Fus Rabat",
+      "tournamentEn": "🏁 Botola Pro",
+      "tournamentAr": "🏁 البطولة المغربية الاحترافية",
+      "matchEn": "Kawkab Marrakech v FUS Rabat",
       "matchAr": "كوكب مراكش × فوس الرباط",
       "time": "15:00",
       "channels": [
@@ -98,10 +98,10 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Syria",
-      "tournamentAr": "🏁 سوريا",
+      "tournamentEn": "🏁 Syrian Premier League",
+      "tournamentAr": "🏁 الدوري السوري الممتاز",
       "matchEn": "Al Ittihad v Al Ahli Damascus",
-      "matchAr": "الاتحاد × الأهلي دمشق",
+      "matchAr": "الاتحاد × الأهلي الدمشق",
       "time": "07:00",
       "channels": [
         "📺 ana sooria [Nilesat 7W 11554 V 27500]"
