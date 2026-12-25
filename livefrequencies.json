@@ -46,7 +46,7 @@
         "frequency": "11680 H 27500"
       },
       {
-        "satellite": "Alcomsat 1 24.8W",
+        "satellite": "Alcomsat 24.8W",
         "frequency": "12232 H 15910"
       }
     ]
@@ -110,7 +110,7 @@
         "frequency": "11958 H 27500"
       },
       {
-        "satellite": "Badr 8 26E",
+        "satellite": "Badr 26E",
         "frequency": "12054 V 27500"
       }
     ]
@@ -118,11 +118,11 @@
   "arryadia": {
     "satellites": [
       {
-        "satellite": "Hot Bird 13E",
+        "satellite": "Hotbird 13E",
         "frequency": "10873 V 27500"
       },
       {
-        "satellite": "Es'hail 1 25.5E",
+        "satellite": "Es'hail 25.5E",
         "frequency": "11623 V 27500"
       },
       {
