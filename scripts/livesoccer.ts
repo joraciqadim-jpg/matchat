@@ -304,7 +304,9 @@ async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
   }
 }
 
-async function loadPreviousChannelsMap(token?: string): Promise> {
+async function loadPreviousChannelsMap(
+  token?: string,
+): Promise> {
   const map = new Map<string, string[]>();
   const ingest = (rawText: string) => {
     try {
