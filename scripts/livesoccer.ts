@@ -18,23 +18,115 @@ const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
-const ALLOW_ALL_TOURNAMENTS = true;
+const ALLOW_ALL_TOURNAMENTS = false;
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
 
 const ALLOWED_TOURNAMENTS = [
-  "premier league",
-  "la liga",
-  "serie a",
-  "bundesliga",
-  "ligue 1",
-  "champions league",
-  "europa league",
-  "conference league",
-  "africa cup of nations",
-  "world cup",
-  "botola pro",
+  // Leagues & Friendlies
+  "England - Premier League",
+  "Portugal - Primeira Liga",
+  "Belgium - Pro League",
+  "Italy - Serie B",
+  "Scotland - Scottish Premiership",
+  "United States - Major Arena Soccer League",
+  "Bahrain - Bahraini Premier League",
+  "Egypt - Egyptian Premier League",
+  "Morocco - Botola Pro",
+  "Portugal - Segunda liga",
+  "Qatar - QSL Cup",
+  "Sudan - Sudan Premier League",
+  "Syria - Syrian Premier League",
+  "Tunisia - Ligue Professionnelle 1",
+  "United Arab Emirates - UAE First Division League",
+  "World - Friendly",
+  "England - Championship",
+  "Algeria - Ligue 1 Algérie",
+  "Jordan - Jordan League",
+  "Saudi Arabia - Division 1",
+  "United Arab Emirates - UAE Pro League",
+  // Europe
+  "Europe - UEFA Champions League",
+  "Europe - UEFA Europa League",
+  "Europe - UEFA Conference League",
+  "Europe - UEFA Super Cup",
+  "Europe - UEFA Euro",
+  "Europe - UEFA Euro Qualifying",
+  "Europe - UEFA Nations League",
+  // Africa
+  "Africa - CAF Champions League",
+  "Africa - CAF Confederation Cup",
+  "Africa - CAF Super Cup",
+  "Africa - Africa Cup of Nations",
+  "Africa - Africa Cup of Nations Qualification",
+  "Africa - African Nations Championship",
+  "Africa - African Nations Championship Qualification",
+  // Asia
+  "Asia - AFC Champions League Elite",
+  "Asia - AFC Champions League Two",
+  "Asia - AFC Challenge League",
+  "Asia - AFC Asian Cup",
+  "Asia - Asian Cup Qualification",
+  "Asia - AFC Challenge Cup",
+  "Asia - ASEAN Championship",
+  "Asia - ASEAN Club Championship",
+  "Asia - Arab Club Champions Cup",
+  "Asia - Arabian Gulf Cup",
+  // North America
+  "North America - CONCACAF Champions Cup",
+  "North America - CONCACAF Central American Cup",
+  "North America - CONCACAF Caribbean Cup",
+  "North America - CONCACAF Caribbean Shield",
+  "North America - Leagues Cup",
+  "North America - Campeones Cup",
+  "North America - CFU Club Championship",
+  "North America - CONCACAF Gold Cup",
+  "North America - CONCACAF Gold Cup Qualification",
+  "North America - CONCACAF Nations League",
+  "North America - CONCACAF Nations League Qualifying",
+  "North America - CONCACAF League",
+  "North America - Copa Centroamericana",
+  // South America
+  "South America - Copa Libertadores",
+  "South America - Copa Sudamericana",
+  "South America - Recopa Sudamericana",
+  "South America - Copa América",
+  // Domestic Cups
+  "Belgium - Belgian Cup",
+  "England - FA Cup",
+  "England - League Cup",
+  "England - National League Cup",
+  "England - FA Trophy",
+  "England - FA Vase",
+  "England - EFL Trophy",
+  "France - Coupe de France",
+  "Italy - Coppa Italia",
+  "Portugal - Taça de Portugal",
+  "Portugal - Taça da Liga",
+  "Scotland - Scottish Cup",
+  "Scotland - Scottish League Cup",
+  "Scotland - Scottish Challenge Cup",
+  "Scotland - Scottish Junior Cup",
+  "Spain - Copa del Rey",
+  "Spain - Copa Catalunya",
+  "Switzerland - Schweizer Cup",
+  "Turkey - Turkish Cup",
+  "Algeria - Algeria Cup",
+  "Egypt - Egypt Cup",
+  "Morocco - Moroccan Cup",
+  "Tunisia - Tunisian Cup",
+  "Bahrain - Bahraini King's Cup",
+  "Bahrain - Federation Cup",
+  "Jordan - Jordan Cup",
+  "Qatar - Qatar Cup",
+  "Qatar - Emir of Qatar Cup",
+  "Saudi Arabia - King Cup",
+  "Saudi Arabia - Prince Faisal Bin Fahad Cup",
+  "United Arab Emirates - President's Cup",
+  "United Arab Emirates - UAE League Cup",
+  "Argentina - Copa Argentina",
+  "Brazil - Copa do Brasil",
 ];
 
 const NOISE_CHANNELS = new Set([
@@ -96,22 +188,33 @@ function decodeHtmlEntities(str: string): string {
 }
 
 function normalizeTournamentKey(name: string): string {
-  return (name || "")
+  return decodeHtmlEntities(name || "")
     .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .replace(/\b20\d{2}(\/20\d{2})?\b/g, "")
     .replace(/[^\p{L}\p{N}\s]+/gu, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
 
+const ALLOWED_KEYS = new Set(
+  ALLOWED_TOURNAMENTS.map((t) => normalizeTournamentKey(t)),
+);
+
 function isAllowedTournament(tournamentName: string): boolean {
   if (ALLOW_ALL_TOURNAMENTS) return true;
   const key = normalizeTournamentKey(tournamentName);
   if (!key) return false;
-  if (key.includes("la liga 2") || key.includes("segunda")) return false;
-  return ALLOWED_TOURNAMENTS.some((allowed) =>
-    key.includes(normalizeTournamentKey(allowed))
-  );
+  if (ALLOWED_KEYS.has(key)) return true;
+
+  // Match without strict country prefix if LiveSoccerTV omits it in some rows.
+  for (const allowed of ALLOWED_KEYS) {
+    const parts = allowed.split(" - ");
+    const compOnly = parts.length > 1 ? parts.slice(1).join(" ") : allowed;
+    if (compOnly.length >= 6 && key === compOnly) return true;
+  }
+  return false;
 }
 
 function getTargetDateYmd(overrideDate?: string): string {
@@ -169,7 +272,7 @@ function parseSchedule(
     /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>|<tr[^>]*data-ko="[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
 
   let currentTournament = "";
-  let currentAllowed = true;
+  let currentAllowed = false;
 
   for (const m of html.matchAll(tokenRegex)) {
     const rowHtml = m[0];
