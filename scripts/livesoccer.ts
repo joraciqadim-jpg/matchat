@@ -23,13 +23,17 @@ const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
-const ALLOW_ALL_TOURNAMENTS = true;
+// فعّلها true لجلب كل البطولات المفتوحة في الجدول
+const ALLOW_ALL_TOURNAMENTS =
+  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "true").toLowerCase() === "true";
+
+// اجعلها false مؤقتاً إذا أردت رؤية كل مباريات الجدول ثم فعّلها بعد التأكد من التاريخ
 const FILTER_BY_DATE =
-  (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
+  (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
+
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
 
 const ALLOWED_TOURNAMENTS = [
-  // leagues & friendlies
   "england - premier league",
   "portugal - primeira liga",
   "belgium - pro league",
@@ -39,6 +43,7 @@ const ALLOWED_TOURNAMENTS = [
   "bahrain - bahraini premier league",
   "egypt - egyptian premier league",
   "morocco - botola pro",
+  "iraq - iraqi premier league",
   "portugal - segunda liga",
   "qatar - qsl cup",
   "sudan - sudan premier league",
@@ -51,7 +56,6 @@ const ALLOWED_TOURNAMENTS = [
   "jordan - jordan league",
   "saudi arabia - division 1",
   "united arab emirates - uae pro league",
-  // europe
   "europe - uefa champions league",
   "europe - uefa europa league",
   "europe - uefa conference league",
@@ -59,7 +63,6 @@ const ALLOWED_TOURNAMENTS = [
   "europe - uefa euro",
   "europe - uefa euro qualifying",
   "europe - uefa nations league",
-  // africa
   "africa - caf champions league",
   "africa - caf confederation cup",
   "africa - caf super cup",
@@ -67,7 +70,6 @@ const ALLOWED_TOURNAMENTS = [
   "africa - africa cup of nations qualification",
   "africa - african nations championship",
   "africa - african nations championship qualification",
-  // asia
   "asia - afc champions league elite",
   "asia - afc champions league two",
   "asia - afc challenge league",
@@ -78,7 +80,6 @@ const ALLOWED_TOURNAMENTS = [
   "asia - asean club championship",
   "asia - arab club champions cup",
   "asia - arabian gulf cup",
-  // north america
   "north america - concacaf champions cup",
   "north america - concacaf central american cup",
   "north america - concacaf caribbean cup",
@@ -92,12 +93,10 @@ const ALLOWED_TOURNAMENTS = [
   "north america - concacaf nations league qualifying",
   "north america - concacaf league",
   "north america - copa centroamericana",
-  // south america
   "south america - copa libertadores",
   "south america - copa sudamericana",
   "south america - recopa sudamericana",
   "south america - copa america",
-  // domestic cups
   "belgium - belgian cup",
   "england - fa cup",
   "england - league cup",
@@ -260,7 +259,8 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
 
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
-  const rowRegex = /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
+  const rowRegex =
+    /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
 
   for (const m of html.matchAll(rowRegex)) {
     const rowHtml = m[0];
@@ -279,9 +279,7 @@ function extractTournamentLinks(html: string): TournamentLink[] {
       ? href
       : `https://www.livesoccertv.com${href}`;
     const key = normalizeTournamentKey(name);
-    if (!byKey.has(key)) {
-      byKey.set(key, { name, url });
-    }
+    if (!byKey.has(key)) byKey.set(key, { name, url });
   }
 
   return Array.from(byKey.values());
@@ -294,32 +292,48 @@ function parseMatchesFromHtml(
   forcedTournament = "",
 ): ScheduleMatch[] {
   const results: ScheduleMatch[] = [];
-  const tokenRegex =
-    /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>|<tr[^>]*data-ko="[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
+  const compCounts = new Map<string, number>();
 
-  let currentTournament = forcedTournament;
-  let currentAllowed = forcedTournament ? true : false;
+  // التقط أي صف بطولة أو صف مباراة (حتى لو لم يكن له إغلاق tr قياسي)
+  const rowRegex = /<tr\b[^>]*>[\s\S]*?(?=<tr\b|<\/tbody>|<\/table>)/gi;
 
-  for (const m of html.matchAll(tokenRegex)) {
+  let currentTournament = forcedTournament || "unknown";
+  let currentAllowed = ALLOW_ALL_TOURNAMENTS
+    ? true
+    : (forcedTournament ? isAllowedTournament(forcedTournament) : false);
+
+  for (const m of html.matchAll(rowRegex)) {
     const rowHtml = m[0];
-    if (/sortable_comp/i.test(rowHtml)) {
+
+    if (/sortable_comp|comp_row|competition/i.test(rowHtml)) {
       const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
-        rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
-      currentTournament = toLowerClean(compMatch?.[1] || forcedTournament);
-      currentAllowed = isAllowedTournament(currentTournament);
+        rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i) ||
+        rowHtml.match(/<a[^>]*>([^<]{3,80})<\/a>/i);
+      const rawName = toLowerClean(compMatch?.[1] || "");
+      if (rawName) {
+        currentTournament = rawName;
+        currentAllowed = isAllowedTournament(currentTournament);
+      }
       continue;
     }
-    if (!currentAllowed) continue;
 
-    const koAttr = rowHtml.match(/data-ko="([^"]*)"/i)?.[1] || "";
-    const dvAttr = rowHtml.match(/class="ts"[^>]*dv="([^"]*)"/i)?.[1] || "";
-    const matchDate = extractKoDateYmd(koAttr, dvAttr);
-    if (filterByDate && matchDate && matchDate !== targetDate) continue;
+    if (!currentAllowed) continue;
 
     const linkMatch = rowHtml.match(
       /<a[^>]*href="([^"]*\/match\/[^"]*)"[^>]*>([\s\S]*?)<\/a>/i,
     );
     if (!linkMatch) continue;
+
+    const koAttr = rowHtml.match(/data-ko="([^"]*)"/i)?.[1] || "";
+    const dvAttr = rowHtml.match(/class="ts"[^>]*dv="([^"]*)"/i)?.[1] || "";
+    const matchDate = extractKoDateYmd(koAttr, dvAttr);
+
+    compCounts.set(
+      currentTournament,
+      (compCounts.get(currentTournament) || 0) + 1,
+    );
+
+    if (filterByDate && matchDate && matchDate !== targetDate) continue;
 
     const href = linkMatch[1].trim();
     const url = href.startsWith("http")
@@ -342,6 +356,10 @@ function parseMatchesFromHtml(
     });
   }
 
+  console.log(
+    "📋 البطولات الملتقطة قبل فلترة التاريخ:",
+    Object.fromEntries(Array.from(compCounts.entries()).slice(0, 25)),
+  );
   return results;
 }
 
@@ -487,48 +505,50 @@ async function uploadJsonToGitHubMain(
 async function main() {
   const targetDate = getTargetDateYmd();
   console.log(
-    `📅 UTC: ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `📅 UTC: ${targetDate} | ALLOW_ALL_TOURNAMENTS=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
 
   const scheduleHtml = await fetchHtml(SCHEDULE_URL);
 
-  // 1) مباريات البطولات المفتوحة مباشرة في الجدول
   const matchMap = new Map<string, ScheduleMatch>();
-  for (const m of parseMatchesFromHtml(scheduleHtml, targetDate, FILTER_BY_DATE)) {
+  for (
+    const m of parseMatchesFromHtml(scheduleHtml, targetDate, FILTER_BY_DATE)
+  ) {
     matchMap.set(m.url, m);
   }
 
-  // 2) الدخول لصفحات البطولات المسموحة (بما فيها المطوية) وجلب مباريات اليوم المطلوب
-  const tournamentLinks = extractTournamentLinks(scheduleHtml);
-  console.log(`🏆 البطولات المسموحة المكتشفة: ${tournamentLinks.length}`);
+  // لا تجلب صفحات البطولات الإضافية إلا إذا كان ALLOW_ALL_TOURNAMENTS=false لتفادي إغراق الجدول
+  if (!ALLOW_ALL_TOURNAMENTS) {
+    const tournamentLinks = extractTournamentLinks(scheduleHtml);
+    console.log(`🏆 البطولات المسموحة المكتشفة: ${tournamentLinks.length}`);
 
-  for (const comp of tournamentLinks) {
-    try {
-      await sleep(500);
-      const compHtml = await fetchHtml(comp.url);
-      const compMatches = parseMatchesFromHtml(
-        compHtml,
-        targetDate,
-        FILTER_BY_DATE,
-        comp.name,
-      );
-      for (const m of compMatches) {
-        if (!matchMap.has(m.url)) matchMap.set(m.url, m);
+    for (const comp of tournamentLinks) {
+      try {
+        await sleep(500);
+        const compHtml = await fetchHtml(comp.url);
+        const compMatches = parseMatchesFromHtml(
+          compHtml,
+          targetDate,
+          FILTER_BY_DATE,
+          comp.name,
+        );
+        for (const m of compMatches) {
+          if (!matchMap.has(m.url)) matchMap.set(m.url, m);
+        }
+        console.log(`📂 ${comp.name}: ${compMatches.length} مباراة`);
+      } catch (err: any) {
+        console.warn(`⚠️ فشل جلب بطولة ${comp.name}: ${err?.message || err}`);
       }
-      console.log(`📂 ${comp.name}: ${compMatches.length} مباراة`);
-    } catch (err: any) {
-      console.warn(`⚠️ فشل جلب بطولة ${comp.name}: ${err?.message || err}`);
     }
   }
 
   let matches = Array.from(matchMap.values());
-  console.log(`🎯 إجمالي المباريات بعد دمج البطولات: ${matches.length}`);
+  console.log(`🎯 إجمالي المباريات بعد الدمج: ${matches.length}`);
 
   if (MAX_MATCHES > 0 && matches.length > MAX_MATCHES) {
     matches = matches.slice(0, MAX_MATCHES);
   }
 
-  // 3) الدخول لكل مباراة وجلب القنوات
   const concurrency = 3;
   const delayMs = 700;
   const results: MatchResult[] = [];
@@ -554,6 +574,7 @@ async function main() {
   const outputJson = JSON.stringify(
     {
       dateUtc: targetDate,
+      allowAllTournaments: ALLOW_ALL_TOURNAMENTS,
       filterByDate: FILTER_BY_DATE,
       totalMatches: results.length,
       matches: results,
