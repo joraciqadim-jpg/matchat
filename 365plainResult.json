@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798213511713,
+  "timestamp": 1798213571349,
   "matches": [
     {
       "matchId": 4806914,
@@ -205,8 +205,8 @@
       "matchEn": "Al Ramtha v Al Wehdat",
       "matchAr": "الرمثا × الوحدات",
       "rawIsoTime": "2026-12-25T14:00:00+00:00",
-      "time": "2 - 2 (85')",
-      "rawMinute": 85,
+      "time": "2 - 2 (86')",
+      "rawMinute": 86,
       "homeGoals": 2,
       "awayGoals": 2,
       "isLive": true
@@ -219,9 +219,9 @@
       "matchEn": "Mina'a Basra v Al Julan",
       "matchAr": "ميناء البصرة × الجولان",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "0 - 0 (45')",
+      "time": "1 - 0 (45')",
       "rawMinute": 45,
-      "homeGoals": 0,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -233,8 +233,8 @@
       "matchEn": "Manama v Najma",
       "matchAr": "المنامة × النجمة",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "2 - 1 (45')",
-      "rawMinute": 45,
+      "time": "2 - 1 (45+2')",
+      "rawMinute": 47,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Shabab Al Ahly v Al-Wahda",
       "matchAr": "شباب الأهلي × الوحدة",
       "rawIsoTime": "2026-12-25T15:35:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
+      "time": "0 - 0 (10')",
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -289,11 +289,11 @@
       "matchEn": "Al-Nasr Salalah v Fanja",
       "matchAr": "النصر صلالة × فنجاء",
       "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "15:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4923355,
