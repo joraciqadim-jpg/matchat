@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798215431634,
+  "timestamp": 1798215491274,
   "matches": [
     {
       "matchId": 4806914,
@@ -219,8 +219,8 @@
       "matchEn": "Mina'a Basra v Al Julan",
       "matchAr": "ميناء البصرة × الجولان",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "1 - 0 (59')",
-      "rawMinute": 59,
+      "time": "1 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Manama v Najma",
       "matchAr": "المنامة × النجمة",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "4 - 1 (55')",
-      "rawMinute": 55,
+      "time": "4 - 1 (56')",
+      "rawMinute": 56,
       "homeGoals": 4,
       "awayGoals": 1,
       "isLive": true
@@ -247,8 +247,8 @@
       "matchEn": "Ittifaq Maqaba v Ali Csc",
       "matchAr": "اتفاق مقابة × علي سي إس سي",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "0 - 1 (58')",
-      "rawMinute": 58,
+      "time": "0 - 1 (59')",
+      "rawMinute": 59,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -261,8 +261,8 @@
       "matchEn": "Assabah v Al Ittihad",
       "matchAr": "الصباح × الاتحاد",
       "rawIsoTime": "2026-12-25T15:00:00+00:00",
-      "time": "0 - 2 (49')",
-      "rawMinute": 49,
+      "time": "0 - 2 (50')",
+      "rawMinute": 50,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Shabab Al Ahly v Al-Wahda",
       "matchAr": "شباب الأهلي × الوحدة",
       "rawIsoTime": "2026-12-25T15:35:00+00:00",
-      "time": "0 - 0 (41')",
-      "rawMinute": 41,
+      "time": "0 - 0 (42')",
+      "rawMinute": 42,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -289,22 +289,8 @@
       "matchEn": "Al-Nasr Salalah v Fanja",
       "matchAr": "النصر صلالة × فنجاء",
       "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "0 - 0 (32')",
-      "rawMinute": 32,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4923355,
-      "competitionId": "559",
-      "tournamentEn": "🇱🇾 Libyan Premier League",
-      "tournamentAr": "🇱🇾 الدوري الليبي",
-      "matchEn": "Al Ahli Benghazi v Al Sadaqa",
-      "matchAr": "الأهلي بنغازي × الصداقة",
-      "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "0 - 0 (10')",
-      "rawMinute": 10,
+      "time": "0 - 0 (33')",
+      "rawMinute": 33,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +303,22 @@
       "matchEn": "Kawkab Marrakech v FUS Rabat",
       "matchAr": "الكوكب المراكشي × الفتح الرباطي",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "0 - 0 (19')",
-      "rawMinute": 19,
+      "time": "0 - 0 (20')",
+      "rawMinute": 20,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
+    },
+    {
+      "matchId": 4923355,
+      "competitionId": "559",
+      "tournamentEn": "🇱🇾 Libyan Premier League",
+      "tournamentAr": "🇱🇾 الدوري الليبي",
+      "matchEn": "Al Ahli Benghazi v Al Sadaqa",
+      "matchAr": "الأهلي بنغازي × الصداقة",
+      "rawIsoTime": "2026-12-25T16:00:00+00:00",
+      "time": "0 - 0 (11')",
+      "rawMinute": 11,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
