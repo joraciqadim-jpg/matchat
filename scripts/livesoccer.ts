@@ -338,7 +338,9 @@ async function loadPreviousChannelsMap(
     if (res.ok) {
       const data = await res.json();
       if (typeof data?.content === "string") {
-        const decoded = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ""))));
+        const decoded = decodeURIComponent(
+          escape(atob(data.content.replace(/\n/g, ""))),
+        );
         ingest(decoded);
       }
     }
@@ -614,7 +616,9 @@ async function main() {
   );
 
   const prevChannelsMap = await loadPreviousChannelsMap(ghToken);
-  console.log(`💾 previous cached matches with channels: ${prevChannelsMap.size}`);
+  console.log(
+    `💾 previous cached matches with channels: ${prevChannelsMap.size}`,
+  );
 
   const { html: scheduleHtml, usedUrl, usedFallback } =
     await fetchScheduleHtmlWithFallback(targetDate);
