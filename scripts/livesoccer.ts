@@ -537,6 +537,28 @@ function stripParenthesesChars(text: string): string {
   return text.replace(/[()（）]/g, " ").replace(/\s+/g, " ").trim();
 }
 
+/**
+ * تحويل اسم القناة إلى Title Case للعرض النهائي
+ * مثال: "abu dhabi sports 1" → "Abu Dhabi Sports 1"
+ * يحافظ على الأرقام والرموز مثل + / -
+ */
+function toTitleCaseChannel(name: string): string {
+  if (!name) return "";
+  return name
+    .trim()
+    .split(/\s+/)
+    .map((word) => {
+      if (!word) return word;
+      // أرقام فقط أو رموز → تبقى كما هي
+      if (/^[\d+\-./]+$/.test(word)) return word;
+      // كلمات مثل HD, UHD, SD, 4K تبقى كبيرة
+      if (/^(hd|uhd|sd|4k|fhd|hdr)$/i.test(word)) return word.toUpperCase();
+      // بقية الكلمات: أول حرف كبير والباقي صغير
+      return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+    })
+    .join(" ");
+}
+
 function normalizeChannelKey(name: string): string {
   return stripParenthesesChars(
     convertArabicToEnglishDigits(cleanUnicodeTags(name)),
@@ -963,11 +985,13 @@ function lookupChannelFrequency(
   formatted: string[];
   displayName: string;
 } {
-  const cleanedDisplay = stripParenthesesChars(
-    convertArabicToEnglishDigits(cleanUnicodeTags(channelName)),
-  )
-    .replace(/\s+/g, " ")
-    .trim();
+  const cleanedDisplay = toTitleCaseChannel(
+    stripParenthesesChars(
+      convertArabicToEnglishDigits(cleanUnicodeTags(channelName)),
+    )
+      .replace(/\s+/g, " ")
+      .trim(),
+  );
 
   const searchKey = normalizeChannelKey(channelName);
   if (!searchKey) {
