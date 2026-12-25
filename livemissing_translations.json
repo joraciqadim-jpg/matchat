@@ -1,4 +1,200 @@
 {
+  "england premier league": {
+    "en": "Premier League",
+    "ar": "الدوري الإنجليزي الممتاز"
+  },
+  "aston villa": {
+    "en": "Aston Villa",
+    "ar": "أستون فيلا"
+  },
+  "leeds united": {
+    "en": "Leeds United",
+    "ar": "ليدز يونايتد"
+  },
+  "tottenham hotspur": {
+    "en": "Tottenham Hotspur",
+    "ar": "توتمهام هوتسبير"
+  },
+  "afc bournemouth": {
+    "en": "AFC Bournemouth",
+    "ar": "بورنموث"
+  },
+  "ipswich town": {
+    "en": "Ipswich Town",
+    "ar": "إيبسويتش تاون"
+  },
+  "brentford": {
+    "en": "Brentford",
+    "ar": "برينتفورد"
+  },
+  "fulham": {
+    "en": "Fulham",
+    "ar": "فولهام"
+  },
+  "brighton hove albion": {
+    "en": "Brighton & Hove Albion",
+    "ar": "برايتون أند هوف ألبيون"
+  },
+  "everton": {
+    "en": "Everton",
+    "ar": "إيفرتن"
+  },
+  "sunderland": {
+    "en": "Sunderland",
+    "ar": "سندرلاند"
+  },
+  "hull city": {
+    "en": "Hull City",
+    "ar": "هال سيتي"
+  },
+  "liverpool": {
+    "en": "Liverpool",
+    "ar": "ليفربول"
+  },
+  "newcastle united": {
+    "en": "Newcastle United",
+    "ar": "نيوكاسل يونايتد"
+  },
+  "manchester city": {
+    "en": "Manchester City",
+    "ar": "مانشستر سيتي"
+  },
+  "belgium pro league": {
+    "en": "Belgian Pro League",
+    "ar": "الدوري البلجيكي الممتاز"
+  },
+  "club brugge": {
+    "en": "Club Brugge",
+    "ar": "كلوب بروغ"
+  },
+  "sporting charleroi": {
+    "en": "Sporting Charleroi",
+    "ar": "سبورتينغ شارلروا"
+  },
+  "england championship": {
+    "en": "Championship",
+    "ar": "الدوري الإنجليزي الدرجة الثانية"
+  },
+  "bolton wanderers": {
+    "en": "Bolton Wanderers",
+    "ar": "بولتون واندررز"
+  },
+  "burnley": {
+    "en": "Burnley",
+    "ar": "بيرنلي"
+  },
+  "sheffield united": {
+    "en": "Sheffield United",
+    "ar": "شيفيلد يونايتد"
+  },
+  "middlesbrough": {
+    "en": "Middlesbrough",
+    "ar": "ميدلسبره"
+  },
+  "blackburn rovers": {
+    "en": "Blackburn Rovers",
+    "ar": "بلاكبيرن روفرز"
+  },
+  "birmingham city": {
+    "en": "Birmingham City",
+    "ar": "برمنغهام سيتي"
+  },
+  "cardiff city": {
+    "en": "Cardiff City",
+    "ar": "كارديف سيتي"
+  },
+  "millwall": {
+    "en": "Millwall",
+    "ar": "ميلوال"
+  },
+  "charlton athletic": {
+    "en": "Charlton Athletic",
+    "ar": "تشارلتون أثليتيك"
+  },
+  "southampton": {
+    "en": "Southampton",
+    "ar": "ساوثامبتون"
+  },
+  "lincoln city": {
+    "en": "Lincoln City",
+    "ar": "لينكولن سيتي"
+  },
+  "west bromwich albion": {
+    "en": "West Bromwich Albion",
+    "ar": "وست بروميتش ألباين"
+  },
+  "portsmouth": {
+    "en": "Portsmouth",
+    "ar": "بورتسموث"
+  },
+  "watford": {
+    "en": "Watford",
+    "ar": "واتفورد"
+  },
+  "preston north end": {
+    "en": "Preston North End",
+    "ar": "برستون نورث إند"
+  },
+  "derby county": {
+    "en": "Derby County",
+    "ar": "دربي كاونتي"
+  },
+  "queens park rangers": {
+    "en": "Queens Park Rangers",
+    "ar": "كوينز بارك رينجرز"
+  },
+  "bristol city": {
+    "en": "Bristol City",
+    "ar": "براستول سيتي"
+  },
+  "stoke city": {
+    "en": "Stoke City",
+    "ar": "ستوك سيتي"
+  },
+  "wrexham": {
+    "en": "Wrexham",
+    "ar": "وكسهام"
+  },
+  "west ham united": {
+    "en": "West Ham United",
+    "ar": "ويست هام يونايتد"
+  },
+  "norwich city": {
+    "en": "Norwich City",
+    "ar": "نوروِتش سيتي"
+  },
+  "wolverhampton wanderers": {
+    "en": "Wolverhampton Wanderers",
+    "ar": "وولفرهامبتون واندررز"
+  },
+  "swansea city": {
+    "en": "Swansea City",
+    "ar": "سوانسي سيتي"
+  },
+  "scotland scottish premiership": {
+    "en": "Scotland - Scottish Premiership",
+    "ar": "اسكتلندا - الدوري الاسكتلندي الممتاز"
+  },
+  "kilmarnock": {
+    "en": "Kilmarnock",
+    "ar": "كيلمارنوك"
+  },
+  "rangers": {
+    "en": "Rangers",
+    "ar": "رانجرز"
+  },
+  "world friendly": {
+    "en": "World Friendly",
+    "ar": "ودية عالمية"
+  },
+  "japan": {
+    "en": "Japan",
+    "ar": "اليابان"
+  },
+  "uzbekistan": {
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان"
+  },
   "al shorta 0 0 al quwa al jawiya": {
     "en": "Al-Shorta 0 - 0 Al-Quwa Al-Jawiya",
     "ar": "الشرطة 0 - 0 القوة الجوية"
