@@ -832,10 +832,18 @@ function parseMatchesFromHtml(
     if (!url) continue;
 
     const matchName = toLowerClean(linkMatch[2].replace(/<[^>]+>/g, ""));
-    const time =
-      rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
-      koAttr.slice(11, 16) ||
-      "";
+
+    // === التعديل هنا ===
+    const displayedTs = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() || "";
+    const timeFromKo = koAttr.length >= 16 ? koAttr.slice(11, 16) : "";
+
+    // نستخدم الوقت المعروض فقط إذا كان شكله وقتاً حقيقياً (مثل 15:00 أو 7:30)
+    const isValidTime = /^\d{1,2}:\d{2}$/.test(displayedTs);
+
+    const time = isValidTime
+      ? displayedTs
+      : (timeFromKo || displayedTs || "");
+    // ==================
 
     results.push({
       tournament: currentTournament,
@@ -855,6 +863,7 @@ function parseMatchesFromHtml(
   );
   return results;
 }
+
 
 function sliceBroadcastSection(html: string): string {
   const tableMatch = html.match(
