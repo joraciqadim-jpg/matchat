@@ -24,109 +24,109 @@ const FILTER_BY_DATE =
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
 
 const ALLOWED_TOURNAMENTS = [
-  // Leagues & Friendlies
-  "England - Premier League",
-  "Portugal - Primeira Liga",
-  "Belgium - Pro League",
-  "Italy - Serie B",
-  "Scotland - Scottish Premiership",
-  "United States - Major Arena Soccer League",
-  "Bahrain - Bahraini Premier League",
-  "Egypt - Egyptian Premier League",
-  "Morocco - Botola Pro",
-  "Portugal - Segunda liga",
-  "Qatar - QSL Cup",
-  "Sudan - Sudan Premier League",
-  "Syria - Syrian Premier League",
-  "Tunisia - Ligue Professionnelle 1",
-  "United Arab Emirates - UAE First Division League",
-  "World - Friendly",
-  "England - Championship",
-  "Algeria - Ligue 1 Algérie",
-  "Jordan - Jordan League",
-  "Saudi Arabia - Division 1",
-  "United Arab Emirates - UAE Pro League",
-  // Europe
-  "Europe - UEFA Champions League",
-  "Europe - UEFA Europa League",
-  "Europe - UEFA Conference League",
-  "Europe - UEFA Super Cup",
-  "Europe - UEFA Euro",
-  "Europe - UEFA Euro Qualifying",
-  "Europe - UEFA Nations League",
-  // Africa
-  "Africa - CAF Champions League",
-  "Africa - CAF Confederation Cup",
-  "Africa - CAF Super Cup",
-  "Africa - Africa Cup of Nations",
-  "Africa - Africa Cup of Nations Qualification",
-  "Africa - African Nations Championship",
-  "Africa - African Nations Championship Qualification",
-  // Asia
-  "Asia - AFC Champions League Elite",
-  "Asia - AFC Champions League Two",
-  "Asia - AFC Challenge League",
-  "Asia - AFC Asian Cup",
-  "Asia - Asian Cup Qualification",
-  "Asia - AFC Challenge Cup",
-  "Asia - ASEAN Championship",
-  "Asia - ASEAN Club Championship",
-  "Asia - Arab Club Champions Cup",
-  "Asia - Arabian Gulf Cup",
-  // North America
-  "North America - CONCACAF Champions Cup",
-  "North America - CONCACAF Central American Cup",
-  "North America - CONCACAF Caribbean Cup",
-  "North America - CONCACAF Caribbean Shield",
-  "North America - Leagues Cup",
-  "North America - Campeones Cup",
-  "North America - CFU Club Championship",
-  "North America - CONCACAF Gold Cup",
-  "North America - CONCACAF Gold Cup Qualification",
-  "North America - CONCACAF Nations League",
-  "North America - CONCACAF Nations League Qualifying",
-  "North America - CONCACAF League",
-  "North America - Copa Centroamericana",
-  // South America
-  "South America - Copa Libertadores",
-  "South America - Copa Sudamericana",
-  "South America - Recopa Sudamericana",
-  "South America - Copa América",
-  // Domestic Cups
-  "Belgium - Belgian Cup",
-  "England - FA Cup",
-  "England - League Cup",
-  "England - National League Cup",
-  "England - FA Trophy",
-  "England - FA Vase",
-  "England - EFL Trophy",
-  "France - Coupe de France",
-  "Italy - Coppa Italia",
-  "Portugal - Taça de Portugal",
-  "Portugal - Taça da Liga",
-  "Scotland - Scottish Cup",
-  "Scotland - Scottish League Cup",
-  "Scotland - Scottish Challenge Cup",
-  "Scotland - Scottish Junior Cup",
-  "Spain - Copa del Rey",
-  "Spain - Copa Catalunya",
-  "Switzerland - Schweizer Cup",
-  "Turkey - Turkish Cup",
-  "Algeria - Algeria Cup",
-  "Egypt - Egypt Cup",
-  "Morocco - Moroccan Cup",
-  "Tunisia - Tunisian Cup",
-  "Bahrain - Bahraini King's Cup",
-  "Bahrain - Federation Cup",
-  "Jordan - Jordan Cup",
-  "Qatar - Qatar Cup",
-  "Qatar - Emir of Qatar Cup",
-  "Saudi Arabia - King Cup",
-  "Saudi Arabia - Prince Faisal Bin Fahad Cup",
-  "United Arab Emirates - President's Cup",
-  "United Arab Emirates - UAE League Cup",
-  "Argentina - Copa Argentina",
-  "Brazil - Copa do Brasil",
+  // leagues & friendlies
+  "england - premier league",
+  "portugal - primeira liga",
+  "belgium - pro league",
+  "italy - serie b",
+  "scotland - scottish premiership",
+  "united states - major arena soccer league",
+  "bahrain - bahraini premier league",
+  "egypt - egyptian premier league",
+  "morocco - botola pro",
+  "portugal - segunda liga",
+  "qatar - qsl cup",
+  "sudan - sudan premier league",
+  "syria - syrian premier league",
+  "tunisia - ligue professionnelle 1",
+  "united arab emirates - uae first division league",
+  "world - friendly",
+  "england - championship",
+  "algeria - ligue 1 algerie",
+  "jordan - jordan league",
+  "saudi arabia - division 1",
+  "united arab emirates - uae pro league",
+  // europe
+  "europe - uefa champions league",
+  "europe - uefa europa league",
+  "europe - uefa conference league",
+  "europe - uefa super cup",
+  "europe - uefa euro",
+  "europe - uefa euro qualifying",
+  "europe - uefa nations league",
+  // africa
+  "africa - caf champions league",
+  "africa - caf confederation cup",
+  "africa - caf super cup",
+  "africa - africa cup of nations",
+  "africa - africa cup of nations qualification",
+  "africa - african nations championship",
+  "africa - african nations championship qualification",
+  // asia
+  "asia - afc champions league elite",
+  "asia - afc champions league two",
+  "asia - afc challenge league",
+  "asia - afc asian cup",
+  "asia - asian cup qualification",
+  "asia - afc challenge cup",
+  "asia - asean championship",
+  "asia - asean club championship",
+  "asia - arab club champions cup",
+  "asia - arabian gulf cup",
+  // north america
+  "north america - concacaf champions cup",
+  "north america - concacaf central american cup",
+  "north america - concacaf caribbean cup",
+  "north america - concacaf caribbean shield",
+  "north america - leagues cup",
+  "north america - campeones cup",
+  "north america - cfu club championship",
+  "north america - concacaf gold cup",
+  "north america - concacaf gold cup qualification",
+  "north america - concacaf nations league",
+  "north america - concacaf nations league qualifying",
+  "north america - concacaf league",
+  "north america - copa centroamericana",
+  // south america
+  "south america - copa libertadores",
+  "south america - copa sudamericana",
+  "south america - recopa sudamericana",
+  "south america - copa america",
+  // domestic cups
+  "belgium - belgian cup",
+  "england - fa cup",
+  "england - league cup",
+  "england - national league cup",
+  "england - fa trophy",
+  "england - fa vase",
+  "england - efl trophy",
+  "france - coupe de france",
+  "italy - coppa italia",
+  "portugal - taca de portugal",
+  "portugal - taca da liga",
+  "scotland - scottish cup",
+  "scotland - scottish league cup",
+  "scotland - scottish challenge cup",
+  "scotland - scottish junior cup",
+  "spain - copa del rey",
+  "spain - copa catalunya",
+  "switzerland - schweizer cup",
+  "turkey - turkish cup",
+  "algeria - algeria cup",
+  "egypt - egypt cup",
+  "morocco - moroccan cup",
+  "tunisia - tunisian cup",
+  "bahrain - bahraini king's cup",
+  "bahrain - federation cup",
+  "jordan - jordan cup",
+  "qatar - qatar cup",
+  "qatar - emir of qatar cup",
+  "saudi arabia - king cup",
+  "saudi arabia - prince faisal bin fahad cup",
+  "united arab emirates - president's cup",
+  "united arab emirates - uae league cup",
+  "argentina - copa argentina",
+  "brazil - copa do brasil",
 ];
 
 const NOISE_CHANNELS = new Set([
@@ -140,6 +140,7 @@ const NOISE_CHANNELS = new Set([
   "fox soccer plus",
   "espn deportes",
   "fox sports 2",
+  "bein sports en espanol",
   "bein sports en español",
   "fubotv",
   "usa network",
@@ -173,8 +174,8 @@ const HEADERS = {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-function decodeHtmlEntities(str: string): string {
-  return str
+function toLowerClean(str: string): string {
+  return (str || "")
     .replace(/&hellip;/gi, "…")
     .replace(/&amp;/gi, "&")
     .replace(/&quot;/gi, '"')
@@ -184,16 +185,17 @@ function decodeHtmlEntities(str: string): string {
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
     .replace(/\u00a0/g, " ")
     .replace(/\s+/g, " ")
-    .trim();
+    .trim()
+    .toLowerCase();
 }
 
 function normalizeTournamentKey(name: string): string {
-  return decodeHtmlEntities(name || "")
-    .toLowerCase()
+  return toLowerClean(name)
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/\b20\d{2}(\/20\d{2})?\b/g, "")
-    .replace(/[^\p{L}\p{N}\s]+/gu, " ")
+    .replace(/[^\p{L}\p{N}\s-]+/gu, " ")
+    .replace(/\s*-\s*/g, " - ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -208,7 +210,6 @@ function isAllowedTournament(tournamentName: string): boolean {
   if (!key) return false;
   if (ALLOWED_KEYS.has(key)) return true;
 
-  // Match without strict country prefix if LiveSoccerTV omits it in some rows.
   for (const allowed of ALLOWED_KEYS) {
     const parts = allowed.split(" - ");
     const compOnly = parts.length > 1 ? parts.slice(1).join(" ") : allowed;
@@ -253,7 +254,7 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
 function logScheduleDiagnostics(html: string): void {
   const koMatches = [...html.matchAll(/data-ko="([^"]+)"/g)];
   const tables = [...html.matchAll(/<table[^>]*class="([^"]*)"[^>]*>/gi)];
-  console.log("📊 tables:", tables.map((t) => t[1]).slice(0, 12));
+  console.log("📊 tables:", tables.map((t) => toLowerClean(t[1])).slice(0, 12));
   console.log(
     "📊 data-ko count:",
     koMatches.length,
@@ -279,7 +280,7 @@ function parseSchedule(
     if (/sortable_comp/i.test(rowHtml)) {
       const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
         rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
-      currentTournament = decodeHtmlEntities(compMatch?.[1] || "");
+      currentTournament = toLowerClean(compMatch?.[1] || "");
       currentAllowed = isAllowedTournament(currentTournament);
       continue;
     }
@@ -300,7 +301,7 @@ function parseSchedule(
     const url = href.startsWith("http")
       ? href
       : `https://www.livesoccertv.com${href}`;
-    const matchName = decodeHtmlEntities(linkMatch[2].replace(/<[^>]+>/g, ""));
+    const matchName = toLowerClean(linkMatch[2].replace(/<[^>]+>/g, ""));
     const time = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
       koAttr.slice(11, 16) ||
       "";
@@ -352,18 +353,17 @@ function extractChannelsFromJsonLd(html: string): string[] {
       const parsed = JSON.parse(raw);
       const list = Array.isArray(parsed) ? parsed : [parsed];
       for (const obj of list) {
-        if (obj?.["@type"] === "BroadcastEvent") {
-          const name = obj?.publishedOn?.name;
-          if (typeof name === "string" && name.trim()) {
-            channels.push(name.trim());
-          }
+        if (toLowerClean(obj?.["@type"] || "") === "broadcastevent") {
+          const name = toLowerClean(obj?.publishedOn?.name || "");
+          if (name) channels.push(name);
         }
       }
     } catch {
       for (const match of raw.matchAll(
         /"publishedOn"\s*:\s*\{[^}]*"name"\s*:\s*"([^"]+)"/g,
       )) {
-        if (match[1]?.trim()) channels.push(match[1].trim());
+        const name = toLowerClean(match[1] || "");
+        if (name) channels.push(name);
       }
     }
   }
@@ -376,22 +376,20 @@ function extractChannelsFallbackHtml(html: string): string[] {
   for (const match of section.matchAll(
     /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
   )) {
-    const name = decodeHtmlEntities(match[1].replace(/<[^>]+>/g, ""));
+    const name = toLowerClean(match[1].replace(/<[^>]+>/g, ""));
     if (!name || name.length > 80) continue;
-    if (NOISE_CHANNELS.has(name.toLowerCase())) continue;
+    if (NOISE_CHANNELS.has(name)) continue;
     channels.push(name);
   }
   return channels;
 }
 
 function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
-  const decoded = rawChannels
-    .map((c) => decodeHtmlEntities(c))
-    .filter(Boolean);
+  const decoded = rawChannels.map((c) => toLowerClean(c)).filter(Boolean);
 
   let markerIndex = -1;
   for (let i = 0; i < decoded.length; i++) {
-    if (/^all channels$/i.test(decoded[i])) {
+    if (decoded[i] === "all channels") {
       markerIndex = i;
     }
   }
@@ -403,11 +401,10 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
 
   for (const ch of sliced) {
     if (ch.includes("…") || /\.\.\.$/.test(ch)) continue;
-    const key = ch.toLowerCase();
-    if (NOISE_CHANNELS.has(key)) continue;
-    if (/^(channels|all channels|country|tv|live stream)$/i.test(ch)) continue;
-    if (seen.has(key)) continue;
-    seen.add(key);
+    if (NOISE_CHANNELS.has(ch)) continue;
+    if (ch === "country" || ch === "tv" || ch === "live stream") continue;
+    if (seen.has(ch)) continue;
+    seen.add(ch);
     result.push(ch);
   }
 
