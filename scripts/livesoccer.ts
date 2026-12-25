@@ -20,7 +20,7 @@ const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS = false;
 const FILTER_BY_DATE =
-  (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
+  (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
 
 const ALLOWED_TOURNAMENTS = [
