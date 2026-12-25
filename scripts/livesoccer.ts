@@ -520,13 +520,16 @@ function findInDict(
 }
 
 function processTournamentName(rawTournament: string): string {
-  const parts = cleanUnicodeTags(rawTournament).split(/\s+-\s+/);
+  const cleaned = cleanUnicodeTags(rawTournament).trim();
+  const parts = cleaned.split(/\s+-\s+/).map((p) => p.trim()).filter(Boolean);
+
+  // أكثر من شرطة واحدة → نأخذ الجزء الأول والثاني فقط (دولة - بطولة)
   if (parts.length > 2) {
-    return `${parts[0].trim()} - ${parts[1].trim()}`;
-  } else if (parts.length === 2) {
-    return parts[0].trim();
+    return `${parts[0]} - ${parts[1]}`;
   }
-  return parts[0].trim();
+
+  // شرطة واحدة أو بدون شرطة → الاسم كاملاً
+  return cleaned;
 }
 
 function stripParenthesesChars(text: string): string {
