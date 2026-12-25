@@ -1,6 +1,6 @@
 {
   "england premier league": {
-    "en": "Premier League",
+    "en": "English Premier League",
     "ar": "الدوري الإنجليزي الممتاز"
   },
   "aston villa": {
@@ -32,8 +32,8 @@
     "ar": "فولهام"
   },
   "brighton hove albion": {
-    "en": "Brighton & Hove Albion",
-    "ar": "برايتون أند هوف ألبيون"
+    "en": "Brighton",
+    "ar": "برايتون"
   },
   "everton": {
     "en": "Everton",
@@ -65,15 +65,15 @@
   },
   "club brugge": {
     "en": "Club Brugge",
-    "ar": "كلوب بروغ"
+    "ar": "كلوب بروج"
   },
   "sporting charleroi": {
     "en": "Sporting Charleroi",
     "ar": "سبورتينغ شارلروا"
   },
   "england championship": {
-    "en": "Championship",
-    "ar": "الدوري الإنجليزي الدرجة الثانية"
+    "en": "English Championship",
+    "ar": "الدوري الإنجليزي - تشامبيونشيب"
   },
   "bolton wanderers": {
     "en": "Bolton Wanderers",
@@ -121,7 +121,7 @@
   },
   "west bromwich albion": {
     "en": "West Bromwich Albion",
-    "ar": "وست بروميتش ألباين"
+    "ar": "وست بروميتش ألبيون"
   },
   "portsmouth": {
     "en": "Portsmouth",
@@ -145,7 +145,7 @@
   },
   "bristol city": {
     "en": "Bristol City",
-    "ar": "براستول سيتي"
+    "ar": "بريستول سيتي"
   },
   "stoke city": {
     "en": "Stoke City",
@@ -165,15 +165,15 @@
   },
   "wolverhampton wanderers": {
     "en": "Wolverhampton Wanderers",
-    "ar": "وولفرهامبتون واندررز"
+    "ar": "وولفرهامبتون"
   },
   "swansea city": {
     "en": "Swansea City",
     "ar": "سوانسي سيتي"
   },
   "scotland scottish premiership": {
-    "en": "Scotland - Scottish Premiership",
-    "ar": "اسكتلندا - الدوري الاسكتلندي الممتاز"
+    "en": "Scottish Premiership",
+    "ar": "الدوري الاسكتلندي الممتاز"
   },
   "kilmarnock": {
     "en": "Kilmarnock",
@@ -185,7 +185,7 @@
   },
   "world friendly": {
     "en": "World Friendly",
-    "ar": "ودية عالمية"
+    "ar": "مباريات ودية"
   },
   "japan": {
     "en": "Japan",
@@ -194,10 +194,6 @@
   "uzbekistan": {
     "en": "Uzbekistan",
     "ar": "أوزبكستان"
-  },
-  "al shorta 0 0 al quwa al jawiya": {
-    "en": "Al-Shorta 0 - 0 Al-Quwa Al-Jawiya",
-    "ar": "الشرطة 0 - 0 القوة الجوية"
   },
   "cr belouizdad": {
     "en": "CR Belouizdad",
