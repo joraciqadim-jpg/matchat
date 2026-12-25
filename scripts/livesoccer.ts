@@ -19,6 +19,7 @@ interface TournamentLink {
 }
 
 const DEFAULT_SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
+const BASE_ORIGIN = "https://www.livesoccertv.com";
 const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
@@ -178,10 +179,22 @@ const HEADERS = {
   "Accept-Language": "en-US,en;q=0.9",
   "Cache-Control": "no-cache, no-store, max-age=0",
   "Pragma": "no-cache",
-  "Referer": "https://www.livesoccertv.com/",
+  "Referer": `${BASE_ORIGIN}/`,
 };
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+function toAbsoluteUrl(href: string): string {
+  const clean = (href || "").trim();
+  if (!clean) return "";
+  try {
+    return new URL(clean, BASE_ORIGIN).toString();
+  } catch {
+    return clean.startsWith("http")
+      ? clean
+      : `${BASE_ORIGIN}/${clean.replace(/^\/+/, "")}`;
+  }
+}
 
 function toLowerClean(str: string): string {
   return (str || "")
@@ -239,7 +252,7 @@ function getTargetDateYmd(overrideDate?: string): string {
 }
 
 function buildScheduleUrl(targetDateYmd: string): string {
-  return `https://www.livesoccertv.com/schedules/${targetDateYmd}/`;
+  return `${BASE_ORIGIN}/schedules/${targetDateYmd}/`;
 }
 
 function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
@@ -287,25 +300,25 @@ async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
 
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
-  const rowRegex =
-    /<tr[^>]*class="[^"]*sortable_comp[^"]*"[^>]*>[\s\S]*?<\/tr>/gi;
 
-  for (const m of html.matchAll(rowRegex)) {
-    const rowHtml = m[0];
-    const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
-      rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i);
-    const name = toLowerClean(compMatch?.[1] || "");
-    if (!isAllowedTournament(name)) continue;
+  const divRegex =
+    /<div[^>]*class="[^"]*competition_row[^"]*"[^>]*>[\s\S]*?<\/div>\s*<\/div>/gi;
 
-    const hrefMatch = rowHtml.match(
-      /<a[^>]*href="([^"]*(?:\/competitions?\/|\/leagues?\/|\/cups?\/|\/tournaments?\/)[^"]*)"/i,
-    );
+  for (const m of html.matchAll(divRegex)) {
+    const block = m[0];
+
+    const compNameMatch =
+      block.match(/class="[^"]*r_compname[^"]*"[^>]*>([^<]+)</i) ||
+      block.match(/class="[^"]*r_complink[^"]*"[^>]*>[\s\S]*?>([^<]+)</i);
+    const name = toLowerClean(compNameMatch?.[1] || "");
+    if (!name || !isAllowedTournament(name)) continue;
+
+    const hrefMatch = block.match(/<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i);
     if (!hrefMatch) continue;
 
-    const href = hrefMatch[1].trim();
-    const url = href.startsWith("http")
-      ? href
-      : `https://www.livesoccertv.com${href}`;
+    const url = toAbsoluteUrl(hrefMatch[1]);
+    if (!url) continue;
+
     const key = normalizeTournamentKey(name);
     if (!byKey.has(key)) {
       byKey.set(key, { name, url });
@@ -334,8 +347,10 @@ function parseMatchesFromHtml(
   for (const m of html.matchAll(rowRegex)) {
     const rowHtml = m[0];
 
-    if (/sortable_comp|comp_row|competition/i.test(rowHtml)) {
-      const compMatch = rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
+    if (/sortable_comp|comp_row|competition_row|competition/i.test(rowHtml)) {
+      const compMatch =
+        rowHtml.match(/class="[^"]*r_compname[^"]*"[^>]*>([^<]+)</i) ||
+        rowHtml.match(/class="flag[^"]*"[^>]*>([^<]+)</i) ||
         rowHtml.match(/class="r_complink"[^>]*>[\s\S]*?>([^<]+)</i) ||
         rowHtml.match(/<a[^>]*>([^<]{3,80})<\/a>/i);
       const rawName = toLowerClean(compMatch?.[1] || "");
@@ -349,7 +364,7 @@ function parseMatchesFromHtml(
     if (!currentAllowed) continue;
 
     const linkMatch = rowHtml.match(
-      /<a[^>]*href="([^"]*\/match\/[^"]*)"[^>]*>([\s\S]*?)<\/a>/i,
+      /<a[^>]*href=["']([^"']*\/match\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/i,
     );
     if (!linkMatch) continue;
 
@@ -364,10 +379,9 @@ function parseMatchesFromHtml(
 
     if (filterByDate && matchDate && matchDate !== targetDate) continue;
 
-    const href = linkMatch[1].trim();
-    const url = href.startsWith("http")
-      ? href
-      : `https://www.livesoccertv.com${href}`;
+    const url = toAbsoluteUrl(linkMatch[1]);
+    if (!url) continue;
+
     const matchName = toLowerClean(linkMatch[2].replace(/<[^>]+>/g, ""));
     const time = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() ||
       koAttr.slice(11, 16) ||
@@ -444,7 +458,7 @@ function extractChannelsFallbackHtml(html: string): string[] {
   const section = sliceBroadcastSection(html);
   const channels: string[] = [];
   for (const match of section.matchAll(
-    /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
+    /<a[^>]*href=["'][^"']*\/channels\/[^"']*["'][^>]*>([\s\S]*?)<\/a>/gi,
   )) {
     const name = toLowerClean(match[1].replace(/<[^>]+>/g, ""));
     if (!name || name.length > 80) continue;
@@ -548,27 +562,27 @@ async function main() {
     matchMap.set(m.url, m);
   }
 
-  if (!ALLOW_ALL_TOURNAMENTS) {
-    const tournamentLinks = extractTournamentLinks(scheduleHtml);
-    console.log(`🏆 allowed tournament links found: ${tournamentLinks.length}`);
+  const tournamentLinks = extractTournamentLinks(scheduleHtml);
+  console.log(`🏆 allowed tournament links found: ${tournamentLinks.length}`);
 
-    for (const comp of tournamentLinks) {
-      try {
-        await sleep(500);
-        const compHtml = await fetchHtml(comp.url);
-        const compMatches = parseMatchesFromHtml(
-          compHtml,
-          targetDate,
-          FILTER_BY_DATE,
-          comp.name,
-        );
-        for (const m of compMatches) {
-          if (!matchMap.has(m.url)) matchMap.set(m.url, m);
-        }
-        console.log(`📂 ${comp.name}: ${compMatches.length} matches`);
-      } catch (err: any) {
-        console.warn(`⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`);
+  for (const comp of tournamentLinks) {
+    try {
+      await sleep(500);
+      const compHtml = await fetchHtml(comp.url);
+      const compMatches = parseMatchesFromHtml(
+        compHtml,
+        targetDate,
+        FILTER_BY_DATE,
+        comp.name,
+      );
+      for (const m of compMatches) {
+        if (!matchMap.has(m.url)) matchMap.set(m.url, m);
       }
+      console.log(`📂 ${comp.name}: ${compMatches.length} matches`);
+    } catch (err: any) {
+      console.warn(
+        `⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`,
+      );
     }
   }
 
