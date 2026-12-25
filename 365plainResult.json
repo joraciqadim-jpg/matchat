@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798221791997,
+  "timestamp": 1798221851426,
   "matches": [
     {
       "matchId": 4806914,
@@ -296,20 +296,6 @@
       "isLive": false
     },
     {
-      "matchId": 4906084,
-      "competitionId": "5836",
-      "tournamentEn": "🏆 Omani Sultan Cup",
-      "tournamentAr": "🏆 كأس السلطان العماني",
-      "matchEn": "Al-Nasr Salalah v Fanja",
-      "matchAr": "النصر صلالة × فنجاء",
-      "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "0 - 0 (102')",
-      "rawMinute": 102,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4923355,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -317,10 +303,24 @@
       "matchEn": "Al Ahli Benghazi v Al Sadaqa",
       "matchAr": "الأهلي بنغازي × الصداقة",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "3 - 1 (90')",
+      "time": "3 - 1 (done)",
       "rawMinute": 90,
       "homeGoals": 3,
       "awayGoals": 1,
+      "isLive": false
+    },
+    {
+      "matchId": 4906084,
+      "competitionId": "5836",
+      "tournamentEn": "🏆 Omani Sultan Cup",
+      "tournamentAr": "🏆 كأس السلطان العماني",
+      "matchEn": "Al-Nasr Salalah v Fanja",
+      "matchAr": "النصر صلالة × فنجاء",
+      "rawIsoTime": "2026-12-25T15:45:00+00:00",
+      "time": "0 - 0 (103')",
+      "rawMinute": 103,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": true
     },
     {
