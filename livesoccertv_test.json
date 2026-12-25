@@ -1,7 +1,7 @@
 {
   "dateUtc": "2026-12-25",
   "filterByDate": true,
-  "totalMatches": 4,
+  "totalMatches": 2,
   "matches": [
     {
       "tournament": "united arab emirates - uae pro league",
@@ -31,34 +31,6 @@
         "starzplay",
         "pro play",
         "abu dhabi sports 1"
-      ]
-    },
-    {
-      "tournament": "united arab emirates - uae first division league",
-      "matchId": "340",
-      "koUtc": "2026-12-25 07:45:00",
-      "time": "07:45",
-      "match": "emirates vs dibba al hisn",
-      "url": "https://www.livesoccertv.com/match/emirates-vs-dibba-al-hisn/swv2g#5815699",
-      "team1Id": "2935",
-      "team2Id": "6919",
-      "channels": [
-        "dazn canada",
-        "fubotv canada"
-      ]
-    },
-    {
-      "tournament": "united arab emirates - uae first division league",
-      "matchId": "340",
-      "koUtc": "2026-12-25 07:50:00",
-      "time": "07:50",
-      "match": "al arabi vs forte virtus",
-      "url": "https://www.livesoccertv.com/match/al-arabi-vs-forte-virtus/boi95q#5815700",
-      "team1Id": "6921",
-      "team2Id": "30662",
-      "channels": [
-        "dazn canada",
-        "fubotv canada"
       ]
     }
   ]
