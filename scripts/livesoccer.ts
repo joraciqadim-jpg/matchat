@@ -207,11 +207,12 @@ const blacklist = [
 
 /**
  * نماذج Groq المتاحة حالياً (ديسمبر 2026)
+ * الترتيب حسب الجودة للترجمة العربية (الأفضل أولاً)
  */
 const GROQ_MODELS = [
-  "openai/gpt-oss-20b",
-  "openai/gpt-oss-120b",
-  "qwen/qwen3.8-27b",
+  "openai/gpt-oss-120b",   // أفضل جودة ترجمة
+  "qwen/qwen3.8-27b",      // ممتاز في العربية
+  "openai/gpt-oss-20b",    // أسرع لكن أضعف في JSON والترجمة
 ];
 const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
 
@@ -1574,10 +1575,6 @@ async function callGroqJson(
     ...GROQ_MODELS.filter((m) => m !== preferred),
   ];
 
-  const fallbackSystem =
-    systemPrompt +
-    "\n\nIMPORTANT: Reply with ONLY a valid JSON object. No markdown, no explanation, no code fences.";
-
   const doRequest = async (
     model: string,
     forceJson: boolean,
@@ -1590,6 +1587,7 @@ async function callGroqJson(
         { role: "user", content: userContent },
       ],
       temperature,
+      max_tokens: 2048,
     };
     if (forceJson) {
       body.response_format = { type: "json_object" };
@@ -1607,18 +1605,28 @@ async function callGroqJson(
       },
     );
 
+    const rawText = await response.text();
     if (!response.ok) {
-      const errText = await response.text();
       return {
         ok: false as const,
         status: response.status,
-        errText,
+        errText: rawText,
         content: "",
       };
     }
-    const result = await response.json();
-    const content = result?.choices?.[0]?.message?.content || "";
-    return { ok: true as const, status: 200, errText: "", content };
+
+    try {
+      const result = JSON.parse(rawText);
+      const content = result?.choices?.[0]?.message?.content || "";
+      return { ok: true as const, status: 200, errText: "", content };
+    } catch {
+      return {
+        ok: false as const,
+        status: 500,
+        errText: "Failed to parse Groq response body",
+        content: "",
+      };
+    }
   };
 
   const parseRetryAfterSec = (errText: string): number => {
@@ -1628,14 +1636,20 @@ async function callGroqJson(
       errText.match(/retry.after[^\d]*([\d.]+)/i);
     if (m) {
       const sec = Math.ceil(parseFloat(m[1]));
-      return Math.min(Math.max(sec, 2), 60);
+      return Math.min(Math.max(sec, 2), 45);
     }
-    return 8;
+    return 6;
   };
 
   for (const model of modelsToTry) {
-    for (const forceJson of [true, false]) {
-      const sys = forceJson ? systemPrompt : fallbackSystem;
+    // نجرب بدون json_object أولاً (أكثر استقراراً مع gpt-oss)
+    // ثم مع json_object إذا لزم الأمر
+    for (const forceJson of [false, true]) {
+      const sys = forceJson
+        ? systemPrompt
+        : systemPrompt +
+          "\n\nCRITICAL: Reply with ONLY a valid JSON object. No markdown, no explanation, no code fences, no extra text.";
+
       let attempts = 0;
       const maxAttempts = 3;
 
@@ -1651,10 +1665,9 @@ async function callGroqJson(
             }
             return parsed;
           }
-          if (!forceJson) {
-            console.warn(`⚠️ [${model}] رد بدون JSON قابل للتحليل.`);
-          }
-          break;
+          console.warn(
+            `⚠️ [${model}] رد بدون JSON صالح (forceJson=${forceJson})`,
+          );
         }
 
         if (!res.ok) {
@@ -1666,10 +1679,20 @@ async function callGroqJson(
           const isRateLimit =
             res.status === 429 ||
             /rate limit|tokens per minute|TPM/i.test(res.errText);
+          const isJsonFail =
+            res.status === 400 &&
+            /json_validate_failed|Failed to validate JSON/i.test(res.errText);
 
           if (isModelDead) {
             console.warn(`⚠️ النموذج غير متاح: ${model}`);
             break;
+          }
+
+          if (isJsonFail) {
+            console.warn(
+              `⚠️ [${model}] فشل التحقق من JSON (forceJson=${forceJson}) — نجرب الطريقة الأخرى...`,
+            );
+            break; // ننتقل للطريقة الأخرى
           }
 
           if (isRateLimit) {
@@ -1683,7 +1706,7 @@ async function callGroqJson(
 
           console.warn(
             `⚠️ Groq [${model}] فشل (${res.status}): ${
-              res.errText.slice(0, 180)
+              res.errText.slice(0, 200)
             }`,
           );
           break;
@@ -1713,31 +1736,36 @@ async function translateBatchWithAI(
     return {};
   }
 
-  const systemPrompt = `You are an expert football (soccer) translator specializing in Arabic ↔ English sports names.
+  const systemPrompt = `You are a professional football (soccer) translator specialized in Arabic ↔ English club and competition names.
 
-TASK: For each input name, produce English and Arabic standard sports names.
+TASK: Translate each name accurately into BOTH English and Arabic sports standard names.
 
-DIRECTION (CRITICAL):
-- Input is often ENGLISH (from LiveSoccerTV). Translate English → correct Arabic sports name.
-- If input is already Arabic, keep/fix it and provide the standard English name.
-- Always fill BOTH "en" and "ar".
-
-RULES:
-1. Arabic must use standard Arabic only (no Persian پ/ڤ).
-2. UAE / United Arab Emirates → countryAr = "الإمارات" (never "الإمارات العربية المتحدة").
-3. Do NOT put FC/SC/CF/نادي/إف سي in Arabic club names. Exception: "St." → "سانت".
-4. Commentary style: CSKA → "سيسكا", FCSB → "ستيوا بوخاريست".
-5. League names: Serie A → ar "الممتاز", Serie B → "الدرجة 2", Primera/Liga 1 → "الممتاز"/"الدرجة 1".
-6. Output MUST be valid JSON only, shape:
-{"items":[{"id":0,"en":"English Name","ar":"الاسم العربي"},{"id":1,"en":"...","ar":"..."}]}
-Use the same id numbers given in the user list. No extra keys, no markdown.`;
+STRICT RULES:
+1. Always return BOTH "en" and "ar" fields for every item.
+2. Arabic must be Modern Standard Arabic only (never use Persian letters پ or ڤ).
+3. Never put FC / SC / CF / نادي / إف سي / إس سي in the Arabic club name (exception: "St." → "سانت").
+4. UAE / United Arab Emirates → always use "الإمارات" only (never "الإمارات العربية المتحدة").
+5. Use common Arabic football commentary names:
+   - CSKA → سيسكا
+   - FCSB → ستيوا بوخاريست
+   - Real Madrid → ريال مدريد
+   - Manchester United → مانشستر يونايتد
+   - Bayern Munich → بايرن ميونخ
+6. League names examples:
+   - Serie A → الدوري الإيطالي الممتاز
+   - Serie B → الدوري الإيطالي الدرجة الثانية
+   - Premier League → الدوري الإنجليزي الممتاز
+   - La Liga → الدوري الإسباني
+7. Output MUST be valid JSON only in this exact shape:
+{"items":[{"id":0,"en":"...","ar":"..."},{"id":1,"en":"...","ar":"..."}]}
+Use the same id numbers given in the user list. No markdown, no explanation, no extra keys.`;
 
   console.log(
     `🤖 جاري الترجمة عبر Groq من الإنجليزية→العربية (${texts.length} عنصر)...`,
   );
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 6;
+  const batchSize = 5; // أصغر قليلاً لجودة أعلى واستقرار أفضل
   for (let i = 0; i < texts.length; i += batchSize) {
     if (i > 0) await sleep(1500);
     const batch = texts.slice(i, i + batchSize);
