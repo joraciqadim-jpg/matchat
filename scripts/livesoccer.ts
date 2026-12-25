@@ -336,7 +336,7 @@ function getTournamentPrefix(inputName: string): string {
   }
   const flags: Record<string, string> = {
     "albanian ": "🇦🇱 ",
-    "algeria ": "🇩🇿 ",
+    "algerian ": "🇩🇿 ",
     "argentine ": "🇦🇷 ",
     "argentinean ": "🇦🇷 ",
     "australian ": "🇦🇺 ",
@@ -398,11 +398,12 @@ function getTournamentPrefix(inputName: string): string {
     "swedish ": "🇸🇪 ",
     "swiss ": "🇨🇭 ",
     "tunisian ": "🇹🇳 ",
-    "turkey ": "🇹🇷 ",
+    "turkish ": "🇹🇷 ",
     "uae ": "🇦🇪 ",
-    "ukrainian ": "🇺🇦 ",
-    "uruguay ": "🇺🇾 ",
-    "uzbekistan ": "🇺🇿 ",
+    "jordanian ": "🇯🇴 ",
+"syrian ": "🇸🇾 ",
+
+    
   };
   for (const key in flags) {
     if (name.includes(key)) return flags[key];
