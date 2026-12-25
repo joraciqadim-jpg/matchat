@@ -1,3 +1,27 @@
+/**
+ * LiveSoccerTV scraper (Deno + Playwright)
+ *
+ * - Uses date-specific schedule URL
+ * - Opens page with Playwright and expands ALL collapsed tournaments
+ * - Then parses matches (including previously closed ones)
+ *
+ * Run:
+ *   deno run -A --node-modules-dir npm:playwright livesoccertv.ts
+ *
+ * First time (install browsers):
+ *   deno run -A npm:playwright install chromium
+ *
+ * Env:
+ *   FILTER_BY_DATE=true|false   (default true)
+ *   MAX_MATCHES=10
+ *   TARGET_DATE=2026-12-25
+ *   GITHUB_TOKEN / GH_TOKEN / GH_PAT
+ *   HEADLESS=true|false         (default true)
+ *   ALLOW_ALL_TOURNAMENTS=true  (optional override via code)
+ */
+
+import { chromium, type Browser, type Page } from "npm:playwright";
+
 interface ScheduleMatch {
   tournament: string;
   matchId: string;
@@ -18,11 +42,11 @@ const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS = false;
-// When using the date-specific schedule URL, FILTER_BY_DATE acts as a safety net.
-// Default is true so only matches of the target date are kept.
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
+const HEADLESS =
+  (Deno.env.get("HEADLESS") || "true").toLowerCase() !== "false";
 
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
@@ -252,6 +276,144 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
   throw new Error(`Failed after ${retries} retries: ${url}`);
 }
 
+/**
+ * Open schedule page with Playwright, expand all collapsed tournaments,
+ * then return the full HTML (so closed leagues become visible in the DOM).
+ */
+async function fetchScheduleHtmlExpanded(url: string): Promise<string> {
+  let browser: Browser | null = null;
+  try {
+    console.log("🌐 Launching Playwright Chromium...");
+    browser = await chromium.launch({
+      headless: HEADLESS,
+      args: [
+        "--disable-blink-features=AutomationControlled",
+        "--no-sandbox",
+        "--disable-dev-shm-usage",
+      ],
+    });
+
+    const context = await browser.newContext({
+      userAgent: HEADERS["User-Agent"],
+      locale: "en-US",
+      viewport: { width: 1400, height: 900 },
+      extraHTTPHeaders: {
+        "Accept-Language": "en-US,en;q=0.9",
+      },
+    });
+
+    // Reduce obvious automation fingerprints a bit
+    await context.addInitScript(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => undefined });
+    });
+
+    const page = await context.newPage();
+    console.log(`🔗 Opening: ${url}`);
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+
+    // Wait for schedule table / match rows to appear (or Cloudflare challenge to settle)
+    try {
+      await page.waitForSelector(
+        'tr[data-ko], tr.sortable_comp, table, .matches',
+        { timeout: 25000 },
+      );
+    } catch {
+      console.warn(
+        "⚠️ Schedule selectors not found quickly — page may still be on Cloudflare or empty.",
+      );
+    }
+
+    // Give any initial JS a moment
+    await sleep(1500);
+
+    // Expand all collapsed competition sections
+    const expandedCount = await expandAllTournaments(page);
+    console.log(`📂 Expanded tournament sections: ${expandedCount}`);
+
+    // Extra wait so lazily-loaded match rows can appear
+    await sleep(1200);
+
+    const html = await page.content();
+    console.log(`📄 Expanded HTML length: ${html.length}`);
+    return html;
+  } finally {
+    if (browser) await browser.close();
+  }
+}
+
+/**
+ * Click every collapsed tournament header so match rows are injected into the DOM.
+ * Multiple strategies because the site markup can vary.
+ */
+async function expandAllTournaments(page: Page): Promise<number> {
+  // Strategy 1: click competition header rows that look collapsible
+  let clicked = await page.evaluate(() => {
+    let count = 0;
+    const headers = Array.from(
+      document.querySelectorAll(
+        "tr.sortable_comp, tr.comp, tr[class*='comp'], .competition-header, .league-header",
+      ),
+    );
+
+    for (const el of headers) {
+      const htmlEl = el as HTMLElement;
+      // Prefer clicking the toggle / arrow area if present
+      const toggle =
+        (htmlEl.querySelector(
+          ".arrow, .toggle, .expand, [class*='arrow'], [class*='chevron'], i, span",
+        ) as HTMLElement | null) || htmlEl;
+
+      try {
+        toggle.click();
+        count++;
+      } catch {
+        try {
+          htmlEl.click();
+          count++;
+        } catch {
+          /* ignore */
+        }
+      }
+    }
+    return count;
+  });
+
+  await sleep(800);
+
+  // Strategy 2: any element marked aria-expanded=false
+  const ariaClicked = await page.evaluate(() => {
+    let count = 0;
+    const nodes = Array.from(
+      document.querySelectorAll('[aria-expanded="false"]'),
+    );
+    for (const n of nodes) {
+      try {
+        (n as HTMLElement).click();
+        count++;
+      } catch {
+        /* ignore */
+      }
+    }
+    return count;
+  });
+  clicked += ariaClicked;
+
+  await sleep(600);
+
+  // Strategy 3: force-show any rows that are display:none under competition blocks
+  // (helps if content was in DOM but hidden by CSS rather than missing)
+  await page.evaluate(() => {
+    document.querySelectorAll("tr[data-ko], tr.matchrow, tr[class*='match']")
+      .forEach((tr) => {
+        const el = tr as HTMLElement;
+        if (el.style.display === "none") el.style.display = "";
+        if (el.hasAttribute("hidden")) el.removeAttribute("hidden");
+      });
+  });
+
+  return clicked;
+}
+
 function logScheduleDiagnostics(html: string): void {
   const koMatches = [...html.matchAll(/data-ko="([^"]+)"/g)];
   const tables = [...html.matchAll(/<table[^>]*class="([^"]*)"[^>]*>/gi)];
@@ -319,7 +481,10 @@ function parseSchedule(
     });
   }
 
-  console.log("🗓️ التواريخ الظاهرة في الجدول:", Array.from(seenDates).slice(0, 8));
+  console.log(
+    "🗓️ التواريخ الظاهرة في الجدول:",
+    Array.from(seenDates).slice(0, 8),
+  );
   return results;
 }
 
@@ -360,9 +525,11 @@ function extractChannelsFromJsonLd(html: string): string[] {
         }
       }
     } catch {
-      for (const match of raw.matchAll(
-        /"publishedOn"\s*:\s*\{[^}]*"name"\s*:\s*"([^"]+)"/g,
-      )) {
+      for (
+        const match of raw.matchAll(
+          /"publishedOn"\s*:\s*\{[^}]*"name"\s*:\s*"([^"]+)"/g,
+        )
+      ) {
         const name = toLowerClean(match[1] || "");
         if (name) channels.push(name);
       }
@@ -374,9 +541,11 @@ function extractChannelsFromJsonLd(html: string): string[] {
 function extractChannelsFallbackHtml(html: string): string[] {
   const section = sliceBroadcastSection(html);
   const channels: string[] = [];
-  for (const match of section.matchAll(
-    /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
-  )) {
+  for (
+    const match of section.matchAll(
+      /<a[^>]*href="[^"]*\/channels\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gi,
+    )
+  ) {
     const name = toLowerClean(match[1].replace(/<[^>]+>/g, ""));
     if (!name || name.length > 80) continue;
     if (NOISE_CHANNELS.has(name)) continue;
@@ -441,7 +610,9 @@ async function uploadJsonToGitHubMain(
       const oldData = await getRes.json();
       sha = oldData.sha || "";
     }
-  } catch (_) {}
+  } catch (_) {
+    /* ignore */
+  }
 
   const base64Content = btoa(unescape(encodeURIComponent(jsonContent)));
   const putRes = await fetch(url, {
@@ -467,17 +638,15 @@ async function uploadJsonToGitHubMain(
 
 async function main() {
   const targetDate = getTargetDateYmd();
-  // Use the date-specific schedule page so we get today's matches
-  // instead of whatever day the default /schedules/ currently highlights.
   const scheduleUrl = `https://www.livesoccertv.com/schedules/${targetDate}/`;
 
   console.log(
-    `📅 UTC: ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `📅 UTC: ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES} | HEADLESS=${HEADLESS}`,
   );
   console.log(`🔗 Schedule URL: ${scheduleUrl}`);
 
-  const scheduleHtml = await fetchHtml(scheduleUrl);
-  console.log(`📄 HTML length: ${scheduleHtml.length}`);
+  // Playwright: open page + expand collapsed tournaments
+  const scheduleHtml = await fetchScheduleHtmlExpanded(scheduleUrl);
   logScheduleDiagnostics(scheduleHtml);
 
   let matches = parseSchedule(scheduleHtml, targetDate, FILTER_BY_DATE);
@@ -500,8 +669,9 @@ async function main() {
           const channels = await fetchMatchChannels(m.url);
           console.log(`📺 ${m.match}: ${channels.length}`);
           return { ...m, channels };
-        } catch (err: any) {
-          console.warn(`⚠️ ${m.match}: ${err?.message || err}`);
+        } catch (err: unknown) {
+          const msg = err instanceof Error ? err.message : String(err);
+          console.warn(`⚠️ ${m.match}: ${msg}`);
           return { ...m, channels: [] };
         }
       }),
