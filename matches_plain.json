@@ -3,60 +3,20 @@
     {
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
       "tournamentAr": "🇲🇦 البطولة المغربية الاحترافية",
-      "matchEn": "Raja Club Athletic v Wydad Athletic Club",
-      "matchAr": "الرجاء الرياضي × الوداد الرياضي",
-      "time": "18:00",
+      "matchEn": "Al-Kawkab Marrakesh v Al-Fath Rabat",
+      "matchAr": "الكوكب المراكشي × الفتح الرباطي",
+      "time": "20:00",
       "channels": [
         "📺 الرياضية المغربية HD [Hotbird 13.0E 10873 V 27500]",
         "📺 الرياضية المغربية HD [Nilesat 7.0W 11475 V 27500]"
       ]
     },
     {
-      "tournamentEn": "🇹🇳 Tunisian Ligue Professionnelle 1",
-      "tournamentAr": "🇹🇳 الدوري التونسي للمحترفين",
-      "matchEn": "Olympique Béja v Club Sportif Sfaxien",
-      "matchAr": "الأولمبي الباجي × النادي الرياضي الصفاقسي",
-      "time": "13:00",
-      "channels": [
-        "📺 الوطنية التونسية 1 [Nilesat 7.0W 10873 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري",
-      "matchEn": "Al Ittihad Alexandria v ZED FC",
-      "matchAr": "الاتحاد السكندري × زد",
-      "time": "15:00",
-      "channels": [
-        "📺 On Sport Plus [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري",
-      "matchEn": "Petrojet v Modern Sport",
-      "matchAr": "بتروجت × مودرن سبورت",
-      "time": "18:00",
-      "channels": [
-        "📺 On sport Max [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري",
-      "matchEn": "Ceramica Cleopatra v Al Ahly",
-      "matchAr": "سيراميكا كليوباترا × الأهلي",
-      "time": "18:00",
-      "channels": [
-        "📺 On Sport 1 [Nilesat 7.0W 11977 V 27500]"
-      ]
-    },
-    {
       "tournamentEn": "🏁 Jordanian Pro League",
       "tournamentAr": "🏁 الدوري الأردني للمحترفين",
-      "matchEn": "Al-Jazeera v Al-Arabi",
-      "matchAr": "الجزيرة × العربي",
-      "time": "12:00",
+      "matchEn": "Al-Ramtha v Al-Wahda",
+      "matchAr": "الرمثا × الوحدات",
+      "time": "14:00",
       "channels": [
         "📺 القناة الرياضية الأردنية HD [Nilesat 7.0W 12035 H 27500]",
         "📺 القناة الرياضية الأردنية HD [Badr 26.0E 12054 V 27500]"
@@ -65,9 +25,9 @@
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Al-Kahrabaa v Al-Mosul",
-      "matchAr": "الكهرباء × الموصل",
-      "time": "13:00",
+      "matchEn": "Al-Shorta v Al-Qiwa Al-Jawiya",
+      "matchAr": "الشرطة العراقي × القوة الجوية",
+      "time": "11:00",
       "channels": [
         "📺 العراقية الرياضية [Nilesat 7.0W 12562 H 27500]"
       ]
@@ -75,9 +35,19 @@
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Al-Talaba v Erbil",
-      "matchAr": "الطلبة × أربيل",
-      "time": "15:30",
+      "matchEn": "Al-Nafth v Gas Al-Shamal",
+      "matchAr": "النفط × غاز الشمال",
+      "time": "12:30",
+      "channels": [
+        "📺 العراقية السريانية [Nilesat 7.0W 12562 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇶 Iraq Stars League",
+      "tournamentAr": "🇮🇶 دوري نجوم العراق",
+      "matchEn": "Al-Zawraa v Al-Karamah",
+      "matchAr": "الزوراء × الكرمة",
+      "time": "13:30",
       "channels": [
         "📺 العراقية الرياضية [Nilesat 7.0W 12562 H 27500]"
       ]
@@ -85,9 +55,9 @@
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Karbala v Diyala",
-      "matchAr": "كربلاء × ديالى",
-      "time": "15:30",
+      "matchEn": "Al-Minaa v Al-Joulan",
+      "matchAr": "الميناء × الجولان",
+      "time": "15:00",
       "channels": [
         "📺 العراقية السريانية [Nilesat 7.0W 12562 H 27500]"
       ]
@@ -95,8 +65,8 @@
     {
       "tournamentEn": "🇦🇪 UAE Pro League",
       "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
-      "matchEn": "Al-Nasr v Khor Fakkan",
-      "matchAr": "النصر × خورفكان",
+      "matchEn": "Al Jazira v Al Dhafra",
+      "matchAr": "الجزيرة × الظفرة",
       "time": "12:50",
       "channels": [
         "📺 أبوظبي الرياضية 1 [Badr 26.0E 11804 H 30000]",
@@ -108,39 +78,14 @@
     {
       "tournamentEn": "🇦🇪 UAE Pro League",
       "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
-      "matchEn": "Sharjah v Al Ain",
-      "matchAr": "الشارقة × العين",
+      "matchEn": "Shabab Al Ahli Dubai v Al Wahda",
+      "matchAr": "شباب الأهلي دبي × الوحدة",
       "time": "15:35",
       "channels": [
         "📺 أبوظبي الرياضية 1 [Badr 26.0E 11804 H 30000]",
         "📺 أبوظبي الرياضية 1 [Nilesat 7.0W 11411 H 30000]",
         "📺 دبي الرياضية 1 [Nilesat 7.0W 12418 H 30000]",
-        "📺 دبي الرياضية 1 [Badr 26.0E 12130 V 30000]",
-        "📺 الشارقة الرياضية 1 [Nilesat 7.0W 11012 H 27500]",
-        "📺 الشارقة الرياضية 1 [Arabsat 11862 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏆 Turkish Cup",
-      "tournamentAr": "🏆 كأس تركيا",
-      "matchEn": "Trabzonspor v Sebat Gençlik Spor",
-      "matchAr": "طرابزون سبور × سيبات جينجليك سبور",
-      "time": "16:00",
-      "channels": [
-        "📺 DE +sportdigital [Astra 19.2E 11186 V 22000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]"
-      ]
-    },
-    {
-      "tournamentEn": "🏆 Turkish Cup",
-      "tournamentAr": "🏆 كأس تركيا",
-      "matchEn": "Beşiktaş v Eskişehirspor",
-      "matchAr": "بشكتاش × إسكيشهيرسبور",
-      "time": "17:30",
-      "channels": [
-        "📺 DE +sportdigital [Astra 19.2E 11186 V 22000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Sportdigital Fussball 2 [Astra 19.2E 11186 V 22000]"
+        "📺 دبي الرياضية 1 [Badr 26.0E 12130 V 30000]"
       ]
     }
   ]
