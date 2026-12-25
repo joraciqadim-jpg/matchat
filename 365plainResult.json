@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798225332101,
+  "timestamp": 1798225392086,
   "matches": [
     {
       "matchId": 4806914,
@@ -331,11 +331,11 @@
       "matchEn": "USM Alger v MC Alger",
       "matchAr": "اتحاد الجزائر × مولودية الجزائر",
       "rawIsoTime": "2026-12-25T17:00:00+00:00",
-      "time": "2 - 0 (90')",
+      "time": "2 - 0 (done)",
       "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
