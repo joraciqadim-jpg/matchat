@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798206972229,
+  "timestamp": 1798207031477,
   "matches": [
     {
       "matchId": 4806914,
@@ -30,6 +30,20 @@
       "isLive": false
     },
     {
+      "matchId": 4927477,
+      "competitionId": "564",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري",
+      "matchEn": "Al Ittihad Aleppo v Damascus Al Ahli",
+      "matchAr": "الاتحاد حلب × أهلي دمشق",
+      "rawIsoTime": "2026-12-25T12:00:00+00:00",
+      "time": "1 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4927474,
       "competitionId": "564",
       "tournamentEn": "🇸🇾 Syrian Premier League",
@@ -37,8 +51,8 @@
       "matchEn": "Al Nawaeir v Foutoua",
       "matchAr": "النواعير × الفتوة",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "3 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "3 - 1 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
@@ -51,8 +65,8 @@
       "matchEn": "Al Karamah v Al Shorta",
       "matchAr": "الكرامة × الشرطة",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "2 - 1 (90+4')",
-      "rawMinute": 94,
+      "time": "2 - 1 (90+5')",
+      "rawMinute": 95,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -65,24 +79,10 @@
       "matchEn": "Al Wahda v Horriya",
       "matchAr": "الوحدة × الحرية",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "0 - 2 (90')",
-      "rawMinute": 90,
+      "time": "0 - 2 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 0,
       "awayGoals": 2,
-      "isLive": true
-    },
-    {
-      "matchId": 4927477,
-      "competitionId": "564",
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري",
-      "matchEn": "Al Ittihad Aleppo v Damascus Al Ahli",
-      "matchAr": "الاتحاد حلب × أهلي دمشق",
-      "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "1 - 0 (90+5')",
-      "rawMinute": 95,
-      "homeGoals": 1,
-      "awayGoals": 0,
       "isLive": true
     },
     {
@@ -93,8 +93,8 @@
       "matchEn": "Al Naft v Gas Alshimal",
       "matchAr": "النفط × غاز الشمال",
       "rawIsoTime": "2026-12-25T12:30:00+00:00",
-      "time": "1 - 0 (64')",
-      "rawMinute": 64,
+      "time": "1 - 0 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -107,8 +107,8 @@
       "matchEn": "Al Shabab v Mjees",
       "matchAr": "الشباب × مجيس",
       "rawIsoTime": "2026-12-25T12:45:00+00:00",
-      "time": "2 - 0 (51')",
-      "rawMinute": 51,
+      "time": "2 - 0 (52')",
+      "rawMinute": 52,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -121,8 +121,8 @@
       "matchEn": "Jazira v Al Dhafra",
       "matchAr": "الجزيرة × الظفرة",
       "rawIsoTime": "2026-12-25T12:50:00+00:00",
-      "time": "2 - 0 (48')",
-      "rawMinute": 48,
+      "time": "2 - 0 (49')",
+      "rawMinute": 49,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Al Zawraa v Al Karma",
       "matchAr": "الزوراء × الكرمة",
       "rawIsoTime": "2026-12-25T13:30:00+00:00",
-      "time": "0 - 0 (26')",
-      "rawMinute": 26,
+      "time": "0 - 0 (27')",
+      "rawMinute": 27,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Al Sharara v Al Nasr Benghazi",
       "matchAr": "الشرارة × النصر بنغازي",
       "rawIsoTime": "2026-12-25T13:30:00+00:00",
-      "time": "1 - 0 (24')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -191,8 +191,8 @@
       "matchEn": "Al Watan v Al-Magd",
       "matchAr": "الوطن × المجد",
       "rawIsoTime": "2026-12-25T13:30:00+00:00",
-      "time": "0 - 0 (14')",
-      "rawMinute": 14,
+      "time": "0 - 0 (15')",
+      "rawMinute": 15,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
