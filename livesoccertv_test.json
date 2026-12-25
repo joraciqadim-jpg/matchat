@@ -2,9 +2,9 @@
   "dateUtc": "2026-12-25",
   "scheduleUrl": "https://www.livesoccertv.com/schedules/2026-12-25/",
   "usedFallback": false,
-  "allowAllTournaments": true,
+  "allowAllTournaments": false,
   "filterByDate": true,
-  "totalMatches": 42,
+  "totalMatches": 20,
   "matches": [
     {
       "tournament": "united arab emirates - uae pro league",
@@ -12,7 +12,7 @@
       "koUtc": "2026-12-25 07:50:00",
       "time": "07:50",
       "match": "al jazira vs al dhafra",
-      "url": "https://www.livesoccertv.com/match/al-dhafra-vs-al-jazira/3yayw#5815504",
+      "url": "https://www.livesoccertv.com/match/al-dhafra-vs-al-jazira/3yayw",
       "team1Id": "1822",
       "team2Id": "1821",
       "channels": [
@@ -27,7 +27,7 @@
       "koUtc": "2026-12-25 10:35:00",
       "time": "10:35",
       "match": "shabab al ahli vs al wahda",
-      "url": "https://www.livesoccertv.com/match/shabab-al-ahli-vs-al-wahda/3yds7#5815505",
+      "url": "https://www.livesoccertv.com/match/shabab-al-ahli-vs-al-wahda/3yds7",
       "team1Id": "1819",
       "team2Id": "1825",
       "channels": [
@@ -42,7 +42,7 @@
       "koUtc": "2026-12-25 07:45:00",
       "time": "07:45",
       "match": "emirates vs dibba al hisn",
-      "url": "https://www.livesoccertv.com/match/emirates-vs-dibba-al-hisn/swv2g#5815699",
+      "url": "https://www.livesoccertv.com/match/emirates-vs-dibba-al-hisn/swv2g",
       "team1Id": "2935",
       "team2Id": "6919",
       "channels": [
@@ -56,7 +56,7 @@
       "koUtc": "2026-12-25 07:50:00",
       "time": "07:50",
       "match": "al arabi vs forte virtus",
-      "url": "https://www.livesoccertv.com/match/al-arabi-vs-forte-virtus/boi95q#5815700",
+      "url": "https://www.livesoccertv.com/match/al-arabi-vs-forte-virtus/boi95q",
       "team1Id": "6921",
       "team2Id": "30662",
       "channels": [
@@ -65,12 +65,12 @@
       ]
     },
     {
-      "tournament": "entv",
+      "tournament": "algeria - ligue 1 algérie",
       "matchId": "296",
       "koUtc": "2026-12-25 12:00:00",
       "time": "12:00",
       "match": "usm alger vs mc alger",
-      "url": "https://www.livesoccertv.com/match/usm-alger-vs-mc-alger/cqnhj#5848436",
+      "url": "https://www.livesoccertv.com/match/usm-alger-vs-mc-alger/cqnhj",
       "team1Id": "3265",
       "team2Id": "3276",
       "channels": [
@@ -79,290 +79,98 @@
       ]
     },
     {
-      "tournament": "algeria - league 2",
-      "matchId": "984",
-      "koUtc": "2026-12-25 09:00:00",
-      "time": "09:00",
-      "match": "ca batna vs cr beni thour",
-      "url": "https://www.livesoccertv.com/match/ca-batna-vs-cr-beni-thour/9beky2#5858521",
-      "team1Id": "3270",
-      "team2Id": "30295",
-      "channels": []
-    },
-    {
-      "tournament": "algeria - league 2",
-      "matchId": "984",
-      "koUtc": "2026-12-25 09:00:00",
-      "time": "09:00",
-      "match": "es mostaganem vs rc arbaâ",
-      "url": "https://www.livesoccertv.com/match/rc-arbaa-vs-es-mostaganem/8efu54#5858528",
-      "team1Id": "22935",
-      "team2Id": "8938",
-      "channels": []
-    },
-    {
-      "tournament": "algeria - league 2",
-      "matchId": "984",
-      "koUtc": "2026-12-25 09:00:00",
-      "time": "09:00",
-      "match": "gc mascara vs taghit",
-      "url": "https://www.livesoccertv.com/match/gc-mascara-vs-taghit/t1ytlw#5858523",
-      "team1Id": "28329",
-      "team2Id": "30946",
-      "channels": []
-    },
-    {
-      "tournament": "algeria - league 2",
-      "matchId": "984",
-      "koUtc": "2026-12-25 09:00:00",
-      "time": "09:00",
-      "match": "js jijel vs mo béjaïa",
-      "url": "https://www.livesoccertv.com/match/mo-bejaia-vs-js-jijel/bh3y00#5858522",
-      "team1Id": "28314",
-      "team2Id": "8937",
-      "channels": []
-    },
-    {
-      "tournament": "algeria - league 2",
-      "matchId": "984",
-      "koUtc": "2026-12-25 09:00:00",
-      "time": "09:00",
-      "match": "khroub vs beni oulbane",
-      "url": "https://www.livesoccertv.com/match/khroub-vs-beni-oulbane/9bg0qq#5858526",
-      "team1Id": "3277",
-      "team2Id": "30290",
-      "channels": []
-    },
-    {
-      "tournament": "azerbaijan - birinci divizionu",
-      "matchId": "502",
-      "koUtc": "2026-12-25 05:00:00",
-      "time": "05:00",
-      "match": "simurq vs şahdağ",
-      "url": "https://www.livesoccertv.com/match/simurq-vs-sahdag/qzwrc#5791229",
-      "team1Id": "3093",
-      "team2Id": "6429",
-      "channels": [
-        "youtube"
-      ]
-    },
-    {
-      "tournament": "bahrain sport 1",
+      "tournament": "bahrain - bahraini premier league",
       "matchId": "371",
       "koUtc": "2026-12-25 10:00:00",
       "time": "10:00",
       "match": "al ittifaq maqaba vs a'ali",
-      "url": "https://www.livesoccertv.com/match/al-ittifaq-maqaba-vs-aali/6nqei3#5841419",
+      "url": "https://www.livesoccertv.com/match/al-ittifaq-maqaba-vs-aali/6nqei3",
       "team1Id": "9555",
       "team2Id": "18822",
       "channels": [
+        "premiere",
         "fanseat"
       ]
     },
     {
-      "tournament": "bahrain sport 1",
+      "tournament": "bahrain - bahraini premier league",
       "matchId": "371",
       "koUtc": "2026-12-25 10:00:00",
       "time": "10:00",
       "match": "manama vs al najma",
-      "url": "https://www.livesoccertv.com/match/manama-vs-al-najma/ojd0p#5841420",
+      "url": "https://www.livesoccertv.com/match/manama-vs-al-najma/ojd0p",
       "team1Id": "4538",
       "team2Id": "4540",
       "channels": [
+        "premiere",
         "fanseat"
       ]
     },
     {
-      "tournament": "toffee live",
-      "matchId": "804",
-      "koUtc": "2026-12-25 03:30:00",
-      "time": "03:30",
-      "match": "dhaka wanderers vs bangladesh police",
-      "url": "https://www.livesoccertv.com/match/bangladesh-police-vs-dhaka-wanderers/dy1wcy#5794730",
-      "team1Id": "27115",
-      "team2Id": "13951",
-      "channels": [
-        "toffee live"
-      ]
-    },
-    {
-      "tournament": "toffee live",
-      "matchId": "804",
-      "koUtc": "2026-12-25 03:30:00",
-      "time": "03:30",
-      "match": "mohammedan dhaka vs chattogram",
-      "url": "https://www.livesoccertv.com/match/mohammedan-dhaka-vs-chattogram/gobyqd#5794734",
-      "team1Id": "13948",
-      "team2Id": "30958",
-      "channels": [
-        "toffee live"
-      ]
-    },
-    {
-      "tournament": "toffee live",
-      "matchId": "804",
-      "koUtc": "2026-12-25 03:30:00",
-      "time": "03:30",
-      "match": "pwd sports club vs bashundhara kings",
-      "url": "https://www.livesoccertv.com/match/bashundhara-kings-vs-pwd-sports-club/fzo79e#5794731",
-      "team1Id": "30029",
-      "team2Id": "13945",
-      "channels": []
-    },
-    {
-      "tournament": "tv3 ghana",
-      "matchId": "268",
-      "koUtc": "2026-12-25 10:00:00",
-      "time": "10:00",
-      "match": "port city vs swedru all blacks",
-      "url": "https://www.livesoccertv.com/match/port-city-vs-swedru-all-blacks/9ir48x#5849000",
-      "team1Id": "13388",
-      "team2Id": "20543",
-      "channels": []
-    },
-    {
-      "tournament": "aftab tv",
-      "matchId": "267",
-      "koUtc": "2026-12-25 06:30:00",
-      "time": "06:30",
-      "match": "nassaji mazandaran vs sanat naft",
-      "url": "https://www.livesoccertv.com/match/sanat-naft-vs-nassaji-mazandaran/p4qi4#5835969",
-      "team1Id": "6294",
-      "team2Id": "2893",
-      "channels": []
-    },
-    {
-      "tournament": "aftab tv",
-      "matchId": "267",
-      "koUtc": "2026-12-25 07:45:00",
-      "time": "07:45",
-      "match": "persepolis vs chadormalu sc",
-      "url": "https://www.livesoccertv.com/match/persepolis-vs-chadormalu-sc/43qiio#5835970",
-      "team1Id": "2894",
-      "team2Id": "19382",
-      "channels": []
-    },
-    {
-      "tournament": "aftab tv",
-      "matchId": "267",
-      "koUtc": "2026-12-25 08:30:00",
-      "time": "08:30",
-      "match": "foolad vs gol gohar",
-      "url": "https://www.livesoccertv.com/match/foolad-vs-gol-gohar/p5pyk#5835971",
-      "team1Id": "2896",
-      "team2Id": "6296",
-      "channels": []
-    },
-    {
-      "tournament": "iraqia syriac",
+      "tournament": "iraq - iraqi premier league",
       "matchId": "277",
       "koUtc": "2026-12-25 06:00:00",
       "time": "06:00",
       "match": "al shorta vs al quwa al jawiya",
-      "url": "https://www.livesoccertv.com/match/al-shorta-vs-al-quwa-al-jawiya/awwos#5745230",
+      "url": "https://www.livesoccertv.com/match/al-shorta-vs-al-quwa-al-jawiya/awwos",
       "team1Id": "3023",
       "team2Id": "3031",
-      "channels": []
+      "channels": [
+        "pro play",
+        "al iraqiya sports",
+        "almanasa"
+      ]
     },
     {
-      "tournament": "iraqia syriac",
+      "tournament": "iraq - iraqi premier league",
       "matchId": "277",
       "koUtc": "2026-12-25 07:30:00",
       "time": "07:30",
       "match": "ghaz al shamal vs naft",
-      "url": "https://www.livesoccertv.com/match/naft-vs-ghaz-al-shamal/9le2hm#5802455",
+      "url": "https://www.livesoccertv.com/match/naft-vs-ghaz-al-shamal/9le2hm",
       "team1Id": "31039",
       "team2Id": "3022",
-      "channels": []
+      "channels": [
+        "iraqia syriac",
+        "almanasa"
+      ]
     },
     {
-      "tournament": "iraqia syriac",
+      "tournament": "iraq - iraqi premier league",
       "matchId": "277",
       "koUtc": "2026-12-25 08:30:00",
       "time": "08:30",
       "match": "al zawra'a vs al-karma",
-      "url": "https://www.livesoccertv.com/match/al-zawraa-vs-al-karma/77y4qq#5745232",
+      "url": "https://www.livesoccertv.com/match/al-zawraa-vs-al-karma/77y4qq",
       "team1Id": "3030",
       "team2Id": "26519",
-      "channels": []
+      "channels": [
+        "pro play",
+        "al iraqiya sports",
+        "almanasa"
+      ]
     },
     {
-      "tournament": "iraqia syriac",
+      "tournament": "iraq - iraqi premier league",
       "matchId": "277",
       "koUtc": "2026-12-25 10:00:00",
       "time": "10:00",
       "match": "al minaa basra vs al golan",
-      "url": "https://www.livesoccertv.com/match/al-minaa-basra-vs-al-golan/9lldci#5802454",
+      "url": "https://www.livesoccertv.com/match/al-minaa-basra-vs-al-golan/9lldci",
       "team1Id": "3033",
       "team2Id": "31038",
-      "channels": []
-    },
-    {
-      "tournament": "israel - israel state cup",
-      "matchId": "192",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "hapoel katamon vs hapoel haifa",
-      "url": "https://www.livesoccertv.com/match/hapoel-haifa-vs-hapoel-katamon/zo3fb#5835891",
-      "team1Id": "8758",
-      "team2Id": "2187",
       "channels": [
-        "sport 5max"
+        "al iraqiya sports",
+        "almanasa"
       ]
     },
     {
-      "tournament": "israel - israel state cup",
-      "matchId": "192",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "hapoel kfar shalem vs hapoel afula",
-      "url": "https://www.livesoccertv.com/match/hapoel-afula-vs-hapoel-kfar-shalem/3yyxz6#5835892",
-      "team1Id": "13155",
-      "team2Id": "8759",
-      "channels": []
-    },
-    {
-      "tournament": "israel - israel state cup",
-      "matchId": "192",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "hapoel rishon lezion vs hapoel petah tikva",
-      "url": "https://www.livesoccertv.com/match/hapoel-petah-tikva-vs-hapoel-rishon-lezion/lurm7#5835893",
-      "team1Id": "6379",
-      "team2Id": "2188",
-      "channels": []
-    },
-    {
-      "tournament": "israel - israel state cup",
-      "matchId": "192",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "ironi modi'in vs hapoel ramat gan",
-      "url": "https://www.livesoccertv.com/match/hapoel-ramat-gan-vs-ironi-modiin/3hjpny#5835894",
-      "team1Id": "18346",
-      "team2Id": "2189",
-      "channels": []
-    },
-    {
-      "tournament": "israel - israel state cup",
-      "matchId": "192",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "kafr qasim vs maccabi petah tikva",
-      "url": "https://www.livesoccertv.com/match/maccabi-petah-tikva-vs-kafr-qasim/1oq22s#5835896",
-      "team1Id": "12087",
-      "team2Id": "2194",
-      "channels": [
-        "5 app"
-      ]
-    },
-    {
-      "tournament": "jordan tv sport",
+      "tournament": "jordan - jordan league",
       "matchId": "279",
       "koUtc": "2026-12-25 09:00:00",
       "time": "09:00",
       "match": "al ramtha vs al wihdat",
-      "url": "https://www.livesoccertv.com/match/al-wihdat-vs-al-ramtha/b5s65#5836029",
+      "url": "https://www.livesoccertv.com/match/al-wihdat-vs-al-ramtha/b5s65",
       "team1Id": "3062",
       "team2Id": "3060",
       "channels": [
@@ -371,12 +179,12 @@
       ]
     },
     {
-      "tournament": "arryadia",
+      "tournament": "morocco - botola pro",
       "matchId": "147",
       "koUtc": "2026-12-25 15:00:00",
       "time": "15:00",
       "match": "kawkab marrakech vs fus rabat",
-      "url": "https://www.livesoccertv.com/match/fus-rabat-vs-kawkab-marrakech/n3gxu#5852548",
+      "url": "https://www.livesoccertv.com/match/fus-rabat-vs-kawkab-marrakech/n3gxu",
       "team1Id": "7062",
       "team2Id": "1745",
       "channels": [
@@ -385,26 +193,12 @@
       ]
     },
     {
-      "tournament": "myanmar - myanmar national league",
-      "matchId": "585",
-      "koUtc": "2026-12-25 04:00:00",
-      "time": "04:00",
-      "match": "ayeyawady united vs shan united",
-      "url": "https://www.livesoccertv.com/match/shan-united-vs-ayeyawady-united/1qay6e#5859640",
-      "team1Id": "7235",
-      "team2Id": "7231",
-      "channels": [
-        "mrtv 4",
-        "pyone play"
-      ]
-    },
-    {
       "tournament": "syria - syrian premier league",
       "matchId": "375",
       "koUtc": "2026-12-25 07:00:00",
       "time": "07:00",
       "match": "al ittihad vs damascus al-ahli",
-      "url": "https://www.livesoccertv.com/match/al-ittihad-vs-damascus-al-ahli/a1s7j4#5860113",
+      "url": "https://www.livesoccertv.com/match/al-ittihad-vs-damascus-al-ahli/a1s7j4",
       "team1Id": "4586",
       "team2Id": "30274",
       "channels": [
@@ -417,10 +211,12 @@
       "koUtc": "2026-12-25 07:00:00",
       "time": "07:00",
       "match": "al wahda vs horriya",
-      "url": "https://www.livesoccertv.com/match/horriya-vs-al-wahda/p2xf5#5860116",
+      "url": "https://www.livesoccertv.com/match/horriya-vs-al-wahda/p2xf5",
       "team1Id": "4594",
       "team2Id": "4584",
-      "channels": []
+      "channels": [
+        "premiere"
+      ]
     },
     {
       "tournament": "syria - syrian premier league",
@@ -428,10 +224,12 @@
       "koUtc": "2026-12-25 07:00:00",
       "time": "07:00",
       "match": "hottin vs taliya",
-      "url": "https://www.livesoccertv.com/match/hottin-vs-taliya/p2j97#5860117",
+      "url": "https://www.livesoccertv.com/match/hottin-vs-taliya/p2j97",
       "team1Id": "4585",
       "team2Id": "4591",
-      "channels": []
+      "channels": [
+        "premiere"
+      ]
     },
     {
       "tournament": "syria - syrian premier league",
@@ -439,10 +237,12 @@
       "koUtc": "2026-12-25 07:00:00",
       "time": "07:00",
       "match": "karama vs shorta",
-      "url": "https://www.livesoccertv.com/match/shorta-vs-karama/p53df#5860114",
+      "url": "https://www.livesoccertv.com/match/shorta-vs-karama/p53df",
       "team1Id": "4596",
       "team2Id": "4593",
-      "channels": []
+      "channels": [
+        "premiere"
+      ]
     },
     {
       "tournament": "syria - syrian premier league",
@@ -450,45 +250,20 @@
       "koUtc": "2026-12-25 07:00:00",
       "time": "07:00",
       "match": "nawaeir vs foutoua",
-      "url": "https://www.livesoccertv.com/match/foutoua-vs-nawaeir/p15pg#5860115",
+      "url": "https://www.livesoccertv.com/match/foutoua-vs-nawaeir/p15pg",
       "team1Id": "4587",
       "team2Id": "4582",
-      "channels": []
-    },
-    {
-      "tournament": "azam sports hd",
-      "matchId": "456",
-      "koUtc": "2026-12-25 08:00:00",
-      "time": "08:00",
-      "match": "singida black stars vs tabora united",
-      "url": "https://www.livesoccertv.com/match/singida-black-stars-vs-tabora-united/o3xdc8#5857408",
-      "team1Id": "26997",
-      "team2Id": "26998",
       "channels": [
-        "azam sports hd"
+        "premiere"
       ]
     },
     {
-      "tournament": "ais play",
-      "matchId": "571",
-      "koUtc": "2026-12-25 07:00:00",
-      "time": "07:00",
-      "match": "chainat hornbill vs police tero",
-      "url": "https://www.livesoccertv.com/match/police-tero-vs-chainat-hornbill/qwmec#5759372",
-      "team1Id": "5265",
-      "team2Id": "4241",
-      "channels": [
-        "monomax",
-        "ais play"
-      ]
-    },
-    {
-      "tournament": "alkass one",
+      "tournament": "tunisia - ligue professionnelle 1",
       "matchId": "271",
       "koUtc": "2026-12-25 08:00:00",
       "time": "08:00",
       "match": "ca bizertin vs progrès sakiet eddaïer",
-      "url": "https://www.livesoccertv.com/match/ca-bizertin-vs-progres-sakiet-eddaier/48dz4a#5849601",
+      "url": "https://www.livesoccertv.com/match/ca-bizertin-vs-progres-sakiet-eddaier/48dz4a",
       "team1Id": "2950",
       "team2Id": "19674",
       "channels": [
@@ -496,30 +271,16 @@
       ]
     },
     {
-      "tournament": "alkass one",
+      "tournament": "tunisia - ligue professionnelle 1",
       "matchId": "271",
       "koUtc": "2026-12-25 08:00:00",
       "time": "08:00",
       "match": "stade tunisien vs js omrane",
-      "url": "https://www.livesoccertv.com/match/stade-tunisien-vs-js-omrane/488n48#5849606",
+      "url": "https://www.livesoccertv.com/match/stade-tunisien-vs-js-omrane/488n48",
       "team1Id": "2964",
       "team2Id": "19649",
       "channels": [
         "diwan sport"
-      ]
-    },
-    {
-      "tournament": "vtv6",
-      "matchId": "359",
-      "koUtc": "2026-12-25 07:15:00",
-      "time": "07:15",
-      "match": "cong an hanoi vs bắc ninh",
-      "url": "https://www.livesoccertv.com/match/cong-an-hanoi-vs-bac-ninh/fp3ann#5790265",
-      "team1Id": "13845",
-      "team2Id": "29723",
-      "channels": [
-        "fpt play",
-        "tv 360"
       ]
     }
   ]
