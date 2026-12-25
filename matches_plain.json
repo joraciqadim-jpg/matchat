@@ -1,22 +1,85 @@
 {
   "matches": [
     {
+      "tournamentEn": "🇦🇪 UAE Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
+      "matchEn": "Al Jazira v Al Dhafra",
+      "matchAr": "الجزيرة × الظفرة",
+      "time": "07:50",
+      "channels": [
+        "📺 Abu Dhabi Sports 1 [Nilesat 7W 11411 H 30000]",
+        "📺 Abu Dhabi Sports 1 [Badr 8 26E 11804 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇦🇪 UAE Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
+      "matchEn": "Shabab Al Ahli v Al Wahda",
+      "matchAr": "شباب الأهلي × الوحدة",
+      "time": "10:35",
+      "channels": [
+        "📺 Abu Dhabi Sports 1 [Nilesat 7W 11411 H 30000]",
+        "📺 Abu Dhabi Sports 1 [Badr 8 26E 11804 H 30000]"
+      ]
+    },
+    {
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
       "tournamentAr": "🇩🇿 االدوري الجزائري",
-      "matchEn": "CR Belouizdad v Olympique Akbou",
-      "matchAr": "شباب بلوزداد × أولمبيك أكبو",
+      "matchEn": "USM Alger v MC Alger",
+      "matchAr": "اتحاد الجزائر × مولودية الجزائر",
       "time": "12:00",
       "channels": [
         "📺 Entv [Nilesat 7W 11680 H 27500]",
-        "📺 Entv [Alcomsat 24.8W 12232 H 15910]"
+        "📺 Entv [Alcomsat 24.8W 12232 H 15910]",
+        "📺 Tv 6 [Nilesat 7W 11680 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇶 Iraq Stars League",
+      "tournamentAr": "🇮🇶 دوري نجوم العراق",
+      "matchEn": "Al-Shorta 0 - 0 Al-Quwa Al-Jawiya",
+      "matchAr": "الشرطة 0 - 0 القوة الجوية",
+      "time": "06:00",
+      "channels": [
+        "📺 Al Iraqiya Sports [Nilesat 7W 12562 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇶 Iraq Stars League",
+      "tournamentAr": "🇮🇶 دوري نجوم العراق",
+      "matchEn": "Ghaz Al-Shamal v Naft",
+      "matchAr": "غاز الشمال × النفط",
+      "time": "07:30",
+      "channels": [
+        "📺 Iraqia Syriac [Nilesat 7W 12562 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇶 Iraq Stars League",
+      "tournamentAr": "🇮🇶 دوري نجوم العراق",
+      "matchEn": "Al-Zawraa v Al-Karma",
+      "matchAr": "الزوراء × الكرمة",
+      "time": "08:30",
+      "channels": [
+        "📺 Al Iraqiya Sports [Nilesat 7W 12562 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇶 Iraq Stars League",
+      "tournamentAr": "🇮🇶 دوري نجوم العراق",
+      "matchEn": "Al-Minaa v Al-Golan",
+      "matchAr": "الميناء × الجولان",
+      "time": "10:00",
+      "channels": [
+        "📺 Al Iraqiya Sports [Nilesat 7W 12562 H 27500]"
       ]
     },
     {
       "tournamentEn": "🇯🇴 Jordanian Pro League",
       "tournamentAr": "🇯🇴 الدوري الأردني",
-      "matchEn": "Al Faisaly v Al Buqa'a",
-      "matchAr": "الفيصلي × البقعة",
-      "time": "10:00",
+      "matchEn": "Al-Ramtha v Al-Wehdat",
+      "matchAr": "الرمثا × الوحدات",
+      "time": "09:00",
       "channels": [
         "📺 Jordan Tv Sport [Nilesat 7W 11958 H 27500]",
         "📺 Jordan Tv Sport [Badr 26E 12054 V 27500]"
@@ -25,37 +88,23 @@
     {
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
       "tournamentAr": "🇲🇦 البطولة المغربية",
-      "matchEn": "UTS Rabat v CR Khemis Zemamra",
-      "matchAr": "يو تي إس الرباط × كرو خميس زمامرة",
-      "time": "11:00",
-      "channels": [
-        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
-        "📺 Arryadia [Es'hail 25.5E 11623 V 27500]",
-        "📺 Arryadia [Nilesat 7W 11475 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 البطولة المغربية",
-      "matchEn": "Moghreb Tétouan v FAR Rabat",
-      "matchAr": "المغرب تطوان × الجيش الملكي الرباط",
-      "time": "13:00",
-      "channels": [
-        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
-        "📺 Arryadia [Es'hail 25.5E 11623 V 27500]",
-        "📺 Arryadia [Nilesat 7W 11475 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 البطولة المغربية",
-      "matchEn": "CODM Meknès v Maghreb Fès",
-      "matchAr": "أولمبيك مكناس × المغرب فاس",
+      "matchEn": "Kawkab Marrakech v FUS Rabat",
+      "matchAr": "الكوكب المراكشي × الفتح الرياضي",
       "time": "15:00",
       "channels": [
         "📺 Arryadia [Hotbird 13E 10873 V 27500]",
         "📺 Arryadia [Es'hail 25.5E 11623 V 27500]",
         "📺 Arryadia [Nilesat 7W 11475 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Al-Ittihad Ahli Aleppo v Al-Ahli Damascus",
+      "matchAr": "أهلي حلب × الأهلي الدمشقي",
+      "time": "07:00",
+      "channels": [
+        "📺 Ana Sooria [Nilesat 7W 11554 V 27500]"
       ]
     }
   ]
