@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798200011522,
+  "timestamp": 1798200072693,
   "matches": [
     {
       "matchId": 4806914,
@@ -23,11 +23,11 @@
       "matchEn": "Hottin v Al Taliya Hama",
       "matchAr": "حطين × الطليعة حماة",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4927474,
@@ -37,11 +37,11 @@
       "matchEn": "Al Nawaeir v Foutoua",
       "matchAr": "النواعير × الفتوة",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4927475,
@@ -51,11 +51,11 @@
       "matchEn": "Al Karamah v Al Shorta",
       "matchAr": "الكرامة × الشرطة",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "12:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4927476,
@@ -65,11 +65,11 @@
       "matchEn": "Al Wahda v Horriya",
       "matchAr": "الوحدة × الحرية",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "12:00",
-      "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "time": "0 - 0 (1')",
+      "rawMinute": 2,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4927477,
@@ -79,8 +79,8 @@
       "matchEn": "Al Ittihad Aleppo v Damascus Al Ahli",
       "matchAr": "الاتحاد حلب × أهلي دمشق",
       "rawIsoTime": "2026-12-25T12:00:00+00:00",
-      "time": "0 - 0 (3')",
-      "rawMinute": 3,
+      "time": "0 - 0 (4')",
+      "rawMinute": 4,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
