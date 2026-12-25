@@ -18,22 +18,19 @@ interface TournamentLink {
   url: string;
 }
 
-const SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
+const DEFAULT_SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
 const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
-// فعّلها true لجلب كل البطولات المفتوحة في الجدول
 const ALLOW_ALL_TOURNAMENTS =
-  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "true").toLowerCase() === "true";
-
-// اجعلها false مؤقتاً إذا أردت رؤية كل مباريات الجدول ثم فعّلها بعد التأكد من التاريخ
+  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "false").toLowerCase() === "true";
 const FILTER_BY_DATE =
-  (Deno.env.get("FILTER_BY_DATE") || "false").toLowerCase() === "true";
-
+  (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
 
 const ALLOWED_TOURNAMENTS = [
+  // leagues & friendlies
   "england - premier league",
   "portugal - primeira liga",
   "belgium - pro league",
@@ -56,6 +53,7 @@ const ALLOWED_TOURNAMENTS = [
   "jordan - jordan league",
   "saudi arabia - division 1",
   "united arab emirates - uae pro league",
+  // europe
   "europe - uefa champions league",
   "europe - uefa europa league",
   "europe - uefa conference league",
@@ -63,6 +61,7 @@ const ALLOWED_TOURNAMENTS = [
   "europe - uefa euro",
   "europe - uefa euro qualifying",
   "europe - uefa nations league",
+  // africa
   "africa - caf champions league",
   "africa - caf confederation cup",
   "africa - caf super cup",
@@ -70,6 +69,7 @@ const ALLOWED_TOURNAMENTS = [
   "africa - africa cup of nations qualification",
   "africa - african nations championship",
   "africa - african nations championship qualification",
+  // asia
   "asia - afc champions league elite",
   "asia - afc champions league two",
   "asia - afc challenge league",
@@ -80,6 +80,7 @@ const ALLOWED_TOURNAMENTS = [
   "asia - asean club championship",
   "asia - arab club champions cup",
   "asia - arabian gulf cup",
+  // north america
   "north america - concacaf champions cup",
   "north america - concacaf central american cup",
   "north america - concacaf caribbean cup",
@@ -93,10 +94,12 @@ const ALLOWED_TOURNAMENTS = [
   "north america - concacaf nations league qualifying",
   "north america - concacaf league",
   "north america - copa centroamericana",
+  // south america
   "south america - copa libertadores",
   "south america - copa sudamericana",
   "south america - recopa sudamericana",
   "south america - copa america",
+  // domestic cups
   "belgium - belgian cup",
   "england - fa cup",
   "england - league cup",
@@ -173,6 +176,8 @@ const HEADERS = {
   "Accept":
     "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
   "Accept-Language": "en-US,en;q=0.9",
+  "Cache-Control": "no-cache, no-store, max-age=0",
+  "Pragma": "no-cache",
   "Referer": "https://www.livesoccertv.com/",
 };
 
@@ -233,6 +238,10 @@ function getTargetDateYmd(overrideDate?: string): string {
   return new Date().toISOString().slice(0, 10);
 }
 
+function buildScheduleUrl(targetDateYmd: string): string {
+  return `https://www.livesoccertv.com/schedules/${targetDateYmd}/`;
+}
+
 function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
   const ko = (koAttr || "").trim();
   const m = ko.match(/^(\d{4}-\d{2}-\d{2})/);
@@ -257,6 +266,25 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
   throw new Error(`Failed after ${retries} retries: ${url}`);
 }
 
+async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
+  html: string;
+  usedUrl: string;
+  usedFallback: boolean;
+}> {
+  const datedUrl = buildScheduleUrl(targetDateYmd);
+  console.log(`🌐 Fetching dated schedule: ${datedUrl}`);
+  try {
+    const html = await fetchHtml(datedUrl);
+    return { html, usedUrl: datedUrl, usedFallback: false };
+  } catch (err: any) {
+    console.warn(
+      `⚠️ Dated schedule failed (${err?.message || err}); falling back to ${DEFAULT_SCHEDULE_URL}`,
+    );
+    const html = await fetchHtml(DEFAULT_SCHEDULE_URL);
+    return { html, usedUrl: DEFAULT_SCHEDULE_URL, usedFallback: true };
+  }
+}
+
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
   const rowRegex =
@@ -279,7 +307,9 @@ function extractTournamentLinks(html: string): TournamentLink[] {
       ? href
       : `https://www.livesoccertv.com${href}`;
     const key = normalizeTournamentKey(name);
-    if (!byKey.has(key)) byKey.set(key, { name, url });
+    if (!byKey.has(key)) {
+      byKey.set(key, { name, url });
+    }
   }
 
   return Array.from(byKey.values());
@@ -294,7 +324,6 @@ function parseMatchesFromHtml(
   const results: ScheduleMatch[] = [];
   const compCounts = new Map<string, number>();
 
-  // التقط أي صف بطولة أو صف مباراة (حتى لو لم يكن له إغلاق tr قياسي)
   const rowRegex = /<tr\b[^>]*>[\s\S]*?(?=<tr\b|<\/tbody>|<\/table>)/gi;
 
   let currentTournament = forcedTournament || "unknown";
@@ -357,7 +386,7 @@ function parseMatchesFromHtml(
   }
 
   console.log(
-    "📋 البطولات الملتقطة قبل فلترة التاريخ:",
+    "📋 competitions before date filter:",
     Object.fromEntries(Array.from(compCounts.entries()).slice(0, 25)),
   );
   return results;
@@ -496,19 +525,21 @@ async function uploadJsonToGitHubMain(
   });
 
   if (putRes.ok) {
-    console.log(`🚀 تم رفع ${filePath} إلى main بنجاح.`);
+    console.log(`🚀 uploaded ${filePath} to main.`);
   } else {
-    console.error(`❌ فشل رفع ${filePath}:`, await putRes.text());
+    console.error(`❌ failed uploading ${filePath}:`, await putRes.text());
   }
 }
 
 async function main() {
+  const now = new Date();
   const targetDate = getTargetDateYmd();
   console.log(
-    `📅 UTC: ${targetDate} | ALLOW_ALL_TOURNAMENTS=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `🕒 now=${now.toISOString()} | targetDate=${targetDate} | ALLOW_ALL_TOURNAMENTS=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
 
-  const scheduleHtml = await fetchHtml(SCHEDULE_URL);
+  const { html: scheduleHtml, usedUrl, usedFallback } =
+    await fetchScheduleHtmlWithFallback(targetDate);
 
   const matchMap = new Map<string, ScheduleMatch>();
   for (
@@ -517,10 +548,9 @@ async function main() {
     matchMap.set(m.url, m);
   }
 
-  // لا تجلب صفحات البطولات الإضافية إلا إذا كان ALLOW_ALL_TOURNAMENTS=false لتفادي إغراق الجدول
   if (!ALLOW_ALL_TOURNAMENTS) {
     const tournamentLinks = extractTournamentLinks(scheduleHtml);
-    console.log(`🏆 البطولات المسموحة المكتشفة: ${tournamentLinks.length}`);
+    console.log(`🏆 allowed tournament links found: ${tournamentLinks.length}`);
 
     for (const comp of tournamentLinks) {
       try {
@@ -535,15 +565,15 @@ async function main() {
         for (const m of compMatches) {
           if (!matchMap.has(m.url)) matchMap.set(m.url, m);
         }
-        console.log(`📂 ${comp.name}: ${compMatches.length} مباراة`);
+        console.log(`📂 ${comp.name}: ${compMatches.length} matches`);
       } catch (err: any) {
-        console.warn(`⚠️ فشل جلب بطولة ${comp.name}: ${err?.message || err}`);
+        console.warn(`⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`);
       }
     }
   }
 
   let matches = Array.from(matchMap.values());
-  console.log(`🎯 إجمالي المباريات بعد الدمج: ${matches.length}`);
+  console.log(`🎯 total matches: ${matches.length}`);
 
   if (MAX_MATCHES > 0 && matches.length > MAX_MATCHES) {
     matches = matches.slice(0, MAX_MATCHES);
@@ -574,6 +604,8 @@ async function main() {
   const outputJson = JSON.stringify(
     {
       dateUtc: targetDate,
+      scheduleUrl: usedUrl,
+      usedFallback,
       allowAllTournaments: ALLOW_ALL_TOURNAMENTS,
       filterByDate: FILTER_BY_DATE,
       totalMatches: results.length,
@@ -584,7 +616,7 @@ async function main() {
   );
 
   await Deno.writeTextFile(OUTPUT_FILE, outputJson);
-  console.log(`✅ Saved locally: ${OUTPUT_FILE} (${results.length})`);
+  console.log(`✅ saved locally: ${OUTPUT_FILE} (${results.length})`);
 
   const ghToken = Deno.env.get("GITHUB_TOKEN") ||
     Deno.env.get("GH_TOKEN") ||
