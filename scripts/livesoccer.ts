@@ -23,7 +23,7 @@ const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
-const ALLOW_ALL_TOURNAMENTS = false;
+const ALLOW_ALL_TOURNAMENTS = true;
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
