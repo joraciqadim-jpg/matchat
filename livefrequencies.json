@@ -1,0 +1,156 @@
+{
+  "starzplay": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "pro play": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "abu dhabi sports 1": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11411 H 30000"
+      },
+      {
+        "satellite": "Badr 8 26E",
+        "frequency": "11804 H 30000"
+      }
+    ]
+  },
+  "dazn canada": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "fubotv canada": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "entv": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11680 H 27500"
+      },
+      {
+        "satellite": "Alcomsat 1 24.8W",
+        "frequency": "12232 H 15910"
+      }
+    ]
+  },
+  "tv 6": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11680 H 27500"
+      }
+    ]
+  },
+  "premiere": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "fanseat": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "al iraqiya sports": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12562 H 27500"
+      }
+    ]
+  },
+  "almanasa": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "iraqia syriac": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12562 H 27500"
+      }
+    ]
+  },
+  "youtube": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "jordan tv sport": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11958 H 27500"
+      },
+      {
+        "satellite": "Badr 8 26E",
+        "frequency": "12054 V 27500"
+      }
+    ]
+  },
+  "arryadia": {
+    "satellites": [
+      {
+        "satellite": "Hot Bird 13E",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Es'hail 1 25.5E",
+        "frequency": "11623 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11475 V 27500"
+      }
+    ]
+  },
+  "snrt live": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "ana sooria": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11554 V 27500"
+      }
+    ]
+  },
+  "diwan sport": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  }
+}
