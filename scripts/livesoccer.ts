@@ -36,6 +36,7 @@ const ALLOW_ALL_TOURNAMENTS =
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
+const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
 
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
@@ -210,9 +211,9 @@ const blacklist = [
  * الترتيب حسب الجودة للترجمة العربية (الأفضل أولاً)
  */
 const GROQ_MODELS = [
-  "openai/gpt-oss-120b",   // أفضل جودة ترجمة
-  "qwen/qwen3.8-27b",      // ممتاز في العربية
-  "openai/gpt-oss-20b",    // أسرع لكن أضعف في JSON والترجمة
+  "openai/gpt-oss-120b",
+  "qwen/qwen3.8-27b",
+  "openai/gpt-oss-20b",
 ];
 const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
 
@@ -236,20 +237,35 @@ function cleanUnicodeTags(text: string): string {
     .trim();
 }
 
-function subtract3Hours(timeStr: string): string {
+function shiftTimeHours(timeStr: string, hoursToAdd: number): string {
   if (!timeStr || !timeStr.includes(":")) return timeStr;
   try {
-    const parts = timeStr.trim().split(":");
-    let hours = parseInt(parts[0], 10);
+    const cleanTime = timeStr.replace(/[^0-9:]/g, "").trim();
+    const parts = cleanTime.split(":");
+    const hours = parseInt(parts[0], 10);
     const minutes = parseInt(parts[1], 10);
     if (isNaN(hours) || isNaN(minutes)) return timeStr;
-    hours = (hours - 3 + 24) % 24;
-    return `${hours.toString().padStart(2, "0")}:${minutes
-      .toString()
-      .padStart(2, "0")}`;
+
+    const dayMinutes = 24 * 60;
+    const total = hours * 60 + minutes + hoursToAdd * 60;
+    const normalized = ((total % dayMinutes) + dayMinutes) % dayMinutes;
+    const h = Math.floor(normalized / 60);
+    const m = normalized % 60;
+    return `${h.toString().padStart(2, "0")}:${m.toString().padStart(2, "0")}`;
   } catch {
     return timeStr;
   }
+}
+
+function normalizeMatchSeparator(text: string, lang: "en" | "ar"): string {
+  const sep = lang === "en" ? "v" : "×";
+  const cleaned = (text || "")
+    .replace(/\s*\d+\s*[-–—:]\s*\d+\s*/g, ` ${sep} `)
+    .replace(/\s+(?:vs\.?|v|x|×)\s+/gi, ` ${sep} `)
+    .replace(/\s+/g, " ")
+    .trim();
+
+  return lang === "en" ? cleaned.replace(/\bV\b/g, "v") : cleaned;
 }
 
 function timeToMinutes(timeStr: string): number {
@@ -401,9 +417,7 @@ function getTournamentPrefix(inputName: string): string {
     "turkish ": "🇹🇷 ",
     "uae ": "🇦🇪 ",
     "jordanian ": "🇯🇴 ",
-"syrian ": "🇸🇾 ",
-
-    
+    "syrian ": "🇸🇾 ",
   };
   for (const key in flags) {
     if (name.includes(key)) return flags[key];
@@ -524,12 +538,10 @@ function processTournamentName(rawTournament: string): string {
   const cleaned = cleanUnicodeTags(rawTournament).trim();
   const parts = cleaned.split(/\s+-\s+/).map((p) => p.trim()).filter(Boolean);
 
-  // أكثر من شرطة واحدة → نأخذ الجزء الأول والثاني فقط (دولة - بطولة)
   if (parts.length > 2) {
     return `${parts[0]} - ${parts[1]}`;
   }
 
-  // شرطة واحدة أو بدون شرطة → الاسم كاملاً
   return cleaned;
 }
 
@@ -538,11 +550,6 @@ function stripParenthesesChars(text: string): string {
   return text.replace(/[()（）]/g, " ").replace(/\s+/g, " ").trim();
 }
 
-/**
- * تحويل اسم القناة إلى Title Case للعرض النهائي
- * مثال: "abu dhabi sports 1" → "Abu Dhabi Sports 1"
- * يحافظ على الأرقام والرموز مثل + / -
- */
 function toTitleCaseChannel(name: string): string {
   if (!name) return "";
   return name
@@ -550,11 +557,8 @@ function toTitleCaseChannel(name: string): string {
     .split(/\s+/)
     .map((word) => {
       if (!word) return word;
-      // أرقام فقط أو رموز → تبقى كما هي
       if (/^[\d+\-./]+$/.test(word)) return word;
-      // كلمات مثل HD, UHD, SD, 4K تبقى كبيرة
       if (/^(hd|uhd|sd|4k|fhd|hdr)$/i.test(word)) return word.toUpperCase();
-      // بقية الكلمات: أول حرف كبير والباقي صغير
       return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
     })
     .join(" ");
@@ -694,7 +698,7 @@ async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
 
 async function loadPreviousChannelsMap(
   token?: string,
-): Promise<Map<string, string[]>> {
+): Promise> {
   const map = new Map<string, string[]>();
   const ingest = (rawText: string) => {
     try {
@@ -831,24 +835,23 @@ function parseMatchesFromHtml(
     const url = toAbsoluteUrl(linkMatch[1]);
     if (!url) continue;
 
-    const matchName = toLowerClean(linkMatch[2].replace(/<[^>]+>/g, ""));
+    const rawMatchText = toLowerClean(linkMatch[2].replace(/<[^>]+>/g, ""));
+    const matchName = normalizeMatchSeparator(rawMatchText, "en");
 
-    // === التعديل هنا ===
-    const displayedTs = rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() || "";
+    const displayedTs =
+      rowHtml.match(/class="ts"[^>]*>([^<]+)</i)?.[1]?.trim() || "";
     const timeFromKo = koAttr.length >= 16 ? koAttr.slice(11, 16) : "";
-
-    // نستخدم الوقت المعروض فقط إذا كان شكله وقتاً حقيقياً (مثل 15:00 أو 7:30)
     const isValidTime = /^\d{1,2}:\d{2}$/.test(displayedTs);
 
-    const time = isValidTime
+    const rawTime = isValidTime
       ? displayedTs
       : (timeFromKo || displayedTs || "");
-    // ==================
+    const time = rawTime ? shiftTimeHours(rawTime, TIME_OFFSET_HOURS) : "";
 
     results.push({
       tournament: currentTournament,
       matchId: rowHtml.match(/<tr[^>]*id="([^"]*)"/i)?.[1] || "",
-      koUtc: koAttr || `${targetDate} ${time || "00:00"}:00`,
+      koUtc: koAttr || `${targetDate} ${rawTime || "00:00"}:00`,
       time,
       match: matchName,
       url,
@@ -863,7 +866,6 @@ function parseMatchesFromHtml(
   );
   return results;
 }
-
 
 function sliceBroadcastSection(html: string): string {
   const tableMatch = html.match(
@@ -1679,8 +1681,6 @@ async function callGroqJson(
   };
 
   for (const model of modelsToTry) {
-    // نجرب بدون json_object أولاً (أكثر استقراراً مع gpt-oss)
-    // ثم مع json_object إذا لزم الأمر
     for (const forceJson of [false, true]) {
       const sys = forceJson
         ? systemPrompt
@@ -1729,7 +1729,7 @@ async function callGroqJson(
             console.warn(
               `⚠️ [${model}] فشل التحقق من JSON (forceJson=${forceJson}) — نجرب الطريقة الأخرى...`,
             );
-            break; // ننتقل للطريقة الأخرى
+            break;
           }
 
           if (isRateLimit) {
@@ -1802,7 +1802,7 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
   );
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 5; // أصغر قليلاً لجودة أعلى واستقرار أفضل
+  const batchSize = 5;
   for (let i = 0; i < texts.length; i += batchSize) {
     if (i > 0) await sleep(1500);
     const batch = texts.slice(i, i + batchSize);
@@ -2153,7 +2153,7 @@ async function main() {
   // ===== 1. جلب البيانات من LiveSoccerTV =====
   const targetDate = getTargetDateYmd();
   console.log(
-    `🕒 targetDate=${targetDate} | ALLOW_ALL=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `🕒 targetDate=${targetDate} | TIME_OFFSET_HOURS=${TIME_OFFSET_HOURS} | ALLOW_ALL=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
 
   const prevChannelsMap = await loadPreviousChannelsMap(GITHUB_TOKEN);
@@ -2282,13 +2282,9 @@ async function main() {
 
     if (cleanChannels.length === 0) continue;
 
-    // تحويل "team1 vs team2" أو "team1 v team2"
     let homeEn = "";
     let awayEn = "";
-    const matchClean = m.match
-      .replace(/\s+vs\s+/gi, " v ")
-      .replace(/\s+v\s+/gi, " v ")
-      .trim();
+    const matchClean = normalizeMatchSeparator(m.match, "en");
     if (matchClean.includes(" v ")) {
       const parts = matchClean.split(" v ").map((t) => t.trim());
       homeEn = parts[0] || "";
@@ -2304,7 +2300,7 @@ async function main() {
       awayId: m.team2Id || "",
       homeEn,
       awayEn,
-      homeArRaw: homeEn, // سيتم ترجمتها لاحقاً
+      homeArRaw: homeEn,
       awayArRaw: awayEn,
       time: m.time || "",
       channels: cleanChannels,
@@ -2696,11 +2692,20 @@ async function main() {
       .trim();
     const prefix = getTournamentPrefix(pureTournamentEn);
 
+    const finalMatchEn = normalizeMatchSeparator(
+      cleanUnicodeTags(removeAgeSuffix(matchEn.trim())),
+      "en",
+    );
+    const finalMatchAr = normalizeMatchSeparator(
+      cleanUnicodeTags(removeAgeSuffix(matchAr.trim())),
+      "ar",
+    );
+
     optimizedMatches.push({
       tournamentEn: `${prefix}${pureTournamentEn}`,
       tournamentAr: `${prefix}${pureTournamentAr}`,
-      matchEn: cleanUnicodeTags(removeAgeSuffix(matchEn.trim())),
-      matchAr: cleanUnicodeTags(removeAgeSuffix(matchAr.trim())),
+      matchEn: finalMatchEn,
+      matchAr: finalMatchAr,
       time: m.time,
       channels: m.channels,
     });
