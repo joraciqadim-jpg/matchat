@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798221372203,
+  "timestamp": 1798221431725,
   "matches": [
     {
       "matchId": 4806914,
@@ -282,20 +282,6 @@
       "isLive": false
     },
     {
-      "matchId": 4906084,
-      "competitionId": "5836",
-      "tournamentEn": "🏆 Omani Sultan Cup",
-      "tournamentAr": "🏆 كأس السلطان العماني",
-      "matchEn": "Al-Nasr Salalah v Fanja",
-      "matchAr": "النصر صلالة × فنجاء",
-      "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "0 - 0 (95')",
-      "rawMinute": 95,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4922879,
       "competitionId": "557",
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
@@ -303,8 +289,22 @@
       "matchEn": "Kawkab Marrakech v FUS Rabat",
       "matchAr": "الكوكب المراكشي × الفتح الرباطي",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "0 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
+      "matchId": 4906084,
+      "competitionId": "5836",
+      "tournamentEn": "🏆 Omani Sultan Cup",
+      "tournamentAr": "🏆 كأس السلطان العماني",
+      "matchEn": "Al-Nasr Salalah v Fanja",
+      "matchAr": "النصر صلالة × فنجاء",
+      "rawIsoTime": "2026-12-25T15:45:00+00:00",
+      "time": "0 - 0 (96')",
+      "rawMinute": 96,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,8 +317,8 @@
       "matchEn": "Al Ahli Benghazi v Al Sadaqa",
       "matchAr": "الأهلي بنغازي × الصداقة",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "3 - 1 (88')",
-      "rawMinute": 88,
+      "time": "3 - 1 (89')",
+      "rawMinute": 89,
       "homeGoals": 3,
       "awayGoals": 1,
       "isLive": true
