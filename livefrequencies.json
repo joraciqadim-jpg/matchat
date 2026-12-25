@@ -210,10 +210,7 @@
   },
   "canal+ foot": {
     "satellites": [
-      {
-        "satellite": "Astra 19.2E",
-        "frequency": "12012.70 V 29700"
-      },
+      
       {
         "satellite": "Astra 19.2E",
         "frequency": "12012 V 29700"
