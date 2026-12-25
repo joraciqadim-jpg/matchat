@@ -1,100 +1,38 @@
 {
-  "dateUtc": "2026-12-26",
+  "dateUtc": "2026-12-25",
   "filterByDate": false,
-  "totalMatches": 4,
+  "totalMatches": 2,
   "matches": [
     {
-      "tournament": "Albania - Kategoria Superiore",
-      "matchId": "301",
-      "koUtc": "2026-12-24 12:30:00",
-      "time": "12:30",
-      "match": "Dinamo City vs Tirana",
-      "url": "https://www.livesoccertv.com/match/tirana-vs-dinamo-city/eh85k#5688695",
-      "team1Id": "3493",
-      "team2Id": "3480",
-      "channels": [
-        "RTSH Sport",
-        "RTSH App",
-        "DAZN Spain",
-        "DAZN France",
-        "DAZN Australia",
-        "DAZN Austria",
-        "DAZN Belgium",
-        "DAZN Brasil",
-        "DAZN Canada",
-        "fuboTV Canada",
-        "DAZN Germany",
-        "DAZN UK",
-        "DAZN International",
-        "DAZN Israel",
-        "DAZN Italia",
-        "DAZN Japan",
-        "DAZN New Zealand",
-        "DAZN Portugal",
-        "DAZN Switzerland"
-      ]
-    },
-    {
-      "tournament": "Albania - Kategoria Superiore",
-      "matchId": "301",
-      "koUtc": "2026-12-24 12:30:00",
-      "time": "12:30",
-      "match": "Teuta Durrës vs Egnatia Rrogozhinë",
-      "url": "https://www.livesoccertv.com/match/teuta-durres-vs-egnatia-rrogozhine/25tuf7#5688698",
-      "team1Id": "3481",
-      "team2Id": "12687",
-      "channels": [
-        "RTSH 1",
-        "RTSH App",
-        "DAZN Spain",
-        "DAZN France",
-        "DAZN Australia",
-        "DAZN Austria",
-        "DAZN Belgium",
-        "DAZN Brasil",
-        "DAZN Canada",
-        "fuboTV Canada",
-        "DAZN Germany",
-        "DAZN UK",
-        "DAZN International",
-        "DAZN Israel",
-        "DAZN Italia",
-        "DAZN Japan",
-        "DAZN New Zealand",
-        "DAZN Portugal",
-        "DAZN Switzerland"
-      ]
-    },
-    {
-      "tournament": "United Arab Emirates - UAE Pro League",
+      "tournament": "united arab emirates - uae pro league",
       "matchId": "181",
       "koUtc": "2026-12-24 07:50:00",
       "time": "07:50",
-      "match": "Al Nasr 3 - 1 Khor Fakkan",
+      "match": "al nasr 3 - 1 khor fakkan",
       "url": "https://www.livesoccertv.com/match/al-nasr-vs-khor-fakkan/b9r7x#5815503",
       "team1Id": "1823",
       "team2Id": "4329",
       "channels": [
-        "STARZPLAY",
-        "PRO Play",
-        "Abu Dhabi Sports 1",
-        "Abu Dhabi Sports 2"
+        "starzplay",
+        "pro play",
+        "abu dhabi sports 1",
+        "abu dhabi sports 2"
       ]
     },
     {
-      "tournament": "United Arab Emirates - UAE Pro League",
+      "tournament": "united arab emirates - uae pro league",
       "matchId": "181",
       "koUtc": "2026-12-24 10:35:00",
       "time": "10:35",
-      "match": "Al Sharjah 1 - 2 Al Ain",
+      "match": "al sharjah 1 - 2 al ain",
       "url": "https://www.livesoccertv.com/match/al-ain-vs-al-sharjah/3ym83#5815507",
       "team1Id": "1827",
       "team2Id": "1820",
       "channels": [
-        "STARZPLAY",
-        "PRO Play",
-        "Abu Dhabi Sports 1",
-        "Sharjah Sports"
+        "starzplay",
+        "pro play",
+        "abu dhabi sports 1",
+        "sharjah sports"
       ]
     }
   ]
