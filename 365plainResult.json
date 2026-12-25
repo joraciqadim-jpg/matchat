@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798221251253,
+  "timestamp": 1798221312090,
   "matches": [
     {
       "matchId": 4806914,
@@ -289,22 +289,8 @@
       "matchEn": "Al-Nasr Salalah v Fanja",
       "matchAr": "النصر صلالة × فنجاء",
       "rawIsoTime": "2026-12-25T15:45:00+00:00",
-      "time": "0 - 0 (93')",
-      "rawMinute": 93,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
-      "matchId": 4922879,
-      "competitionId": "557",
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "Kawkab Marrakech v FUS Rabat",
-      "matchAr": "الكوكب المراكشي × الفتح الرباطي",
-      "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "0 - 0 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 0 (94')",
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -317,10 +303,24 @@
       "matchEn": "Al Ahli Benghazi v Al Sadaqa",
       "matchAr": "الأهلي بنغازي × الصداقة",
       "rawIsoTime": "2026-12-25T16:00:00+00:00",
-      "time": "3 - 1 (86')",
-      "rawMinute": 86,
+      "time": "3 - 1 (87')",
+      "rawMinute": 87,
       "homeGoals": 3,
       "awayGoals": 1,
+      "isLive": true
+    },
+    {
+      "matchId": 4922879,
+      "competitionId": "557",
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 الدوري المغربي",
+      "matchEn": "Kawkab Marrakech v FUS Rabat",
+      "matchAr": "الكوكب المراكشي × الفتح الرباطي",
+      "rawIsoTime": "2026-12-25T16:00:00+00:00",
+      "time": "0 - 0 (90+3')",
+      "rawMinute": 93,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "isLive": true
     },
     {
