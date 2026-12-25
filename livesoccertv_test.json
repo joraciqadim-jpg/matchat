@@ -2,7 +2,7 @@
   "dateUtc": "2026-12-25",
   "scheduleUrl": "https://www.livesoccertv.com/schedules/2026-12-25/",
   "usedFallback": false,
-  "allowAllTournaments": false,
+  "allowAllTournaments": true,
   "filterByDate": true,
   "totalMatches": 4,
   "matches": [
