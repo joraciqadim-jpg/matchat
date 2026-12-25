@@ -13,12 +13,13 @@ interface MatchResult extends ScheduleMatch {
   channels: string[];
 }
 
-const SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
 const OUTPUT_FILE = "livesoccertv_test.json";
 const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS = false;
+// When using the date-specific schedule URL, FILTER_BY_DATE acts as a safety net.
+// Default is true so only matches of the target date are kept.
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "10");
@@ -466,11 +467,16 @@ async function uploadJsonToGitHubMain(
 
 async function main() {
   const targetDate = getTargetDateYmd();
+  // Use the date-specific schedule page so we get today's matches
+  // instead of whatever day the default /schedules/ currently highlights.
+  const scheduleUrl = `https://www.livesoccertv.com/schedules/${targetDate}/`;
+
   console.log(
     `📅 UTC: ${targetDate} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
   );
+  console.log(`🔗 Schedule URL: ${scheduleUrl}`);
 
-  const scheduleHtml = await fetchHtml(SCHEDULE_URL);
+  const scheduleHtml = await fetchHtml(scheduleUrl);
   console.log(`📄 HTML length: ${scheduleHtml.length}`);
   logScheduleDiagnostics(scheduleHtml);
 
