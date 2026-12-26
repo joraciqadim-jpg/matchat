@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798285811261,
+  "timestamp": 1798285871769,
   "matches": [
     {
       "matchId": 4741941,
@@ -107,10 +107,10 @@
       "matchEn": "Qamislo Sport v Tishreen",
       "matchAr": "قامشلو سبورت × تشرين",
       "rawIsoTime": "2026-12-26T11:00:00+00:00",
-      "time": "0 - 0 (45+5')",
-      "rawMinute": 51,
+      "time": "0 - 1 (45+6')",
+      "rawMinute": 52,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -121,8 +121,8 @@
       "matchEn": "Jaish v Homs Al Fidaa",
       "matchAr": "الجيش × حمص الفداء",
       "rawIsoTime": "2026-12-26T11:00:00+00:00",
-      "time": "1 - 2 (45+5')",
-      "rawMinute": 50,
+      "time": "1 - 2 (Halftime)",
+      "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
