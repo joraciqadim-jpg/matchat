@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798304171621,
+  "timestamp": 1798304232081,
   "matches": [
     {
       "matchId": 4741941,
@@ -30,6 +30,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741935,
+      "competitionId": "7",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
+      "matchEn": "Ipswich v Brentford",
+      "matchAr": "إيبسويتش × برينتفورد",
+      "rawIsoTime": "2026-12-26T15:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4741937,
       "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
@@ -56,20 +70,6 @@
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": false
-    },
-    {
-      "matchId": 4741935,
-      "competitionId": "7",
-      "tournamentEn": "🇬🇧 English Premier League",
-      "tournamentAr": "🇬🇧 الدوري الإنجليزي",
-      "matchEn": "Ipswich v Brentford",
-      "matchAr": "إيبسويتش × برينتفورد",
-      "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 0 (90+8')",
-      "rawMinute": 98,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
     },
     {
       "matchId": 4741936,
@@ -457,8 +457,8 @@
       "matchEn": "KV Kortrijk v Cercle Brugge",
       "matchAr": "كورتريك × سيركل بروج",
       "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 1 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 1 (90+3')",
+      "rawMinute": 93,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -471,8 +471,8 @@
       "matchEn": "Al Ahli Manama v Riffa",
       "matchAr": "الأهلي المنامة × الرفاع",
       "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 2 (90+4')",
-      "rawMinute": 95,
+      "time": "0 - 2 (90+6')",
+      "rawMinute": 96,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Newroz v Karkh",
       "matchAr": "نوروز × الكرخ",
       "rawIsoTime": "2026-12-26T15:30:00+00:00",
-      "time": "1 - 1 (66')",
-      "rawMinute": 66,
+      "time": "1 - 1 (67')",
+      "rawMinute": 67,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Al Shamal v Al Wakrah",
       "matchAr": "الشمال × الوكرة",
       "rawIsoTime": "2026-12-26T15:30:00+00:00",
-      "time": "0 - 4 (65')",
-      "rawMinute": 65,
+      "time": "0 - 4 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sohar v Al Nahda",
       "matchAr": "صحار × النهضة",
       "rawIsoTime": "2026-12-26T15:45:00+00:00",
-      "time": "1 - 0 (50')",
-      "rawMinute": 50,
+      "time": "1 - 0 (51')",
+      "rawMinute": 51,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Zakho v Duhok",
       "matchAr": "زاخو × دهوك",
       "rawIsoTime": "2026-12-26T16:30:00+00:00",
-      "time": "1 - 0 (25')",
-      "rawMinute": 25,
+      "time": "1 - 0 (26')",
+      "rawMinute": 26,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
