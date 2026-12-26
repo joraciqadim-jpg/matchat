@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798322231564,
+  "timestamp": 1798322291804,
   "matches": [
     {
       "matchId": 4741941,
@@ -93,8 +93,8 @@
       "matchEn": "Newcastle United v Manchester City",
       "matchAr": "نيوكاسل يونايتد × مانشستر سيتي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "1 - 2 (90+8')",
-      "rawMinute": 98,
+      "time": "1 - 2 (90+9')",
+      "rawMinute": 99,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -653,11 +653,11 @@
       "matchEn": "CODM Meknes v Maghreb Fès",
       "matchAr": "النادي المكناسي × المغرب الفاسي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "0 - 0 (90+4')",
-      "rawMinute": 94,
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     }
   ]
 }
