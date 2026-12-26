@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798308071533,
+  "timestamp": 1798308131468,
   "matches": [
     {
       "matchId": 4741941,
@@ -79,8 +79,8 @@
       "matchEn": "Hull City v Liverpool",
       "matchAr": "هال سيتي × ليفربول",
       "rawIsoTime": "2026-12-26T17:30:00+00:00",
-      "time": "0 - 0 (31')",
-      "rawMinute": 31,
+      "time": "0 - 0 (32')",
+      "rawMinute": 32,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Zakho v Duhok",
       "matchAr": "زاخو × دهوك",
       "rawIsoTime": "2026-12-26T16:30:00+00:00",
-      "time": "1 - 1 (71')",
-      "rawMinute": 71,
+      "time": "1 - 1 (72')",
+      "rawMinute": 72,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Oud-Heverlee Leuven v KVC Westerlo",
       "matchAr": "أود هيفرلي لوفين × فيسترلو",
       "rawIsoTime": "2026-12-26T17:15:00+00:00",
-      "time": "0 - 0 (44')",
-      "rawMinute": 44,
+      "time": "0 - 0 (45')",
+      "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -598,7 +598,7 @@
       "matchAr": "كيلمارنوك × رينجرز",
       "rawIsoTime": "2026-12-26T17:45:00+00:00",
       "time": "0 - 1 (16')",
-      "rawMinute": 16,
+      "rawMinute": 17,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -611,11 +611,11 @@
       "matchEn": "Maghreb Tétouan v Far Rabat",
       "matchAr": "المغرب التطواني × الجيش الملكي",
       "rawIsoTime": "2026-12-26T18:00:00+00:00",
-      "time": "18:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4740645,
