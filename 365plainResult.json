@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798317011588,
+  "timestamp": 1798317071811,
   "matches": [
     {
       "matchId": 4741941,
@@ -93,8 +93,8 @@
       "matchEn": "Newcastle United v Manchester City",
       "matchAr": "نيوكاسل يونايتد × مانشستر سيتي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "0 - 1 (30')",
-      "rawMinute": 30,
+      "time": "0 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -625,7 +625,7 @@
       "matchEn": "Standard de Liège v Union St. Gilloise",
       "matchAr": "ستاندار دو لييج × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-26T19:45:00+00:00",
-      "time": "0 - 1 (45')",
+      "time": "0 - 1 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 0,
       "awayGoals": 1,
@@ -653,8 +653,8 @@
       "matchEn": "CODM Meknes v Maghreb Fès",
       "matchAr": "النادي المكناسي × المغرب الفاسي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "0 - 0 (28')",
-      "rawMinute": 28,
+      "time": "0 - 0 (29')",
+      "rawMinute": 29,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
