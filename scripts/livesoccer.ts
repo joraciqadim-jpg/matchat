@@ -987,6 +987,46 @@ async function getWinFrequencies(
   return {};
 }
 
+const GENERIC_CHANNEL_KEYS = new Set([
+  "canal+",
+  "canal",
+  "bein",
+  "bein sports",
+  "sky",
+  "sky sports",
+  "dazn",
+  "espn",
+  "fox",
+  "fox sports",
+  "tnt",
+  "tnt sports",
+  "arena",
+  "arena sport",
+  "sport",
+  "tv",
+]);
+
+const QUALITY_SUFFIX_TOKENS = new Set([
+  "hd",
+  "uhd",
+  "fhd",
+  "sd",
+  "4k",
+  "hdr",
+  "live",
+]);
+
+function stripQualitySuffix(normalizedKey: string): string {
+  const parts = normalizedKey.split(" ").filter(Boolean);
+  while (
+    parts.length > 1 &&
+    QUALITY_SUFFIX_TOKENS.has(parts[parts.length - 1])
+  ) {
+    parts.pop();
+  }
+  return parts.join(" ");
+}
+
 function lookupChannelFrequency(
   channelName: string,
   freqDict: Record<string, any>,
@@ -1015,12 +1055,55 @@ function lookupChannelFrequency(
   }
 
   let matchedEntry: any = null;
+  const entries = Object.entries(freqDict || {});
 
-  // تطابق دقيق فقط
-  for (const key of Object.keys(freqDict)) {
+  // 1) تطابق تام بعد التطبيع (حتى لو كان الاسم عاماً مثل canal+ إذا كان موجوداً فعلاً كمدخل مستقل)
+  for (const [, entry] of entries) {
+    const [key] = [entry ? "" : ""];
+    void key;
+  }
+  for (const [key, entry] of entries) {
     if (normalizeChannelKey(key) === searchKey) {
-      matchedEntry = freqDict[key];
+      matchedEntry = entry;
       break;
+    }
+  }
+
+  // 2) تطابق بعد إزالة لواحق الجودة فقط (مثال: "canal+ sport 1 hd" <-> "canal+ sport 1")
+  if (!matchedEntry) {
+    const searchBase = stripQualitySuffix(searchKey);
+    if (searchBase && !GENERIC_CHANNEL_KEYS.has(searchBase)) {
+      for (const [key, entry] of entries) {
+        const nk = normalizeChannelKey(key);
+        const nkBase = stripQualitySuffix(nk);
+        if (nkBase && nkBase === searchBase && !GENERIC_CHANNEL_KEYS.has(nkBase)) {
+          matchedEntry = entry;
+          break;
+        }
+      }
+    }
+  }
+
+  // 3) تطابق جزئي مضبوط (يمنع التقاط الشبكات العامة ويختار الأقرب طولاً)
+  if (
+    !matchedEntry &&
+    searchKey.length >= 4 &&
+    !GENERIC_CHANNEL_KEYS.has(searchKey)
+  ) {
+    let bestScore = Infinity;
+    for (const [key, entry] of entries) {
+      const nk = normalizeChannelKey(key);
+      if (!nk || GENERIC_CHANNEL_KEYS.has(nk)) continue;
+
+      const sameWordPrefix =
+        nk.startsWith(searchKey + " ") || searchKey.startsWith(nk + " ");
+      if (!sameWordPrefix) continue;
+
+      const diff = Math.abs(nk.length - searchKey.length);
+      if (diff <= 4 && diff < bestScore) {
+        bestScore = diff;
+        matchedEntry = entry;
+      }
     }
   }
 
@@ -1055,7 +1138,7 @@ function lookupChannelFrequency(
 
     hasOnlyStream = false;
     const detail = freq ? `${satName} ${freq}` : satName;
-    const entry = `📺 \( {cleanedDisplay} [ \){detail}]`;
+    const entry = `📺 ${cleanedDisplay} [${detail}]`;
     if (!formatted.includes(entry)) {
       formatted.push(entry);
     }
@@ -1077,6 +1160,10 @@ function lookupChannelFrequency(
     displayName: cleanedDisplay,
   };
 }
+
+
+
+
 function processChannelsWithFrequencies(
   rawChannels: string[],
   freqDict: Record<string, any>,
