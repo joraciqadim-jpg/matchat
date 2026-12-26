@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798292832419,
+  "timestamp": 1798292891328,
   "matches": [
     {
       "matchId": 4741941,
@@ -9,8 +9,8 @@
       "matchEn": "Aston Villa v Leeds United",
       "matchAr": "أستون فيلا × ليدز يونايتد",
       "rawIsoTime": "2026-12-26T12:30:00+00:00",
-      "time": "2 - 0 (59')",
-      "rawMinute": 59,
+      "time": "2 - 0 (60')",
+      "rawMinute": 60,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -135,8 +135,8 @@
       "matchEn": "Brugge v Charleroi",
       "matchAr": "بروج × شارلروا",
       "rawIsoTime": "2026-12-26T12:30:00+00:00",
-      "time": "2 - 0 (58')",
-      "rawMinute": 58,
+      "time": "2 - 0 (59')",
+      "rawMinute": 59,
       "homeGoals": 2,
       "awayGoals": 0,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Ben Guerdane v Esperance ST",
       "matchAr": "بن قردان × الترجي الرياضي",
       "rawIsoTime": "2026-12-26T13:00:00+00:00",
-      "time": "0 - 0 (38')",
-      "rawMinute": 38,
+      "time": "0 - 0 (39')",
+      "rawMinute": 39,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -191,7 +191,7 @@
       "matchEn": "Al Waab v Al Duhail",
       "matchAr": "الوعب × الدحيل",
       "rawIsoTime": "2026-12-26T13:00:00+00:00",
-      "time": "1 - 3 (45')",
+      "time": "1 - 3 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 3,
@@ -205,7 +205,7 @@
       "matchEn": "Al Khor v Al Rayyan",
       "matchAr": "الخور × الريان",
       "rawIsoTime": "2026-12-26T13:00:00+00:00",
-      "time": "1 - 1 (45')",
+      "time": "1 - 1 (Halftime)",
       "rawMinute": 45,
       "homeGoals": 1,
       "awayGoals": 1,
@@ -219,8 +219,8 @@
       "matchEn": "Al-Afreky v Hilal Benghazi",
       "matchAr": "الأفريقي × الهلال بنغازي",
       "rawIsoTime": "2026-12-26T13:00:00+00:00",
-      "time": "1 - 1 (33')",
-      "rawMinute": 33,
+      "time": "1 - 1 (34')",
+      "rawMinute": 34,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -233,8 +233,8 @@
       "matchEn": "Al Bashaer v Al Shomooa",
       "matchAr": "البشائر × الشموع",
       "rawIsoTime": "2026-12-26T13:30:00+00:00",
-      "time": "0 - 0 (5')",
-      "rawMinute": 5,
+      "time": "0 - 0 (6')",
+      "rawMinute": 6,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -247,9 +247,9 @@
       "matchEn": "Al-Khmes v Libyan Stadium",
       "matchAr": "الخمس × الملعب الليبي",
       "rawIsoTime": "2026-12-26T13:30:00+00:00",
-      "time": "0 - 0 (9')",
-      "rawMinute": 9,
-      "homeGoals": 0,
+      "time": "1 - 0 (10')",
+      "rawMinute": 10,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
