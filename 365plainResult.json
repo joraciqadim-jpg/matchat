@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798320851496,
+  "timestamp": 1798320911303,
   "matches": [
     {
       "matchId": 4741941,
@@ -93,8 +93,8 @@
       "matchEn": "Newcastle United v Manchester City",
       "matchAr": "نيوكاسل يونايتد × مانشستر سيتي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "1 - 2 (75')",
-      "rawMinute": 75,
+      "time": "1 - 2 (76')",
+      "rawMinute": 76,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -625,11 +625,11 @@
       "matchEn": "Standard de Liège v Union St. Gilloise",
       "matchAr": "ستاندار دو لييج × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-26T19:45:00+00:00",
-      "time": "0 - 3 (90+2')",
-      "rawMinute": 92,
+      "time": "0 - 3 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 3,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4740646,
@@ -639,8 +639,8 @@
       "matchEn": "La Louvière Centre v SK Beveren",
       "matchAr": "لوفيير سنتر × إس كي بيفيرين",
       "rawIsoTime": "2026-12-26T19:45:00+00:00",
-      "time": "0 - 1 (90+3')",
-      "rawMinute": 93,
+      "time": "0 - 1 (90+4')",
+      "rawMinute": 94,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -653,8 +653,8 @@
       "matchEn": "CODM Meknes v Maghreb Fès",
       "matchAr": "النادي المكناسي × المغرب الفاسي",
       "rawIsoTime": "2026-12-26T20:00:00+00:00",
-      "time": "0 - 0 (71')",
-      "rawMinute": 71,
+      "time": "0 - 0 (72')",
+      "rawMinute": 72,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
