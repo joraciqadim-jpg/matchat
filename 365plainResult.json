@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798304111469,
+  "timestamp": 1798304171621,
   "matches": [
     {
       "matchId": 4741941,
@@ -65,8 +65,8 @@
       "matchEn": "Ipswich v Brentford",
       "matchAr": "إيبسويتش × برينتفورد",
       "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 0 (90+6')",
-      "rawMinute": 97,
+      "time": "0 - 0 (90+8')",
+      "rawMinute": 98,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -366,6 +366,20 @@
       "isLive": false
     },
     {
+      "matchId": 4741575,
+      "competitionId": "61",
+      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
+      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
+      "matchEn": "Falkirk v Dundee United",
+      "matchAr": "فالكرِك × دندي يونايتد",
+      "rawIsoTime": "2026-12-26T15:00:00+00:00",
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "isLive": false
+    },
+    {
       "matchId": 4741576,
       "competitionId": "61",
       "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
@@ -408,6 +422,20 @@
       "isLive": false
     },
     {
+      "matchId": 4895704,
+      "competitionId": "5479",
+      "tournamentEn": "🇧🇭 Bahraini Premier League",
+      "tournamentAr": "🇧🇭 الدوري البحريني الممتاز",
+      "matchEn": "Malkiya v East Riffa",
+      "matchAr": "المالكية × الرفاع الشرقي",
+      "rawIsoTime": "2026-12-26T15:00:00+00:00",
+      "time": "1 - 5 (done)",
+      "rawMinute": 90,
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "isLive": false
+    },
+    {
       "matchId": 4923356,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -429,38 +457,10 @@
       "matchEn": "KV Kortrijk v Cercle Brugge",
       "matchAr": "كورتريك × سيركل بروج",
       "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 1 (90+1')",
-      "rawMinute": 91,
+      "time": "0 - 1 (90+2')",
+      "rawMinute": 92,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4741575,
-      "competitionId": "61",
-      "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland Scottish Premiership",
-      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الإسكتلندي الممتاز",
-      "matchEn": "Falkirk v Dundee United",
-      "matchAr": "فالكرِك × دندي يونايتد",
-      "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 1 (90+7')",
-      "rawMinute": 98,
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "isLive": true
-    },
-    {
-      "matchId": 4895704,
-      "competitionId": "5479",
-      "tournamentEn": "🇧🇭 Bahraini Premier League",
-      "tournamentAr": "🇧🇭 الدوري البحريني الممتاز",
-      "matchEn": "Malkiya v East Riffa",
-      "matchAr": "المالكية × الرفاع الشرقي",
-      "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "1 - 5 (90')",
-      "rawMinute": 90,
-      "homeGoals": 1,
-      "awayGoals": 5,
       "isLive": true
     },
     {
@@ -471,8 +471,8 @@
       "matchEn": "Al Ahli Manama v Riffa",
       "matchAr": "الأهلي المنامة × الرفاع",
       "rawIsoTime": "2026-12-26T15:00:00+00:00",
-      "time": "0 - 2 (90+3')",
-      "rawMinute": 94,
+      "time": "0 - 2 (90+4')",
+      "rawMinute": 95,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -485,8 +485,8 @@
       "matchEn": "Newroz v Karkh",
       "matchAr": "نوروز × الكرخ",
       "rawIsoTime": "2026-12-26T15:30:00+00:00",
-      "time": "1 - 1 (65')",
-      "rawMinute": 65,
+      "time": "1 - 1 (66')",
+      "rawMinute": 66,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -499,8 +499,8 @@
       "matchEn": "Al Shamal v Al Wakrah",
       "matchAr": "الشمال × الوكرة",
       "rawIsoTime": "2026-12-26T15:30:00+00:00",
-      "time": "0 - 4 (64')",
-      "rawMinute": 64,
+      "time": "0 - 4 (65')",
+      "rawMinute": 65,
       "homeGoals": 0,
       "awayGoals": 4,
       "isLive": true
@@ -513,8 +513,8 @@
       "matchEn": "Sohar v Al Nahda",
       "matchAr": "صحار × النهضة",
       "rawIsoTime": "2026-12-26T15:45:00+00:00",
-      "time": "1 - 0 (49')",
-      "rawMinute": 49,
+      "time": "1 - 0 (50')",
+      "rawMinute": 50,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
@@ -541,8 +541,8 @@
       "matchEn": "Zakho v Duhok",
       "matchAr": "زاخو × دهوك",
       "rawIsoTime": "2026-12-26T16:30:00+00:00",
-      "time": "1 - 0 (24')",
-      "rawMinute": 24,
+      "time": "1 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
