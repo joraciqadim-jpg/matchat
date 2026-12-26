@@ -1123,22 +1123,6 @@
       }
     ]
   },
-  "canal+": {
-    "satellites": [
-      {
-        "satellite": "Astra 19.2E",
-        "frequency": "12012 V 29700"
-      },
-      {
-        "satellite": "Hotbird 13E",
-        "frequency": "11278 V 27500"
-      },
-      {
-        "satellite": "Hotbird 13E",
-        "frequency": "11449 H 27500"
-      }
-    ]
-  },
   "canal+ action myanmar": {
     "satellites": [
       {
@@ -1594,8 +1578,8 @@
   "dazn portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30W",
-        "frequency": "12399 H 27500"
+        "satellite": "stream"
+        
       }
     ]
   },
@@ -3626,14 +3610,7 @@
       }
     ]
   },
-  "sport 1": {
-    "satellites": [
-      {
-        "satellite": "Astra 19.2E",
-        "frequency": "12480 V 27500"
-      }
-    ]
-  },
+  
   "sport 2": {
     "satellites": [
       {
