@@ -1015,12 +1015,50 @@ function lookupChannelFrequency(
   }
 
   let matchedEntry: any = null;
+  let matchedKey = "";
 
-  // تطابق دقيق فقط
+  // 1. تطابق دقيق أولاً
   for (const key of Object.keys(freqDict)) {
     if (normalizeChannelKey(key) === searchKey) {
       matchedEntry = freqDict[key];
+      matchedKey = key;
       break;
+    }
+  }
+
+  // 2. إذا ما لقى، بحث تقريبي محدود جداً
+  if (!matchedEntry && searchKey.length >= 4) {
+    let bestScore = Infinity;
+
+    for (const key of Object.keys(freqDict)) {
+      const nk = normalizeChannelKey(key);
+      if (!nk) continue;
+
+      // نمنع التطابق إذا كان أحدهما يبدأ بالآخر والفرق كبير
+      const lenDiff = Math.abs(nk.length - searchKey.length);
+
+      // فقط إذا كان أحدهما يحتوي الآخر والفرق في الطول صغير
+      if (lenDiff > 5) continue;
+
+      let score = 999;
+
+      if (nk === searchKey) {
+        score = 0;
+      } else if (nk.startsWith(searchKey) || searchKey.startsWith(nk)) {
+        // يبدأ بنفس الاسم → أفضل من includes عادي
+        score = 1 + lenDiff;
+      } else if (nk.includes(searchKey) || searchKey.includes(nk)) {
+        // contains عادي → أقل أولوية
+        score = 10 + lenDiff;
+      } else {
+        continue;
+      }
+
+      if (score < bestScore) {
+        bestScore = score;
+        matchedEntry = freqDict[key];
+        matchedKey = key;
+      }
     }
   }
 
