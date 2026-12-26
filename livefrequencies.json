@@ -1,11 +1,4 @@
 {
-     "canal+": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
   "+ sky sports": {
     "satellites": [
       {
@@ -46,6 +39,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "5 plus": {
+    "satellites": [
+      {
+        "satellite": "stream"
+        
       }
     ]
   },
@@ -175,6 +176,14 @@
       {
         "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11595 V 30000"
       }
     ]
   },
@@ -237,6 +246,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "arena m2 premium": {
+    "satellites": [
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
       }
     ]
   },
@@ -479,9 +496,6 @@
   "arena sport 3p": {
     "satellites": [
       {
-        "satellite": "stream"
-      },
-      {
         "satellite": "Astra 23.5E",
         "frequency": "12422 H 30000"
       },
@@ -590,6 +604,13 @@
       {
         "satellite": "Nilesat 7W",
         "frequency": "11514 V 27500"
+      }
+    ]
+  },
+  "art sport 2": {
+    "satellites": [
+      {
+        "satellite": "stream"
       }
     ]
   },
@@ -728,6 +749,52 @@
       }
     ]
   },
+  "bein sports 3 hong kong": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports 3 indonesia": {
+    "satellites": [
+      {
+        "satellite": "Laosat 128.5E",
+        "frequency": "10730 V 40000"
+      },
+      {
+        "satellite": "Merahputih 108E",
+        "frequency": "3860 V 31000"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "12643 H 31000"
+      }
+    ]
+  },
+  "bein sports 3 singapore": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports 3 thailand": {
+    "satellites": [
+      {
+        "satellite": "Laosat 128.5E",
+        "frequency": "10730 V 40000"
+      },
+      {
+        "satellite": "Merahputih 108E",
+        "frequency": "3860 V 31000"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "12643 H 31000"
+      }
+    ]
+  },
   "bein sports 3 turkey": {
     "satellites": [
       {
@@ -777,6 +844,13 @@
       }
     ]
   },
+  "bein sports connect indonesia": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "bein sports connect malaysia": {
     "satellites": [
       {
@@ -792,6 +866,13 @@
     ]
   },
   "bein sports connect philippines": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports connect singapore": {
     "satellites": [
       {
         "satellite": "stream"
@@ -1024,6 +1105,13 @@
       }
     ]
   },
+  "blue sport 1 live": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "blue sport sui": {
     "satellites": [
       {
@@ -1081,6 +1169,14 @@
       }
     ]
   },
+  "canal + sports 2 myanmar": {
+    "satellites": [
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "12521 V"
+      }
+    ]
+  },
   "canal + sports 3 myanmar": {
     "satellites": [
       {
@@ -1090,6 +1186,13 @@
     ]
   },
   "canal gol brazil": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "canal+": {
     "satellites": [
       {
         "satellite": "stream"
@@ -1191,6 +1294,14 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "12090 V 29700"
+      }
+    ]
+  },
+  "canal+ live 5": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11934 V 29700"
       }
     ]
   },
@@ -1341,6 +1452,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "cosmote sport 3 hd": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
@@ -1783,6 +1902,18 @@
       }
     ]
   },
+  "digi sport 2 romania": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11823 H 30000"
+      },
+      {
+        "satellite": "Intelsat 1W",
+        "frequency": "12687 H"
+      }
+    ]
+  },
   "digi sport 4": {
     "satellites": [
       {
@@ -1941,6 +2072,13 @@
       }
     ]
   },
+  "elta.tv": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "eltaott.tv": {
     "satellites": [
       {
@@ -2028,9 +2166,36 @@
       }
     ]
   },
+  "espn2 chile": {
+    "satellites": [
+      {
+        "satellite": "Intelsat 55.5W",
+        "frequency": "4015 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12270 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12270 V 30000"
+      }
+    ]
+  },
+  "espn2 colombia": {
+    "satellites": [
+      {
+        "satellite": "Intelsat 55.5W",
+        "frequency": "4015 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12310 V 30000"
+      }
+    ]
+  },
   "espn4 brazil": {
     "satellites": [
-     
       {
         "satellite": "Ses 40.5W",
         "frequency": "12036 H 22500"
@@ -2061,6 +2226,13 @@
     ]
   },
   "eswatini tv": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "exxen": {
     "satellites": [
       {
         "satellite": "stream"
@@ -2185,6 +2357,22 @@
       {
         "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
+      }
+    ]
+  },
+  "fox sports 2 argentina": {
+    "satellites": [
+      {
+        "satellite": "Ses 40.5W",
+        "frequency": "3979 L 23300"
+      },
+      {
+        "satellite": "Arsat 71.8W",
+        "frequency": "11642 H 17140"
+      },
+      {
+        "satellite": "Arsat 81W",
+        "frequency": "11559 H 30000"
       }
     ]
   },
@@ -2336,6 +2524,14 @@
       }
     ]
   },
+  "go3 sport 1": {
+    "satellites": [
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "11938 V 27500"
+      }
+    ]
+  },
   "go3 sport 2": {
     "satellites": [
       {
@@ -2402,6 +2598,13 @@
       }
     ]
   },
+  "iqiyi": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "iraqia syriac": {
     "satellites": [
       {
@@ -2411,6 +2614,13 @@
     ]
   },
   "jiohotstar": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "jiotv": {
     "satellites": [
       {
         "satellite": "stream"
@@ -2443,6 +2653,13 @@
       }
     ]
   },
+  "kanal a": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "kantipur max": {
     "satellites": [
       {
@@ -2454,6 +2671,30 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "khabar tv": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 70.5E",
+        "frequency": "11069 H 11000"
+      },
+      {
+        "satellite": "Kazsat 58.5E",
+        "frequency": "10804 H 30000"
+      },
+      {
+        "satellite": "Kazsat 58.5E",
+        "frequency": "10846 H 30000"
+      },
+      {
+        "satellite": "Kazsat 58.5E",
+        "frequency": "11095 V 29270"
+      },
+      {
+        "satellite": "Kazsat 58.5E",
+        "frequency": "12657 V 45000"
       }
     ]
   },
@@ -2537,6 +2778,18 @@
       }
     ]
   },
+  "max sport 2": {
+    "satellites": [
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12117 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12156 H 30000"
+      }
+    ]
+  },
   "max sport 3": {
     "satellites": [
       {
@@ -2603,6 +2856,20 @@
       }
     ]
   },
+  "megogo": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "megogo football 4": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "migu": {
     "satellites": [
       {
@@ -2646,6 +2913,22 @@
       }
     ]
   },
+  "movistar liga de campeones 4": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10979 V 22000"
+      }
+    ]
+  },
+  "movistar liga de campeones 5": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10979 V 22000"
+      }
+    ]
+  },
   "movistar plus+": {
     "satellites": [
       {
@@ -2685,6 +2968,21 @@
       }
     ]
   },
+  "mtv urheilu 2": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11247 V 24500"
+      }
+    ]
+  },
+  "mtv urheilu 3": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "mycanal": {
     "satellites": [
       {
@@ -2709,7 +3007,16 @@
   "máximo 360": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "3856 R 17590"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12130 H 27500"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12380 V 27500"
       }
     ]
   },
@@ -2731,6 +3038,21 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "new world sport app": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "new world sport2": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "12604 H 30000"
       }
     ]
   },
@@ -2777,6 +3099,46 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "11934 V 29900"
+      }
+    ]
+  },
+  "nova sport 5": {
+    "satellites": [
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "11973 V 29900"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12303 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12456 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11747 H 30000"
+      }
+    ]
+  },
+  "nova sport 5 cz": {
+    "satellites": [
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "11973 V 29900"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12303 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12456 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11747 H 30000"
       }
     ]
   },
@@ -3020,6 +3382,13 @@
       }
     ]
   },
+  "oneplay sport 3": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "onesoccer": {
     "satellites": [
       {
@@ -3027,7 +3396,21 @@
       }
     ]
   },
+  "orange sport 2 romania": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "orange sport 4": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "orange tv go": {
     "satellites": [
       {
         "satellite": "stream"
@@ -3076,6 +3459,13 @@
       }
     ]
   },
+  "pickx+ sports 5": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "play diema xtra": {
     "satellites": [
       {
@@ -3105,6 +3495,13 @@
     ]
   },
   "play sports 3": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "play sports 4": {
     "satellites": [
       {
         "satellite": "stream"
@@ -3141,6 +3538,13 @@
       }
     ]
   },
+  "polsat sport premium 4": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "premier sports 1": {
     "satellites": [
       {
@@ -3160,7 +3564,8 @@
   "premier sports 3": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 113E",
+        "frequency": "11553 V 43200"
       }
     ]
   },
@@ -3183,6 +3588,22 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "prima sport 2": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.6W",
+        "frequency": "12723 H"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12290 V"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12565 V"
       }
     ]
   },
@@ -3223,6 +3644,13 @@
     ]
   },
   "rtg": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "rtl+": {
     "satellites": [
       {
         "satellite": "stream"
@@ -3326,6 +3754,13 @@
     ]
   },
   "sctv": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "selekt": {
     "satellites": [
       {
         "satellite": "stream"
@@ -3507,6 +3942,13 @@
       }
     ]
   },
+  "sky sport 254": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "sky sport 3 nz": {
     "satellites": [
       {
@@ -3545,6 +3987,13 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "12032 H 27500"
+      }
+    ]
+  },
+  "sky sport austria 4": {
+    "satellites": [
+      {
+        "satellite": "stream"
       }
     ]
   },
@@ -3649,6 +4098,100 @@
       }
     ]
   },
+  "sony liv": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "sony ten 1": {
+    "satellites": [
+      {
+        "satellite": "Laosat 128.5E",
+        "frequency": "10910 V 45000"
+      },
+      {
+        "satellite": "Bangladesh 119.1E",
+        "frequency": "10845 V 30000"
+      },
+      {
+        "satellite": "Ses 108.2E",
+        "frequency": "11483 H 29000"
+      },
+      {
+        "satellite": "Ses 108.2E",
+        "frequency": "11640 V 32700"
+      },
+      {
+        "satellite": "Chinasat 98E",
+        "frequency": "3975 V 34284"
+      },
+      {
+        "satellite": "Ses 95E",
+        "frequency": "12647 H 30000"
+      },
+      {
+        "satellite": "Ses 95E",
+        "frequency": "12729 H 32000"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "12436 V 32000"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "12476 H 32000"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "12523 V 32000"
+      },
+      {
+        "satellite": "St 88E",
+        "frequency": "11164 V 44995"
+      },
+      {
+        "satellite": "Gsat 83E",
+        "frequency": "11170 H 32720"
+      },
+      {
+        "satellite": "Gsat 83E",
+        "frequency": "11550 H 32720"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "3868 H 14450"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "3930 H 25000"
+      },
+      {
+        "satellite": "Amos 65E",
+        "frequency": "11289 V 45000"
+      },
+      {
+        "satellite": "Intelsat 62E",
+        "frequency": "3725 V 30810"
+      },
+      {
+        "satellite": "Intelsat 62E",
+        "frequency": "3765 V 30810"
+      },
+      {
+        "satellite": "Azerspace 45.1E",
+        "frequency": "11510 V 27690"
+      }
+    ]
+  },
+  "sony ten 1 hd": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "sooka": {
     "satellites": [
       {
@@ -3664,6 +4207,18 @@
       }
     ]
   },
+  "sport 1 hungary": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12034 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11785 H"
+      }
+    ]
+  },
   "sport 2": {
     "satellites": [
       {
@@ -3676,10 +4231,6 @@
     "satellites": [
       {
         "satellite": "stream"
-      },
-      {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
       }
     ]
   },
@@ -3737,6 +4288,14 @@
     ]
   },
   "sport tv2": {
+    "satellites": [
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
+      }
+    ]
+  },
+  "sport tv5": {
     "satellites": [
       {
         "satellite": "Hispasat 30W",
@@ -3859,11 +4418,27 @@
       }
     ]
   },
+  "spotv prime+": {
+    "satellites": [
+      {
+        "satellite": "Koreasat 116E",
+        "frequency": "12092 H"
+      }
+    ]
+  },
   "spíler1": {
     "satellites": [
       {
         "satellite": "Thor 0.8W",
         "frequency": "11766 V 28000"
+      }
+    ]
+  },
+  "spíler2": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11727 V 28000"
       }
     ]
   },
@@ -3937,6 +4512,13 @@
     ]
   },
   "starzplay": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "stöð 2 sport": {
     "satellites": [
       {
         "satellite": "stream"
@@ -4017,6 +4599,13 @@
       }
     ]
   },
+  "supersport 5": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "supersport 5 digitalb": {
     "satellites": [
       {
@@ -4026,6 +4615,13 @@
       {
         "satellite": "Hellasat 39E",
         "frequency": "10930 H 30000"
+      }
+    ]
+  },
+  "supersport 6 africa": {
+    "satellites": [
+      {
+        "satellite": "stream"
       }
     ]
   },
@@ -4108,14 +4704,28 @@
   "supersport maximo 1": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11594 V 27500"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11674 V 30000"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "supersport maximo 2": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "3856 R 17590"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
@@ -4158,11 +4768,52 @@
   "supersport premier league nigeria": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4154 R 16140"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11130 V 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11554 V 30000"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "supersport premier league roa": {
+    "satellites": [
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "10973 H 25000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11130 H 30000"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12322 H 27500"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "10986 V 45000"
+      }
+    ]
+  },
+  "supersport variety": {
     "satellites": [
       {
         "satellite": "stream"
@@ -4227,6 +4878,13 @@
       }
     ]
   },
+  "tapmad": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "tbs usa": {
     "satellites": [
       {
@@ -4257,6 +4915,34 @@
       }
     ]
   },
+  "tnt brasil": {
+    "satellites": [
+      {
+        "satellite": "Ses 40.5W",
+        "frequency": "12036 H 22500"
+      },
+      {
+        "satellite": "Skybrasil 43.1W",
+        "frequency": "10922 H 30000"
+      },
+      {
+        "satellite": "Skybrasil 43.1W",
+        "frequency": "11050 H 30000"
+      },
+      {
+        "satellite": "Intelsat 55.5W",
+        "frequency": "3985 V 15570"
+      },
+      {
+        "satellite": "Starone 70W",
+        "frequency": "12540 H 29892"
+      },
+      {
+        "satellite": "Starone 70W",
+        "frequency": "12680 V 29892"
+      }
+    ]
+  },
   "tnt sports": {
     "satellites": [
       {
@@ -4266,6 +4952,14 @@
     ]
   },
   "tnt sports 1": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "11582 H 23000"
+      }
+    ]
+  },
+  "tnt sports 2": {
     "satellites": [
       {
         "satellite": "Astra 28.2E",
@@ -4412,11 +5106,30 @@
       }
     ]
   },
+  "tudn app": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "tudn usa": {
     "satellites": [
       {
         "satellite": "Galaxy 123W",
         "frequency": "4100 H 30000"
+      },
+      {
+        "satellite": "Echostar 61.5W",
+        "frequency": "12399 R 21500"
+      },
+      {
+        "satellite": "Echostar 110W",
+        "frequency": "12224 R 21500"
+      },
+      {
+        "satellite": "Echostar 110W",
+        "frequency": "12486 R 21500"
       }
     ]
   },
@@ -4496,6 +5209,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "tv2 sport premium": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "10747 H 25000"
       }
     ]
   },
@@ -4585,6 +5306,18 @@
       {
         "satellite": "Galaxy 123W",
         "frequency": "4100 H 30000"
+      },
+      {
+        "satellite": "Echostar 61.5W",
+        "frequency": "12355 L 21500"
+      },
+      {
+        "satellite": "Nimiq 72.7W",
+        "frequency": "12311 R 21500"
+      },
+      {
+        "satellite": "Echostar 110W",
+        "frequency": "12224 R 21500"
       }
     ]
   },
@@ -4694,6 +5427,10 @@
       {
         "satellite": "Thor 0.8W",
         "frequency": "11843 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "10903 V 25000"
       }
     ]
   },
@@ -4812,7 +5549,29 @@
       }
     ]
   },
+  "virgin media two": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12226 H 27500"
+      }
+    ]
+  },
+  "vix": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "voyo": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "voyo sport": {
     "satellites": [
       {
         "satellite": "stream"
@@ -4869,7 +5628,21 @@
       }
     ]
   },
+  "we sport moldova": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "wow": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "wowow": {
     "satellites": [
       {
         "satellite": "stream"
@@ -4911,7 +5684,21 @@
       }
     ]
   },
+  "ziggo go": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "ziggo sport 14": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "ziggo sport 3": {
     "satellites": [
       {
         "satellite": "stream"
