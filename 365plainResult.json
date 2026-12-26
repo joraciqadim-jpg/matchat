@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798312991569,
+  "timestamp": 1798313052445,
   "matches": [
     {
       "matchId": 4741941,
@@ -79,11 +79,11 @@
       "matchEn": "Hull City v Liverpool",
       "matchAr": "هال سيتي × ليفربول",
       "rawIsoTime": "2026-12-26T17:30:00+00:00",
-      "time": "1 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "1 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 1,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741933,
@@ -597,8 +597,8 @@
       "matchEn": "Kilmarnock v Rangers",
       "matchAr": "كيلمارنوك × رينجرز",
       "rawIsoTime": "2026-12-26T17:45:00+00:00",
-      "time": "1 - 4 (79')",
-      "rawMinute": 80,
+      "time": "1 - 4 (80')",
+      "rawMinute": 81,
       "homeGoals": 1,
       "awayGoals": 4,
       "isLive": true
@@ -611,8 +611,8 @@
       "matchEn": "Maghreb Tétouan v Far Rabat",
       "matchAr": "المغرب التطواني × الجيش الملكي",
       "rawIsoTime": "2026-12-26T18:00:00+00:00",
-      "time": "0 - 2 (61')",
-      "rawMinute": 61,
+      "time": "0 - 2 (62')",
+      "rawMinute": 62,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
