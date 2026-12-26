@@ -55,7 +55,6 @@ const ALLOWED_TOURNAMENTS = [
   "sudan - sudan premier league",
   "syria - syrian premier league",
   "tunisia - ligue professionnelle 1",
-  "united arab emirates - uae first division league",
   "world - friendly",
   "england - championship",
   "algeria - ligue 1 algérie",
