@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798307652502,
+  "timestamp": 1798307711698,
   "matches": [
     {
       "matchId": 4741941,
@@ -79,8 +79,8 @@
       "matchEn": "Hull City v Liverpool",
       "matchAr": "هال سيتي × ليفربول",
       "rawIsoTime": "2026-12-26T17:30:00+00:00",
-      "time": "0 - 0 (24')",
-      "rawMinute": 24,
+      "time": "0 - 0 (25')",
+      "rawMinute": 25,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -506,6 +506,20 @@
       "isLive": false
     },
     {
+      "matchId": 4922880,
+      "competitionId": "557",
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 الدوري المغربي",
+      "matchEn": "US Touarga v CR Khemis Zemamra",
+      "matchAr": "اتحاد تواركة × نهضة الزمامرة",
+      "rawIsoTime": "2026-12-26T16:00:00+00:00",
+      "time": "0 - 0 (done)",
+      "rawMinute": 90,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": false
+    },
+    {
       "matchId": 4923356,
       "competitionId": "559",
       "tournamentEn": "🇱🇾 Libyan Premier League",
@@ -520,20 +534,6 @@
       "isLive": false
     },
     {
-      "matchId": 4922880,
-      "competitionId": "557",
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 الدوري المغربي",
-      "matchEn": "US Touarga v CR Khemis Zemamra",
-      "matchAr": "اتحاد تواركة × نهضة الزمامرة",
-      "rawIsoTime": "2026-12-26T16:00:00+00:00",
-      "time": "0 - 0 (90+4')",
-      "rawMinute": 94,
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "isLive": true
-    },
-    {
       "matchId": 4806909,
       "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
@@ -541,8 +541,8 @@
       "matchEn": "Zakho v Duhok",
       "matchAr": "زاخو × دهوك",
       "rawIsoTime": "2026-12-26T16:30:00+00:00",
-      "time": "1 - 1 (64')",
-      "rawMinute": 64,
+      "time": "1 - 1 (65')",
+      "rawMinute": 65,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -583,8 +583,8 @@
       "matchEn": "Oud-Heverlee Leuven v KVC Westerlo",
       "matchAr": "أود هيفرلي لوفين × فيسترلو",
       "rawIsoTime": "2026-12-26T17:15:00+00:00",
-      "time": "0 - 0 (37')",
-      "rawMinute": 37,
+      "time": "0 - 0 (38')",
+      "rawMinute": 38,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -598,7 +598,7 @@
       "matchAr": "كيلمارنوك × رينجرز",
       "rawIsoTime": "2026-12-26T17:45:00+00:00",
       "time": "0 - 1 (9')",
-      "rawMinute": 9,
+      "rawMinute": 10,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
