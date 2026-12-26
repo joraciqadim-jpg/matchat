@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798314312227,
+  "timestamp": 1798314371552,
   "matches": [
     {
       "matchId": 4741941,
@@ -611,8 +611,8 @@
       "matchEn": "Maghreb Tétouan v Far Rabat",
       "matchAr": "المغرب التطواني × الجيش الملكي",
       "rawIsoTime": "2026-12-26T18:00:00+00:00",
-      "time": "0 - 2 (83')",
-      "rawMinute": 83,
+      "time": "0 - 2 (84')",
+      "rawMinute": 84,
       "homeGoals": 0,
       "awayGoals": 2,
       "isLive": true
@@ -625,11 +625,11 @@
       "matchEn": "Standard de Liège v Union St. Gilloise",
       "matchAr": "ستاندار دو لييج × يونيون سان جيلواز",
       "rawIsoTime": "2026-12-26T19:45:00+00:00",
-      "time": "19:45",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4740646,
@@ -640,7 +640,7 @@
       "matchAr": "لوفيير سنتر × إس كي بيفيرين",
       "rawIsoTime": "2026-12-26T19:45:00+00:00",
       "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
