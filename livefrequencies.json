@@ -1,81 +1,4 @@
 {
-  "tubi": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "futbol tv": {
-    "satellites": [
-      {
-        "satellite": "Ses 95E",
-        "frequency": "11587 V 20200"
-      }
-    ]
-  },
-  "fox": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "dubai sports 1": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7W",
-        "frequency": "12418 H 30000"
-      },
-      {
-        "satellite": "Badr 26E",
-        "frequency": "12130 V 30000"
-      }
-    ]
-  },
-  "alshmalia tv": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "watania 1": {
-    "satellites": [
-      {
-        "satellite": "Badr 26E",
-        "frequency": "12643 H 27500"
-      },
-      {
-        "satellite": "Hotbird 13E",
-        "frequency": "12149 V 27500"
-      },
-      {
-        "satellite": "Nilesat 7W",
-        "frequency": "10873 V 27500"
-      },
-      {
-        "satellite": "Nilesat 7W",
-        "frequency": "11658 V 27500"
-      }
-    ]
-  },
-  "watania 2": {
-    "satellites": [
-      {
-        "satellite": "Badr 26E",
-        "frequency": "12643 H 27500"
-      },
-      {
-        "satellite": "Nilesat 7W",
-        "frequency": "10873 V 27500"
-      },
-      {
-        "satellite": "Nilesat 7W",
-        "frequency": "11658 V 27500"
-      }
-    ]
-  },
   "+ sky sports": {
     "satellites": [
       {
@@ -196,6 +119,13 @@
     ]
   },
   "almanasa": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "alshmalia tv": {
     "satellites": [
       {
         "satellite": "stream"
@@ -543,6 +473,18 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12422 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10721 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11231 V 42000"
       }
     ]
   },
@@ -605,6 +547,18 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12422 H 30000"
+      },
+      {
+        "satellite": "Thor 0.6W",
+        "frequency": "12149 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12265 V 28000"
       }
     ]
   },
@@ -685,6 +639,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Measat 91.5E",
+        "frequency": "10732 V 30000"
       }
     ]
   },
@@ -938,6 +896,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10850 V 27500"
+      },
+      {
+        "satellite": "Turksat 42E",
+        "frequency": "11345 V 29750"
       }
     ]
   },
@@ -1097,6 +1059,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "12521 V 30000"
       }
     ]
   },
@@ -1579,7 +1545,6 @@
     "satellites": [
       {
         "satellite": "stream"
-        
       }
     ]
   },
@@ -1706,6 +1671,14 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "10979 V 22000"
+      }
+    ]
+  },
+  "dazn5 portugal": {
+    "satellites": [
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12399 H 27500"
       }
     ]
   },
@@ -1888,6 +1861,13 @@
       }
     ]
   },
+  "dstv app": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "dstv now": {
     "satellites": [
       {
@@ -1899,6 +1879,18 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "dubai sports 1": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12418 H 30000"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12130 V 30000"
       }
     ]
   },
@@ -2031,8 +2023,26 @@
   },
   "espn4 brazil": {
     "satellites": [
+     
       {
-        "satellite": "stream"
+        "satellite": "Ses 40.5W",
+        "frequency": "12036 H 22500"
+      },
+      {
+        "satellite": "Skybrasil 43.1W",
+        "frequency": "11130 H 30000"
+      },
+      {
+        "satellite": "Skybrasil 43.1W",
+        "frequency": "11470 V 30000"
+      },
+      {
+        "satellite": "Starone 70W",
+        "frequency": "12340 H 29892"
+      },
+      {
+        "satellite": "Starone 70W",
+        "frequency": "12680 V 29892"
       }
     ]
   },
@@ -2115,6 +2125,13 @@
     ]
   },
   "finlande elisa viihde viaplay": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "fox": {
     "satellites": [
       {
         "satellite": "stream"
@@ -2266,6 +2283,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "futbol tv": {
+    "satellites": [
+      {
+        "satellite": "Ses 95E",
+        "frequency": "11587 V 20200"
       }
     ]
   },
@@ -2688,6 +2713,13 @@
       }
     ]
   },
+  "nbcsn": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "nci": {
     "satellites": [
       {
@@ -2890,6 +2922,13 @@
     ]
   },
   "now": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "now player": {
     "satellites": [
       {
         "satellite": "stream"
@@ -3336,6 +3375,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Ses 108.2E",
+        "frequency": "11101 H 45000"
       }
     ]
   },
@@ -3476,6 +3519,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Koreasat 160E",
+        "frequency": "12370 H 30000"
       }
     ]
   },
@@ -3610,7 +3657,6 @@
       }
     ]
   },
-  
   "sport 2": {
     "satellites": [
       {
@@ -3623,6 +3669,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Dror 4W",
+        "frequency": "11259 V 30000"
       }
     ]
   },
@@ -3976,6 +4026,22 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11514 H 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11674 H 30000"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "11611 V 45000"
       }
     ]
   },
@@ -3997,6 +4063,10 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
       }
     ]
   },
@@ -4046,6 +4116,14 @@
     "satellites": [
       {
         "satellite": "stream"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4154 R 16140"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
@@ -4314,6 +4392,13 @@
     ]
   },
   "tsn6 malta": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "tubi": {
     "satellites": [
       {
         "satellite": "stream"
@@ -4724,6 +4809,42 @@
     "satellites": [
       {
         "satellite": "stream"
+      }
+    ]
+  },
+  "watania 1": {
+    "satellites": [
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12643 H 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12149 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11658 V 27500"
+      }
+    ]
+  },
+  "watania 2": {
+    "satellites": [
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12643 H 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11658 V 27500"
       }
     ]
   },
