@@ -1016,24 +1016,11 @@ function lookupChannelFrequency(
 
   let matchedEntry: any = null;
 
+  // تطابق دقيق فقط
   for (const key of Object.keys(freqDict)) {
     if (normalizeChannelKey(key) === searchKey) {
       matchedEntry = freqDict[key];
       break;
-    }
-  }
-
-  if (!matchedEntry && searchKey.length >= 4) {
-    for (const key of Object.keys(freqDict)) {
-      const nk = normalizeChannelKey(key);
-      if (
-        nk === searchKey ||
-        (nk.includes(searchKey) && Math.abs(nk.length - searchKey.length) <= 6) ||
-        (searchKey.includes(nk) && Math.abs(nk.length - searchKey.length) <= 6)
-      ) {
-        matchedEntry = freqDict[key];
-        break;
-      }
     }
   }
 
@@ -1068,7 +1055,7 @@ function lookupChannelFrequency(
 
     hasOnlyStream = false;
     const detail = freq ? `${satName} ${freq}` : satName;
-    const entry = `📺 ${cleanedDisplay} [${detail}]`;
+    const entry = `📺 \( {cleanedDisplay} [ \){detail}]`;
     if (!formatted.includes(entry)) {
       formatted.push(entry);
     }
@@ -2784,4 +2771,4 @@ async function main() {
 
 if (import.meta.main) {
   await main();
-}
+}  هل جلبالاقمار يتم ب has ام contains  لان هناك canal+ يتم جلبها من القاموس رفغ عدم وجودها وحدها بل تبتدأ بها قنوات اخرى
