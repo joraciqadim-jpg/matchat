@@ -1,4 +1,81 @@
 {
+  "tubi": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "futbol tv": {
+    "satellites": [
+      {
+        "satellite": "Ses 95E",
+        "frequency": "11587 V 20200"
+      }
+    ]
+  },
+  "fox": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "dubai sports 1": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12418 H 30000"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12130 V 30000"
+      }
+    ]
+  },
+  "alshmalia tv": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "watania 1": {
+    "satellites": [
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12643 H 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12149 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11658 V 27500"
+      }
+    ]
+  },
+  "watania 2": {
+    "satellites": [
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12643 H 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11658 V 27500"
+      }
+    ]
+  },
   "+ sky sports": {
     "satellites": [
       {
