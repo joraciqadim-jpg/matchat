@@ -87,11 +87,11 @@
   "abu dhabi sports 1": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "11804 H 30000"
       },
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11411 H 30000"
       }
     ]
@@ -113,8 +113,8 @@
   "al iraqiya sports": {
     "satellites": [
       {
-        "satellite": "Nilesat 7W",
-        "frequency": "12562 H 27500"
+        "satellite": "Eutelsat 8W",
+        "frequency": "12563 H 27500"
       }
     ]
   },
@@ -143,8 +143,12 @@
   "arena 1 premium": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12402 V 30000"
       }
     ]
   },
@@ -155,7 +159,7 @@
         "frequency": "12402 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       }
     ]
@@ -163,28 +167,48 @@
   "arena 3 premium": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10721 H 30000"
       },
       {
         "satellite": "Astra 23.5E",
         "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12422 H 30000"
       }
     ]
   },
   "arena 4 premium": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12441 V 30000"
       }
     ]
   },
   "arena 5 premium": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12304 H 30000"
       }
     ]
   },
@@ -205,51 +229,75 @@
   "arena premium 1 srb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       },
       {
         "satellite": "Astra 23.5E",
         "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12402 V 30000"
       }
     ]
   },
   "arena premium 3 srb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10721 H 30000"
       },
       {
         "satellite": "Astra 23.5E",
         "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12422 H 30000"
       }
     ]
   },
   "arena premium 4 srb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12441 V 30000"
       }
     ]
   },
   "arena premium 5 srb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12304 H 30000"
       }
     ]
   },
   "arena sport 1": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -257,7 +305,7 @@
   "arena sport 1 bih": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 V 30000"
       },
       {
@@ -269,7 +317,7 @@
   "arena sport 1 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       }
     ]
@@ -277,7 +325,7 @@
   "arena sport 1 hr": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       },
       {
@@ -289,8 +337,12 @@
   "arena sport 1 premium": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12402 V 30000"
       }
     ]
   },
@@ -301,11 +353,11 @@
         "frequency": "12460 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 V 30000"
       }
     ]
@@ -335,7 +387,7 @@
         "frequency": "11798 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       }
     ]
@@ -343,7 +395,7 @@
   "arena sport 2 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
       }
     ]
@@ -351,7 +403,7 @@
   "arena sport 2 hr": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
       }
     ]
@@ -359,7 +411,7 @@
   "arena sport 2 serbia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       },
       {
@@ -382,7 +434,7 @@
         "frequency": "12402 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       }
     ]
@@ -390,7 +442,7 @@
   "arena sport 3 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -398,7 +450,7 @@
   "arena sport 3 hr": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -420,7 +472,7 @@
   "arena sport 4 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
       }
     ]
@@ -428,7 +480,7 @@
   "arena sport 4 hr": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
       }
     ]
@@ -455,7 +507,7 @@
   "arena sport 5 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       }
     ]
@@ -467,7 +519,7 @@
         "frequency": "12402 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       }
     ]
@@ -482,12 +534,24 @@
   "arryadia": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10873 V 27500"
       },
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11475 V 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "11180 V 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "11623 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11514 V 27500"
       }
     ]
   },
@@ -567,6 +631,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "11310 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12604 H 27500"
       }
     ]
   },
@@ -594,7 +662,7 @@
   "bein sports 2 turkey": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11265 V 30000"
       }
     ]
@@ -604,6 +672,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -617,7 +689,7 @@
   "bein sports 3 turkey": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12073 V 27500"
       }
     ]
@@ -625,7 +697,7 @@
   "bein sports 4 turkey": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11265 V 30000"
       }
     ]
@@ -635,6 +707,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "11310 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12604 H 27500"
       }
     ]
   },
@@ -717,6 +793,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -725,6 +805,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -733,6 +817,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -741,6 +829,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "11390 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
       }
     ]
   },
@@ -749,6 +841,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
@@ -806,6 +902,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -814,6 +914,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -822,6 +926,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
@@ -830,6 +938,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "11390 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
       }
     ]
   },
@@ -838,6 +950,10 @@
       {
         "satellite": "Eshail 25.5E",
         "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
@@ -872,11 +988,11 @@
   "btv action": {
     "satellites": [
       {
-        "satellite": "Hellas Sat 39E",
+        "satellite": "Hellasat 39E",
         "frequency": "12137 V 30000"
       },
       {
-        "satellite": "Hellas Sat 39E",
+        "satellite": "Hellasat 39E",
         "frequency": "12463 H 30000"
       },
       {
@@ -884,16 +1000,12 @@
         "frequency": "12635 V 30000"
       },
       {
-        "satellite": "AzerSpace 45E",
-        "frequency": "11555 V 30000"
-      },
-      {
-        "satellite": "AzerSpace 45E",
-        "frequency": "12600 V 30000"
-      },
-      {
-        "satellite": "BulgariaSat 1.9E",
+        "satellite": "Bulgariasat 1.9E",
         "frequency": "12341 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
       }
     ]
   },
@@ -961,7 +1073,7 @@
   "canal+ extra 1": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10719 V 27500"
       }
     ]
@@ -969,7 +1081,7 @@
   "canal+ extra 1 pol": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10719 V 27500"
       }
     ]
@@ -977,7 +1089,7 @@
   "canal+ extra 3": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -1001,6 +1113,10 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "12012 V 29700"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12207 V 29700"
       }
     ]
   },
@@ -1071,7 +1187,7 @@
   "canal+ sport 4 afrique": {
     "satellites": [
       {
-        "satellite": "SES 22.0W",
+        "satellite": "Ses 22W",
         "frequency": "11611 V 45000"
       }
     ]
@@ -1079,7 +1195,7 @@
   "canal+ sport 5 afrique": {
     "satellites": [
       {
-        "satellite": "SES 22.0W",
+        "satellite": "Ses 22W",
         "frequency": "11611 V 45000"
       }
     ]
@@ -1163,8 +1279,20 @@
   "cctv-5 sports": {
     "satellites": [
       {
-        "satellite": "LaoSat 128.5E",
+        "satellite": "Laosat 128.5E",
         "frequency": "10730 V 40000"
+      },
+      {
+        "satellite": "Eutelsat 21.5E",
+        "frequency": "10919 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "Ses 5E",
+        "frequency": "12418 H 27500"
       }
     ]
   },
@@ -1184,10 +1312,6 @@
   },
   "cosmote sport 9": {
     "satellites": [
-      {
-        "satellite": "Hotbird 13E",
-        "frequency": "12130 H 30000"
-      },
       {
         "satellite": "Eutelsat 9E",
         "frequency": "12169 H 27500"
@@ -1211,7 +1335,7 @@
   "crtv sports": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 30000"
       }
     ]
@@ -1269,7 +1393,7 @@
   "dazn 1 por": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1277,7 +1401,7 @@
   "dazn 2 por": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1293,7 +1417,7 @@
   "dazn 3 por": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1393,7 +1517,7 @@
   "dazn portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1463,7 +1587,7 @@
   "dazn1 portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1479,7 +1603,7 @@
   "dazn2 portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1495,7 +1619,7 @@
   "dazn3 portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1511,7 +1635,7 @@
   "dazn4 portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12399 H 27500"
       }
     ]
@@ -1542,32 +1666,64 @@
   "diema sport": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12137 V 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12156 H 30000"
       }
     ]
   },
   "diema sport 2": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12156 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12137 V 30000"
       }
     ]
   },
   "diema sport 3": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12463 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12309 H 30000"
       }
     ]
   },
   "diema sport 3 hd": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12463 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12309 H 30000"
       }
     ]
   },
@@ -1741,6 +1897,18 @@
       {
         "satellite": "Alcomsat 24.8W",
         "frequency": "12232 H 15910"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12523 V 30000"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "12672 H 27500"
+      },
+      {
+        "satellite": "Alcomsat 24.8W",
+        "frequency": "12160 H 30000"
       }
     ]
   },
@@ -1930,7 +2098,7 @@
   "fox sports 1": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -2121,7 +2289,7 @@
   "idman tv": {
     "satellites": [
       {
-        "satellite": "AzerSpace 46.0E",
+        "satellite": "Azerspace 46E",
         "frequency": "11175 H 30000"
       }
     ]
@@ -2166,12 +2334,12 @@
   "jordan tv sport": {
     "satellites": [
       {
-        "satellite": "Nilesat 7W",
-        "frequency": "11958 H 27500"
-      },
-      {
         "satellite": "Badr 26E",
         "frequency": "12054 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12034 H 27500"
       }
     ]
   },
@@ -2242,7 +2410,7 @@
   "magentasport 1": {
     "satellites": [
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "12284 H 27500"
       }
     ]
@@ -2279,20 +2447,24 @@
   "max sport 3": {
     "satellites": [
       {
-        "satellite": "BulgariaSat 1.9E",
+        "satellite": "Bulgariasat 1.9E",
         "frequency": "12303 H 30000"
       },
       {
-        "satellite": "Hellas Sat 39E",
+        "satellite": "Hellasat 39E",
         "frequency": "12117 H 30000"
       },
       {
-        "satellite": "Hellas Sat 39E",
+        "satellite": "Hellasat 39E",
         "frequency": "12156 H 30000"
       },
       {
         "satellite": "Intelsat 45E",
         "frequency": "12520 V 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
       }
     ]
   },
@@ -2511,24 +2683,44 @@
   "nova sport bul": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12271 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12654 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12309 H 30000"
       }
     ]
   },
   "nova sport bulgaria": {
     "satellites": [
       {
-        "satellite": "Hellasat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "12117 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12654 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "12309 H 30000"
       }
     ]
   },
   "nova sports 2": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12130 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12054 H 27500"
       }
     ]
   },
@@ -2541,6 +2733,10 @@
       {
         "satellite": "Hotbird 13E",
         "frequency": "11823 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "11938 H 27500"
       }
     ]
   },
@@ -2553,54 +2749,82 @@
       {
         "satellite": "Hotbird 13E",
         "frequency": "11823 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "11938 H 27500"
       }
     ]
   },
   "nova sports premier league": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12284 H 27500"
       }
     ]
   },
   "nova sports prime": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11804.20 V 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "nova sports start": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
   "novasports 2": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12130 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12054 H 27500"
       }
     ]
   },
   "novasports prime": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11804.20 V 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "novasports start": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
@@ -2635,24 +2859,36 @@
   "on sport 1": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12015 V 27500"
       }
     ]
   },
   "on sport max": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12015 V 27500"
       }
     ]
   },
   "on sport plus": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12015 V 27500"
       }
     ]
   },
@@ -2771,7 +3007,7 @@
   "pol canal+ extra 3": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -2793,7 +3029,7 @@
   "polsat sport premium 1": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -2802,7 +3038,7 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "12188 H 27500"
+        "frequency": "11306 V 27500"
       }
     ]
   },
@@ -2867,7 +3103,7 @@
   "rtb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 30000"
       }
     ]
@@ -2903,8 +3139,12 @@
   "rts 2": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "11914 H 30000"
       }
     ]
   },
@@ -2988,7 +3228,7 @@
   "setanta sports 1": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "Monacosat 52E",
         "frequency": "10845 H 30000"
       }
     ]
@@ -2996,7 +3236,7 @@
   "setanta sports 2": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "Monacosat 52E",
         "frequency": "10845 H 30000"
       }
     ]
@@ -3026,7 +3266,7 @@
   "setanta sports kazakhstan": {
     "satellites": [
       {
-        "satellite": "KazSat 58.5E",
+        "satellite": "Kazsat 58.5E",
         "frequency": "12657 V 45000"
       }
     ]
@@ -3135,24 +3375,24 @@
   "sky sport 251": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12418 V 29900"
+        "satellite": "Hotbird 13E",
+        "frequency": "12073 V 29900"
       }
     ]
   },
   "sky sport 252": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11996 V 29900"
+        "satellite": "Hotbird 13E",
+        "frequency": "12341 V 29900"
       }
     ]
   },
   "sky sport 253": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12341 V 29900"
+        "satellite": "Hotbird 13E",
+        "frequency": "12073 V 29900"
       }
     ]
   },
@@ -3189,7 +3429,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12032.20 H 27500"
+        "frequency": "12032 H 27500"
       }
     ]
   },
@@ -3204,7 +3444,7 @@
   "sky sport calcio": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11958 V 27500"
       }
     ]
@@ -3236,7 +3476,7 @@
   "sky sport uno": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11958 V 27500"
       }
     ]
@@ -3372,7 +3612,7 @@
   "sport tv1": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -3380,7 +3620,7 @@
   "sport tv1 por": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -3454,7 +3694,7 @@
   "sportklub 1 croatia": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -3526,7 +3766,7 @@
   "star sports select 1": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "Gsat 83E",
         "frequency": "11630 H 32720"
       }
     ]
@@ -3534,7 +3774,7 @@
   "star sports select 2": {
     "satellites": [
       {
-        "satellite": "SES 108.2E",
+        "satellite": "Ses 108.2E",
         "frequency": "11520 H 32700"
       }
     ]
@@ -3542,7 +3782,7 @@
   "star sports select hd1": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "Gsat 83E",
         "frequency": "11470 V 32720"
       }
     ]
@@ -3550,7 +3790,7 @@
   "star sports select hd2": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "Gsat 83E",
         "frequency": "11470 V 32720"
       }
     ]
@@ -3572,7 +3812,7 @@
   "startimes sports arena": {
     "satellites": [
       {
-        "satellite": "SES 5E",
+        "satellite": "Ses 5E",
         "frequency": "11996 H 27500"
       },
       {
@@ -3609,48 +3849,72 @@
   "supersport 1 digitalb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "supersport 2 digitalb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "supersport 2 digitalb alb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "supersport 3 digitalb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "supersport 4 digitalb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "supersport 5 digitalb": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 29950"
+      },
+      {
+        "satellite": "Hellasat 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -3827,7 +4091,7 @@
   "tbs usa": {
     "satellites": [
       {
-        "satellite": "Galaxy 125.0W",
+        "satellite": "Galaxy 125W",
         "frequency": "4100 V 34284"
       }
     ]
@@ -3842,7 +4106,7 @@
   "telekanal futbol": {
     "satellites": [
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "Abs 75E",
         "frequency": "11559 V 22000"
       }
     ]
@@ -3866,7 +4130,7 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "11582.30 H 23000"
+        "frequency": "11582 H 23000"
       }
     ]
   },
@@ -3881,7 +4145,7 @@
   "tnt usa": {
     "satellites": [
       {
-        "satellite": "Galaxy 125.0W",
+        "satellite": "Galaxy 125W",
         "frequency": "4100 V 34284"
       }
     ]
@@ -3924,11 +4188,11 @@
   "tring sport 1": {
     "satellites": [
       {
-        "satellite": "Hellas Sat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "10890 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
       }
     ]
@@ -3936,11 +4200,11 @@
   "tring sport 5": {
     "satellites": [
       {
-        "satellite": "Hellas Sat 39.0E",
+        "satellite": "Hellasat 39E",
         "frequency": "10890 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
       }
     ]
@@ -4005,7 +4269,7 @@
   "tudn usa": {
     "satellites": [
       {
-        "satellite": "Galaxy 123.0W",
+        "satellite": "Galaxy 123W",
         "frequency": "4100 H 30000"
       }
     ]
@@ -4101,7 +4365,7 @@
     "satellites": [
       {
         "satellite": "Thor 0.8W",
-        "frequency": "10747 V 25000"
+        "frequency": "11309 V 25000"
       }
     ]
   },
@@ -4137,7 +4401,7 @@
   "tvp sport": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -4173,7 +4437,7 @@
   "unimás": {
     "satellites": [
       {
-        "satellite": "Galaxy 123.0W",
+        "satellite": "Galaxy 123W",
         "frequency": "4100 H 30000"
       }
     ]
@@ -4188,7 +4452,7 @@
   "univision": {
     "satellites": [
       {
-        "satellite": "Galaxy 123.0W",
+        "satellite": "Galaxy 123W",
         "frequency": "4100 H 30000"
       }
     ]
@@ -4484,135 +4748,6 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "12012 V 29900"
-      }
-    ]
-  },
-  "أبوظبي الرياضية 1": {
-    "satellites": [
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "11804 H 30000"
-      },
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11411 H 30000"
-      }
-    ]
-  },
-  "أبوظبي الرياضية 2": {
-    "satellites": [
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "11804 H 30000"
-      },
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11411 H 30000"
-      }
-    ]
-  },
-  "الرياضية المغربية hd": {
-    "satellites": [
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "10873 V 27500"
-      },
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11475 V 27500"
-      }
-    ]
-  },
-  "العراقية الرياضية": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12562 H 27500"
-      }
-    ]
-  },
-  "العراقية السريانية": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12562 H 27500"
-      }
-    ]
-  },
-  "القناة الرياضية الأردنية hd": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12034 H 27500"
-      },
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "12054 V 27500"
-      }
-    ]
-  },
-  "الكويت الرياضية": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "11054 V 27500"
-      },
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "12523 H 27500"
-      }
-    ]
-  },
-  "الوطنية التونسية 1": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "10873 V 27500"
-      }
-    ]
-  },
-  "تطبيق tod": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "تطبيق ثمانية": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "دبي الرياضية 1": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12418 H 30000"
-      },
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "12130 V 30000"
-      }
-    ]
-  },
-  "دبي الرياضية 2": {
-    "satellites": [
-      {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12418 H 30000"
-      },
-      {
-        "satellite": "Badr 26.0E",
-        "frequency": "12130 V 30000"
-      }
-    ]
-  },
-  "منصة fancode": {
-    "satellites": [
-      {
-        "satellite": "stream"
       }
     ]
   }
