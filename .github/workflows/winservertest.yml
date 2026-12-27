@@ -48,4 +48,4 @@ jobs:
           MATCHAT7: ${{ secrets.MATCHAT7 }}
           MATCHAT8: ${{ secrets.MATCHAT8 }}
           PURGE_SECRET: ${{ secrets.PURGE_SECRET }}
-        run: deno run --allow-net --allow-env scripts/winserverTest.ts
+        run: deno run --allow-net --allow-env scripts/winservertest.ts
