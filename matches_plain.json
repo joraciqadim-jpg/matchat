@@ -338,6 +338,24 @@
       ]
     },
     {
+      "tournamentEn": "🇵🇹 Portuguese Liga 1",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي",
+      "matchEn": "Santa Clara v Estrela",
+      "matchAr": "سانتا كلارا × إستريلا",
+      "time": "15:30",
+      "channels": [
+        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
+        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
+        "📺 Bein Sports Max 4 [Eshail 25.5E 10850 H 27500]",
+        "📺 Bein Sports Max 4 [Astra 19.2E 12324 V 29700]",
+        "📺 Magentasport 2 [Hotbird 13E 11938 H 30000]",
+        "📺 Magentasport 2 [Eutelsat 9E 12399 H 27500]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
+      ]
+    },
+    {
       "tournamentEn": "🇮🇹 Italian Serie B",
       "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
       "matchEn": "Modena v Palermo",
@@ -376,24 +394,6 @@
         "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
         "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]",
         "📺 Telekanal Futbol [Abs 75E 11559 V 22000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇵🇹 Portuguese Primeira Liga",
-      "tournamentAr": "🇵🇹 الدوري البرتغالي",
-      "matchEn": "Santa Clara v Estrela",
-      "matchAr": "سانتا كلارا × إستريلا",
-      "time": "15:30",
-      "channels": [
-        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
-        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
-        "📺 Bein Sports Max 4 [Eshail 25.5E 10850 H 27500]",
-        "📺 Bein Sports Max 4 [Astra 19.2E 12324 V 29700]",
-        "📺 Magentasport 2 [Hotbird 13E 11938 H 30000]",
-        "📺 Magentasport 2 [Eutelsat 9E 12399 H 27500]",
-        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
       ]
     },
     {
@@ -445,7 +445,7 @@
     },
     {
       "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Premiership",
-      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الاسكتلندي الممتاز",
+      "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الاسكتلندي",
       "matchEn": "Hearts v Hibernian",
       "matchAr": "هارتس × هبرنيان",
       "time": "12:00",
