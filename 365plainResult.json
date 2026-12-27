@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798376411699,
+  "timestamp": 1798376471357,
   "matches": [
     {
       "matchId": 4817278,
@@ -107,8 +107,8 @@
       "matchEn": "Anderlecht v STVV",
       "matchAr": "أندرلخت × سينت ترويدن",
       "rawIsoTime": "2026-12-27T12:30:00+00:00",
-      "time": "1 - 1 (29')",
-      "rawMinute": 29,
+      "time": "1 - 1 (30')",
+      "rawMinute": 30,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -135,11 +135,11 @@
       "matchEn": "US Monastir v Olympique Béja",
       "matchAr": "الاتحاد المنستيري × الأولمبي الباجي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4800271,
@@ -177,11 +177,11 @@
       "matchEn": "Al Gharafa v Al-Ahli",
       "matchAr": "الغرافة × الأهلي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4929441,
