@@ -1,12 +1,32 @@
 {
+  ""EPTV Algérie HD": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11680 H 27500"
+      },
+      {
+        "satellite": "Alcomsat 1 24.8W",
+        "frequency": "12160 H 30000"
+      }
+    ]
+  },
+  "RTSH 2 Albania": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16.0E",
+        "frequency": "10845 H 30000"
+      }
+    ]
+  },
   "Kuwait Sport HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11054 V 27500"
       },
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "12523 H 27500"
       }
     ]
@@ -14,7 +34,7 @@
   "TV6 Algérie HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11680 H 27500"
       }
     ]
@@ -22,8 +42,20 @@
   "MBC MENA HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11219 H 27500"
+        "satellite": "Badr 26E",
+        "frequency": "11270 V 27500"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12399 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 21.5E",
+        "frequency": "11583 V 2850"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11471 V 27500"
       }
     ]
   },
@@ -46,7 +78,7 @@
   "Sky Sport 259 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12418 V 29900"
       }
     ]
@@ -54,7 +86,11 @@
   "France 3 Auvergne": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Astra 19.2E",
+        "frequency": "12090 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
         "frequency": "10972 V 29950"
       }
     ]
@@ -62,7 +98,11 @@
   "France 3 Rhône-Alpes": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Astra 19.2E",
+        "frequency": "12168 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
         "frequency": "10972 V 29950"
       }
     ]
@@ -70,7 +110,11 @@
   "France 3 Bretagne": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Astra 19.2E",
+        "frequency": "11856 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
         "frequency": "10972 V 29950"
       }
     ]
@@ -78,44 +122,96 @@
   "France 3 Pays de la Loire": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "10972 V 29950"
+        "satellite": "Astra 19.2E",
+        "frequency": "12402 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "11679 V 29950"
       }
     ]
   },
   "France 3 Bourgogne": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "10972 V 29950"
+        "satellite": "Astra 19.2E",
+        "frequency": "11934 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "11679 V 29950"
       }
     ]
   },
   "France 3 Franche-Comté": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "10972 V 29950"
+        "satellite": "Astra 19.2E",
+        "frequency": "11934 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "11679 V 29950"
       }
     ]
   },
   "France 3 Paris IdF": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "10972 V 29950"
+        "satellite": "Astra 19.2E",
+        "frequency": "12402 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "11679 V 29950"
       }
     ]
   },
   "France 3 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "11554 V 29950"
+        "satellite": "Intelsat 180E",
+        "frequency": "11155 V 30000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11155 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11304 V 30000"
       },
       {
         "satellite": "Astra 19.2E",
         "frequency": "12168 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "10892 H 27500"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "12303 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "11554 V 29950"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "12732 V 29500"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12730 V 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11595 H 30000"
       }
     ]
   },
@@ -129,7 +225,8 @@
   "SuperSport Swahili HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Express 36.1E",
+        "frequency": "12322 H 27500"
       }
     ]
   },
@@ -165,34 +262,89 @@
   "Nova Sports 1 League HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11938 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "TSN Canada 1 HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Nimiq 91.1W",
+        "frequency": "12559 L 21500"
+      },
+      {
+        "satellite": "Anik 107.3W",
+        "frequency": "11092 V 22000"
       }
     ]
   },
   "Sport 24 Extra HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 180E",
+        "frequency": "4095 R 30000"
+      },
+      {
+        "satellite": "NSS 57E",
+        "frequency": "4095 R 30000"
+      },
+      {
+        "satellite": "Telstar 15W",
+        "frequency": "12667 H 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "4132 R 30000"
       }
     ]
   },
   "NBA TV USA HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Laosat 128.5E",
+        "frequency": "10910 H 45000"
+      },
+      {
+        "satellite": "ABS 3W",
+        "frequency": "11132 H 30000"
+      },
+      {
+        "satellite": "Echostar 61.5W",
+        "frequency": "12384 L 21500"
+      },
+      {
+        "satellite": "Echostar 110W",
+        "frequency": "12326 L 21500"
+      },
+      {
+        "satellite": "Echostar 119W",
+        "frequency": "12224 R 21500"
+      },
+      {
+        "satellite": "Echostar 119W",
+        "frequency": "12253 R 21500"
+      },
+      {
+        "satellite": "Echostar 119W",
+        "frequency": "12268 L 21500"
+      },
+      {
+        "satellite": "Galaxy 125W",
+        "frequency": "4100 V 34284"
       }
     ]
   },
   "M+ LaLiga 2 HDR": {
     "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10788 V 22000"
+      },
       {
         "satellite": "Astra 19.2E",
         "frequency": "10818 V 22000"
@@ -202,7 +354,7 @@
   "ON Sport HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
       }
     ]
@@ -246,7 +398,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "10994 H 22000"
       }
     ]
   },
@@ -254,15 +406,35 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "11464 H 22000"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12545 H 22000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12245 H 27500"
+      },
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "12565 V 30000"
+      },
+      {
+        "satellite": "Bulgariasat 1.9E",
+        "frequency": "12456 H 30000"
+      },
+      {
+        "satellite": "Dror 4W",
+        "frequency": "11175 V 27500"
       }
     ]
   },
   "SAT.1 Schweiz HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11526 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11862 H 29900"
       }
     ]
   },
@@ -270,14 +442,15 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "11671 H 22000"
       }
     ]
   },
   "Ketnet Belgium HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 23.5E",
+        "frequency": "12129 V 29900"
       }
     ]
   },
@@ -292,15 +465,20 @@
   "M6 Suisse HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11526 H 27500"
+        "satellite": "Eutelsat 9E",
+        "frequency": "12034 V 27500"
       }
     ]
   },
   "TLN Canada": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Nimiq 91.1W",
+        "frequency": "12603 R 21500"
+      },
+      {
+        "satellite": "Anik 107.3W",
+        "frequency": "11183 V 22000"
       }
     ]
   },
@@ -322,8 +500,12 @@
   "NRK 1 Norge HD": {
     "satellites": [
       {
+        "satellite": "Thor 0.6W",
+        "frequency": "12360 H 30000"
+      },
+      {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "frequency": "10747 V 25000"
       }
     ]
   },
@@ -337,22 +519,36 @@
   "TSN Canada 4 HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Nimiq 91.1W",
+        "frequency": "12355 L 21500"
+      },
+      {
+        "satellite": "Anik 107.3W",
+        "frequency": "11683 H 20500"
       }
     ]
   },
   "Varzish TV Sport HD (tjk)": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "NSS 57E",
+        "frequency": "11587 H 10750"
+      },
+      {
+        "satellite": "Alyah 52.5E",
+        "frequency": "11785 H 27500"
       }
     ]
   },
   "Nova Sports 2 League HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11938 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12284 H 27500"
       }
     ]
   },
@@ -366,7 +562,7 @@
   "Fox Sports 2 Brazil HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "Starone 70W",
         "frequency": "11780 H 29900"
       }
     ]
@@ -374,7 +570,7 @@
   "Fox Sports HD Colombia": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "Starone 70W",
         "frequency": "11780 H 29900"
       }
     ]
@@ -382,23 +578,48 @@
   "beIN Sports MENA Global HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10850 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
       }
     ]
   },
   "ORTM 1 Mali": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 16E",
+        "frequency": "12562 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12034 V 27500"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "12380 H 27500"
+      },
+      {
+        "satellite": "Intelsat 18W",
+        "frequency": "4093 L 7325"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12570 V 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11525 V 12333"
       }
     ]
   },
   "Medeniyyet TV HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
-        "frequency": "12207 H 27500"
+        "satellite": "Azerspace 46E",
+        "frequency": "11175 H 30000"
       }
     ]
   },
@@ -413,7 +634,12 @@
   "Sport TV Uzbekistan": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "SES 95E",
+        "frequency": "11587 V 20200"
+      },
+      {
+        "satellite": "TurkmenÄlem 52E",
+        "frequency": "10929 H 30000"
       }
     ]
   },
@@ -428,27 +654,47 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "12663 H 22000"
       }
     ]
   },
   "beIN Sports MENA News HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "12604 H 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10810 V 27500"
       },
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10810 V 27500"
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
   "Caracol Nacional": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
-        "frequency": "11780 H 29900"
+        "satellite": "Telstar 15W",
+        "frequency": "11795 H 45000"
+      },
+      {
+        "satellite": "Intelsat 58W",
+        "frequency": "3885 H 5825"
+      },
+      {
+        "satellite": "Intelsat 58W",
+        "frequency": "3894 H 8200"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12270 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12390 V 30000"
+      },
+      {
+        "satellite": "Starone 70W",
+        "frequency": "11170 V 27900"
       }
     ]
   },
@@ -471,7 +717,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12382 H 27500"
       }
     ]
   },
@@ -485,20 +731,20 @@
   "Al Kass 8 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "12418 H 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10770 H 27500"
       }
     ]
   },
   "Al Kass 3 HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11919 H 27500"
+        "satellite": "Badr 26E",
+        "frequency": "12245 V 27500"
       },
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10770 V 27500"
+        "satellite": "Nilesat 7W",
+        "frequency": "11919 H 27500"
       }
     ]
   },
@@ -512,24 +758,32 @@
   "Sky Sport 24 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12418 V 29900"
+        "satellite": "Hotbird 13E",
+        "frequency": "11958 V 27500"
       }
     ]
   },
   "Sky Sports News UK HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "satellite": "Astra 28.5E",
+        "frequency": "12012 V 27500"
+      },
+      {
+        "satellite": "Astra 28.5E",
+        "frequency": "12090 V 29500"
       }
     ]
   },
   "TVCG 1 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       }
     ]
   },
@@ -544,7 +798,7 @@
   "CBS USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -552,22 +806,27 @@
   "NPO 1 Nederland HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 23.5E",
+        "frequency": "12188 H 29900"
       }
     ]
   },
   "BBC Two HD (exc wales)": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
+        "satellite": "Astra 28.5E",
         "frequency": "10847 V 23000"
+      },
+      {
+        "satellite": "Astra 28.5E",
+        "frequency": "10773 H 23000"
       }
     ]
   },
   "W9 Suisse HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11526 H 27500"
       }
     ]
@@ -590,7 +849,11 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11009 V 23500"
+        "frequency": "10729 V 23500"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10847 V 22000"
       }
     ]
   },
@@ -604,7 +867,7 @@
   "Canal+ Extra 9 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -613,7 +876,11 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12110 H 27500"
+      },
+      {
+        "satellite": "Astra 28.5E",
+        "frequency": "12090 V 29500"
       }
     ]
   },
@@ -634,8 +901,8 @@
   "Canal+ Extra 4 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11449 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11278 V 27500"
       }
     ]
   },
@@ -649,7 +916,7 @@
   "Canal+ Sport 360 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -658,7 +925,11 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12110 H 27500"
+      },
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12148 H 27500"
       }
     ]
   },
@@ -666,7 +937,7 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12324 V 27500"
       }
     ]
   },
@@ -680,7 +951,7 @@
   "Canal+ Extra 8 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -689,7 +960,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12382 H 27500"
       }
     ]
   },
@@ -697,7 +968,7 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12188 H 27500"
       }
     ]
   },
@@ -711,16 +982,36 @@
   "Al Kass 9 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "12418 H 27500"
+        "satellite": "Badr 26E",
+        "frequency": "12169 V 27500"
+      },
+      {
+        "satellite": "Eshail 25.8E",
+        "frequency": "10770 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "10834 V 27500"
       }
     ]
   },
   "RCN TV HD2": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
-        "frequency": "11780 H 29900"
+        "satellite": "SES 40.5W",
+        "frequency": "4019 R 6700"
+      },
+      {
+        "satellite": "SES 40.5W",
+        "frequency": "4028 R 8000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12270 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12390 V 30000"
       }
     ]
   },
@@ -728,7 +1019,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "10994 H 22000"
       }
     ]
   },
@@ -751,24 +1042,56 @@
   "2+2 Ukraine": {
     "satellites": [
       {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12226 V 30000"
+      },
+      {
         "satellite": "Astra 4.8E",
-        "frequency": "12073 H 30000"
+        "frequency": "11766 H 30000"
       }
     ]
   },
   "Al Kass 10 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "12418 H 27500"
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "10719 V 27500"
       }
     ]
   },
   "France 4 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Intelsat 180E",
+        "frequency": "11155 V 30000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11155 H 30000"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12168 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "10892 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 5W",
         "frequency": "11554 V 29950"
+      },
+      {
+        "satellite": "Eutelsat 5W",
+        "frequency": "12732 V 29500"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11595 H 30000"
       }
     ]
   },
@@ -790,14 +1113,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12012 V 29700"
+        "frequency": "12207 V 29700"
       }
     ]
   },
   "RIK HD Cyprus": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11179 H 27500"
       }
     ]
@@ -805,7 +1128,7 @@
   "BBC Three HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
+        "satellite": "Astra 28.5E",
         "frequency": "10847 V 23000"
       }
     ]
@@ -821,7 +1144,7 @@
   "Al Iraqiya Sport HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11996 V 27500"
       }
     ]
@@ -829,16 +1152,15 @@
   "BBC Two HD (england only)": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
+        "satellite": "Astra 28.5E",
         "frequency": "10847 V 23000"
       }
     ]
   },
-
   "Univision USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -854,30 +1176,34 @@
     "satellites": [
       {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "frequency": "12149 V 30000"
       }
     ]
   },
   "TVCG 2 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       }
     ]
   },
   "LTV 7 Latvia": {
     "satellites": [
       {
-        "satellite": "Astra 31.5E",
-        "frequency": "12070 H 30000"
+        "satellite": "Astra 4.8E",
+        "frequency": "11785 V 27500"
       }
     ]
   },
   "A Spor Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12207 H 27500"
       }
     ]
@@ -885,8 +1211,8 @@
   "TV Klan HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "10804 H 29950"
       }
     ]
   },
@@ -900,16 +1226,20 @@
   "A Haber HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12207 H 27500"
+      },
+      {
+        "satellite": "Turksat 42E",
+        "frequency": "11833 V 27500"
       }
     ]
   },
   "Alpha TV Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11766 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11823 H 27500"
       }
     ]
   },
@@ -931,14 +1261,19 @@
   "VTM Belgium HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 23.5E",
+        "frequency": "11856 V 29900"
       }
     ]
   },
   "ATV Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "TurkmenAlem 52E",
+        "frequency": "10887 H 30000"
+      },
+      {
+        "satellite": "Turksat 42E",
         "frequency": "12207 H 27500"
       }
     ]
@@ -954,7 +1289,7 @@
   "TF1 Suisse HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11526 H 27500"
       }
     ]
@@ -962,7 +1297,7 @@
   "A Para Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12207 H 27500"
       }
     ]
@@ -970,15 +1305,15 @@
   "Nova TV Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11471 H 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11387 H 32000"
       }
     ]
   },
   "Klan Kosova HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -1008,22 +1343,60 @@
   "TVT Togo": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 28.2E",
+        "frequency": "12525 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "12562 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 10E",
+        "frequency": "4039 R 3333"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "11551 V 45000"
       }
     ]
   },
   "TPA 2 Angola": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11054 H 5924"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12476 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11429 V 30000"
       }
     ]
   },
   "Antena 1 Romania HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Hellas 39E",
+        "frequency": "12328 V 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "12565 V 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "12656 H 15155"
+      },
+      {
+        "satellite": "Thor 0.6W",
         "frequency": "12111 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11996 V 28000"
       }
     ]
   },
@@ -1046,15 +1419,19 @@
   "BHT 1 BiH": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 H 30000"
       }
     ]
   },
   "TBS USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -1062,7 +1439,7 @@
   "truTV USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -1070,7 +1447,32 @@
   "Tele Congo": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "AsiaSat 100.5E",
+        "frequency": "4080 H 30000"
+      },
+      {
+        "satellite": "Amos 17E",
+        "frequency": "12035 H 3432"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11766 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "3826 R 13830"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "3977 R 3410"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "11551 V 45000"
+      },
+      {
+        "satellite": "Galaxy 97W",
+        "frequency": "12053 V 22000"
       }
     ]
   },
@@ -1091,7 +1493,8 @@
   "Hagerie TV Ethiopia": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "NSS 57E",
+        "frequency": "11105 H 45000"
       }
     ]
   },
@@ -1105,8 +1508,20 @@
   "Watania 1 HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11996 V 27500"
+        "satellite": "Badr 26E",
+        "frequency": "12643 H 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12149 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "11658 V 27500"
       }
     ]
   },
@@ -1127,8 +1542,8 @@
   "Tivibu Spor HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
-        "frequency": "12303 V 27500"
+        "satellite": "Turksat 42E",
+        "frequency": "11853 H 25000"
       }
     ]
   },
@@ -1158,21 +1573,55 @@
   "ORTM 2 Mali": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 16E",
+        "frequency": "12562 H 30000"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "12380 H 27500"
+      },
+      {
+        "satellite": "Intelsat 18W",
+        "frequency": "4093 L 7325"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12570 V 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11525 V 12333"
       }
     ]
   },
   "Rwanda TV HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Express 36.1E",
+        "frequency": "12207 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 10E",
+        "frequency": "3870 R 3333"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11106 V 45000"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11938 V 27500"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12730 V 30000"
       }
     ]
   },
   "Time Sports HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11996 V 27500"
       }
     ]
@@ -1180,15 +1629,27 @@
   "MAX One Bulgaria HD": {
     "satellites": [
       {
+        "satellite": "Hellas 39E",
+        "frequency": "12194 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "12309 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
+      },
+      {
         "satellite": "BulgariaSat 1.9E",
-        "frequency": "12226 H 30000"
+        "frequency": "12207 V 30000"
       }
     ]
   },
   "Fox Sports 1 USA HD": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -1196,16 +1657,24 @@
   "RTS 1 Srbija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Eutelsat 172E",
+        "frequency": "12611 H 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "11914 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       }
     ]
   },
   "ETV 2 Estonia": {
     "satellites": [
       {
-        "satellite": "Astra 31.5E",
-        "frequency": "12070 H 30000"
+        "satellite": "Astra 4.8E",
+        "frequency": "11938 V 27500"
       }
     ]
   },
@@ -1219,24 +1688,56 @@
   "Nova Sports News HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11938 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12284 H 27500"
       }
     ]
   },
   "Arryadia TNT HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
-        "frequency": "11996 V 27500"
+        "satellite": "Eshail 25.5E",
+        "frequency": "11180 V 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "11623 V 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "10873 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "11475 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 7.3W",
+        "frequency": "11514 V 27500"
       }
     ]
   },
   "TyC Sports Argentina": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
-        "frequency": "11780 H 29900"
+        "satellite": "Intelsat 55.5W",
+        "frequency": "4086 H 15000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12310 V 30000"
+      },
+      {
+        "satellite": "Arsat 71.8W",
+        "frequency": "11642 H 17140"
+      },
+      {
+        "satellite": "Arsat 81W",
+        "frequency": "11639 H 30000"
       }
     ]
   },
@@ -1250,42 +1751,108 @@
   "GTV Sports + HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 28.2E",
+        "frequency": "11135 V 30000"
+      },
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12525 V 30000"
       }
     ]
   },
   "RTNC Congo DR": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11388 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 10E",
+        "frequency": "4011 R 23330"
+      },
+      {
+        "satellite": "Eutelsat 10E",
+        "frequency": "4065 R 3400"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "12380 H 27500"
+      },
+      {
+        "satellite": "Rascom 2.9E",
+        "frequency": "3987 R 16300"
+      },
+      {
+        "satellite": "Rascom 2.9E",
+        "frequency": "11230 V 40000"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12730 V 30000"
       }
     ]
   },
   "TGB Guinea-Bissau": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Express 36.1E",
+        "frequency": "12437 H 27500"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "11611 V 45000"
       }
     ]
   },
   "RTG Guinea": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Amos 17E",
+        "frequency": "3981 H 2620"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11785 V 27500"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12650 V 30000"
       }
     ]
   },
   "TVGE Internacional": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 23.5E",
+        "frequency": "12032 H 27500"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "3952 R 2268"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11919 H 27500"
+      },
+      {
+        "satellite": "Galaxy 97W",
+        "frequency": "11842 H 22000"
       }
     ]
   },
   "ZBC Zimbabwe HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11474 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11169 V 45000"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11481 V 35000"
       }
     ]
   },
@@ -1306,28 +1873,71 @@
   "RTi La 3 Côte d’Ivoire": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11356 H 20830"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11900 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "3732 L 40410"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12570 V 30000"
       }
     ]
   },
   "CRTV Cameroon": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11747 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10804 H 30000"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "12380 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "3832 L 7585"
+      },
+      {
+        "satellite": "SES 22W",
+        "frequency": "12610 V 30000"
       }
     ]
   },
   "NBC 1 Namibia": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4154 R 16140"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11634 V 30000"
+      },
+      {
+        "satellite": "Astra 4.8E",
+        "frequency": "12565 V 30000"
+      },
+      {
+        "satellite": "Intelsat 1W",
+        "frequency": "3977 L 17777"
       }
     ]
   },
   "A2 TV Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12207 H 27500"
       }
     ]
@@ -1343,8 +1953,12 @@
   "NRK 2 Norge HD": {
     "satellites": [
       {
+        "satellite": "Thor 0.6W",
+        "frequency": "12360 H 30000"
+      },
+      {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "frequency": "10747 V 25000"
       }
     ]
   },
@@ -1365,7 +1979,7 @@
   "ESPN 2 Norte Latin": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -1374,31 +1988,63 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12110 H 27500"
+      },
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12090 V 27500"
       }
     ]
   },
   "BeIN Sports MENA Xtra 5 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10850 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
       }
     ]
   },
   "Sharjah Sports 2 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "11230 H 27500"
+        "satellite": "Badr 26E",
+        "frequency": "11823 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 V 27500"
       }
     ]
   },
   "Band Sports Brazil HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "SES 40.5W",
+        "frequency": "11680 V 30000"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "10922 V 30000"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "11422 H 30000"
+      },
+      {
+        "satellite": "StarOne 70W",
+        "frequency": "12500 H 29892"
+      },
+      {
+        "satellite": "StarOne 70W",
         "frequency": "12680 V 29892"
+      },
+      {
+        "satellite": "StarOne 75W",
+        "frequency": "4120 H 30000"
       }
     ]
   },
@@ -1413,8 +2059,12 @@
   "BeIN Sports MENA Xtra 4 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10850 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 7W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
@@ -1428,7 +2078,7 @@
   "ON Sport Max HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
       }
     ]
@@ -1444,7 +2094,7 @@
   "BeIN Sports MENA Xtra 9 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10850 V 27500"
       }
     ]
@@ -1452,15 +2102,19 @@
   "BeIN Sports MENA Xtra 8 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10850 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
       }
     ]
   },
   "BeIN Sports MENA Xtra 7 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10850 V 27500"
       }
     ]
@@ -1468,24 +2122,27 @@
   "BeIN Sports MENA Xtra 6 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10850 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12604 H 27500"
       }
     ]
   },
   "RIK 2 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11179 H 27500"
+        "satellite": "HellasSat 39E",
+        "frequency": "10730 H 30000"
       }
     ]
-  }
-,
+  },
   "Canal+ Sport 4 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -1493,7 +2150,7 @@
   "Kunskapskanalen HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11216 V 25000"
       }
     ]
@@ -1516,8 +2173,12 @@
   "Nova Sports Start Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
@@ -1532,45 +2193,67 @@
   "Myach Russia HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "ABS 75E",
+        "frequency": "12040 V 45000"
+      },
+      {
+        "satellite": "Express 56E",
+        "frequency": "12188 L 27500"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "11747 R 27500"
       }
     ]
   },
   "Sky Sport 6 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12410 H 30000"
       }
     ]
   },
   "Nova Sports 4 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12207 H 27500"
       }
     ]
   },
   "Canal+ Cesko HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12070 H 27500"
       }
     ]
   },
   "Diema Sport 2 4K": {
     "satellites": [
       {
-        "satellite": "Hellas Sat 39.0E",
+        "satellite": "HellasSat 39E",
+        "frequency": "12137 V 30000"
+      },
+      {
+        "satellite": "HellasSat 39E",
         "frequency": "12156 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
       }
     ]
   },
   "NBC Sports Network": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -1578,22 +2261,36 @@
   "Telemundo USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
-        "frequency": "4020 V 31250"
+        "satellite": "EchoStar 105W",
+        "frequency": "4140 H 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11675 H 30000"
       }
     ]
   },
   "Z Sports 2 Angola": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11388 V 30000"
       }
     ]
   },
   "TV Sport Russia HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "ABS 75E",
+        "frequency": "12040 V 45000"
+      },
+      {
+        "satellite": "Express 56E",
+        "frequency": "12188 L 27500"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "11747 R 27500"
       }
     ]
   },
@@ -1607,15 +2304,20 @@
   "Nova Sports Extra 3 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12475 H 27500"
       }
     ]
   },
   "Sky Sport 2 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12290 H 30000"
       }
     ]
   },
@@ -1657,14 +2359,59 @@
   "ESPN 2 Africa": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "10970 H 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11474 V 30000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11042 H 16665"
+      },
+      {
+        "satellite": "Azerspace 46E",
+        "frequency": "4180 V 16325"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12092 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11388 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11669 V 45000"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11727 H 27500"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11938 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 3.1E",
+        "frequency": "4099 L 33900"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "3925 R 30000"
       }
     ]
   },
   "Fox Sports 2 Chile": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "StarOne 70W",
         "frequency": "11780 H 29900"
       }
     ]
@@ -1672,7 +2419,7 @@
   "Fox Sports 3 Argentina HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "StarOne 70W",
         "frequency": "11780 H 29900"
       }
     ]
@@ -1688,49 +2435,68 @@
   "NBC USA HD": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
-        "frequency": "4020 V 31250"
+        "satellite": "Galaxy 99W",
+        "frequency": "11760 H 30000"
       }
     ]
   },
   "SABC 1 HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11010 V 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11130 H 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11514 V 28750"
       }
     ]
   },
   "SABC 2 HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11010 V 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11130 H 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11514 V 28750"
       }
     ]
   },
   "Persiana Sports 4 HD": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "11344 H 27500"
       },
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "11382 H 27500"
       }
     ]
-  }
-,
+  },
   "ZBC Channel 2": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 7E",
+        "frequency": "10981 V 30000"
       }
     ]
   },
   "beIN Sports 1 HD (Astro)": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Measat 91.5E",
+        "frequency": "11142 V 30000"
       }
     ]
   },
@@ -1751,7 +2517,8 @@
   "beIN Sports 3 HD (Astro)": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Measat 91.5E",
+        "frequency": "11142 V 30000"
       }
     ]
   },
@@ -1765,7 +2532,11 @@
   "SporTV 2 Brazil HD": {
     "satellites": [
       {
-        "satellite": "Star One C4 70.0W",
+        "satellite": "StarOne 70W",
+        "frequency": "12540 H 29892"
+      },
+      {
+        "satellite": "StarOne 70W",
         "frequency": "12600 V 29892"
       }
     ]
@@ -1774,7 +2545,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "10818 V 22000"
+        "frequency": "10979 V 22000"
       }
     ]
   },
@@ -1782,14 +2553,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "10818 V 22000"
+        "frequency": "10788 V 22000"
       }
     ]
   },
   "Sport TV7 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -1797,7 +2568,7 @@
   "BBC Two HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
+        "satellite": "Astra 28.5E",
         "frequency": "10847 V 23000"
       }
     ]
@@ -1805,23 +2576,26 @@
   "MEGA News HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11938 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
   "M+ LaLiga 4": {
     "satellites": [
       {
-        "satellite": "Astra 19.2E",
-        "frequency": "10818 V 22000"
+        "satellite": "stream"
       }
     ]
   },
   "ON Sport Plus HD": {
     "satellites": [
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11977 V 27500"
       }
     ]
@@ -1829,7 +2603,7 @@
   "Al Kass 6 HD": {
     "satellites": [
       {
-        "satellite": "Es'hail 2 25.8E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10770 H 27500"
       }
     ]
@@ -1844,8 +2618,12 @@
   "Benfica TV HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "12322 H 27500"
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11304 V 30000"
+      },
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
       }
     ]
   },
@@ -1891,7 +2669,8 @@
   "Astro Arena HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Measat 91.5E",
+        "frequency": "10772 V 30000"
       }
     ]
   },
@@ -1927,7 +2706,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12382 H 27500"
       }
     ]
   },
@@ -1935,7 +2714,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11347 V 22000"
+        "frequency": "11303 H 22000"
       }
     ]
   },
@@ -1943,7 +2722,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12304 H 27500"
       }
     ]
   },
@@ -1958,8 +2737,8 @@
   "V Sport+ Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Thor 0.6W",
+        "frequency": "12437 H 30000"
       }
     ]
   },
@@ -1974,16 +2753,24 @@
   "Action 24 Hellas": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11034 V 30000"
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "Azam Sports 1 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 7.0E",
-        "frequency": "11262 H 27500"
+        "satellite": "Eutelsat 7E",
+        "frequency": "10981 V 45000"
+      },
+      {
+        "satellite": "Azerspace 46E",
+        "frequency": "4180 V 16325"
       }
     ]
   },
@@ -1991,7 +2778,11 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10847 V 23000"
+        "frequency": "12168 V 27500"
+      },
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12110 H 27500"
       }
     ]
   },
@@ -1999,14 +2790,14 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10847 V 23000"
+        "frequency": "11386 V 27500"
       }
     ]
   },
   "5 MAX Israel HD": {
     "satellites": [
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "11485 H 30000"
       }
     ]
@@ -2023,7 +2814,11 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11009 V 23500"
+        "frequency": "11318 V 22000"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11406 V 22000"
       }
     ]
   },
@@ -2039,15 +2834,15 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11009 V 23500"
+        "frequency": "11288 V 22000"
       }
     ]
   },
   "beIN Sports MENA French 2 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "11230 H 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 V 27500"
       }
     ]
   },
@@ -2068,8 +2863,12 @@
   "MATCH! Planeta": {
     "satellites": [
       {
-        "satellite": "Express 80.0E",
-        "frequency": "11720 H 27500"
+        "satellite": "Kazsat 58.5E",
+        "frequency": "10929 H 30000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11290 H 45000"
       }
     ]
   },
@@ -2077,7 +2876,27 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12402 V 29700"
+        "frequency": "11856 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 H 30000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11066 H 45000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11075 V 45000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "10980 H 45000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11545 H 45000"
       }
     ]
   },
@@ -2112,15 +2931,15 @@
   "ESPN 3 Sur Latin": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
-        "frequency": "4020 V 31250"
+        "satellite": "Amazonas 61W",
+        "frequency": "12430 V 30000"
       }
     ]
   },
   "ESPN Mexico": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -2135,23 +2954,23 @@
   "Sport 1 Lithuania HD [$]": {
     "satellites": [
       {
-        "satellite": "Astra 31.5E",
-        "frequency": "12070 H 30000"
+        "satellite": "Astra 4.8E",
+        "frequency": "11938 V 27500"
       }
     ]
   },
   "TVi V+ Portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "12322 H 27500"
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
       }
     ]
   },
   "Canal+ Sport 7 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -2160,30 +2979,34 @@
     "satellites": [
       {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "frequency": "12456 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12266 H 29900"
       }
     ]
   },
   "Tivibu Spor 1 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
-        "frequency": "12303 V 27500"
+        "satellite": "Turksat 42E",
+        "frequency": "11853 H 25000"
       }
     ]
   },
   "TV2 Sport 2 Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Thor 0.6W",
+        "frequency": "10747 H 25000"
       }
     ]
   },
   "Al Kass 7 HD": {
     "satellites": [
       {
-        "satellite": "Es'hail 2 25.8E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10770 H 27500"
       }
     ]
@@ -2191,22 +3014,24 @@
   "TVP Polonia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "10719 V 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
   "Sky Sport 1 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12290 H 30000"
       }
     ]
   },
   "Sky Sport 4 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12370 H 30000"
       }
     ]
   },
@@ -2228,7 +3053,8 @@
   "Sky Sport 5 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12410 H 30000"
       }
     ]
   },
@@ -2236,30 +3062,31 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12012 V 27500"
       }
     ]
   },
   "V Sport Premier League 3 HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Thor 0.6W",
+        "frequency": "10809 H 25000"
       }
     ]
   },
   "beIN Sports Türkiye Max 2 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
-        "frequency": "12379 H 30000"
+        "satellite": "Turksat 42E",
+        "frequency": "11345 V 29750"
       }
     ]
   },
   "Sky Sport 3 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12370 H 30000"
       }
     ]
   },
@@ -2273,30 +3100,31 @@
   "SuperSport 7 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "10762 H 30000"
       }
     ]
   },
   "Sky Sport Select NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12690 H 30000"
       }
     ]
   },
   "V Sport Premier League 4 HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Thor 0.6W",
+        "frequency": "10809 H 25000"
       }
     ]
   },
   "Canal+ Premium Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -2311,15 +3139,16 @@
   "LaLiga TV Bar 5": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 19.2E",
+        "frequency": "11156 V 22000"
       }
     ]
   },
   "Canal+ Sport 2 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11488 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11449 H 27500"
       }
     ]
   },
@@ -2334,14 +3163,18 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "10964 H 23000"
+        "frequency": "12148 H 27500"
+      },
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12188 H 27500"
       }
     ]
   },
   "ABC USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -2349,8 +3182,20 @@
   "ESPN Deportes": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
-        "frequency": "4020 V 31250"
+        "satellite": "Echostar 61.5W",
+        "frequency": "12384 L 21500"
+      },
+      {
+        "satellite": "Echostar 110W",
+        "frequency": "12282 R 21500"
+      },
+      {
+        "satellite": "Echostar 119W",
+        "frequency": "12428 R 21500"
+      },
+      {
+        "satellite": "Galaxy 125W",
+        "frequency": "4140 V 34286"
       }
     ]
   },
@@ -2360,20 +3205,27 @@
         "satellite": "stream"
       }
     ]
-  }
-,
+  },
   "Sporting TV": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "12476 H 27500"
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11346 V 30000"
+      },
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12399 H 27500"
       }
     ]
   },
   "Porto Canal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11388 V 30000"
+      },
+      {
+        "satellite": "Hispasat 30W",
         "frequency": "12130 H 27500"
       }
     ]
@@ -2388,7 +3240,7 @@
   "Sport TV3 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2396,7 +3248,7 @@
   "SportKlub 5 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2404,7 +3256,7 @@
   "Sport TV2 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2412,7 +3264,7 @@
   "SportKlub 6 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2455,7 +3307,7 @@
   "Arena Sport 3 Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2479,14 +3331,15 @@
   "Sky Sport 7 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12610 H 30000"
       }
     ]
   },
   "SportKlub 6 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2494,7 +3347,7 @@
   "SportKlub 11 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2502,7 +3355,7 @@
   "Sifir TV Türkiye": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12379 H 30000"
       }
     ]
@@ -2510,7 +3363,7 @@
   "SportKlub 7 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2526,7 +3379,7 @@
   "Arena Sport 7 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2534,7 +3387,7 @@
   "Arena Premium 1 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2542,7 +3395,7 @@
   "Arena Sport 4 Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2557,7 +3410,7 @@
   "beIN Sports HABER HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12379 H 30000"
       }
     ]
@@ -2565,7 +3418,7 @@
   "SportKlub 12 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2573,15 +3426,23 @@
   "MBC Action HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "11270 V 27500"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12284 V 27500"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "12399 V 27500"
       }
     ]
   },
   "Arena Sport 6 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2589,14 +3450,32 @@
   "SuperSport Africa HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11674 V 30000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11170 H 30000"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12380 V 27500"
       }
     ]
   },
   "UTV Tanzania": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Azerspace 46E",
+        "frequency": "4180 V 16325"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "10981 V 45000"
       }
     ]
   },
@@ -2634,7 +3513,8 @@
   "Sky Sport 9 NZ HD": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Koreasat 160E",
+        "frequency": "12730 H 30000"
       }
     ]
   },
@@ -2648,21 +3528,24 @@
   "LaLiga Hypermotion 2": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 19.2E",
+        "frequency": "10936 V 22000"
       }
     ]
   },
   "LaLiga TV Bar 3": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 19.2E",
+        "frequency": "10788 V 22000"
       }
     ]
   },
   "LaLiga TV Bar 2": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "Astra 19.2E",
+        "frequency": "11038 V 22000"
       }
     ]
   },
@@ -2691,8 +3574,8 @@
   "beIN Sports Australia 1 HD": {
     "satellites": [
       {
-        "satellite": "Optus 156.0E",
-        "frequency": "11845 H 29450"
+        "satellite": "Optus 156E",
+        "frequency": "12278 H 29455"
       }
     ]
   },
@@ -2700,14 +3583,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12402 V 29700"
+        "frequency": "12285 V 29700"
       }
     ]
   },
   "SportKlub 4 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -2715,7 +3598,7 @@
   "SportKlub 4 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2723,7 +3606,7 @@
   "Arena Sport 2 Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -2731,7 +3614,12 @@
   "Zor TV Uzbekistan": {
     "satellites": [
       {
-        "satellite": "stream"
+        "satellite": "SES 95E",
+        "frequency": "11587 V 20200"
+      },
+      {
+        "satellite": "Turkmenalem 52E",
+        "frequency": "10929 H 30000"
       }
     ]
   },
@@ -2746,7 +3634,7 @@
   "Orange Sport RO 2 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -2754,7 +3642,7 @@
   "Fox Sports 2 USA HD": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       }
     ]
@@ -2762,8 +3650,8 @@
   "Azam Sports 5 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 7.0E",
-        "frequency": "11262 H 27500"
+        "satellite": "Eutelsat 7E",
+        "frequency": "11044 V 45000"
       }
     ]
   },
@@ -2771,7 +3659,7 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "12129 V 29900"
+        "frequency": "11739 V 29900"
       }
     ]
   },
@@ -2807,8 +3695,8 @@
   "beIN Sports Türkiye 5 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
-        "frequency": "12379 H 30000"
+        "satellite": "Turksat 42E",
+        "frequency": "11345 V 29750"
       }
     ]
   },
@@ -2822,8 +3710,24 @@
   "SporTV 3 Brazil HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
-        "frequency": "11780 H 29900"
+        "satellite": "SES 40.5W",
+        "frequency": "11976 H 22500"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "10882 H 30000"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "11382 V 30000"
+      },
+      {
+        "satellite": "StarOne 70W",
+        "frequency": "12600 V 29892"
+      },
+      {
+        "satellite": "StarOne 70W",
+        "frequency": "12660 H 29892"
       }
     ]
   },
@@ -2846,7 +3750,7 @@
   "TV8 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       }
     ]
@@ -2882,7 +3786,7 @@
   "TV6 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11158 V 27500"
       }
     ]
@@ -3015,11 +3919,15 @@
   "RTSH 1 Albania": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "HellasSat 39E",
+        "frequency": "10890 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10804 H 29950"
       }
     ]
-  },    
+  },
   "Ziggo Sport 3": {
     "satellites": [
       {
@@ -3096,7 +4004,7 @@
   "Canal+ Sport 1 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -3112,7 +4020,7 @@
   "SportKlub 5 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -3263,7 +4171,7 @@
   "Sky Sport Max Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       }
     ]
@@ -3271,8 +4179,8 @@
   "Tring Sport 6 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "10890 H 30000"
       }
     ]
   },
@@ -3286,8 +4194,12 @@
   "beIN Sports MENA 9 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "11230 H 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
@@ -3301,7 +4213,7 @@
   "Canal+ Extra 7 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -3316,8 +4228,8 @@
   "Tring Sport 5 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "10890 H 30000"
       }
     ]
   },
@@ -3331,8 +4243,20 @@
   "Arena Premium 4 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12441 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 H 30000"
       }
     ]
   },
@@ -3346,7 +4270,7 @@
   "Canal+ Extra 6 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -3368,7 +4292,7 @@
   "Prima Sport RO 5 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -3376,8 +4300,20 @@
   "Arena Premium 5 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12246 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12304 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       }
     ]
   },
@@ -3391,7 +4327,7 @@
   "Canal+ Extra 5 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -3403,8 +4339,7 @@
         "frequency": "12012 V 29700"
       }
     ]
-  }
-,
+  },
   "M+ #Vamos Bar 1": {
     "satellites": [
       {
@@ -3435,19 +4370,19 @@
   "Thmanyah 3 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "11919 H 27500"
+        "satellite": "Badr 26E",
+        "frequency": "12207 V 27500"
       }
     ]
   },
   "HT Spor Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12303 V 27500"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11845 V 10833"
       }
     ]
@@ -3455,22 +4390,8 @@
   "Thmanyah 2 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "11919 H 27500"
-      }
-    ]
-  },
-  "Blue Sport 8 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Pickx+ Sports 3 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
+        "satellite": "Badr 26E",
+        "frequency": "12207 V 27500"
       }
     ]
   },
@@ -3482,21 +4403,14 @@
       }
     ]
   },
-  "TSN Malta 7 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
   "TUDN Español USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
       }
     ]
@@ -3504,56 +4418,19 @@
   "UniMás USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
-      }
-    ]
-  },
-  "Ziggo Sport 3": {
-    "satellites": [
-      {
-        "satellite": "Astra 23.5E",
-        "frequency": "12129 V 29900"
-      }
-    ]
-  },
-  "Blue Sport 9 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Cytavision Sports 4K 2 UHD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Pickx+ Sports 2 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Setanta Sports 2 Georgia HD": {
-    "satellites": [
-      {
-        "satellite": "Kazsat 58.5E",
-        "frequency": "10804 V 30000"
       }
     ]
   },
   "SportKlub 9 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -3561,23 +4438,43 @@
   "SporTV Brazil HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
-        "frequency": "11780 H 29900"
+        "satellite": "SES 40.5W",
+        "frequency": "11520 V 30000"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "10722 V 30000"
+      },
+      {
+        "satellite": "SkyBrasil 43.1W",
+        "frequency": "11382 H 30000"
+      },
+      {
+        "satellite": "StarOne 70W",
+        "frequency": "12220 H 29892"
+      },
+      {
+        "satellite": "StarOne 70W",
+        "frequency": "12280 V 29892"
       }
     ]
   },
   "Azam Sports 3 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 7.0E",
-        "frequency": "11262 H 27500"
+        "satellite": "Azerspace 46E",
+        "frequency": "4180 V 16325"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "10981 V 45000"
       }
     ]
   },
   "SportKlub 10 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -3585,45 +4482,16 @@
   "Thmanyah 1 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
-        "frequency": "11919 H 27500"
-      }
-    ]
-  },
-  "Blue Sport 1 Live UHD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport 2 Live HDR": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport D 1 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
+        "satellite": "Badr 26E",
+        "frequency": "12207 V 27500"
       }
     ]
   },
   "IRIB TV3 HD": {
     "satellites": [
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "11881 H 27500"
-      }
-    ]
-  },
-  "Jurnal TV Moldova": {
-    "satellites": [
-      {
-        "satellite": "Astra 31.5E",
-        "frequency": "12070 H 30000"
       }
     ]
   },
@@ -3631,28 +4499,7 @@
     "satellites": [
       {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
-      }
-    ]
-  },
-  "Blue Sport 3 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport 4 Live HDR": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Cytavision Sports 5 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
+        "frequency": "10934 H 25000"
       }
     ]
   },
@@ -3663,159 +4510,23 @@
       }
     ]
   },
-  "Sky Sport Max Italia HD": {
-    "satellites": [
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12073 V 29900"
-      }
-    ]
-  },
-  "Blue Sport 2 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "MTV Urheilu 3 Suomi HD": {
-    "satellites": [
-      {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
-      }
-    ]
-  },
-  "Pickx+ Sports 4 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Q Sport Football HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "SportKlub 5 Slovenija": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
-      }
-    ]
-  },
-  "TSN Malta 5 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Ziggo Sport 5": {
-    "satellites": [
-      {
-        "satellite": "Astra 23.5E",
-        "frequency": "12129 V 29900"
-      }
-    ]
-  },
-  "Arena Premium 5 BiH HD": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
-      }
-    ]
-  },
-  "Blue Sport 5 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Canal+ Extra 5 Polska HD": {
-    "satellites": [
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
-      }
-    ]
-  },
-  "Cytavision Sports 7 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Pickx+ Sports 5 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport 3 Live HDR": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport 6 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport D 2 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Canal+ Extra 7 Polska HD": {
-    "satellites": [
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
-      }
-    ]
-  },
-  "Cytavision Sports 6 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
   "MAX Sport 1 Bulgaria HD": {
     "satellites": [
       {
+        "satellite": "Hellas 39E",
+        "frequency": "12117 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "12156 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12713 V 30000"
+      },
+      {
         "satellite": "BulgariaSat 1.9E",
-        "frequency": "12226 H 30000"
-      }
-    ]
-  },
-  "Pickx+ Sports 6 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Prima Sport RO 5 HD": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11512 H 30000"
+        "frequency": "12303 H 30000"
       }
     ]
   },
@@ -3826,64 +4537,27 @@
       }
     ]
   },
-  "Tring Sport 5 HD": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
-      }
-    ]
-  },
-  "TSN Malta 8 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Blue Sport 4 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Canal+ Extra 6 Polska HD": {
-    "satellites": [
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
-      }
-    ]
-  },
   "Nova Sport 5 Slovakia HD": {
     "satellites": [
       {
+        "satellite": "Astra 23.5E",
+        "frequency": "11973 V 29900"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12129 V 29900"
+      },
+      {
         "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
-      }
-    ]
-  },
-  "Pickx+ Sports 8": {
-    "satellites": [
+        "frequency": "11747 H 30000"
+      },
       {
-        "satellite": "stream"
-      }
-    ]
-  },
-  "Tring Sport 6 HD": {
-    "satellites": [
+        "satellite": "Thor 0.8W",
+        "frequency": "12303 V 30000"
+      },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
-      }
-    ]
-  },
-  "Arena Premium 4 BiH HD": {
-    "satellites": [
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Thor 0.8W",
+        "frequency": "12456 V 30000"
       }
     ]
   },
@@ -3894,44 +4568,31 @@
       }
     ]
   },
-  "Blue Sport 1 Live HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
-      }
-    ]
-  },
   "CBS Sports Network USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
-      }
-    ]
-  },
-  "Pickx+ Sports 7 HD": {
-    "satellites": [
-      {
-        "satellite": "stream"
       }
     ]
   },
   "Arena Sport 5 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
-      }
-    ]
-  },
-  "TSN Malta 1 HD": {
-    "satellites": [
+        "satellite": "Astra 23.5E",
+        "frequency": "11914 H 30000"
+      },
       {
-        "satellite": "stream"
+        "satellite": "Astra 23.5E",
+        "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
       }
     ]
   },
@@ -3980,12 +4641,11 @@
   "Fox Sports 2 Argentina HD": {
     "satellites": [
       {
-        "satellite": "Star One 70.0W",
+        "satellite": "StarOne 70W",
         "frequency": "11780 H 29900"
       }
     ]
-  }
-  ,
+  },
   "Fox Deportes USA": {
     "satellites": [
       {
@@ -3993,11 +4653,11 @@
         "frequency": "11304 H 34000"
       },
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
       }
     ]
@@ -4005,35 +4665,67 @@
   "Arena Premium 1 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Astra 23.5E",
+        "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11595 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11678 V 30000"
       }
     ]
   },
   "Arena Premium 2 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11595 V 30000"
       }
     ]
   },
   "Arena Premium 3 BiH HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12422 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10721 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11231 V 42000"
       }
     ]
   },
   "beIN Sports Australia 2 HD": {
     "satellites": [
       {
-        "satellite": "Optus 156.0E",
+        "satellite": "Optus 156E",
         "frequency": "11845 H 29450"
       },
       {
-        "satellite": "Optus 156.0E",
+        "satellite": "Optus 156E",
         "frequency": "12518 H 27800"
       }
     ]
@@ -4041,11 +4733,11 @@
   "beIN Sports Australia 3 HD": {
     "satellites": [
       {
-        "satellite": "Optus 156.0E",
+        "satellite": "Optus 156E",
         "frequency": "11845 H 29450"
       },
       {
-        "satellite": "Optus 156.0E",
+        "satellite": "Optus 156E",
         "frequency": "12518 H 27800"
       }
     ]
@@ -4124,11 +4816,11 @@
   "Fox Soccer Plus USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12239 L 21500"
       }
     ]
@@ -4148,11 +4840,11 @@
   "SportKlub 8 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 V 30000"
       }
     ]
@@ -4160,11 +4852,11 @@
   "Arena Sport 1 Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11642 V 27500"
       }
     ]
@@ -4172,11 +4864,11 @@
   "NBC Universo USA": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
       }
     ]
@@ -4188,7 +4880,7 @@
         "frequency": "10804 V 30000"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11916 V 30000"
       }
     ]
@@ -4217,11 +4909,11 @@
   "USA Network HD": {
     "satellites": [
       {
-        "satellite": "Galaxy 91.0W",
+        "satellite": "Galaxy 91W",
         "frequency": "4020 V 31250"
       },
       {
-        "satellite": "EchoStar 110.0W",
+        "satellite": "EchoStar 110W",
         "frequency": "12399 R 21500"
       }
     ]
@@ -4241,7 +4933,6 @@
       }
     ]
   },
-
   "Premier Sports 2 Ireland HD": {
     "satellites": [
       {
@@ -4261,7 +4952,7 @@
   "Sport 4 Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -4269,7 +4960,7 @@
   "Sport TV1 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -4277,19 +4968,19 @@
   "ERT 2 Sport Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12242 H 13381"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12223 H 13381"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12169 H 30000"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "11938 H 27500"
       }
     ]
@@ -4297,23 +4988,27 @@
   "Digi Sport 1 Romania HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11823 H 30000"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11862 H 28000"
+      },
+      {
+        "satellite": "Thor 0.6W",
+        "frequency": "12092 H 27500"
       }
     ]
   },
   "Prima Sport RO 1 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12524 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12290 V 30000"
       },
       {
@@ -4325,24 +5020,16 @@
   "Diema Sport HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "12520 V 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12271 H 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12565 H 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12137 V 30000"
       },
       {
-        "satellite": "BulgariaSat 1.9E",
-        "frequency": "12418 H 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12156 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12673 V 30000"
       }
     ]
   },
@@ -4369,7 +5056,7 @@
   "Sport 3 Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -4377,7 +5064,7 @@
   "TVP Sport Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -4393,7 +5080,7 @@
         "frequency": "12480 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11429 V 28330"
       }
     ]
@@ -4409,11 +5096,11 @@
   "Eleven Sports 1 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10796 V 27500"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -4425,11 +5112,11 @@
         "frequency": "11840 H 28800"
       },
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "ABS 75E",
         "frequency": "11860 V 45000"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12476 R 27500"
       },
       {
@@ -4449,7 +5136,7 @@
         "frequency": "11785 R 27500"
       },
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12643 H 30000"
       }
     ]
@@ -4457,28 +5144,20 @@
   "MAX Sport 3 Bulgaria HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "12600 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12117 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12524 H 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12156 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12565 H 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12309 H 30000"
-      },
-      {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12673 V 30000"
       },
       {
         "satellite": "BulgariaSat 1.9E",
-        "frequency": "12092 V 30000"
+        "frequency": "12303 H 30000"
       }
     ]
   },
@@ -4493,12 +5172,12 @@
   "Prima Sport RO 3 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12606 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12251 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12647 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12367 V 30000"
       }
     ]
   },
@@ -4506,26 +5185,30 @@
     "satellites": [
       {
         "satellite": "KazSat 58.5E",
-        "frequency": "12719 V 45000"
+        "frequency": "10720 H 30000"
       },
       {
         "satellite": "KazSat 58.5E",
-        "frequency": "10720 H 30000"
+        "frequency": "12657 V 45000"
+      },
+      {
+        "satellite": "KazSat 58.5E",
+        "frequency": "12719 V 45000"
       }
     ]
   },
   "Sport TV2 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "12246 H 27500"
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
       }
     ]
   },
   "Tring Sport 1 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "10890 H 30000"
       }
     ]
@@ -4549,51 +5232,55 @@
   "Arena Sport 3 Srbija HD": {
     "satellites": [
       {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10721 H 30000"
+      },
+      {
         "satellite": "Astra 23.5E",
-        "frequency": "11798 H 30000"
+        "frequency": "12460 H 30000"
       }
     ]
   },
   "MATCH! Russia HD": {
     "satellites": [
       {
-        "satellite": "Yamal 90.0E",
+        "satellite": "Yamal 90E",
         "frequency": "3786 R 15284"
       },
       {
-        "satellite": "Yamal 90.0E",
+        "satellite": "Yamal 90E",
         "frequency": "3688 R 15284"
       },
       {
-        "satellite": "Yamal 90.0E",
+        "satellite": "Yamal 90E",
         "frequency": "4064 R 15282"
       },
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "ABS 75E",
         "frequency": "11860 V 45000"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12149 L 27500"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12476 R 27500"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12169 R 27500"
       },
       {
-        "satellite": "Express 53.0E",
+        "satellite": "Express 53E",
         "frequency": "10937 V 15284"
       },
       {
-        "satellite": "Yamal 49.0E",
+        "satellite": "Yamal 49E",
         "frequency": "3704 L 15284"
       },
       {
-        "satellite": "Express 40.0E",
+        "satellite": "Express 40E",
         "frequency": "3665 L 15284"
       },
       {
@@ -4633,27 +5320,47 @@
         "frequency": "12422 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10721 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11231 V 42000"
       }
     ]
   },
   "beIN Sports France 2 HD": {
     "satellites": [
       {
-        "satellite": "Astra 19.2E",
-        "frequency": "12168 V 29700"
+        "satellite": "Intelsat 180E",
+        "frequency": "11075 V 45000"
       },
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "12564 V 29950"
+        "satellite": "Intelsat 180E",
+        "frequency": "11102 H 15000"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11856 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10928 H 30000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "10980 H 45000"
+      },
+      {
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11675 H 30000"
       }
     ]
   },
   "beIN Sports MENA French 1 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "11390 V 27500"
       }
     ]
@@ -4661,15 +5368,15 @@
   "beIN Sports Türkiye 1 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11180 H 30000"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10928 H 30000"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10887 V 30000"
       }
     ]
@@ -4677,11 +5384,11 @@
   "DigiTurk 4K UHD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11305 V 30000"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "11554 V 29750"
       }
     ]
@@ -4689,27 +5396,19 @@
   "Prima Sport RO 2 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12565 V 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12290 V 30000"
       },
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11900 H 28000"
-      },
-      {
-        "satellite": "Thor 0.8W",
-        "frequency": "12188 V 28000"
+        "satellite": "Intelsat 0.6W",
+        "frequency": "12723 H 30000"
       }
     ]
   },
   "Sport 2 Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "12259 V 30000"
       }
     ]
@@ -4717,7 +5416,7 @@
   "Sport TV6 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -4733,7 +5432,7 @@
   "SportKlub 3 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11387 H 30000"
       }
     ]
@@ -4741,7 +5440,7 @@
   "SportKlub 3 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11231 V 42000"
       }
     ]
@@ -4749,8 +5448,12 @@
   "SuperSport 1 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -4769,7 +5472,7 @@
   "Canal+ Sport 3 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -4777,8 +5480,8 @@
   "Canal+ Sport 5 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11449 H 27500"
       }
     ]
   },
@@ -4793,15 +5496,15 @@
         "frequency": "11597 V 23000"
       },
       {
-        "satellite": "NSS 57.0E",
+        "satellite": "NSS 57E",
         "frequency": "3775 L 9583"
       },
       {
-        "satellite": "NSS 57.0E",
+        "satellite": "NSS 57E",
         "frequency": "3798 R 19167"
       },
       {
-        "satellite": "Eutelsat 10.0E",
+        "satellite": "Eutelsat 10E",
         "frequency": "11221 V 30000"
       },
       {
@@ -4813,12 +5516,8 @@
   "Prima Sport RO 4 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12405 V 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12606 V 30000"
       }
     ]
   },
@@ -4833,8 +5532,8 @@
   "Sport TV3 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "12246 H 27500"
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
       }
     ]
   },
@@ -4849,15 +5548,15 @@
   "ST World Football HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 10.0E",
+        "satellite": "Eutelsat 10E",
         "frequency": "3736 R 7307"
       },
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 5E",
         "frequency": "12418 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "4171 R 30000"
       }
     ]
@@ -4873,8 +5572,12 @@
   "SuperSport 4 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -4893,11 +5596,11 @@
   "Sky Sport 252 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11996 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12054 H 29900"
       }
     ]
@@ -4905,11 +5608,11 @@
   "Sky Sport 256 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12418 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       }
     ]
@@ -4917,11 +5620,11 @@
   "Sky Sport 255 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12418 V 29900"
       }
     ]
@@ -4929,11 +5632,11 @@
   "Sky Sport 254 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12341 V 29900"
       }
     ]
@@ -4941,19 +5644,19 @@
   "Sky Sport MIX Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11862 H 29900"
+        "satellite": "Hotbird 13E",
+        "frequency": "12073 V 29900"
       }
     ]
   },
   "Sky Sport 253 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12341 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12054 H 29900"
       }
     ]
@@ -4961,7 +5664,7 @@
   "Sky Sport Uno Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11958 V 27500"
       }
     ]
@@ -4993,7 +5696,7 @@
         "frequency": "12168 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "12564 V 29950"
       }
     ]
@@ -5001,12 +5704,12 @@
   "beIN Sports MENA 4 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10810 H 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "11390 V 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "11013 H 27500"
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
       }
     ]
   },
@@ -5037,7 +5740,7 @@
   "Setanta Sports 1 Baltic": {
     "satellites": [
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "Astra 5E",
         "frequency": "11958 H 27500"
       }
     ]
@@ -5045,11 +5748,11 @@
   "Sky Sport 251 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12418 V 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12054 H 29900"
       }
     ]
@@ -5057,7 +5760,7 @@
   "Sky Sport Calcio HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11958 V 27500"
       }
     ]
@@ -5065,7 +5768,7 @@
   "Sky Sport Italia 4K UHD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11996 V 29900"
       }
     ]
@@ -5073,7 +5776,7 @@
   "TV2 Sport Dansk HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 5E",
         "frequency": "11305 H 30000"
       },
       {
@@ -5097,7 +5800,7 @@
         "frequency": "12402 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -5105,7 +5808,7 @@
   "Arena Sport 1 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       }
     ]
@@ -5133,7 +5836,7 @@
         "frequency": "10810 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11013 H 27500"
       }
     ]
@@ -5149,11 +5852,11 @@
   "beIN Sports Türkiye 3 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11676 V 24444"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10887 V 30000"
       }
     ]
@@ -5161,7 +5864,7 @@
   "Canal+ Extra 1 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10719 V 27500"
       }
     ]
@@ -5171,6 +5874,10 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "12012 V 29700"
+      },
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "12207 V 29700"
       }
     ]
   },
@@ -5185,39 +5892,43 @@
   "Diema Sport 2 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12156 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12137 V 30000"
-      },
-      {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12673 V 30000"
       }
     ]
   },
   "Nova Sports Prime Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "Nova Sports Prime Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "See Dansk HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 5E",
         "frequency": "11265 H 30000"
       },
       {
@@ -5237,19 +5948,19 @@
         "frequency": "12657 V 45000"
       },
       {
-        "satellite": "MonacoSat 52.0E",
-        "frequency": "10845 H 30000"
+        "satellite": "MonacoSat 52E",
+        "frequency": "10846 H 30000"
       },
       {
-        "satellite": "Eutelsat 35.9E",
-        "frequency": "11650 V 10000"
+        "satellite": "Astra 5E",
+        "frequency": "11958 H 27500"
       }
     ]
   },
   "Setanta Sports Ukraine HD": {
     "satellites": [
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "Astra 5E",
         "frequency": "12207 V 30000"
       }
     ]
@@ -5265,7 +5976,7 @@
   "Sky Sport Arena Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11996 V 29900"
       }
     ]
@@ -5297,6 +6008,14 @@
   "Sky Sports Main Event HD": {
     "satellites": [
       {
+        "satellite": "ABS 75E",
+        "frequency": "11787 H 23332"
+      },
+      {
+        "satellite": "ABS 75E",
+        "frequency": "12726 H 23330"
+      },
+      {
         "satellite": "Astra 28.2E",
         "frequency": "12012 V 27500"
       },
@@ -5305,24 +6024,12 @@
         "frequency": "12207 V 27500"
       },
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "12265 H 27500"
-      },
-      {
-        "satellite": "NSS 57.0E",
-        "frequency": "3775 L 9583"
-      },
-      {
-        "satellite": "NSS 57.0E",
-        "frequency": "3798 R 19167"
-      },
-      {
-        "satellite": "Eutelsat 10.0E",
-        "frequency": "11221 V 30000"
+        "satellite": "Eutelsat 10E",
+        "frequency": "11221 V 24760"
       },
       {
         "satellite": "SES 40.5W",
-        "frequency": "4132 R 22500"
+        "frequency": "4133 R 22500"
       }
     ]
   },
@@ -5365,7 +6072,7 @@
   "Sport 1 Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -5373,8 +6080,12 @@
   "SuperSport 3 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -5397,17 +6108,17 @@
   "Azam Sports 4 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10981 V 45000"
+      },
+      {
+        "satellite": "AzerSpace 46E",
+        "frequency": "4180 V 30000"
       }
     ]
   },
   "beIN Sports 1 HD Astro": {
     "satellites": [
-      {
-        "satellite": "Measat 91.5E",
-        "frequency": "10812 V 30000"
-      },
       {
         "satellite": "Measat 91.5E",
         "frequency": "11142 V 30000"
@@ -5417,11 +6128,11 @@
   "beIN Sports MENA 2 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10810 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11013 H 27500"
       }
     ]
@@ -5429,11 +6140,11 @@
   "beIN Sports MENA 3 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10810 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11013 H 27500"
       }
     ]
@@ -5441,8 +6152,8 @@
   "Canal+ Sport 6 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11449 H 27500"
       }
     ]
   },
@@ -5465,11 +6176,11 @@
         "frequency": "11840 H 28800"
       },
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "ABS 75E",
         "frequency": "11920 V 45000"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12476 R 27500"
       },
       {
@@ -5493,28 +6204,28 @@
   "MAX Sport 4 Bulgaria HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "11475 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12117 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12565 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12213 V 30000"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12713 V 30000"
       },
       {
         "satellite": "BulgariaSat 1.9E",
-        "frequency": "12476 V 30000"
+        "frequency": "12303 H 30000"
       }
     ]
   },
@@ -5529,15 +6240,15 @@
   "Premier Sports 1 UK HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "11671 H 23000"
+        "satellite": "Astra 28.5E",
+        "frequency": "11306 V 27500"
       }
     ]
   },
   "SportKlub 1 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -5549,11 +6260,11 @@
         "frequency": "11098 H 16665"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11356 H 45000"
       },
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "12073 H 27500"
       },
       {
@@ -5561,11 +6272,11 @@
         "frequency": "4063 L 33900"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3761 R 30000"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3725 R 30000"
       }
     ]
@@ -5573,8 +6284,12 @@
   "SuperSport 2 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10845 H 30000"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -5601,8 +6316,8 @@
   "Virgin Media Two HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "11856 V 27500"
+        "satellite": "Astra 28.5E",
+        "frequency": "12226 H 27500"
       }
     ]
   },
@@ -5613,11 +6328,11 @@
         "frequency": "11840 H 28800"
       },
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "ABS 75E",
         "frequency": "11920 V 45000"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12476 R 27500"
       },
       {
@@ -5673,8 +6388,16 @@
   "Canal 11 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12437 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 35.9E",
+        "frequency": "11221 V 27500"
+      },
+      {
+        "satellite": "SES 5E",
+        "frequency": "11900 V 27500"
       }
     ]
   },
@@ -5682,7 +6405,15 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "12246 V 30000"
+        "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
       }
     ]
   },
@@ -5691,17 +6422,21 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11366 V 30000"
       }
     ]
   },
   "beIN Sports Türkiye 2 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11676 V 24444"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "11637 H 30000"
       }
     ]
@@ -5710,26 +6445,26 @@
     "satellites": [
       {
         "satellite": "Measat 91.5E",
-        "frequency": "10732 V 30000"
+        "frequency": "11142 V 30000"
       }
     ]
   },
   "Diema Sport 3 HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "12520 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12463 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12214 V 30000"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12673 V 30000"
       },
       {
@@ -5741,11 +6476,11 @@
   "Eleven Sports 2 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10796 V 27500"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -5757,8 +6492,8 @@
         "frequency": "11934 V 27500"
       },
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11977 H 30000"
+        "satellite": "Thor 0.6W",
+        "frequency": "12245 H 30000"
       }
     ]
   },
@@ -5766,14 +6501,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12032 H 27500"
       }
     ]
   },
   "Sport TV1 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11231 V 42000"
       }
     ]
@@ -5781,7 +6516,7 @@
   "V Sport 1 Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11305 H 30000"
       },
       {
@@ -5794,18 +6529,18 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11895 V 30000"
+        "frequency": "12441 V 30000"
       }
     ]
   },
   "Eleven Sports 4 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10796 V 27500"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -5814,26 +6549,30 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12032 H 27500"
       }
     ]
   },
   "Arena Premium 5 Srbija HD": {
     "satellites": [
       {
-        "satellite": "Astra 23.5E",
-        "frequency": "12304 H 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       }
     ]
   },
   "Eleven Sports 3 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10796 V 27500"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -5842,7 +6581,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12304 H 27500"
       }
     ]
   },
@@ -5850,7 +6589,11 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11798 H 30000"
+        "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
       }
     ]
   },
@@ -5858,15 +6601,23 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "12246 V 30000"
+        "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11366 V 30000"
       }
     ]
   },
   "Arena Sport 1 BiH HD": {
     "satellites": [
       {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11678 V 30000"
+      },
+      {
         "satellite": "Astra 23.5E",
-        "frequency": "11720 H 30000"
+        "frequency": "12460 H 30000"
       }
     ]
   },
@@ -5881,11 +6632,11 @@
   "beIN MENA 4K UHD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "11310 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "12604 H 27500"
       }
     ]
@@ -5905,11 +6656,11 @@
         "frequency": "11823 H 27500"
       },
       {
-        "satellite": "SES 22.0W",
+        "satellite": "SES 22W",
         "frequency": "11171 V 45000"
       },
       {
-        "satellite": "SES 22.0W",
+        "satellite": "SES 22W",
         "frequency": "12530 V 30000"
       }
     ]
@@ -5925,7 +6676,7 @@
   "GEM Sport 1 HD": {
     "satellites": [
       {
-        "satellite": "Al 52.5E",
+        "satellite": "Alyah 52.5E",
         "frequency": "12034 V 27500"
       }
     ]
@@ -5933,7 +6684,7 @@
   "Idman TV HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 46.0E",
+        "satellite": "AzerSpace 46E",
         "frequency": "11175 H 30000"
       }
     ]
@@ -5941,23 +6692,27 @@
   "Nova Sports Premier League HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11804 V 29700"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12284 H 30000"
       }
     ]
   },
   "Persiana Sport HD": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "10762 V 27500"
       },
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "10762 V 30000"
       },
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "10804 H 27500"
       }
     ]
@@ -5965,11 +6720,11 @@
   "Premier Sports 2 Mongolia HD": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12598 H 45000"
       },
       {
-        "satellite": "Koreasat 113.0E",
+        "satellite": "Koreasat 113E",
         "frequency": "11553 V 43200"
       }
     ]
@@ -5977,11 +6732,11 @@
   "Sport 24 At Sea HD": {
     "satellites": [
       {
-        "satellite": "NSS 57.0E",
+        "satellite": "NSS 57E",
         "frequency": "4095 R 30000"
       },
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "SES 5E",
         "frequency": "12226 H 27500"
       },
       {
@@ -5989,11 +6744,11 @@
         "frequency": "4132 R 30000"
       },
       {
-        "satellite": "Intelsat 53.0W",
+        "satellite": "Intelsat 53W",
         "frequency": "4144 R 15650"
       },
       {
-        "satellite": "Telstar 63.0W",
+        "satellite": "Telstar 63W",
         "frequency": "11564 H 3320"
       }
     ]
@@ -6009,11 +6764,11 @@
         "frequency": "12130 H 28000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "11389 H 30000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "10722 V 30000"
       }
     ]
@@ -6023,10 +6778,6 @@
       {
         "satellite": "Intelsat 68.5E",
         "frequency": "11594 V 27500"
-      },
-      {
-        "satellite": "Intelsat 68.5E",
-        "frequency": "11808 H 30000"
       }
     ]
   },
@@ -6040,10 +6791,6 @@
   },
   "SuperSport Premier League HD": {
     "satellites": [
-      {
-        "satellite": "Intelsat 68.5E",
-        "frequency": "11554 V 30000"
-      },
       {
         "satellite": "Intelsat 68.5E",
         "frequency": "11130 V 30000"
@@ -6069,12 +6816,8 @@
   "Arena Sport 2 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11595 H 30000"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11554 H 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 V 30000"
       }
     ]
   },
@@ -6085,15 +6828,15 @@
         "frequency": "12324 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "11679 V 29950"
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11485 H 45000"
       }
     ]
   },
   "beIN Sports MENA English 2 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "11390 V 27500"
       }
     ]
@@ -6101,24 +6844,12 @@
   "Nova Sport Bulgaria HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "12600 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12309 H 30000"
       },
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "12560 V 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12482 V 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12117 H 30000"
-      },
-      {
-        "satellite": "BulgariaSat 1.9E",
-        "frequency": "12207 V 30000"
+        "satellite": "Hotbird 13E",
+        "frequency": "12654 H 27500"
       }
     ]
   },
@@ -6141,6 +6872,10 @@
   "Sporty TV Africa HD": {
     "satellites": [
       {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11170 V 28750"
+      },
+      {
         "satellite": "Express 36.1E",
         "frequency": "12265 V 27500"
       },
@@ -6153,8 +6888,8 @@
         "frequency": "11135 V 30000"
       },
       {
-        "satellite": "Eutelsat 3.1E",
-        "frequency": "3918 R 19630"
+        "satellite": "SES 5E",
+        "frequency": "11747 V 27500"
       }
     ]
   },
@@ -6162,18 +6897,18 @@
     "satellites": [
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "10970 V 30000"
+        "frequency": "11170 H 30000"
       },
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "11514 H 30000"
+        "frequency": "11808 H 30000"
       }
     ]
   },
   "V Sport 2 Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11345 H 30000"
       },
       {
@@ -6197,7 +6932,7 @@
   "V Sport Extra Sverige HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10903 V 25000"
       }
     ]
@@ -6234,11 +6969,11 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "11934 V 27500"
+        "frequency": "12110 H 27500"
       },
       {
         "satellite": "Astra 28.2E",
-        "frequency": "12110 H 27500"
+        "frequency": "12148 H 27500"
       }
     ]
   },
@@ -6249,7 +6984,7 @@
         "frequency": "11186 V 22000"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "12360 H 27500"
       }
     ]
@@ -6273,12 +7008,12 @@
   "Canal+ Sport 4 Afrique HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "10886 H 30000"
+        "satellite": "SES 22W",
+        "frequency": "11611 V 45000"
       },
       {
-        "satellite": "SES 22.0W",
-        "frequency": "10986 V 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11512 H 30000"
       }
     ]
   },
@@ -6289,7 +7024,7 @@
         "frequency": "11934 V 27500"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11977 H 30000"
       }
     ]
@@ -6297,7 +7032,7 @@
   "ONE Sport Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -6305,7 +7040,7 @@
   "S Sport 1 Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12188 V 27500"
       }
     ]
@@ -6321,11 +7056,11 @@
         "frequency": "11785 H 28000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "10806 V 30000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "11258 H 30000"
       }
     ]
@@ -6333,16 +7068,8 @@
   "ST Sports Life": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
-        "frequency": "12418 H 27500"
-      },
-      {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "4171 R 30000"
-      },
-      {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "4172 R 30000"
+        "satellite": "SES 5E",
+        "frequency": "12073 H 27500"
       }
     ]
   },
@@ -6350,18 +7077,18 @@
     "satellites": [
       {
         "satellite": "Express 36.1E",
-        "frequency": "12169 V 27500"
+        "frequency": "12169 H 27500"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4154 R 16140"
       }
     ]
   },
   "TV2 Sport Premium HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
-        "frequency": "11385 V 30000"
-      },
-      {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10747 H 25000"
       }
     ]
@@ -6385,16 +7112,8 @@
   "CBC Sport HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 46.0E",
-        "frequency": "11095 H 30000"
-      },
-      {
-        "satellite": "AzerSpace 46.0E",
+        "satellite": "AzerSpace 46E",
         "frequency": "11175 H 30000"
-      },
-      {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "11555 H 30000"
       }
     ]
   },
@@ -6405,20 +7124,20 @@
         "frequency": "12324 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "11679 V 29950"
+        "satellite": "Intelsat 34.5W",
+        "frequency": "11485 H 45000"
       }
     ]
   },
   "beIN Sports MENA 5 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10810 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "11013 H 27500"
+        "satellite": "Eutelsat 7W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
@@ -6426,7 +7145,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11528 H 22000"
+        "frequency": "11582 H 22000"
       }
     ]
   },
@@ -6441,11 +7160,7 @@
   "TV2 Sport 1 Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
-        "frequency": "11385 V 30000"
-      },
-      {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10747 H 25000"
       }
     ]
@@ -6453,7 +7168,7 @@
   "Arena Sport 3 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -6469,7 +7184,7 @@
   "Persiana Sports 3 HD": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "11420 V 27500"
       }
     ]
@@ -6477,7 +7192,7 @@
   "S Sport 2 Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11880 H 20000"
       }
     ]
@@ -6493,7 +7208,7 @@
         "frequency": "12012 V 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11055 V 27500"
       },
       {
@@ -6523,6 +7238,10 @@
       {
         "satellite": "Express 36.1E",
         "frequency": "12130 H 27500"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "3856 R 17590"
       }
     ]
   },
@@ -6539,6 +7258,10 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "12402 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
       }
     ]
   },
@@ -6549,7 +7272,7 @@
         "frequency": "12324 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "11679 V 29950"
       }
     ]
@@ -6557,15 +7280,19 @@
   "Sport TV+ Portugal": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12476 H 27500"
+      },
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12399 H 27500"
       }
     ]
   },
   "Polsat Sport Extra 1 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12265 V 27500"
       }
     ]
@@ -6573,7 +7300,7 @@
   "SportKlub 1 Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11471 H 30000"
       }
     ]
@@ -6581,7 +7308,7 @@
   "MAX Sport 1 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       }
     ]
@@ -6593,7 +7320,7 @@
         "frequency": "12460 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -6601,20 +7328,20 @@
   "Arena 4 Hungary HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "12265 V 28000"
-      },
-      {
-        "satellite": "Thor 0.8W",
-        "frequency": "11804 V 30000"
+        "satellite": "Thor 0.6W",
+        "frequency": "12149 V 30000"
       }
     ]
   },
   "Azam Sports 2 HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10981 V 45000"
+      },
+      {
+        "satellite": "AzerSpace 46E",
+        "frequency": "4180 V 30000"
       }
     ]
   },
@@ -6622,19 +7349,23 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12324 V 29700"
-      },
-      {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "11679 V 29950"
+        "frequency": "12285 V 29700"
       }
     ]
   },
   "Canal+ Sport 1 Afrique HD": {
     "satellites": [
       {
-        "satellite": "SES 22.0W",
-        "frequency": "11171 V 45000"
+        "satellite": "SES 22W",
+        "frequency": "11611 V 45000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "12360 H 27500"
       }
     ]
   },
@@ -6642,11 +7373,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "10729 V 22000"
-      },
-      {
-        "satellite": "Astra 19.2E",
-        "frequency": "10758 V 22000"
+        "frequency": "10979 V 22000"
       }
     ]
   },
@@ -6658,34 +7385,34 @@
       },
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11259 V 22000"
+        "frequency": "11406 V 22000"
       }
     ]
   },
   "Nova Sports 3 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Eutelsat 9E",
+        "frequency": "12207 H 27500"
       }
     ]
   },
   "Nova Sports 3 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Eutelsat 9E",
+        "frequency": "12207 H 27500"
       }
     ]
   },
   "Premier Sports 5 Mongolia HD": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12598 H 45000"
       },
       {
-        "satellite": "Koreasat 113.0E",
+        "satellite": "Koreasat 113E",
         "frequency": "11613 V 43200"
       }
     ]
@@ -6717,15 +7444,19 @@
   "Tring Sport 2 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "10890 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10804 H 29950"
       }
     ]
   },
   "V Sport 3 Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11345 H 30000"
       },
       {
@@ -6738,15 +7469,23 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11817 V 30000"
+        "frequency": "12480 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10721 H 30000"
       }
     ]
   },
   "Nova Sports Extra 1 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
       }
     ]
   },
@@ -6754,7 +7493,11 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11798 H 30000"
+        "frequency": "12460 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11429 V 28330"
       }
     ]
   },
@@ -6765,7 +7508,7 @@
         "frequency": "12324 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "11679 V 29950"
       }
     ]
@@ -6773,16 +7516,24 @@
   "Nova Sports 5 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "11938 H 30000"
       }
     ]
   },
   "Nova Sports 5 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "11938 H 30000"
       }
     ]
   },
@@ -6790,26 +7541,30 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "11758 H 27500"
       }
     ]
   },
   "ST Sports Arena": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
-        "frequency": "11938 V 27500"
+        "satellite": "SES 5E",
+        "frequency": "12418 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "4172 R 30000"
+        "satellite": "Astra 4.8E",
+        "frequency": "12418 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 3.1E",
+        "frequency": "4099 L 30000"
       }
     ]
   },
   "Tring Sport 3 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "10890 H 30000"
       }
     ]
@@ -6825,31 +7580,31 @@
   "Nova Sports 6 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
       }
     ]
   },
   "Nova Sports 6 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
       }
     ]
   },
   "ST Sports Focus": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11977 V 27500"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "4154 R 28485"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "4172 R 30000"
       }
     ]
@@ -6857,7 +7612,7 @@
   "Tring Sport 4 HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "10890 H 30000"
       }
     ]
@@ -6865,15 +7620,15 @@
   "Nova Sports Extra 2 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
   "Arena Sport 5 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       }
     ]
@@ -6881,20 +7636,16 @@
   "CRTV Sports Cameroon": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "12610 H 12500"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 30000"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3832 L 7582"
       },
       {
-        "satellite": "SES 22.0W",
-        "frequency": "11551 H 45000"
+        "satellite": "SES 22W",
+        "frequency": "11551 V 45000"
       }
     ]
   },
@@ -6905,8 +7656,12 @@
         "frequency": "12130 H 28000"
       },
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11823 H 30000"
+        "satellite": "Thor 0.6W",
+        "frequency": "12188 V 30000"
+      },
+      {
+        "satellite": "Thor 0.6W",
+        "frequency": "11958 V 28000"
       }
     ]
   },
@@ -6921,8 +7676,8 @@
   "Nova Sports 4 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11823 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 27500"
       }
     ]
   },
@@ -6941,27 +7696,27 @@
   "ORTB Benin": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 30000"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "11881 V 27500"
       },
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "12380 H 27500"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "4154 L 2985"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3889 L 2982"
       },
       {
-        "satellite": "SES 22.0W",
+        "satellite": "SES 22W",
         "frequency": "10986 V 30000"
       }
     ]
@@ -6985,11 +7740,11 @@
         "frequency": "11848 V 30000"
       },
       {
-        "satellite": "Intelsat 62.0E",
+        "satellite": "Intelsat 62E",
         "frequency": "3977 L 28750"
       },
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11862 V 27500"
       }
     ]
@@ -7001,7 +7756,7 @@
         "frequency": "12657 V 45000"
       },
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "10845 H 30000"
       },
       {
@@ -7021,7 +7776,7 @@
         "frequency": "12130 H 27500"
       },
       {
-        "satellite": "SES 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11785 V 27500"
       },
       {
@@ -7029,7 +7784,7 @@
         "frequency": "4063 L 33900"
       },
       {
-        "satellite": "Intelsat 18.0W",
+        "satellite": "Intelsat 18W",
         "frequency": "4000 R 7636"
       }
     ]
@@ -7037,11 +7792,11 @@
   "TV3+ Dansk HD": {
     "satellites": [
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "Astra 4.8E",
         "frequency": "11823 V 27500"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11403 V 25000"
       }
     ]
@@ -7061,7 +7816,7 @@
         "frequency": "11130 H 30000"
       },
       {
-        "satellite": "Intelsat 60.0E",
+        "satellite": "Intelsat 60E",
         "frequency": "3772 R 5000"
       },
       {
@@ -7073,7 +7828,7 @@
         "frequency": "12301 V 27500"
       },
       {
-        "satellite": "SES 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11804 H 27500"
       },
       {
@@ -7081,7 +7836,7 @@
         "frequency": "11349 V 18300"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3850 R 16330"
       }
     ]
@@ -7089,7 +7844,7 @@
   "Arena Sport 4 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 H 30000"
       }
     ]
@@ -7106,7 +7861,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11934 V 29700"
+        "frequency": "12090 V 29700"
       }
     ]
   },
@@ -7125,19 +7880,19 @@
   "Nova Sports Start Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
       }
     ]
   },
   "Premier Sports 3 Mongolia HD": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12598 H 45000"
       },
       {
-        "satellite": "Koreasat 113.0E",
+        "satellite": "Koreasat 113E",
         "frequency": "11553 V 43200"
       }
     ]
@@ -7145,8 +7900,12 @@
   "SuperSport 5 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 29950"
+      },
+      {
+        "satellite": "Hellas 39E",
+        "frequency": "10930 H 30000"
       }
     ]
   },
@@ -7159,13 +7918,17 @@
       {
         "satellite": "Intelsat 68.5E",
         "frequency": "10970 V 30000"
+      },
+      {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 16140"
       }
     ]
   },
   "V Sport Premier League 2 HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11372 V 25000"
       }
     ]
@@ -7181,7 +7944,7 @@
   "Canal+ Extra 3 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11278 V 27500"
       }
     ]
@@ -7190,30 +7953,30 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12090 V 29700"
+        "frequency": "11934 V 29700"
       }
     ]
   },
   "Canal+ Sport 5 Afrique": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11512 H 30000"
       },
       {
-        "satellite": "SES 22.0W",
-        "frequency": "12610 V 30000"
+        "satellite": "SES 22W",
+        "frequency": "11611 V 30000"
       }
     ]
   },
   "Premier Sports 1 Mongolia HD": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12477 H 45000"
       },
       {
-        "satellite": "Koreasat 113.0E",
+        "satellite": "Koreasat 113E",
         "frequency": "11553 V 43200"
       }
     ]
@@ -7221,7 +7984,7 @@
   "Setanta Sports+ Ukraine HD": {
     "satellites": [
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "Astra 4.8E",
         "frequency": "12207 V 30000"
       }
     ]
@@ -7229,11 +7992,11 @@
   "Sky Sport 257 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11900 H 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12073 V 29900"
       }
     ]
@@ -7249,11 +8012,11 @@
   "TV3 MAX Dansk HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "SES 5E",
         "frequency": "11345 V 30000"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10809 V 25000"
       }
     ]
@@ -7261,7 +8024,7 @@
   "V Sport Premier League 1 HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11309 V 25000"
       }
     ]
@@ -7269,7 +8032,7 @@
   "Arena Sport 7 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 H 30000"
       }
     ]
@@ -7277,28 +8040,28 @@
   "beIN Sports MENA 7 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10810 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "10850 V 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "11054 H 27500"
+        "satellite": "Eutelsat 7W",
+        "frequency": "12245 V 27500"
       }
     ]
   },
   "Nova Sports 2 Cyprus HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
       }
     ]
   },
   "Nova Sports 2 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
       }
     ]
   },
@@ -7329,39 +8092,35 @@
   "Kanal 1 Sport Slovakia HD": {
     "satellites": [
       {
-        "satellite": "Belintersat 51.5E",
-        "frequency": "11290 H 45000"
-      },
-      {
         "satellite": "Astra 23.5E",
         "frequency": "12012 V 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11366 V 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 V 30000"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "12456 V 30000"
-      },
-      {
-        "satellite": "Thor 0.8W",
-        "frequency": "12034 V 30000"
       }
     ]
   },
   "Nova Sports 1 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12130 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11804 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12054 H 30000"
       }
     ]
   },
   "SportKlub 2 Hrvatska": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 V 30000"
       }
     ]
@@ -7369,7 +8128,7 @@
   "SuperSport 6 Albania HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10804 H 29950"
       }
     ]
@@ -7385,11 +8144,11 @@
   "TV Start Russia HD": {
     "satellites": [
       {
-        "satellite": "ABS 75.0E",
+        "satellite": "ABS 75E",
         "frequency": "11605 V 43200"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12034 L 27500"
       },
       {
@@ -7409,7 +8168,7 @@
   "5 SPORT Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7417,23 +8176,19 @@
   "Arena Sport 6 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11595 H 30000"
       }
     ]
   },
   "beIN Sports Türkiye 4 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11676 V 24444"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "11637 H 30000"
       }
     ]
@@ -7441,16 +8196,16 @@
   "Canal+ Sport 2 Afrique HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 35.9E",
-        "frequency": "11785 H 27500"
+        "satellite": "Express 36.1E",
+        "frequency": "11958 V 27500"
       },
       {
-        "satellite": "SES 22.0W",
+        "satellite": "Eutelsat 16E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "SES 22W",
         "frequency": "11171 V 45000"
-      },
-      {
-        "satellite": "SES 22.0W",
-        "frequency": "12530 V 30000"
       }
     ]
   },
@@ -7461,23 +8216,15 @@
         "frequency": "11973 V 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11094 V 27500"
-      },
-      {
         "satellite": "Thor 0.8W",
         "frequency": "12380 V 30000"
-      },
-      {
-        "satellite": "Hispasat 30.0W",
-        "frequency": "11811 V 30000"
       }
     ]
   },
   "Sport TV4 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -7486,18 +8233,18 @@
     "satellites": [
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "11170 H 30000"
+        "frequency": "10970 V 30000"
       },
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "11808 H 30000"
+        "frequency": "11514 H 30000"
       }
     ]
   },
   "TV3 Sport Dansk HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 5E",
         "frequency": "11345 V 30000"
       },
       {
@@ -7517,7 +8264,7 @@
   "5 PLUS Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7526,18 +8273,18 @@
     "satellites": [
       {
         "satellite": "Measat 91.5E",
-        "frequency": "10732 V 30000"
+        "frequency": "10982 V 30000"
       }
     ]
   },
   "beIN Sports MENA 6 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
-        "frequency": "10810 V 27500"
+        "satellite": "Eshail 25.8E",
+        "frequency": "11390 V 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11054 H 27500"
       }
     ]
@@ -7545,67 +8292,71 @@
   "ESPN 2 Brazil HD": {
     "satellites": [
       {
-        "satellite": "SES 40.5W",
-        "frequency": "3980 L 21600"
+        "satellite": "StarOne 70W",
+        "frequency": "12240 V 30000"
       }
     ]
   },
   "ESPN Africa": {
     "satellites": [
       {
+        "satellite": "Intelsat 72.1E",
+        "frequency": "4094 R 22000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "10970 H 30000"
+      },
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11474 V 30000"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11042 H 16665"
+      },
+      {
+        "satellite": "Belintersat 51.5E",
+        "frequency": "11170 H 30000"
+      },
+      {
+        "satellite": "Azerspace 46E",
+        "frequency": "4180 V 16325"
+      },
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "11958 V 27500"
+      },
+      {
         "satellite": "Eutelsat 35.9E",
-        "frequency": "11429 V 30000"
+        "frequency": "11263 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "12604 H 30000"
+        "satellite": "Eutelsat 7E",
+        "frequency": "11669 V 45000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "10977 H 24114"
+        "satellite": "SES 5E",
+        "frequency": "11727 H 27500"
       },
       {
-        "satellite": "Eutelsat 7.0E",
-        "frequency": "12645 H 30000"
+        "satellite": "SES 5E",
+        "frequency": "11938 V 27500"
       },
       {
-        "satellite": "Eutelsat 7.0E",
-        "frequency": "10887 H 30000"
+        "satellite": "Eutelsat 3.1E",
+        "frequency": "4099 L 33900"
       },
       {
-        "satellite": "Astra 5.0E",
-        "frequency": "12565 V 30000"
-      },
-      {
-        "satellite": "Thor 5.0E",
-        "frequency": "12341 H 27500"
-      },
-      {
-        "satellite": "Thor 5.0E",
-        "frequency": "11843 H 27500"
-      },
-      {
-        "satellite": "Eutelsat 5.0W",
-        "frequency": "4154 R 28485"
-      },
-      {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "4049 L 23710"
-      },
-      {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "4135 R 30000"
-      },
-      {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "4171 R 30000"
+        "satellite": "Eutelsat 8W",
+        "frequency": "3925 R 30000"
       }
     ]
   },
   "Fox Sports 1 Chile": {
     "satellites": [
       {
-        "satellite": "Telstar 15.0W",
+        "satellite": "Telstar 15W",
         "frequency": "11919 H 45000"
       }
     ]
@@ -7613,7 +8364,7 @@
   "ONE2 Sport Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7621,7 +8372,7 @@
   "Ziggo Sport 4": {
     "satellites": [
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "11727 V 30000"
       }
     ]
@@ -7629,7 +8380,7 @@
   "5 LIVE Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7645,8 +8396,8 @@
         "frequency": "11876 H 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "10928 H 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11324 V 30000"
       },
       {
         "satellite": "Thor 0.8W",
@@ -7661,7 +8412,7 @@
   "5 STARS Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7677,7 +8428,7 @@
   "Sport 6 Israel HD": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7685,19 +8436,19 @@
   "Kanal 1 Xtra Slovakia HD": {
     "satellites": [
       {
-        "satellite": "Belintersat 51.5E",
-        "frequency": "11230 H 45000"
+        "satellite": "Astra 23.5E",
+        "frequency": "11973 V 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11094 V 27500"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 V 30000"
       }
     ]
   },
   "5 GOLD Israel": {
     "satellites": [
       {
-        "satellite": "Dror 4.0W",
+        "satellite": "Dror 4W",
         "frequency": "11259 V 30000"
       }
     ]
@@ -7705,7 +8456,7 @@
   "Polsat Sport 2 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12265 V 27500"
       }
     ]
@@ -7717,7 +8468,7 @@
         "frequency": "12402 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11366 V 30000"
       }
     ]
@@ -7725,7 +8476,7 @@
   "Canal+ Polska 4K UHD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10719 V 27500"
       }
     ]
@@ -7734,23 +8485,19 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "12129 V 29900"
-      },
-      {
-        "satellite": "Astra 23.5E",
         "frequency": "11973 V 29900"
       },
       {
-        "satellite": "Thor 5.0E",
-        "frequency": "12456 V 30000"
-      },
-      {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 0.8W",
         "frequency": "11747 H 30000"
       },
       {
-        "satellite": "Intelsat 1.0W",
-        "frequency": "12527 H 28800"
+        "satellite": "Thor 0.8W",
+        "frequency": "12303 V 30000"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12456 V 30000"
       }
     ]
   },
@@ -7761,11 +8508,11 @@
         "frequency": "11977 H 27500"
       },
       {
-        "satellite": "Eutelsat 33.0E",
+        "satellite": "Eutelsat 33E",
         "frequency": "10758 V 27500"
       },
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 5E",
         "frequency": "12054 V 30000"
       },
       {
@@ -7773,7 +8520,7 @@
         "frequency": "11084 V 2500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "3732 L 40410"
       }
     ]
@@ -7781,7 +8528,7 @@
   "TV5 Monde Amérique Latine": {
     "satellites": [
       {
-        "satellite": "Intelsat 58.0W",
+        "satellite": "Intelsat 58W",
         "frequency": "3840 V 27690"
       }
     ]
@@ -7789,7 +8536,7 @@
   "TV5 Monde Asie": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12598 H 45000"
       },
       {
@@ -7805,19 +8552,19 @@
   "TV5 Monde Europe HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12241 H 13381"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12688 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12137 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12242 H 13381"
       },
       {
@@ -7829,15 +8576,15 @@
         "frequency": "11538 V 22000"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11727 V 29900"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "12265 V 31400"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "11595 H 30000"
       },
       {
@@ -7845,11 +8592,11 @@
         "frequency": "12360 V 30000"
       },
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12643 V 28800"
       },
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12476 H 27500"
       }
     ]
@@ -7857,19 +8604,19 @@
   "TV5 Monde Maghreb-Orient HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 33.0E",
+        "satellite": "Eutelsat 33E",
         "frequency": "10758 V 27500"
       },
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "12073 H 27500"
       },
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12643 V 28800"
       },
       {
-        "satellite": "Nilesat 7.0W",
+        "satellite": "Nilesat 7W",
         "frequency": "11900 V 27500"
       }
     ]
@@ -7877,11 +8624,11 @@
   "beIN Sports Türkiye Max 1 HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11676 V 24444"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "11513 H 29900"
       }
     ]
@@ -7921,11 +8668,11 @@
   "beIN Sports MENA 8 HD": {
     "satellites": [
       {
-        "satellite": "Eshail 25.5E",
+        "satellite": "Eshail 25.8E",
         "frequency": "10810 V 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "11054 H 27500"
       }
     ]
@@ -7937,7 +8684,7 @@
         "frequency": "12090 V 29900"
       },
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12527 H 28800"
       }
     ]
@@ -7945,8 +8692,16 @@
   "JOJ Šport 2 SVK HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11055 V 27500"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11471 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12090 V 29900"
+      },
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "12456 V 30000"
       }
     ]
   },
@@ -7965,7 +8720,7 @@
   "Polsat Sport 3 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12284 H 27500"
       }
     ]
@@ -7973,7 +8728,7 @@
   "Polsat Sport 1 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12265 V 27500"
       }
     ]
@@ -7981,7 +8736,7 @@
   "Spor Smart 2 Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12245 H 27500"
       }
     ]
@@ -7989,7 +8744,7 @@
   "Spor Smart Türkiye HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12188 V 27500"
       }
     ]
@@ -8005,19 +8760,19 @@
   "TRT Kurdi HD": {
     "satellites": [
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11096 H 30000"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11054 V 30000"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10804 V 30000"
       },
       {
-        "satellite": "Eutelsat 7.0W",
+        "satellite": "Eutelsat 7W",
         "frequency": "10873 V 27500"
       }
     ]
@@ -8026,14 +8781,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
   "Polsat Sport Extra 2 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12265 V 27500"
       }
     ]
@@ -8062,15 +8817,15 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
   "Digi Sport 3 Romania": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11900 H 28000"
+        "satellite": "Intelsat 0.6W",
+        "frequency": "12687 H 27500"
       }
     ]
   },
@@ -8085,7 +8840,7 @@
   "Polsat Sport Premium 2 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -8113,23 +8868,23 @@
   "Ring Bulgaria HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "12600 V 30000"
       },
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "11555 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12482 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12309 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12463 H 30000"
       },
       {
@@ -8157,11 +8912,11 @@
         "frequency": "11785 H 28000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "11258 H 30000"
       },
       {
-        "satellite": "Amos 4.0W",
+        "satellite": "Amos 4W",
         "frequency": "10806 V 30000"
       }
     ]
@@ -8171,10 +8926,6 @@
       {
         "satellite": "Intelsat 68.5E",
         "frequency": "11554 V 30000"
-      },
-      {
-        "satellite": "Intelsat 68.5E",
-        "frequency": "11130 H 30000"
       }
     ]
   },
@@ -8190,7 +8941,11 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11895 V 30000"
+        "frequency": "12441 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "10721 H 30000"
       }
     ]
   },
@@ -8198,7 +8953,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11895 V 29700"
+        "frequency": "12324 V 29700"
       }
     ]
   },
@@ -8206,14 +8961,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
   "Polsat Sport Extra 4 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10911 V 27500"
       }
     ]
@@ -8230,7 +8985,7 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "11597 V 23000"
+        "frequency": "11597 V 22000"
       }
     ]
   },
@@ -8259,6 +9014,10 @@
       {
         "satellite": "KazSat 58.5E",
         "frequency": "10846 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 70.5E",
+        "frequency": "11069 H 11000"
       }
     ]
   },
@@ -8266,7 +9025,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
@@ -8277,8 +9036,8 @@
         "frequency": "11914 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11544 H 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11554 H 30000"
       },
       {
         "satellite": "BulgariaSat 1.9E",
@@ -8297,7 +9056,7 @@
   "SportKlub 2 Slovenija": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11387 H 32000"
       }
     ]
@@ -8306,18 +9065,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11934 V 29900"
+        "frequency": "11934 V 29700"
       }
     ]
   },
   "Arena Sport 10 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Astra 23.5E",
-        "frequency": "12402 V 30000"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11637 H 30000"
       }
     ]
@@ -8326,7 +9081,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12090 V 29700"
+        "frequency": "12402 V 29700"
       }
     ]
   },
@@ -8334,7 +9089,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
@@ -8345,7 +9100,7 @@
         "frequency": "10850 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "12604 H 27500"
       }
     ]
@@ -8365,7 +9120,7 @@
         "frequency": "10850 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "12604 H 27500"
       }
     ]
@@ -8374,7 +9129,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12207 V 29700"
+        "frequency": "12402 V 29700"
       }
     ]
   },
@@ -8390,14 +9145,14 @@
     "satellites": [
       {
         "satellite": "Astra 23.5E",
-        "frequency": "11895 V 30000"
+        "frequency": "12441 V 30000"
       }
     ]
   },
   "Arena Sport 9 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11678 H 30000"
       }
     ]
@@ -8406,7 +9161,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12728 V 29700"
+        "frequency": "11934 V 29700"
       }
     ]
   },
@@ -8414,14 +9169,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
   "Polsat Sport Premium 1 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11117 V 27500"
       }
     ]
@@ -8441,7 +9196,7 @@
         "frequency": "12090 V 29900"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11094 V 27500"
       },
       {
@@ -8461,36 +9216,40 @@
   "bTV Action HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "11555 V 30000"
       },
       {
-        "satellite": "AzerSpace 45.0E",
+        "satellite": "AzerSpace 45E",
         "frequency": "12600 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12483 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12137 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12482 V 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12463 H 30000"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12673 V 30000"
       },
       {
         "satellite": "BulgariaSat 1.9E",
         "frequency": "12341 H 30000"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12635 V 30000"
       }
     ]
   },
@@ -8501,12 +9260,16 @@
         "frequency": "12012 V 29700"
       },
       {
-        "satellite": "Eutelsat 8.0W",
-        "frequency": "3732 L 40410"
-      },
-      {
         "satellite": "Intelsat 34.5W",
         "frequency": "11675 H 30000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11066 H 45000"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11075 V 45000"
       }
     ]
   },
@@ -8514,7 +9277,7 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "11686 V 22000"
+        "frequency": "10936 V 22000"
       }
     ]
   },
@@ -8529,11 +9292,7 @@
   "Arena Sport 8 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Astra 23.5E",
-        "frequency": "12402 V 30000"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11554 V 30000"
       }
     ]
@@ -8542,14 +9301,14 @@
     "satellites": [
       {
         "satellite": "Astra 19.2E",
-        "frequency": "12012 V 29700"
+        "frequency": "11934 V 29700"
       }
     ]
   },
   "Digi Sport 4 Romania": {
     "satellites": [
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12687 H 27500"
       }
     ]
@@ -8569,7 +9328,7 @@
   "Polsat Sport Extra 3 HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10911 V 27500"
       }
     ]
@@ -8577,11 +9336,11 @@
   "Premier Sports 4 Mongolia HD": {
     "satellites": [
       {
-        "satellite": "Telstar 138.0E",
+        "satellite": "Telstar 138E",
         "frequency": "12598 H 45000"
       },
       {
-        "satellite": "Koreasat 113.0E",
+        "satellite": "Koreasat 113E",
         "frequency": "11553 V 43200"
       }
     ]
@@ -8607,21 +9366,17 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "12188 H 29900"
-      },
-      {
-        "satellite": "Eutelsat 9.0E",
-        "frequency": "12074 V 30000"
       }
     ]
   },
   "Ictimai TV HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 46.0E",
+        "satellite": "AzerSpace 46E",
         "frequency": "11095 H 30000"
       },
       {
-        "satellite": "AzerSpace 46.0E",
+        "satellite": "AzerSpace 46E",
         "frequency": "11175 H 30000"
       }
     ]
@@ -8629,20 +9384,12 @@
   "MAX Sport 2 Bulgaria HD": {
     "satellites": [
       {
-        "satellite": "AzerSpace 45.0E",
-        "frequency": "11475 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12117 H 30000"
       },
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12194 H 30000"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12565 H 30000"
-      },
-      {
-        "satellite": "BulgariaSat 1.9E",
-        "frequency": "12322 V 30000"
+        "satellite": "Hellas 39E",
+        "frequency": "12156 H 30000"
       }
     ]
   },
@@ -8653,27 +9400,27 @@
         "frequency": "12719 V 45000"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11096 H 30000"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11054 V 30000"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "12588 V 22500"
       },
       {
-        "satellite": "Turksat 42.0E",
+        "satellite": "Turksat 42E",
         "frequency": "11958 V 27500"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "12322 V 27500"
       },
       {
-        "satellite": "Eutelsat 7.0E",
+        "satellite": "Eutelsat 7E",
         "frequency": "10804 V 30000"
       }
     ]
@@ -8681,7 +9428,7 @@
   "Meraj TV": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "11221 V 27500"
       }
     ]
@@ -8689,11 +9436,11 @@
   "Digi Sport 2 Romania HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11823 H 30000"
       },
       {
-        "satellite": "Intelsat 1.0W",
+        "satellite": "Intelsat 1W",
         "frequency": "12687 H 27500"
       }
     ]
@@ -8701,25 +9448,17 @@
   "IRIB Varzesh HD": {
     "satellites": [
       {
-        "satellite": "Intelsat 62.0E",
+        "satellite": "Intelsat 62E",
         "frequency": "11555 V 30000"
       },
       {
-        "satellite": "Badr 26.0E",
+        "satellite": "Badr 26E",
         "frequency": "11881 H 27500"
       }
     ]
   },
   "JOJ Šport SVK HD": {
     "satellites": [
-      {
-        "satellite": "Astra 23.5E",
-        "frequency": "12266 H 29900"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11471 V 30000"
-      },
       {
         "satellite": "Thor 0.6W",
         "frequency": "12149 V 30000"
@@ -8729,16 +9468,20 @@
   "ANT 1 Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12414 H 11568"
       },
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "12338 H 11568"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "12054 H 27500"
+      },
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "11823 H 27500"
       }
     ]
   },
@@ -8747,6 +9490,10 @@
       {
         "satellite": "Astra 19.2E",
         "frequency": "12012 V 29700"
+      },
+      {
+        "satellite": "Intelsat 180E",
+        "frequency": "11066 H 45000"
       }
     ]
   },
@@ -8777,8 +9524,8 @@
   "Super Polsat HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "12265 V 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "11158 V 27500"
       }
     ]
   },
@@ -8789,7 +9536,7 @@
         "frequency": "10850 H 27500"
       },
       {
-        "satellite": "Eutelsat 8.0W",
+        "satellite": "Eutelsat 8W",
         "frequency": "12604 H 27500"
       }
     ]
@@ -8797,7 +9544,7 @@
   "RTBF Tipik Belgique": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11411 H 27500"
       }
     ]
@@ -8805,7 +9552,7 @@
   "Sport TV5 Portugal HD": {
     "satellites": [
       {
-        "satellite": "Hispasat 30.0W",
+        "satellite": "Hispasat 30W",
         "frequency": "12360 H 27500"
       }
     ]
@@ -8813,11 +9560,7 @@
   "RTL Schweiz HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11096 H 30000"
-      },
-      {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11862 H 27500"
       }
     ]
@@ -8841,11 +9584,11 @@
         "frequency": "10720 H 30000"
       },
       {
-        "satellite": "Express 56.0E",
+        "satellite": "Express 56E",
         "frequency": "12092 R 27500"
       },
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "12226 V 28000"
       },
       {
@@ -8853,11 +9596,11 @@
         "frequency": "11900 R 27500"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "10853 H 29900"
       },
       {
-        "satellite": "Astra 5.0E",
+        "satellite": "Astra 5E",
         "frequency": "12092 V 30000"
       }
     ]
@@ -8867,17 +9610,25 @@
       {
         "satellite": "Astra 28.2E",
         "frequency": "12188 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "11669 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12304 H 29900"
       }
     ]
   },
   "Sony Sports TEN 2 India HD": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "G-Sat 83E",
         "frequency": "11090 V 32720"
       },
       {
-        "satellite": "Insat 83.0E",
+        "satellite": "Insat 83E",
         "frequency": "11130 H 32720"
       }
     ]
@@ -8885,12 +9636,12 @@
   "Futbol TV Uzbekistan": {
     "satellites": [
       {
-        "satellite": "NSS 57.0E",
+        "satellite": "NSS 57E",
         "frequency": "11610 H 20200"
       },
       {
-        "satellite": "MonacoSat 52.0E",
-        "frequency": "10926 H 27500"
+        "satellite": "SES 95E",
+        "frequency": "11587 V 45000"
       }
     ]
   },
@@ -8921,7 +9672,7 @@
   "New World Sport 3 Togo": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12604 H 30000"
       }
     ]
@@ -8929,11 +9680,11 @@
   "Sony Sports TEN 1 India HD": {
     "satellites": [
       {
-        "satellite": "Insat 83.0E",
+        "satellite": "Insat 83E",
         "frequency": "11630 H 32720"
       },
       {
-        "satellite": "Insat 83.0E",
+        "satellite": "Insat 83E",
         "frequency": "11130 H 32720"
       }
     ]
@@ -8941,15 +9692,15 @@
   "Canal+ Extra 2 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11278 V 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "10719 V 27500"
       }
     ]
   },
   "New World Sport 2 Mauritius": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12562 H 30000"
       }
     ]
@@ -8957,27 +9708,27 @@
   "Sport 1 Hungary HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "12034 V 30000"
       },
       {
-        "satellite": "Thor 0.8W",
-        "frequency": "11727 V 28000"
+        "satellite": "Thor 0.6W",
+        "frequency": "11785 H 28000"
       }
     ]
   },
   "Canal+ 360 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
-        "frequency": "11411 H 27500"
+        "satellite": "Hotbird 13E",
+        "frequency": "10719 V 27500"
       }
     ]
   },
   "New World Sport 1 Mauritius": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12562 H 30000"
       }
     ]
@@ -8985,7 +9736,7 @@
   "Solh TV": {
     "satellites": [
       {
-        "satellite": "MonacoSat 52.0E",
+        "satellite": "MonacoSat 52E",
         "frequency": "10845 V 27500"
       }
     ]
@@ -8993,11 +9744,11 @@
   "Sony Sports TEN 3 India HD": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "G-Sat 83E",
         "frequency": "11090 V 32720"
       },
       {
-        "satellite": "Insat 83.0E",
+        "satellite": "Insat 83E",
         "frequency": "11170 H 32720"
       }
     ]
@@ -9013,7 +9764,7 @@
   "TVP 1 Polska HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11449 H 27500"
       }
     ]
@@ -9033,27 +9784,23 @@
   "HRT 2 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11637 V 30000"
-      },
-      {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 H 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11554 V 30000"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11366 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
-        "frequency": "11471 H 30000"
+        "satellite": "Astra 23.5E",
+        "frequency": "12460 H 29900"
       }
     ]
   },
   "Kanal A Slovenija HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11387 H 30000"
       }
     ]
@@ -9061,7 +9808,7 @@
   "RTL Club Belgique": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11411 H 27500"
       }
     ]
@@ -9077,7 +9824,7 @@
         "frequency": "12246 V 27500"
       },
       {
-        "satellite": "Eutelsat 9.0E",
+        "satellite": "Eutelsat 9E",
         "frequency": "20192 L 12500"
       }
     ]
@@ -9085,7 +9832,7 @@
   "TOP Channel HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
+        "satellite": "Hellas 39E",
         "frequency": "10890 H 30000"
       },
       {
@@ -9093,7 +9840,7 @@
         "frequency": "12441 V 30000"
       },
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "10762 H 30000"
       }
     ]
@@ -9109,7 +9856,7 @@
   "Sony Sports TEN 5 India HD": {
     "satellites": [
       {
-        "satellite": "G-Sat 83.0E",
+        "satellite": "G-Sat 83E",
         "frequency": "11840 V 32720"
       },
       {
@@ -9122,18 +9869,18 @@
     "satellites": [
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "11594 V 27500"
+        "frequency": "11514 H 30000"
       },
       {
         "satellite": "Intelsat 68.5E",
-        "frequency": "11170 H 30000"
+        "frequency": "11594 V 27500"
       }
     ]
   },
   "New World Sport 4 Togo": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12604 H 30000"
       }
     ]
@@ -9141,27 +9888,23 @@
   "MEGA Hellas HD": {
     "satellites": [
       {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12414 H 11568"
-      },
-      {
-        "satellite": "Hellas 39.0E",
-        "frequency": "12352 H 11568"
-      },
-      {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11823 H 27500"
       },
       {
-        "satellite": "Eutelsat 9.0E",
-        "frequency": "12398 H 27500"
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 172E",
+        "frequency": "12611 H 30000"
       }
     ]
   },
   "New World Sport 5 Togo": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12562 H 30000"
       }
     ]
@@ -9169,11 +9912,11 @@
   "Sky Sport 258 Italia HD": {
     "satellites": [
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "12731 H 29900"
       },
       {
-        "satellite": "Hotbird 13.0E",
+        "satellite": "Hotbird 13E",
         "frequency": "11843 V 29900"
       }
     ]
@@ -9181,7 +9924,7 @@
   "New World Sport 6 Togo": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12604 H 30000"
       }
     ]
@@ -9193,7 +9936,7 @@
         "frequency": "11856 V 29700"
       },
       {
-        "satellite": "Eutelsat 5.0W",
+        "satellite": "Eutelsat 5W",
         "frequency": "11679 V 29950"
       }
     ]
@@ -9202,18 +9945,22 @@
     "satellites": [
       {
         "satellite": "Astra 28.2E",
-        "frequency": "11914 H 27500"
+        "frequency": "12266 H 27500"
       },
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "12266 V 29500"
+        "satellite": "Eutelsat 16E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 7E",
+        "frequency": "10971 H 30000"
       }
     ]
   },
   "YLE TV2 Suomi HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10872 H 25000"
       }
     ]
@@ -9221,19 +9968,19 @@
   "ESPN 3 Brazil HD": {
     "satellites": [
       {
-        "satellite": "SES 40.5W",
-        "frequency": "3980 L 21600"
+        "satellite": "StarOne 70W",
+        "frequency": "12240 V 29900"
       }
     ]
   },
   "TV2 Direkte Norge HD": {
     "satellites": [
       {
-        "satellite": "Thor 5.0E",
+        "satellite": "Thor 0.6W",
         "frequency": "11385 H 30000"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "10747 H 25000"
       }
     ]
@@ -9241,7 +9988,7 @@
   "SVT 2 Sverige HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11216 V 25000"
       }
     ]
@@ -9249,7 +9996,7 @@
   "SVT 24 Sverige HD": {
     "satellites": [
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "11216 V 25000"
       }
     ]
@@ -9257,7 +10004,7 @@
   "MAX Sport 2 Hrvatska HD": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "11595 H 30000"
       }
     ]
@@ -9265,12 +10012,8 @@
   "BBC Scotland HD": {
     "satellites": [
       {
-        "satellite": "Astra 28.2E",
-        "frequency": "10803 H 22000"
-      },
-      {
-        "satellite": "Astra 28.2E",
-        "frequency": "11023 H 23000"
+        "satellite": "Astra 28.5E",
+        "frequency": "10788 V 23000"
       }
     ]
   },
@@ -9281,17 +10024,13 @@
         "frequency": "12344 H 29900"
       },
       {
-        "satellite": "Thor 0.8W",
+        "satellite": "Thor 0.6W",
         "frequency": "12456 V 30000"
       }
     ]
   },
   "BBC One Wales HD": {
     "satellites": [
-      {
-        "satellite": "Astra 28.2E",
-        "frequency": "10788 V 22000"
-      },
       {
         "satellite": "Astra 28.2E",
         "frequency": "11023 H 23000"
@@ -9303,17 +10042,13 @@
       {
         "satellite": "Astra 23.5E",
         "frequency": "12188 H 29900"
-      },
-      {
-        "satellite": "Eutelsat 9.0E",
-        "frequency": "11747 H 30000"
       }
     ]
   },
   "New World Sport 7 Togo": {
     "satellites": [
       {
-        "satellite": "Eutelsat 16.0E",
+        "satellite": "Eutelsat 16E",
         "frequency": "12604 H 30000"
       }
     ]
@@ -9326,4 +10061,4 @@
       }
     ]
   }
-      }
+}
