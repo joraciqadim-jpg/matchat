@@ -717,13 +717,6 @@ async function runPipeline(env, options = {}) {
     const encPayload = JSON.stringify({ data: encryptedString });
     await putGitHubFile(targetFileName, stringToBase64(encPayload), "🔒 تحديث اليوم", GITHUB_TOKEN, repoConfig);
   }
-  await putGitHubFile(
-    "365plainResult.json",
-    stringToBase64(JSON.stringify(matchesPayload, null, 2)),
-    "📄 تحديث تلقائي لملف المباريات غير المشفر",
-    GITHUB_TOKEN,
-    repoConfig
-  );
 
   const currentTime = Date.now();
   const hasAnyLiveMatches = optimizedMatches.some((m) => m.isLive === true);
