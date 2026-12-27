@@ -1,4 +1,8 @@
 {
+  "england premier league": {
+    "en": "Premier League",
+    "ar": "الدوري الإنجليزي الممتاز"
+  },
   "coventry city": {
     "en": "Coventry City",
     "ar": "كوفنتري سيتي"
@@ -13,7 +17,7 @@
   },
   "nottingham forest": {
     "en": "Nottingham Forest",
-    "ar": "نوتنغام فورست"
+    "ar": "نوتنغهام فورست"
   },
   "crystal palace": {
     "en": "Crystal Palace",
@@ -24,8 +28,8 @@
     "ar": "أرسنال"
   },
   "portugal primeira liga": {
-    "en": "Portuguese Primeira Liga",
-    "ar": "الدوري البرتغالي الممتاز"
+    "en": "Primeira Liga",
+    "ar": "الدوري البرتغالي"
   },
   "santa clara": {
     "en": "Santa Clara",
@@ -36,8 +40,8 @@
     "ar": "إستريلا"
   },
   "italy serie b": {
-    "en": "Italian Serie B",
-    "ar": "الدوري الإيطالي الدرجة 2"
+    "en": "Serie B",
+    "ar": "الدوري الإيطالي الدرجة الثانية"
   },
   "modena": {
     "en": "Modena",
@@ -49,7 +53,7 @@
   },
   "cesena": {
     "en": "Cesena",
-    "ar": "سيزينا"
+    "ar": "تشيزينا"
   },
   "pisa": {
     "en": "Pisa",
@@ -61,75 +65,35 @@
   },
   "verona": {
     "en": "Hellas Verona",
-    "ar": "هيلاس فيرونا"
+    "ar": "فيرونا"
+  },
+  "scotland scottish premiership": {
+    "en": "Scottish Premiership",
+    "ar": "الدوري الاسكتلندي الممتاز"
   },
   "hearts": {
-    "en": "Hearts",
-    "ar": "هارتس"
+    "en": "Heart of Midlothian",
+    "ar": "هارت أوف ميدلتون"
   },
   "hibernian": {
     "en": "Hibernian",
-    "ar": "هيبرنيان"
-  },
-  "asia afc champions league elite": {
-    "en": "AFC Champions League Elite",
-    "ar": "دوري أبطال آسيا النخبة"
-  },
-  "al nassr": {
-    "en": "Al Nassr",
-    "ar": "النصر"
-  },
-  "al wasl": {
-    "en": "Al Wasl",
-    "ar": "الوصل"
+    "ar": "هبرنيان"
   },
   "egypt egyptian premier league": {
     "en": "Egyptian Premier League",
     "ar": "الدوري المصري الممتاز"
   },
-  "enppi": {
-    "en": "ENPPI",
-    "ar": "إنبي"
-  },
-  "national bank of egypt": {
-    "en": "National Bank of Egypt",
-    "ar": "البنك الأهلي"
-  },
   "pyramids fc": {
     "en": "Pyramids",
-    "ar": "Pyramids"
+    "ar": "بيراميدز"
   },
   "zamalek": {
     "en": "Zamalek",
     "ar": "الزمالك"
   },
-  "amal tiznit": {
-    "en": "Amal Tiznit",
-    "ar": "أمل تزنيت"
-  },
-  "raja casablanca": {
-    "en": "Raja Casablanca",
-    "ar": "الرجاء الرياضي"
-  },
-  "wydad casablanca": {
-    "en": "Wydad Casablanca",
-    "ar": "الوداد الرياضي"
-  },
-  "hassania agadir": {
-    "en": "Hassania Agadir",
-    "ar": "حسنية أكادير"
-  },
-  "difa el jadida": {
-    "en": "Difaâ El Jadida",
-    "ar": "الدفاع الحسني الجديدي"
-  },
-  "rsb berkane": {
-    "en": "RSB Berkane",
-    "ar": نهضة بركان"
-  },
   "portugal segunda liga": {
-    "en": "Portuguese Segunda Liga",
-    "ar": "الدوري البرتغالي الدرجة 2"
+    "en": "Liga Portugal 2",
+    "ar": "الدوري البرتغالي الدرجة الثانية"
   },
   "chaves": {
     "en": "Chaves",
@@ -137,23 +101,7 @@
   },
   "torreense": {
     "en": "Torreense",
-    "ar": "توريينسي"
-  },
-  "avs": {
-    "en": "Aves",
-    "ar": "آفيس"
-  },
-  "porto ii": {
-    "en": "Porto II",
-    "ar": "بورتو 2"
-  },
-  "felgueiras 1932": {
-    "en": "Felgueiras 1932",
-    "ar": "فيلغويراس 1932"
-  },
-  "acadmica": {
-    "en": "Académica",
-    "ar": "أكاديميكا"
+    "ar": "تورينسي"
   },
   "farense": {
     "en": "Farense",
@@ -162,373 +110,5 @@
   "portimonense": {
     "en": "Portimonense",
     "ar": "بورتيمونينسي"
-  },
-  "tunisia ligue professionnelle 1": {
-    "en": "Tunisian Ligue Professionnelle 1",
-    "ar": "الدوري التونسي"
-  },
-  "ben guerdane": {
-    "en": "Ben Guerdane",
-    "ar": "بن قردان"
-  },
-  "es tunis": {
-    "en": "Espérance de Tunis",
-    "ar": "الترجي الرياضي"
-  },
-  "hammamsousse": {
-    "en": "Hammam Sousse",
-    "ar": "حمام سوسة"
-  },
-  "marsa": {
-    "en": "Marsa",
-    "ar": "مرسى"
-  },
-  "jaish": {
-    "en": "Al-Jaish",
-    "ar": "الجيش"
-  },
-  "homs al fidaa": {
-    "en": "Al-Fidaa",
-    "ar": "الفداء"
-  },
-  "england premier league": {
-    "en": "English Premier League",
-    "ar": "الدوري الإنجليزي الممتاز"
-  },
-  "aston villa": {
-    "en": "Aston Villa",
-    "ar": "أستون فيلا"
-  },
-  "leeds united": {
-    "en": "Leeds United",
-    "ar": "ليدز يونايتد"
-  },
-  "tottenham hotspur": {
-    "en": "Tottenham Hotspur",
-    "ar": "توتمهام هوتسبير"
-  },
-  "afc bournemouth": {
-    "en": "AFC Bournemouth",
-    "ar": "بورنموث"
-  },
-  "ipswich town": {
-    "en": "Ipswich Town",
-    "ar": "إيبسويتش تاون"
-  },
-  "brentford": {
-    "en": "Brentford",
-    "ar": "برينتفورد"
-  },
-  "fulham": {
-    "en": "Fulham",
-    "ar": "فولهام"
-  },
-  "brighton hove albion": {
-    "en": "Brighton",
-    "ar": "برايتون"
-  },
-  "everton": {
-    "en": "Everton",
-    "ar": "إيفرتن"
-  },
-  "sunderland": {
-    "en": "Sunderland",
-    "ar": "سندرلاند"
-  },
-  "hull city": {
-    "en": "Hull City",
-    "ar": "هال سيتي"
-  },
-  "liverpool": {
-    "en": "Liverpool",
-    "ar": "ليفربول"
-  },
-  "newcastle united": {
-    "en": "Newcastle United",
-    "ar": "نيوكاسل يونايتد"
-  },
-  "manchester city": {
-    "en": "Manchester City",
-    "ar": "مانشستر سيتي"
-  },
-  "belgium pro league": {
-    "en": "Belgian Pro League",
-    "ar": "الدوري البلجيكي الممتاز"
-  },
-  "club brugge": {
-    "en": "Club Brugge",
-    "ar": "كلوب بروج"
-  },
-  "sporting charleroi": {
-    "en": "Sporting Charleroi",
-    "ar": "سبورتينغ شارلروا"
-  },
-  "england championship": {
-    "en": "English Championship",
-    "ar": "الدوري الإنجليزي - تشامبيونشيب"
-  },
-  "bolton wanderers": {
-    "en": "Bolton Wanderers",
-    "ar": "بولتون واندررز"
-  },
-  "burnley": {
-    "en": "Burnley",
-    "ar": "بيرنلي"
-  },
-  "sheffield united": {
-    "en": "Sheffield United",
-    "ar": "شيفيلد يونايتد"
-  },
-  "middlesbrough": {
-    "en": "Middlesbrough",
-    "ar": "ميدلسبره"
-  },
-  "blackburn rovers": {
-    "en": "Blackburn Rovers",
-    "ar": "بلاكبيرن روفرز"
-  },
-  "birmingham city": {
-    "en": "Birmingham City",
-    "ar": "برمنغهام سيتي"
-  },
-  "cardiff city": {
-    "en": "Cardiff City",
-    "ar": "كارديف سيتي"
-  },
-  "millwall": {
-    "en": "Millwall",
-    "ar": "ميلوال"
-  },
-  "charlton athletic": {
-    "en": "Charlton Athletic",
-    "ar": "تشارلتون أثليتيك"
-  },
-  "southampton": {
-    "en": "Southampton",
-    "ar": "ساوثامبتون"
-  },
-  "lincoln city": {
-    "en": "Lincoln City",
-    "ar": "لينكولن سيتي"
-  },
-  "west bromwich albion": {
-    "en": "West Bromwich Albion",
-    "ar": "وست بروميتش ألبيون"
-  },
-  "portsmouth": {
-    "en": "Portsmouth",
-    "ar": "بورتسموث"
-  },
-  "watford": {
-    "en": "Watford",
-    "ar": "واتفورد"
-  },
-  "preston north end": {
-    "en": "Preston North End",
-    "ar": "برستون نورث إند"
-  },
-  "derby county": {
-    "en": "Derby County",
-    "ar": "دربي كاونتي"
-  },
-  "queens park rangers": {
-    "en": "Queens Park Rangers",
-    "ar": "كوينز بارك رينجرز"
-  },
-  "bristol city": {
-    "en": "Bristol City",
-    "ar": "بريستول سيتي"
-  },
-  "stoke city": {
-    "en": "Stoke City",
-    "ar": "ستوك سيتي"
-  },
-  "wrexham": {
-    "en": "Wrexham",
-    "ar": "وكسهام"
-  },
-  "west ham united": {
-    "en": "West Ham United",
-    "ar": "ويست هام يونايتد"
-  },
-  "norwich city": {
-    "en": "Norwich City",
-    "ar": "نوروِتش سيتي"
-  },
-  "wolverhampton wanderers": {
-    "en": "Wolverhampton Wanderers",
-    "ar": "وولفرهامبتون"
-  },
-  "swansea city": {
-    "en": "Swansea City",
-    "ar": "سوانسي سيتي"
-  },
-  "scotland scottish premiership": {
-    "en": "Scottish Premiership",
-    "ar": "الدوري الاسكتلندي الممتاز"
-  },
-  "kilmarnock": {
-    "en": "Kilmarnock",
-    "ar": "كيلمارنوك"
-  },
-  "rangers": {
-    "en": "Rangers",
-    "ar": "رانجرز"
-  },
-  "world friendly": {
-    "en": "World Friendly",
-    "ar": "مباريات ودية"
-  },
-  "japan": {
-    "en": "Japan",
-    "ar": "اليابان"
-  },
-  "uzbekistan": {
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان"
-  },
-  "cr belouizdad": {
-    "en": "CR Belouizdad",
-    "ar": "شباب بلوزداد"
-  },
-  "olympique akbou": {
-    "en": "Olympique Akbou",
-    "ar": "أولمبيك أقبو"
-  },
-  "al faisaly": {
-    "en": "Al Faisaly",
-    "ar": "الفيصلي"
-  },
-  "al buqaa": {
-    "en": "Al Buqa'a",
-    "ar": "البقعة"
-  },
-  "uts rabat": {
-    "en": "UTS Rabat",
-    "ar": "اتحاد تواركة"
-  },
-  "cr khemis zemamra": {
-    "en": "CR Khemis Zemamra",
-    "ar": "نهضة الزمامرة"
-  },
-  "moghreb ttouan": {
-    "en": "Moghreb Tétouan",
-    "ar": "المغرب التطواني"
-  },
-  "far rabat": {
-    "en": "FAR Rabat",
-    "ar": "الجيش الملكي"
-  },
-  "codm mekns": {
-    "en": "CODM Meknès",
-    "ar": "النادي المكناسي"
-  },
-  "maghreb fs": {
-    "en": "Maghreb Fès",
-    "ar": "المغرب الفاسي"
-  },
-  "united arab emirates uae pro league": {
-    "en": "UAE Pro League",
-    "ar": "الدوري الإماراتي للمحترفين"
-  },
-  "al jazira": {
-    "en": "Al Jazira",
-    "ar": "الجزيرة"
-  },
-  "al dhafra": {
-    "en": "Al Dhafra",
-    "ar": "الظفرة"
-  },
-  "shabab al ahli": {
-    "en": "Shabab Al Ahli",
-    "ar": "شباب الأهلي"
-  },
-  "al wahda": {
-    "en": "Al Wahda",
-    "ar": "الوحدة"
-  },
-  "algeria ligue 1 algrie": {
-    "en": "Algerian Ligue 1",
-    "ar": "االدوري الجزائري"
-  },
-  "usm alger": {
-    "en": "USM Alger",
-    "ar": "اتحاد الجزائر"
-  },
-  "mc alger": {
-    "en": "MC Alger",
-    "ar": "مولودية الجزائر"
-  },
-  "iraq iraqi premier league": {
-    "en": "Iraq Stars League",
-    "ar": "دوري نجوم العراق"
-  },
-  "al shorta": {
-    "en": "Al-Shorta",
-    "ar": "الشرطة"
-  },
-  "al quwa al jawiya": {
-    "en": "Al-Quwa Al-Jawiya",
-    "ar": "القوة الجوية"
-  },
-  "ghaz al shamal": {
-    "en": "Ghaz Al-Shamal",
-    "ar": "غاز الشمال"
-  },
-  "naft": {
-    "en": "Naft",
-    "ar": "النفط"
-  },
-  "al zawraa": {
-    "en": "Al-Zawraa",
-    "ar": "الزوراء"
-  },
-  "alkarma": {
-    "en": "Al-Karma",
-    "ar": "الكرمة"
-  },
-  "al minaa basra": {
-    "en": "Al-Minaa",
-    "ar": "الميناء"
-  },
-  "al golan": {
-    "en": "Al-Golan",
-    "ar": "الجولان"
-  },
-  "jordan jordan league": {
-    "en": "Jordanian Pro League",
-    "ar": "الدوري الأردني"
-  },
-  "al ramtha": {
-    "en": "Al-Ramtha",
-    "ar": "الرمثا"
-  },
-  "al wihdat": {
-    "en": "Al-Wehdat",
-    "ar": "الوحدات"
-  },
-  "morocco botola pro": {
-    "en": "Moroccan Botola Pro",
-    "ar": "البطولة المغربية"
-  },
-  "kawkab marrakech": {
-    "en": "Kawkab Marrakech",
-    "ar": "الكوكب المراكشي"
-  },
-  "fus rabat": {
-    "en": "FUS Rabat",
-    "ar": "الفتح الرياضي"
-  },
-  "syria syrian premier league": {
-    "en": "Syrian Premier League",
-    "ar": "الدوري السوري الممتاز"
-  },
-  "al ittihad": {
-    "en": "Al-Ittihad Ahli Aleppo",
-    "ar": "أهلي حلب"
-  },
-  "damascus alahli": {
-    "en": "Al-Ahli Damascus",
-    "ar": "الأهلي الدمشقي"
   }
 }
