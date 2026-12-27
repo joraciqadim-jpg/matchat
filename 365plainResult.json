@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798395791732,
+  "timestamp": 1798395852150,
   "matches": [
     {
       "matchId": 4817278,
@@ -37,11 +37,11 @@
       "matchEn": "Manchester United v Nottingham Forest",
       "matchAr": "مانشستر يونايتد × نوتنغهام فورست",
       "rawIsoTime": "2026-12-27T16:30:00+00:00",
-      "time": "2 - 0 (90+5')",
-      "rawMinute": 95,
+      "time": "2 - 0 (done)",
+      "rawMinute": 90,
       "homeGoals": 2,
       "awayGoals": 0,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4741939,
@@ -345,9 +345,9 @@
       "matchEn": "Wydad Temara v Ittihad Tanger",
       "matchAr": "وداد تمارة × اتحاد طنجة",
       "rawIsoTime": "2026-12-27T18:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
-      "homeGoals": 0,
+      "time": "1 - 0 (22')",
+      "rawMinute": 22,
+      "homeGoals": 1,
       "awayGoals": 0,
       "isLive": true
     },
@@ -359,8 +359,8 @@
       "matchEn": "Wydad v Hassania Agadir",
       "matchAr": "الوداد × حسنية أكادير",
       "rawIsoTime": "2026-12-27T18:00:00+00:00",
-      "time": "0 - 0 (21')",
-      "rawMinute": 21,
+      "time": "0 - 0 (22')",
+      "rawMinute": 22,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -373,8 +373,8 @@
       "matchEn": "KV Mechelen v Zulte Waregem",
       "matchAr": "ميخيلين × زولته فاريغيم",
       "rawIsoTime": "2026-12-27T18:15:00+00:00",
-      "time": "0 - 0 (7')",
-      "rawMinute": 7,
+      "time": "0 - 0 (8')",
+      "rawMinute": 8,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
