@@ -43,7 +43,7 @@ const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
 /** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 4) */
 const FETCH_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("FETCH_CONCURRENCY") || "2"),
+  Number(Deno.env.get("FETCH_CONCURRENCY") || "1"),
 );
 /** تأخير خفيف بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 200) */
 const FETCH_DELAY_MS = Math.max(
@@ -53,7 +53,7 @@ const FETCH_DELAY_MS = Math.max(
 /** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 3) */
 const COMP_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("COMP_CONCURRENCY") || "2"),
+  Number(Deno.env.get("COMP_CONCURRENCY") || "1"),
 );
 /** تخطي إعادة جلب الصفحة إن وُجدت قنوات في الكاش (أسرع؛ الدول قد تبقى فارغة للكاش) */
 const SKIP_CACHED_MATCH_FETCH =
