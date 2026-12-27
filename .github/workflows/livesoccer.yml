@@ -2,7 +2,7 @@ name: livesoccer
 
 on:
   schedule:
-    - cron: "4 19 * * *"
+    - cron: "2 19 * * *"
   workflow_dispatch:
     inputs:
       date:
