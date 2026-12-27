@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798376471357,
+  "timestamp": 1798376531434,
   "matches": [
     {
       "matchId": 4817278,
@@ -107,8 +107,8 @@
       "matchEn": "Anderlecht v STVV",
       "matchAr": "أندرلخت × سينت ترويدن",
       "rawIsoTime": "2026-12-27T12:30:00+00:00",
-      "time": "1 - 1 (30')",
-      "rawMinute": 30,
+      "time": "1 - 1 (31')",
+      "rawMinute": 31,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -121,11 +121,11 @@
       "matchEn": "Club Africain v CS Hammam-Lif",
       "matchAr": "النادي الإفريقي × حمام الأنف",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4800270,
@@ -135,8 +135,8 @@
       "matchEn": "US Monastir v Olympique Béja",
       "matchAr": "الاتحاد المنستيري × الأولمبي الباجي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -163,11 +163,11 @@
       "matchEn": "Esperance Zarzis v Étoile du Sahel",
       "matchAr": "الترجي الجرجيسي × النجم الساحلي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "13:00",
+      "time": "0 - 0 (1')",
       "rawMinute": 1,
-      "homeGoals": -1,
-      "awayGoals": -1,
-      "isLive": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isLive": true
     },
     {
       "matchId": 4850757,
@@ -177,8 +177,8 @@
       "matchEn": "Al Gharafa v Al-Ahli",
       "matchAr": "الغرافة × الأهلي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "0 - 0 (1')",
-      "rawMinute": 1,
+      "time": "0 - 0 (2')",
+      "rawMinute": 2,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
