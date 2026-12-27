@@ -38,17 +38,17 @@ const ALLOW_ALL_TOURNAMENTS =
   (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "false").toLowerCase() === "true";
 const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
-const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
+const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "150");
 const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
 /** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 2 — أقل 429) */
 const FETCH_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("FETCH_CONCURRENCY") || "2"),
+  Number(Deno.env.get("FETCH_CONCURRENCY") || "1"),
 );
 /** تأخير بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 900) */
 const FETCH_DELAY_MS = Math.max(
   0,
-  Number(Deno.env.get("FETCH_DELAY_MS") || "2800"),
+  Number(Deno.env.get("FETCH_DELAY_MS") || "2000"),
 );
 /** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 2) */
 const COMP_CONCURRENCY = Math.max(
