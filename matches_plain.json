@@ -1,8 +1,30 @@
 {
   "matches": [
     {
-      "tournamentEn": "🏁 Premier League",
-      "tournamentAr": "🏁 الدوري الإنجليزي الممتاز",
+      "tournamentEn": "🛡️ AFC Champions League Elite",
+      "tournamentAr": "🛡️ دوري أبطال آسيا للنخبة",
+      "matchEn": "Al Nassr (Saudi Arabia) v Al Wasl (United Arab Emirates)",
+      "matchAr": "النصر (Saudi Arabia) × الوصل (United Arab Emirates)",
+      "time": "16:00",
+      "channels": [
+        "📺 Bein Sports HD 2 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports HD 2 [Eutelsat 8W 11013 H 27500]",
+        "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
+        "📺 Espn4 Brazil [Ses 40.5W 12036 H 22500]",
+        "📺 Espn4 Brazil [Skybrasil 43.1W 11130 H 30000]",
+        "📺 Espn4 Brazil [Skybrasil 43.1W 11470 V 30000]",
+        "📺 Espn4 Brazil [Starone 70W 12340 H 29892]",
+        "📺 Espn4 Brazil [Starone 70W 12680 V 29892]",
+        "📺 Diema Sport [Hellasat 39E 12137 V 30000]",
+        "📺 Diema Sport [Hotbird 13E 12673 V 30000]",
+        "📺 Diema Sport [Hellasat 39E 12156 H 30000]",
+        "📺 Sport 2 [Thor 0.8W 12111 V 30000]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي الممتاز",
       "matchEn": "Coventry City v Chelsea",
       "matchAr": "كوفنتري سيتي × تشيلسي",
       "time": "14:00",
@@ -73,8 +95,8 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Premier League",
-      "tournamentAr": "🏁 الدوري الإنجليزي الممتاز",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي الممتاز",
       "matchEn": "Manchester United v Nottingham Forest",
       "matchAr": "مانشستر يونايتد × نوتنغهام فورست",
       "time": "16:30",
@@ -148,8 +170,8 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Premier League",
-      "tournamentAr": "🏁 الدوري الإنجليزي الممتاز",
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي الممتاز",
       "matchEn": "Crystal Palace v Arsenal",
       "matchAr": "كريستال بالاس × أرسنال",
       "time": "19:00",
@@ -219,8 +241,49 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Primeira Liga",
-      "tournamentAr": "🏁 الدوري البرتغالي",
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Modena v Palermo",
+      "matchAr": "مودينا × باليرمو",
+      "time": "11:30",
+      "channels": [
+        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
+        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Cesena v Pisa",
+      "matchAr": "تشيزينا × بيزا",
+      "time": "16:15",
+      "channels": [
+        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
+        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]",
+        "📺 Telekanal Futbol [Abs 75E 11559 V 22000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Sampdoria v Hellas Verona",
+      "matchAr": "سامبدوريا × هيلاس فيرونا",
+      "time": "18:30",
+      "channels": [
+        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
+        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]",
+        "📺 Telekanal Futbol [Abs 75E 11559 V 22000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇵🇹 Portuguese Primeira Liga",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي",
       "matchEn": "Santa Clara v Estrela",
       "matchAr": "سانتا كلارا × إستريلا",
       "time": "15:30",
@@ -235,51 +298,56 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدوري الإيطالي الدرجة الثانية",
-      "matchEn": "Modena v Palermo",
-      "matchAr": "مودينا × باليرمو",
-      "time": "11:30",
+      "tournamentEn": "🇵🇹 Portuguese Liga 2",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة 2",
+      "matchEn": "Chaves v Torreense",
+      "matchAr": "تشافيس × تورينسي",
+      "time": "11:00",
       "channels": [
-        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
-        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]"
+        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
+        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدوري الإيطالي الدرجة الثانية",
-      "matchEn": "Cesena v Pisa",
-      "matchAr": "تشيزينا × بيزا",
-      "time": "16:15",
+      "tournamentEn": "🇵🇹 Portuguese Liga 2",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة 2",
+      "matchEn": "Al Ahli v Porto II",
+      "matchAr": "الأهلي × بورتو الثاني",
+      "time": "14:00",
       "channels": [
-        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
-        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]",
-        "📺 Telekanal Futbol [Abs 75E 11559 V 22000]"
+        "📺 Sport Tv2 [Hispasat 30W 12360 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدوري الإيطالي الدرجة الثانية",
-      "matchEn": "Sampdoria v Hellas Verona",
-      "matchAr": "سامبدوريا × فيرونا",
-      "time": "18:30",
+      "tournamentEn": "🇵🇹 Portuguese Liga 2",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة 2",
+      "matchEn": "Felgueiras 1932 v Académica",
+      "matchAr": "فيلغويراس 1932 × أكاديميك",
+      "time": "18:00",
       "channels": [
-        "📺 Arena Sport 2p [Astra 23.5E 12402 V 30000]",
-        "📺 Arena Sport 2p [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 Serbia [Astra 23.5E 12460 H 30000]",
-        "📺 Telekanal Futbol [Abs 75E 11559 V 22000]"
+        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
+        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
+        "📺 Sport Tv2 [Hispasat 30W 12360 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇵🇹 Portuguese Liga 2",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة 2",
+      "matchEn": "Farense v Portimonense",
+      "matchAr": "فارنس × بورتيمونينسي",
+      "time": "20:30",
+      "channels": [
+        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
+        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
       ]
     },
     {
       "tournamentEn": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Premiership",
       "tournamentAr": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 الدوري الاسكتلندي الممتاز",
-      "matchEn": "Heart of Midlothian v Hibernian",
-      "matchAr": "هارت أوف ميدلتون × هبرنيان",
+      "matchEn": "Hearts v Hibernian",
+      "matchAr": "هارتس × هبرنيان",
       "time": "12:00",
       "channels": [
         "📺 Bein Sports 3 [Eshail 25.5E 10810 H 27500]",
@@ -299,8 +367,33 @@
       ]
     },
     {
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 البطولة المغربية",
+      "matchEn": "Difaâ El Jadida v RSB Berkane",
+      "matchAr": "الدفاع الجديد × بيركان",
+      "time": "20:00",
+      "channels": [
+        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11475 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11180 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11623 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11514 V 27500]"
+      ]
+    },
+    {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
-      "tournamentAr": "🇪🇬 الدوري المصري الممتاز",
+      "tournamentAr": "🇪🇬 الدوري المصري",
+      "matchEn": "ENPPI v National Bank of Egypt",
+      "matchAr": "إنبي × البنك الأهلي المصري",
+      "time": "15:00",
+      "channels": [
+        "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
+        "📺 On Sport Max [Nilesat 7W 12015 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇪🇬 Egyptian Premier League",
+      "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Pyramids v Zamalek",
       "matchAr": "بيراميدز × الزمالك",
       "time": "18:00",
@@ -309,30 +402,6 @@
         "📺 On Sport 1 [Nilesat 7W 12015 V 27500]",
         "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
         "📺 On Sport Max [Nilesat 7W 12015 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇵🇹 Liga Portugal 2",
-      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة الثانية",
-      "matchEn": "Chaves v Torreense",
-      "matchAr": "تشافيس × تورينسي",
-      "time": "11:00",
-      "channels": [
-        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
-        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
-        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇵🇹 Liga Portugal 2",
-      "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة الثانية",
-      "matchEn": "Farense v Portimonense",
-      "matchAr": "فارنس × بورتيمونينسي",
-      "time": "20:30",
-      "channels": [
-        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
-        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
-        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
       ]
     }
   ]
