@@ -2400,14 +2400,7 @@
         "satellite": "Starone 70W",
         "frequency": "11130 V 27900"
       },
-      {
-        "satellite": "Quetzsat 77W",
-        "frequency": "12428 R 20000"
-      },
-      {
-        "satellite": "Quetzsat 77W",
-        "frequency": "12545 R 22500"
-      },
+     
       {
         "satellite": "Skymexico 78.8W",
         "frequency": "11840 H 30000"
@@ -2448,14 +2441,7 @@
         "satellite": "Arsat 81W",
         "frequency": "11679 V 30000"
       },
-      {
-        "satellite": "Eutelsat 117W",
-        "frequency": "11040 H 45000"
-      },
-      {
-        "satellite": "Eutelsat 117W",
-        "frequency": "11520 H 30000"
-      }
+      
     ]
   },
   "espn3 colombia": {
@@ -2479,15 +2465,8 @@
       {
         "satellite": "Arsat 81W",
         "frequency": "11679 V 30000"
-      },
-      {
-        "satellite": "Eutelsat 117W",
-        "frequency": "11040 H 45000"
-      },
-      {
-        "satellite": "Eutelsat 117W",
-        "frequency": "11520 H 30000"
       }
+      
     ]
   },
   "espn4 brazil": {
@@ -5957,14 +5936,6 @@
       {
         "satellite": "Echostar 61.5W",
         "frequency": "12355 L 21500"
-      },
-      {
-        "satellite": "Nimiq 72.7W",
-        "frequency": "12311 R 21500"
-      },
-      {
-        "satellite": "Echostar 110W",
-        "frequency": "12224 R 21500"
       }
     ]
   },
