@@ -40,17 +40,17 @@ const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
 const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
-/** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 4) */
+/** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 2 — أقل 429) */
 const FETCH_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("FETCH_CONCURRENCY") || "1"),
+  Number(Deno.env.get("FETCH_CONCURRENCY") || "2"),
 );
-/** تأخير خفيف بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 200) */
+/** تأخير بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 900) */
 const FETCH_DELAY_MS = Math.max(
   0,
-  Number(Deno.env.get("FETCH_DELAY_MS") || "1800"),
+  Number(Deno.env.get("FETCH_DELAY_MS") || "2800"),
 );
-/** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 3) */
+/** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 2) */
 const COMP_CONCURRENCY = Math.max(
   1,
   Number(Deno.env.get("COMP_CONCURRENCY") || "1"),
@@ -608,6 +608,104 @@ function countrySlugToEn(slug: string): string {
     .join(" ");
 }
 
+/** ترجمة أسماء الدول الشائعة للعربية (بدون AI / بدون ملف) */
+function countryEnToAr(countryEn: string): string {
+  if (!countryEn) return "";
+  const key = countryEn.toLowerCase().trim()
+    .replace(/-/g, " ")
+    .replace(/\s+/g, " ");
+
+  const map: Record<string, string> = {
+    "saudi arabia": "السعودية",
+    "united arab emirates": "الإمارات",
+    "uae": "الإمارات",
+    "egypt": "مصر",
+    "morocco": "المغرب",
+    "tunisia": "تونس",
+    "algeria": "الجزائر",
+    "iraq": "العراق",
+    "jordan": "الأردن",
+    "syria": "سوريا",
+    "qatar": "قطر",
+    "bahrain": "البحرين",
+    "kuwait": "الكويت",
+    "oman": "عمان",
+    "yemen": "اليمن",
+    "lebanon": "لبنان",
+    "palestine": "فلسطين",
+    "iran": "إيران",
+    "uzbekistan": "أوزبكستان",
+    "kazakhstan": "كازاخستان",
+    "kyrgyzstan": "قيرغيزستان",
+    "tajikistan": "طاجيكستان",
+    "turkmenistan": "تركمانستان",
+    "afghanistan": "أفغانستان",
+    "pakistan": "باكستان",
+    "india": "الهند",
+    "china": "الصين",
+    "japan": "اليابان",
+    "south korea": "كوريا الجنوبية",
+    "korea republic": "كوريا الجنوبية",
+    "north korea": "كوريا الشمالية",
+    "australia": "أستراليا",
+    "indonesia": "إندونيسيا",
+    "malaysia": "ماليزيا",
+    "thailand": "تايلاند",
+    "vietnam": "فيتنام",
+    "england": "إنجلترا",
+    "scotland": "اسكتلندا",
+    "wales": "ويلز",
+    "northern ireland": "أيرلندا الشمالية",
+    "ireland": "أيرلندا",
+    "spain": "إسبانيا",
+    "italy": "إيطاليا",
+    "germany": "ألمانيا",
+    "france": "فرنسا",
+    "portugal": "البرتغال",
+    "netherlands": "هولندا",
+    "belgium": "بلجيكا",
+    "turkey": "تركيا",
+    "greece": "اليونان",
+    "russia": "روسيا",
+    "ukraine": "أوكرانيا",
+    "poland": "بولندا",
+    "sweden": "السويد",
+    "norway": "النرويج",
+    "denmark": "الدنمارك",
+    "switzerland": "سويسرا",
+    "austria": "النمسا",
+    "croatia": "كرواتيا",
+    "serbia": "صربيا",
+    "romania": "رومانيا",
+    "bulgaria": "بلغاريا",
+    "czech republic": "التشيك",
+    "slovakia": "سلوفاكيا",
+    "hungary": "المجر",
+    "brazil": "البرازيل",
+    "argentina": "الأرجنتين",
+    "uruguay": "الأوروغواي",
+    "chile": "تشيلي",
+    "colombia": "كولومبيا",
+    "mexico": "المكسيك",
+    "united states": "الولايات المتحدة",
+    "usa": "الولايات المتحدة",
+    "canada": "كندا",
+    "south africa": "جنوب أفريقيا",
+    "nigeria": "نيجيريا",
+    "ghana": "غانا",
+    "senegal": "السنغال",
+    "cameroon": "الكاميرون",
+    "ivory coast": "ساحل العاج",
+    "cote divoire": "ساحل العاج",
+    "sudan": "السودان",
+  };
+
+  if (map[key]) return map[key];
+
+  // إن لم تُعرف: أبقِ الإنجليزي (أفضل من ترجمة حرفية خاطئة)
+  return countryEn;
+}
+
 /**
  * تطبيع اسم فريق للمقارنة (إزالة FC/SC وعلامات الترقيم)
  */
@@ -859,23 +957,62 @@ function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
   return "";
 }
 
-async function fetchHtml(url: string, retries = 3): Promise<string> {
+/** حالة تهدئة عامة عند تكرار 429 */
+let rateLimitStrikes = 0;
+let globalCooldownUntil = 0;
+
+async function waitGlobalCooldown() {
+  const now = Date.now();
+  if (globalCooldownUntil > now) {
+    const wait = globalCooldownUntil - now;
+    console.warn(`🛡️ تبريد عام: انتظار ${wait}ms بسبب 429 متكرر`);
+    await sleep(wait);
+  }
+}
+
+async function fetchHtml(url: string, retries = 4): Promise<string> {
   const cleanUrl = stripHash(url);
   for (let i = 0; i < retries; i++) {
+    await waitGlobalCooldown();
+
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 20000);
+    const timeoutId = setTimeout(() => controller.abort(), 25000);
     try {
       const res = await fetch(cleanUrl, {
         headers: HEADERS,
         signal: controller.signal,
       });
-      if (res.ok) return await res.text();
+      if (res.ok) {
+        // نجاح → تخفيف تدريجي للضربات
+        if (rateLimitStrikes > 0) rateLimitStrikes = Math.max(0, rateLimitStrikes - 1);
+        return await res.text();
+      }
+
       if (res.status === 429 || res.status === 403 || res.status >= 500) {
-        // backoff أقصر مع jitter — يزيد فقط عند الحظر
-        const backoff = (res.status === 429 ? 2500 : 1200) * (i + 1) +
-          Math.floor(Math.random() * 600);
+        rateLimitStrikes++;
+        // احترم Retry-After إن وُجد
+        const retryAfterHdr = res.headers.get("retry-after");
+        let retryAfterMs = 0;
+        if (retryAfterHdr) {
+          const sec = Number(retryAfterHdr);
+          if (Number.isFinite(sec) && sec > 0) {
+            retryAfterMs = Math.min(sec * 1000, 60000);
+          }
+        }
+
+        // backoff أسي قوي عند 429
+        const base = res.status === 429 ? 5000 : 2000;
+        const exp = base * Math.pow(2, i) + Math.floor(Math.random() * 1500);
+        const backoff = Math.max(retryAfterMs, exp);
+
+        // تبريد عام يزداد مع تكرار 429
+        if (res.status === 429) {
+          const extra = Math.min(15000 * rateLimitStrikes, 45000);
+          globalCooldownUntil = Date.now() + Math.max(backoff, extra);
+        }
+
         console.warn(
-          `⏳ HTTP ${res.status} — انتظار ${backoff}ms ثم إعادة المحاولة (${i + 1}/${retries})`,
+          `⏳ HTTP ${res.status} — انتظار ${backoff}ms (محاولة ${i + 1}/${retries}, strikes=${rateLimitStrikes})`,
         );
         await sleep(backoff);
         continue;
@@ -883,12 +1020,12 @@ async function fetchHtml(url: string, retries = 3): Promise<string> {
       throw new Error(`HTTP ${res.status} for ${cleanUrl}`);
     } catch (err: any) {
       if (err?.name === "AbortError") {
-        console.warn(`⏳ timeout 20s لـ ${cleanUrl} — إعادة (${i + 1}/${retries})`);
-        await sleep(800 * (i + 1));
+        console.warn(`⏳ timeout 25s لـ ${cleanUrl} — إعادة (${i + 1}/${retries})`);
+        await sleep(1200 * (i + 1));
         continue;
       }
       if (i === retries - 1) throw err;
-      await sleep(800 * (i + 1));
+      await sleep(1000 * (i + 1));
     } finally {
       clearTimeout(timeoutId);
     }
@@ -2818,15 +2955,31 @@ async function main() {
         const team1CountryEn = (m.country1En || "").trim();
         const team2CountryEn = (m.country2En || "").trim();
 
-        // ترجمة اسم الدولة للعربية إن وُجدت في القاموس
+        // ترجمة الدولة: قاموس ثابت أولاً، ثم قواميس الترجمة، ثم الإنجليزي
         let team1CountryAr =
+          countryEnToAr(team1CountryEn) ||
           findInDict(team1CountryEn, cleanDict, "ar") ||
           findInDict(team1CountryEn, cleanMissingDict, "ar") ||
           team1CountryEn;
         let team2CountryAr =
+          countryEnToAr(team2CountryEn) ||
           findInDict(team2CountryEn, cleanDict, "ar") ||
           findInDict(team2CountryEn, cleanMissingDict, "ar") ||
           team2CountryEn;
+
+        // إذا countryEnToAr أعاد نفس الإنجليزي ولم توجد ترجمة عربية حقيقية
+        if (team1CountryAr === team1CountryEn) {
+          const fromDict =
+            findInDict(team1CountryEn, cleanDict, "ar") ||
+            findInDict(team1CountryEn, cleanMissingDict, "ar");
+          if (fromDict) team1CountryAr = fromDict;
+        }
+        if (team2CountryAr === team2CountryEn) {
+          const fromDict =
+            findInDict(team2CountryEn, cleanDict, "ar") ||
+            findInDict(team2CountryEn, cleanMissingDict, "ar");
+          if (fromDict) team2CountryAr = fromDict;
+        }
 
         team1CountryAr = team1CountryAr
           .replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات")
