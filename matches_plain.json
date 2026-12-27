@@ -220,10 +220,81 @@
       ]
     },
     {
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Modena 2018 v Bari",
+      "matchAr": "مودينا × باليرمو",
+      "time": "11:30",
+      "channels": [
+        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
+        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
+        "📺 Arena Sport 2P [Astra 23.5E 12402 V 30000]",
+        "📺 Arena Sport 2P [Eutelsat 16E 11429 V 28330]",
+        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
+        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
+        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Cesena v Pisa",
+      "matchAr": "تشيزينا × بيزا",
+      "time": "16:15",
+      "channels": [
+        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
+        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
+        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
+        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
+        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇮🇹 Italian Serie B",
+      "tournamentAr": "🇮🇹 الدوري الإيطالي الدرجة 2",
+      "matchEn": "Sampdoria v Hellas Verona",
+      "matchAr": "سامبدوريا × هيلاس فيرونا",
+      "time": "18:30",
+      "channels": [
+        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
+        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
+        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
+        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
+        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
+        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇵🇹 Portuguese Primeira Liga",
+      "tournamentAr": "🇵🇹 الدوري البرتغالي",
+      "matchEn": "Santa Clara v Estrela da Amadora",
+      "matchAr": "سانتا كلارا × إستريلا دا أمادورا",
+      "time": "15:30",
+      "channels": [
+        "📺 beIN Sports MAX 4 [Eshail 25.5E 10850 H 27500]",
+        "📺 beIN Sports MAX 4 [Astra 19.2E 12324 V 29700]",
+        "📺 Magenta Sport 2HD GR [Hotbird 13E 11938 H 30000]",
+        "📺 Magenta Sport 2HD GR [Eutelsat 9E 12399 H 27500]",
+        "📺 MEGOGO Sport Ukr [Astra 23.5E 12285 V 30000]",
+        "📺 MEGOGO Sport Ukr [Astra 4.8E 12073 H 30000]",
+        "📺 Sport TV1 Por [Hispasat 30W 12360 H 27500]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Sportdigital1+ Ger [Astra 19.2E 11186 V 22000]"
+      ]
+    },
+    {
       "tournamentEn": "🏆 Qatar Stars Cup",
       "tournamentAr": "🏆 كأس نجوم قطر",
-      "matchEn": "Al Gharafa v Al Ahli (Qatar)",
-      "matchAr": "الغرافة × الأهلي القطري",
+      "matchEn": "Al Gharafa v Al Ahli",
+      "matchAr": "الغرافة × الأهلي",
       "time": "13:00",
       "channels": [
         "📺 الكأس 1 [Badr 26E 12245 V 27500]",
@@ -233,8 +304,8 @@
     {
       "tournamentEn": "🏆 Qatar Stars Cup",
       "tournamentAr": "🏆 كأس نجوم قطر",
-      "matchEn": "Al Sailiya v Muaither SC",
-      "matchAr": "السيلية × معيذر الرياضي",
+      "matchEn": "Al Sailiya v Muaither",
+      "matchAr": "السيلية × معيذر",
       "time": "15:30",
       "channels": [
         "📺 الكأس 2 [Badr 26E 12245 V 27500]",
@@ -253,28 +324,10 @@
       ]
     },
     {
-      "tournamentEn": "🏁 Primeira Liga",
-      "tournamentAr": "🏁 الدوري البرتغالي",
-      "matchEn": "Santa Clara v Estrela da Amadora",
-      "matchAr": "سانتا كلارا × إستريلا دا أمادورا",
-      "time": "15:30",
-      "channels": [
-        "📺 beIN Sports MAX 4 [Eshail 25.5E 10850 H 27500]",
-        "📺 beIN Sports MAX 4 [Astra 19.2E 12324 V 29700]",
-        "📺 Magenta Sport 2HD GR [Hotbird 13E 11938 H 30000]",
-        "📺 Magenta Sport 2HD GR [Eutelsat 9E 12399 H 27500]",
-        "📺 MEGOGO Sport Ukr [Astra 23.5E 12285 V 30000]",
-        "📺 MEGOGO Sport Ukr [Astra 4.8E 12073 H 30000]",
-        "📺 Sport TV1 Por [Hispasat 30W 12360 H 27500]",
-        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
-        "📺 Sportdigital1+ Ger [Astra 19.2E 11186 V 22000]"
-      ]
-    },
-    {
       "tournamentEn": "🇲🇦 Moroccan Botola Pro",
       "tournamentAr": "🇲🇦 البطولة المغربية الاحترافية",
       "matchEn": "Amal Tiznit v Raja Club Athletic",
-      "matchAr": "الاتحاد الرياضي أمل تزنيت × الرجاء الرياضي",
+      "matchAr": "أمل تزنيت × الرجاء الرياضي",
       "time": "16:00",
       "channels": [
         "📺 الرياضية المغربية HD [Eshail 25.5E 11180 V 27500]",
@@ -330,8 +383,8 @@
     {
       "tournamentEn": "🇹🇳 Tunisian Ligue Professionnelle 1",
       "tournamentAr": "🇹🇳 الدوري التونسي للمحترفين",
-      "matchEn": "Al Afriqi v Lhamam Al-Anf",
-      "matchAr": "الإفريقي × لحمام الأنف",
+      "matchEn": "Al Afriqi v Hamam Al-Anf",
+      "matchAr": "الإفريقي × حمام الأنف",
       "time": "13:00",
       "channels": [
         "📺 الوطنية التونسية 1 [Nilesat 7.0W 10873 V 27500]"
@@ -340,7 +393,7 @@
     {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
-      "matchEn": "Al-Sharqiya ENPI v Al-Ahli Bank Club",
+      "matchEn": "Al-Sharqiya ENPI v Al-Ahli Bank",
       "matchAr": "الشرقية إنبي × البنك الأهلي",
       "time": "15:00",
       "channels": [
@@ -352,7 +405,7 @@
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Pyramids v Zamalek",
-      "matchAr": "الهرم × الزمالك",
+      "matchAr": "بيراميدز × الزمالك",
       "time": "18:00",
       "channels": [
         "📺 On Sport 1 [Nilesat 7W 11977 V 27500]",
@@ -397,59 +450,6 @@
         "📺 Sport Klub 1 HR [Eutelsat 16E 11471 H 30000]",
         "📺 Sport TV3 Por [Hispasat 30W 12360 H 27500]",
         "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدرجة 2",
-      "matchEn": "Modena 2018 v Bari",
-      "matchAr": "مودينا × باليرمو",
-      "time": "11:30",
-      "channels": [
-        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
-        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
-        "📺 Arena Sport 2P [Astra 23.5E 12402 V 30000]",
-        "📺 Arena Sport 2P [Eutelsat 16E 11429 V 28330]",
-        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
-        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
-        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدرجة 2",
-      "matchEn": "Cesena v Pisa",
-      "matchAr": "تشيزينا × بيزا",
-      "time": "16:15",
-      "channels": [
-        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
-        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
-        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
-        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
-        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Serie B",
-      "tournamentAr": "🏁 الدرجة 2",
-      "matchEn": "Sambenedettese v Hellas Verona",
-      "matchAr": "سامبدوريا × هيلاس فيرونا",
-      "time": "18:30",
-      "channels": [
-        "📺 Arena Cloud BH [Eutelsat 16.0E 11678 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 172E 12611 H 30000]",
-        "📺 Arena Sport 2 RS [Astra 23.5E 12460 H 30000]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11429 V 28330]",
-        "📺 Arena Sport 2 RS [Eutelsat 16E 11595 V 30000]",
-        "📺 Fox Soccer Plus USA [Echostar 61.5W 12326 L 21500]",
-        "📺 Fox Soccer Plus USA [Galaxy 91W 4020 V 31250]",
-        "📺 Fox Soccer Plus USA [Echostar 110W 12326 L 21500]"
       ]
     }
   ]
