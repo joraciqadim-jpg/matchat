@@ -48,7 +48,7 @@ const FETCH_CONCURRENCY = Math.max(
 /** تأخير خفيف بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 200) */
 const FETCH_DELAY_MS = Math.max(
   0,
-  Number(Deno.env.get("FETCH_DELAY_MS") || "600"),
+  Number(Deno.env.get("FETCH_DELAY_MS") || "1100"),
 );
 /** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 3) */
 const COMP_CONCURRENCY = Math.max(
