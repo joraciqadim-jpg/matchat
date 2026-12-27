@@ -1,8 +1,4 @@
-/**
- * سكريبت مدمج: LiveSoccerTV → معالجة Matchat الكاملة
- * - مصدر البيانات: livesoccertv.com (بدل WinWin)
- * - باقي المعالجة: ترجمة Groq، ترددات، أولوية، تشفير، Cloudflare، GitHub، Workers
- */
+
 
 // ===================== إعدادات LiveSoccerTV =====================
 interface ScheduleMatch {
@@ -18,6 +14,8 @@ interface ScheduleMatch {
 
 interface MatchResult extends ScheduleMatch {
   channels: string[];
+  homeCountryEn?: string;
+  awayCountryEn?: string;
 }
 
 interface TournamentLink {
@@ -574,6 +572,60 @@ function normalizeChannelKey(name: string): string {
     .trim();
 }
 
+/** تحويل slug الموقع إلى اسم دولة إنجليزي (Title Case) */
+function countrySlugToEn(slug: string): string {
+  if (!slug) return "";
+  return slug
+    .toLowerCase()
+    .trim()
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+/**
+ * يستخرج دولتي الفريقين من روابط /teams/{country}/{team}/
+ * يعتمد على أول رابطين رئيسيين يظهران في رأس المباراة.
+ */
+function extractTeamCountriesFromMatchHtml(html: string): {
+  homeCountryEn: string;
+  awayCountryEn: string;
+} {
+  const results: string[] = [];
+  const seen = new Set<string>();
+
+  const re =
+    /<a[^>]*href=["']([^"']*\/teams\/([^\/"']+)\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    const countrySlug = (m[2] || "").toLowerCase().trim();
+    const teamText = toLowerClean(m[3].replace(/<[^>]+>/g, ""));
+
+    if (!countrySlug || countrySlug.length < 2) continue;
+    if (teamText.length > 60) continue;
+
+    const key = `${countrySlug}|${teamText}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    results.push(countrySlug);
+    if (results.length >= 6) break;
+  }
+
+  const unique: string[] = [];
+  for (const slug of results) {
+    if (!unique.includes(slug)) unique.push(slug);
+    if (unique.length >= 2) break;
+  }
+
+  return {
+    homeCountryEn: countrySlugToEn(unique[0] || ""),
+    awayCountryEn: countrySlugToEn(unique[1] || ""),
+  };
+}
+
 // ===================== دوال LiveSoccerTV =====================
 function toAbsoluteUrl(href: string): string {
   const clean = (href || "").trim();
@@ -952,15 +1004,29 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
   return result;
 }
 
-async function fetchMatchChannels(url: string): Promise<string[]> {
+async function fetchMatchChannels(url: string): Promise<{
+  channels: string[];
+  homeCountryEn: string;
+  awayCountryEn: string;
+}> {
   const cleanUrl = stripHash(url);
   const html = await fetchHtml(cleanUrl);
+
+  const { homeCountryEn, awayCountryEn } =
+    extractTeamCountriesFromMatchHtml(html);
+
   const fallbackChannels = extractChannelsFallbackHtml(html);
   const cleanedFallback = cleanChannelsAfterAllChannels(fallbackChannels);
-  if (cleanedFallback.length > 0) return cleanedFallback;
+  if (cleanedFallback.length > 0) {
+    return { channels: cleanedFallback, homeCountryEn, awayCountryEn };
+  }
 
   const jsonLdChannels = extractChannelsFromJsonLd(html);
-  return cleanChannelsAfterAllChannels(jsonLdChannels);
+  return {
+    channels: cleanChannelsAfterAllChannels(jsonLdChannels),
+    homeCountryEn,
+    awayCountryEn,
+  };
 }
 
 // ===================== دوال الترددات والترجمة =====================
@@ -1057,11 +1123,6 @@ function lookupChannelFrequency(
   let matchedEntry: any = null;
   const entries = Object.entries(freqDict || {});
 
-  // 1) تطابق تام بعد التطبيع (حتى لو كان الاسم عاماً مثل canal+ إذا كان موجوداً فعلاً كمدخل مستقل)
-  for (const [, entry] of entries) {
-    const [key] = [entry ? "" : ""];
-    void key;
-  }
   for (const [key, entry] of entries) {
     if (normalizeChannelKey(key) === searchKey) {
       matchedEntry = entry;
@@ -1069,7 +1130,6 @@ function lookupChannelFrequency(
     }
   }
 
-  // 2) تطابق بعد إزالة لواحق الجودة فقط (مثال: "canal+ sport 1 hd" <-> "canal+ sport 1")
   if (!matchedEntry) {
     const searchBase = stripQualitySuffix(searchKey);
     if (searchBase && !GENERIC_CHANNEL_KEYS.has(searchBase)) {
@@ -1084,7 +1144,6 @@ function lookupChannelFrequency(
     }
   }
 
-  // 3) تطابق جزئي مضبوط (يمنع التقاط الشبكات العامة ويختار الأقرب طولاً)
   if (
     !matchedEntry &&
     searchKey.length >= 4 &&
@@ -1160,9 +1219,6 @@ function lookupChannelFrequency(
     displayName: cleanedDisplay,
   };
 }
-
-
-
 
 function processChannelsWithFrequencies(
   rawChannels: string[],
@@ -1585,26 +1641,51 @@ async function getMissingDict(
   return {};
 }
 
-async function getCountriesDict(
-  owner: string,
-  repo: string,
-): Promise<Record<string, any>> {
+async function uploadPlainDataToGitHub(
+  filePath: string,
+  data: any,
+  token: string,
+  repo: any,
+) {
+  const jsonString = JSON.stringify(data, null, 2);
+  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
+  const url =
+    `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
+  let sha = "";
   try {
-    const rawUrl =
-      `https://raw.githubusercontent.com/${owner}/${repo}/main/livecountries.json`;
-    const res = await fetch(rawUrl);
-    if (res.ok) {
-      const data = await res.json();
-      console.log("🌍 تم جلب قاموس الدول (livecountries.json) بنجاح.");
-      return data || {};
+    const getRes = await fetch(url, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "User-Agent": "Mozilla/5.0",
+      },
+    });
+    if (getRes.ok) {
+      const oldData = await getRes.json();
+      sha = oldData.sha;
     }
-  } catch (e) {
-    console.log("ℹ️ لم يتم العثور على ملف livecountries.json أو أنه فارغ.");
+  } catch (e) {}
+  const response = await fetch(url, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0",
+    },
+    body: JSON.stringify({
+      message: "📄 تحديث تلقائي لملف المباريات غير المشفر (LiveSoccerTV)",
+      content: base64Content,
+      sha: sha || undefined,
+    }),
+  });
+  if (response.ok) {
+    console.log(`📄 [GitHub] تم رفع الملف غير المشفر (${filePath}) بنجاح!`);
+  } else {
+    const errText = await response.text();
+    console.error(`💥 [GitHub] فشل رفع الملف: ${errText}`);
   }
-  return {};
 }
 
-async function uploadCountriesDictToGitHub(
+async function uploadMissingDictToGitHub(
   filePath: string,
   data: Record<string, any>,
   token: string,
@@ -1635,16 +1716,20 @@ async function uploadCountriesDictToGitHub(
       "User-Agent": "Mozilla/5.0",
     },
     body: JSON.stringify({
-      message: "🌍 تحديث وتوسيع قاموس الدول (livecountries.json)",
+      message: `📋 تحديث تلقائي لملف المفقودات (${filePath})`,
       content: base64Content,
       sha: sha || undefined,
     }),
   });
   if (response.ok) {
-    console.log(`🌍 [GitHub] تم تحديث ملف الدول (${filePath}) بنجاح!`);
+    console.log(
+      `📋 [GitHub] تم تحديث ملف المفقودات (${filePath}) بنجاح!`,
+    );
   } else {
     const errText = await response.text();
-    console.error(`💥 [GitHub] فشل تحديث ملف الدول: ${errText}`);
+    console.error(
+      `💥 [GitHub] فشل تحديث ملف المفقودات (${filePath}): ${errText}`,
+    );
   }
 }
 
@@ -1972,213 +2057,6 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
   return finalMap;
 }
 
-async function fetchTeamCountriesWithAI(
-  clubMatches: {
-    teamId?: string;
-    teamEn: string;
-    teamAr: string;
-    tournament: string;
-    countryHint?: string;
-  }[],
-): Promise<Record<string, { countryEn: string; countryAr: string }>> {
-  if (!clubMatches || clubMatches.length === 0) return {};
-  if (!Deno.env.get("GROQ_API_KEY")) return {};
-
-  const uniqueTeamsMap = new Map<
-    string,
-    {
-      teamId: string;
-      teamEn: string;
-      teamAr: string;
-      tournament: string;
-      countryHint?: string;
-    }
-  >();
-  for (const item of clubMatches) {
-    const idKey = (item.teamId || "").trim() || cleanKeyForDict(item.teamEn);
-    if (!idKey) continue;
-    if (!uniqueTeamsMap.has(idKey)) {
-      uniqueTeamsMap.set(idKey, { ...item, teamId: idKey });
-    }
-  }
-  const uniqueTeams = Array.from(uniqueTeamsMap.values());
-  if (uniqueTeams.length === 0) return {};
-
-  const systemPrompt =
-    "You are a specialized sports database assistant. Extract correct team countries into valid JSON format keyed by each team's exact id. Never return continent or region names.";
-
-  const cleanedResult: Record<
-    string,
-    { countryEn: string; countryAr: string }
-  > = {};
-  const invalidCountries = [
-    "africa",
-    "asia",
-    "europe",
-    "south america",
-    "north america",
-    "oceania",
-    "middle east",
-    "caf",
-    "afc",
-    "uefa",
-    "conmebol",
-    "concacaf",
-    "ofc",
-  ];
-
-  const batchSize = 6;
-  for (let i = 0; i < uniqueTeams.length; i += batchSize) {
-    if (i > 0) await sleep(1500);
-    const chunk = uniqueTeams.slice(i, i + batchSize);
-    const prompt = `You are a professional football database expert.
-Given the following list of teams with their id, English name, Arabic name, tournament context, and country hint, identify the correct home country for each team in both English and standard Arabic.
-
-CRITICAL RULES (MUST FOLLOW STRICTLY):
-1. COUNTRY ONLY — NEVER CONTINENTS OR REGIONS: You MUST return a specific sovereign country name only.
-   FORBIDDEN answers: "Africa", "Asia", "Europe", "South America", "North America", "Oceania", "Middle East", "CAF", "AFC", or any continent/region.
-   If you cannot determine a specific country with high confidence, return empty strings "" for both countryEn and countryAr.
-2. DISAMBIGUATION: Use BOTH the English name AND Arabic name + tournament context.
-3. Ignore countryHint if it is a continent or region name.
-4. UAE RULE: For UAE / United Arab Emirates, ALWAYS use "الإمارات" as countryAr.
-5. OUTPUT FORMAT: Return ONLY a valid JSON object. Each key MUST be the exact "teamId" string value, mapped to { "countryEn": "...", "countryAr": "..." }.
-
-Teams Input:
-${JSON.stringify(chunk, null, 2)}
-`;
-
-    try {
-      const parsed = await callGroqJson(systemPrompt, prompt, 0.2);
-      for (const item of chunk) {
-        const idKey = item.teamId;
-        const entry = parsed[idKey];
-        if (entry && typeof entry === "object") {
-          let countryEn = cleanUnicodeTags(
-            entry.countryEn || entry.countryen || "",
-          ).trim();
-          let countryAr = cleanUnicodeTags(
-            entry.countryAr || entry.countryar || "",
-          ).trim();
-
-          if (
-            invalidCountries.includes(countryEn.toLowerCase()) || !countryEn
-          ) {
-            countryEn = "";
-            countryAr = "";
-          }
-
-          countryAr = countryAr
-            .replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات")
-            .trim();
-
-          if (countryEn) {
-            cleanedResult[idKey] = { countryEn, countryAr };
-          }
-        }
-      }
-    } catch (err: any) {
-      console.warn(
-        "⚠️ تعذر استخراج دول الأندية عبر Groq:",
-        err?.message || err,
-      );
-    }
-  }
-
-  return cleanedResult;
-}
-
-async function uploadPlainDataToGitHub(
-  filePath: string,
-  data: any,
-  token: string,
-  repo: any,
-) {
-  const jsonString = JSON.stringify(data, null, 2);
-  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-  const url =
-    `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
-  let sha = "";
-  try {
-    const getRes = await fetch(url, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        "User-Agent": "Mozilla/5.0",
-      },
-    });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
-  } catch (e) {}
-  const response = await fetch(url, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-      "User-Agent": "Mozilla/5.0",
-    },
-    body: JSON.stringify({
-      message: "📄 تحديث تلقائي لملف المباريات غير المشفر (LiveSoccerTV)",
-      content: base64Content,
-      sha: sha || undefined,
-    }),
-  });
-  if (response.ok) {
-    console.log(`📄 [GitHub] تم رفع الملف غير المشفر (${filePath}) بنجاح!`);
-  } else {
-    const errText = await response.text();
-    console.error(`💥 [GitHub] فشل رفع الملف: ${errText}`);
-  }
-}
-
-async function uploadMissingDictToGitHub(
-  filePath: string,
-  data: Record<string, any>,
-  token: string,
-  repo: any,
-) {
-  const jsonString = JSON.stringify(data, null, 2);
-  const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-  const url =
-    `https://api.github.com/repos/${repo.OWNER}/${repo.NAME}/contents/${filePath}`;
-  let sha = "";
-  try {
-    const getRes = await fetch(url, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        "User-Agent": "Mozilla/5.0",
-      },
-    });
-    if (getRes.ok) {
-      const oldData = await getRes.json();
-      sha = oldData.sha;
-    }
-  } catch (e) {}
-  const response = await fetch(url, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-      "User-Agent": "Mozilla/5.0",
-    },
-    body: JSON.stringify({
-      message: `📋 تحديث تلقائي لملف المفقودات (${filePath})`,
-      content: base64Content,
-      sha: sha || undefined,
-    }),
-  });
-  if (response.ok) {
-    console.log(
-      `📋 [GitHub] تم تحديث ملف المفقودات (${filePath}) بنجاح!`,
-    );
-  } else {
-    const errText = await response.text();
-    console.error(
-      `💥 [GitHub] فشل تحديث ملف المفقودات (${filePath}): ${errText}`,
-    );
-  }
-}
-
 // ===================== البرنامج الرئيسي =====================
 async function main() {
   console.log(
@@ -2220,7 +2098,6 @@ async function main() {
   const ENCRYPTED_FILE_PATH = "matches2.json";
   const PLAIN_FILE_PATH = "matches_plain.json";
   const MISSING_FILE_PATH = "livemissing_translations.json";
-  const COUNTRIES_FILE_PATH = "livecountries.json";
 
   // ===== 1. جلب البيانات من LiveSoccerTV =====
   const targetDate = getTargetDateYmd();
@@ -2275,7 +2152,7 @@ async function main() {
     matches = matches.slice(0, MAX_MATCHES);
   }
 
-  // جلب القنوات
+  // جلب القنوات + الدول من صفحة المباراة
   const concurrency = 2;
   const delayMs = 1500;
   const results: MatchResult[] = [];
@@ -2287,20 +2164,43 @@ async function main() {
         const cleanUrl = stripHash(m.url);
         try {
           await sleep(delayMs);
-          const channels = await fetchMatchChannels(cleanUrl);
+          const { channels, homeCountryEn, awayCountryEn } =
+            await fetchMatchChannels(cleanUrl);
+
           if (channels.length > 0) {
-            console.log(`📺 ${m.match}: ${channels.length}`);
-            return { ...m, url: cleanUrl, channels };
+            console.log(
+              `📺 ${m.match}: ${channels.length} | 🌍 ${homeCountryEn} vs ${awayCountryEn}`,
+            );
+            return {
+              ...m,
+              url: cleanUrl,
+              channels,
+              homeCountryEn,
+              awayCountryEn,
+            };
           }
+
           const cached = prevChannelsMap.get(cleanUrl) || [];
           console.log(`💾 ${m.match}: 0 live -> fallback ${cached.length}`);
-          return { ...m, url: cleanUrl, channels: cached };
+          return {
+            ...m,
+            url: cleanUrl,
+            channels: cached,
+            homeCountryEn: "",
+            awayCountryEn: "",
+          };
         } catch (err: any) {
           const cached = prevChannelsMap.get(cleanUrl) || [];
           console.warn(
             `⚠️ ${m.match}: ${err?.message || err} -> fallback ${cached.length}`,
           );
-          return { ...m, url: cleanUrl, channels: cached };
+          return {
+            ...m,
+            url: cleanUrl,
+            channels: cached,
+            homeCountryEn: "",
+            awayCountryEn: "",
+          };
         }
       }),
     );
@@ -2376,8 +2276,8 @@ async function main() {
       awayArRaw: awayEn,
       time: m.time || "",
       channels: cleanChannels,
-      country1En: "",
-      country2En: "",
+      country1En: m.homeCountryEn || "",
+      country2En: m.awayCountryEn || "",
     });
   }
 
@@ -2463,143 +2363,7 @@ async function main() {
     }
   }
 
-  // ===== 4. دول الأندية القارية =====
-  const clubContinentalMatchesToFetch: {
-    teamId?: string;
-    teamEn: string;
-    teamAr: string;
-    tournament: string;
-    countryHint?: string;
-  }[] = [];
-
-  for (const m of matchesData) {
-    const tournamentEn = processTournamentName(m.tournament);
-    const isNational = isNationalTournament(tournamentEn);
-    const tournamentLowerCheck = tournamentEn.toLowerCase();
-    const isClubContinental = !isNational &&
-      (tournamentLowerCheck.includes("champions league") ||
-        tournamentLowerCheck.includes("europa") ||
-        tournamentLowerCheck.includes("confederation cup") ||
-        tournamentLowerCheck.includes("conference") ||
-        tournamentLowerCheck.includes("caf") ||
-        tournamentLowerCheck.includes("afc") ||
-        tournamentLowerCheck.includes("club world cup") ||
-        tournamentLowerCheck.includes("intercontinental") ||
-        tournamentLowerCheck.includes("friendly club") ||
-        tournamentLowerCheck.includes("sudamericana") ||
-        tournamentLowerCheck.includes("libertadores"));
-
-    if (isClubContinental && m.match.includes(" v ")) {
-      const team1EnFixed = findInDict(m.homeEn, cleanDict, "en") ||
-        findInDict(m.homeEn, cleanMissingDict, "en") ||
-        m.homeEn;
-      const team2EnFixed = findInDict(m.awayEn, cleanDict, "en") ||
-        findInDict(m.awayEn, cleanMissingDict, "en") ||
-        m.awayEn;
-
-      clubContinentalMatchesToFetch.push({
-        teamId: m.homeId || cleanKeyForDict(m.homeEn),
-        teamEn: team1EnFixed,
-        teamAr: m.homeArRaw,
-        tournament: tournamentEn,
-      });
-      clubContinentalMatchesToFetch.push({
-        teamId: m.awayId || cleanKeyForDict(m.awayEn),
-        teamEn: team2EnFixed,
-        teamAr: m.awayArRaw,
-        tournament: tournamentEn,
-      });
-    }
-  }
-
-  const countriesDict = await getCountriesDict(REPO_OWNER, REPO_NAME);
-  const teamsToFetchFromAI: typeof clubContinentalMatchesToFetch = [];
-  const resolvedTeamCountries: Record<
-    string,
-    { countryEn: string; countryAr: string }
-  > = {};
-
-  for (const item of clubContinentalMatchesToFetch) {
-    const idKey = (item.teamId || "").trim();
-    const entry = idKey ? countriesDict[idKey] : null;
-
-    if (entry) {
-      let countryEn =
-        (entry.countryen || entry.countryEn || entry.COUNTRYEN || "").trim();
-      let countryAr =
-        (entry.countryar || entry.countryAr || entry.COUNTRYAR || "").trim();
-
-      const invalid = [
-        "africa",
-        "asia",
-        "europe",
-        "south america",
-        "north america",
-        "oceania",
-        "middle east",
-        "caf",
-        "afc",
-      ];
-      if (invalid.includes(countryEn.toLowerCase())) {
-        countryEn = "";
-        countryAr = "";
-      }
-
-      if (countryEn) {
-        resolvedTeamCountries[idKey] = { countryEn, countryAr };
-      } else {
-        teamsToFetchFromAI.push(item);
-      }
-    } else {
-      teamsToFetchFromAI.push(item);
-    }
-  }
-
-  let aiFetchedTeamCountries: Record<
-    string,
-    { countryEn: string; countryAr: string }
-  > = {};
-
-  if (teamsToFetchFromAI.length > 0) {
-    aiFetchedTeamCountries = await fetchTeamCountriesWithAI(
-      teamsToFetchFromAI,
-    );
-
-    let hasNewCountries = false;
-    const newlyAddedCountries: Record<string, any> = {};
-
-    for (const item of teamsToFetchFromAI) {
-      const idKey = (item.teamId || "").trim();
-      if (!idKey) continue;
-
-      const info = aiFetchedTeamCountries[idKey];
-      if (!info || !info.countryEn || !info.countryEn.trim()) continue;
-
-      newlyAddedCountries[idKey] = {
-        ar: item.teamAr || item.teamEn,
-        countryen: info.countryEn,
-        countryar: info.countryAr,
-      };
-      hasNewCountries = true;
-    }
-
-    if (hasNewCountries && GITHUB_TOKEN) {
-      const mergedCountries = { ...newlyAddedCountries, ...countriesDict };
-      await uploadCountriesDictToGitHub(
-        COUNTRIES_FILE_PATH,
-        mergedCountries,
-        GITHUB_TOKEN,
-        repoConfig,
-      );
-    }
-  }
-
-  const aiFetchedTeamCountriesFinal = {
-    ...resolvedTeamCountries,
-    ...aiFetchedTeamCountries,
-  };
-
-  // ===== 5. بناء النتيجة النهائية =====
+  // ===== 4. بناء النتيجة النهائية (الدول من الموقع مباشرة) =====
   const optimizedMatches = [];
   for (const m of matchesData) {
     const tournamentEn = processTournamentName(m.tournament);
@@ -2639,94 +2403,48 @@ async function main() {
         tournamentLowerCheck.includes("libertadores");
 
       if (!isNational && isClubContinental) {
-        const lookupCountry = (teamId: string) => {
-          const idKey = (teamId || "").trim();
-          if (!idKey) return null;
-          const found = aiFetchedTeamCountriesFinal[idKey];
-          return found && found.countryEn ? found : null;
-        };
+        const team1CountryEn = (m.country1En || "").trim();
+        const team2CountryEn = (m.country2En || "").trim();
 
-        const team1AiCountry = lookupCountry(
-          m.homeId || cleanKeyForDict(m.homeEn),
-        );
-        const team2AiCountry = lookupCountry(
-          m.awayId || cleanKeyForDict(m.awayEn),
-        );
+        // ترجمة اسم الدولة للعربية إن وُجدت في القاموس
+        let team1CountryAr =
+          findInDict(team1CountryEn, cleanDict, "ar") ||
+          findInDict(team1CountryEn, cleanMissingDict, "ar") ||
+          team1CountryEn;
+        let team2CountryAr =
+          findInDict(team2CountryEn, cleanDict, "ar") ||
+          findInDict(team2CountryEn, cleanMissingDict, "ar") ||
+          team2CountryEn;
 
-        const invalidCountryNames = [
-          "africa",
-          "asia",
-          "europe",
-          "south america",
-          "north america",
-          "oceania",
-          "middle east",
-          "caf",
-          "afc",
-          "uefa",
-          "conmebol",
-          "concacaf",
-          "ofc",
-        ];
+        team1CountryAr = team1CountryAr
+          .replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات")
+          .trim();
+        team2CountryAr = team2CountryAr
+          .replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات")
+          .trim();
 
-        const sanitizeCountry = (
-          en: string,
-          ar: string,
-        ): { en: string; ar: string } => {
-          const enClean = (en || "").trim();
-          const arClean = (ar || "").trim();
-          if (
-            !enClean || invalidCountryNames.includes(enClean.toLowerCase())
-          ) {
-            return { en: "", ar: "" };
-          }
-          return {
-            en: enClean,
-            ar: arClean.replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات")
-              .trim(),
-          };
-        };
-
-        let team1CountryEn = "";
-        let team1CountryAr = "";
-        let team2CountryEn = "";
-        let team2CountryAr = "";
-
-        if (team1AiCountry) {
-          const cleaned = sanitizeCountry(
-            team1AiCountry.countryEn,
-            team1AiCountry.countryAr,
-          );
-          team1CountryEn = cleaned.en;
-          team1CountryAr = cleaned.ar;
-        }
-        if (team2AiCountry) {
-          const cleaned = sanitizeCountry(
-            team2AiCountry.countryEn,
-            team2AiCountry.countryAr,
-          );
-          team2CountryEn = cleaned.en;
-          team2CountryAr = cleaned.ar;
-        }
-
-        const p1En = !team1CountryEn ||
-            team1EnFixed.toLowerCase() === team1CountryEn.toLowerCase()
-          ? team1EnFixed
-          : `${team1EnFixed} (${team1CountryEn})`;
-        const p2En = !team2CountryEn ||
-            team2EnFixed.toLowerCase() === team2CountryEn.toLowerCase()
-          ? team2EnFixed
-          : `${team2EnFixed} (${team2CountryEn})`;
+        const p1En =
+          !team1CountryEn ||
+          team1EnFixed.toLowerCase() === team1CountryEn.toLowerCase()
+            ? team1EnFixed
+            : `${team1EnFixed} (${team1CountryEn})`;
+        const p2En =
+          !team2CountryEn ||
+          team2EnFixed.toLowerCase() === team2CountryEn.toLowerCase()
+            ? team2EnFixed
+            : `${team2EnFixed} (${team2CountryEn})`;
         matchEn = `${p1En} v ${p2En}`;
 
-        const p1Ar = !team1CountryAr ||
-            team1Ar.toLowerCase() === team1CountryAr.toLowerCase()
-          ? team1Ar
-          : `${team1Ar} (${team1CountryAr})`;
-        const p2Ar = !team2CountryAr ||
-            team2Ar.toLowerCase() === team2CountryAr.toLowerCase()
-          ? team2Ar
-          : `${team2Ar} (${team2CountryAr})`;
+        const p1Ar =
+          !team1CountryAr ||
+          team1Ar.toLowerCase() === team1CountryAr.toLowerCase()
+            ? team1Ar
+            : `${team1Ar} (${team1CountryAr})`;
+        const p2Ar =
+          !team2CountryAr ||
+          team2Ar.toLowerCase() === team2CountryAr.toLowerCase()
+            ? team2Ar
+            : `${team2Ar} (${team2CountryAr})`;
         matchAr = `${p1Ar} × ${p2Ar}`;
       } else {
         matchEn = `${team1EnFixed} v ${team2EnFixed}`;
@@ -2816,7 +2534,7 @@ async function main() {
 
   console.log(`🏆 عدد المباريات النهائية: ${filteredMatches.length}`);
 
-  // ===== 6. الرفع =====
+  // ===== 5. الرفع =====
   if (SECRET_KEY) {
     await uploadToMultipleCloudflare(KEY_NAME, data, SECRET_KEY, cfConfigs);
 
@@ -2857,4 +2575,4 @@ async function main() {
 
 if (import.meta.main) {
   await main();
-} 
+}
