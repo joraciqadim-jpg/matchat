@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798380371367,
+  "timestamp": 1798380433088,
   "matches": [
     {
       "matchId": 4817278,
@@ -23,10 +23,10 @@
       "matchEn": "Coventry v Chelsea",
       "matchAr": "كوفنتري × تشيلسي",
       "rawIsoTime": "2026-12-27T14:00:00+00:00",
-      "time": "0 - 0 (6')",
-      "rawMinute": 6,
+      "time": "0 - 1 (7')",
+      "rawMinute": 7,
       "homeGoals": 0,
-      "awayGoals": 0,
+      "awayGoals": 1,
       "isLive": true
     },
     {
@@ -107,8 +107,8 @@
       "matchEn": "Anderlecht v STVV",
       "matchAr": "أندرلخت × سينت ترويدن",
       "rawIsoTime": "2026-12-27T12:30:00+00:00",
-      "time": "2 - 1 (76')",
-      "rawMinute": 76,
+      "time": "2 - 1 (77')",
+      "rawMinute": 77,
       "homeGoals": 2,
       "awayGoals": 1,
       "isLive": true
@@ -163,8 +163,8 @@
       "matchEn": "Esperance Zarzis v Étoile du Sahel",
       "matchAr": "الترجي الجرجيسي × النجم الساحلي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "0 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
@@ -177,8 +177,8 @@
       "matchEn": "Al Gharafa v Al-Ahli",
       "matchAr": "الغرافة × الأهلي",
       "rawIsoTime": "2026-12-27T13:00:00+00:00",
-      "time": "0 - 1 (Halftime)",
-      "rawMinute": 45,
+      "time": "0 - 1 (46')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 1,
       "isLive": true
