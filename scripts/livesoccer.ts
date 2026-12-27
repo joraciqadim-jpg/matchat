@@ -1,6 +1,3 @@
-
-
-// ===================== إعدادات LiveSoccerTV =====================
 interface ScheduleMatch {
   tournament: string;
   matchId: string;
@@ -585,44 +582,166 @@ function countrySlugToEn(slug: string): string {
 }
 
 /**
- * يستخرج دولتي الفريقين من روابط /teams/{country}/{team}/
- * يعتمد على أول رابطين رئيسيين يظهران في رأس المباراة.
+ * تطبيع اسم فريق للمقارنة (إزالة FC/SC وعلامات الترقيم)
  */
-function extractTeamCountriesFromMatchHtml(html: string): {
+function normalizeTeamNameForMatch(name: string): string {
+  return toLowerClean(name)
+    .replace(/\b(fc|sc|cf|afc|ssc|ac|as|fk|sk|nk|bk)\b/g, "")
+    .replace(/[^a-z0-9\u0600-\u06FF\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * يستخرج دولتي الفريقين من روابط /teams/{country}/{team}/
+ * يطابق أسماء الفريقين في عنوان المباراة مع روابطهما الحقيقية
+ * (يتجنب روابط القائمة الجانبية مثل Arsenal → England)
+ */
+function extractTeamCountriesFromMatchHtml(
+  html: string,
+  matchNameHint = "",
+): {
   homeCountryEn: string;
   awayCountryEn: string;
 } {
-  const results: string[] = [];
-  const seen = new Set<string>();
+  // 1) محاولة استخراج اسمي الفريقين من العنوان / الـ h1
+  let homeHint = "";
+  let awayHint = "";
 
+  const titleMatch =
+    html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) ||
+    html.match(/property=["']og:title["'][^>]*content=["']([^"']+)["']/i) ||
+    html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+
+  let titleText = "";
+  if (titleMatch) {
+    titleText = toLowerClean(titleMatch[1].replace(/<[^>]+>/g, ""));
+  }
+  if (!titleText && matchNameHint) {
+    titleText = toLowerClean(matchNameHint);
+  }
+
+  // أنماط شائعة: "Al Nassr vs Al Wasl" أو "Al Nassr v Al Wasl stream"
+  const vsSplit = titleText
+    .replace(/\s+(?:stream|tv|schedule|live|watch).*$/i, "")
+    .split(/\s+(?:vs\.?|v|×|x)\s+/i);
+  if (vsSplit.length >= 2) {
+    homeHint = normalizeTeamNameForMatch(vsSplit[0]);
+    awayHint = normalizeTeamNameForMatch(vsSplit[1]);
+  }
+
+  // 2) جمع كل روابط الفرق من الصفحة
+  type TeamLink = { countrySlug: string; teamText: string; teamNorm: string; pos: number };
+  const links: TeamLink[] = [];
   const re =
-    /<a[^>]*href=["']([^"']*\/teams\/([^\/"']+)\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    /<a[^>]*href=["']([^"']*\/teams\/([^\/"']+)\/([^\/"']*)\/?)["'][^>]*>([\s\S]*?)<\/a>/gi;
 
   let m: RegExpExecArray | null;
   while ((m = re.exec(html)) !== null) {
     const countrySlug = (m[2] || "").toLowerCase().trim();
-    const teamText = toLowerClean(m[3].replace(/<[^>]+>/g, ""));
-
+    const teamSlug = (m[3] || "").toLowerCase().trim();
+    const teamText = toLowerClean(m[4].replace(/<[^>]+>/g, ""));
     if (!countrySlug || countrySlug.length < 2) continue;
-    if (teamText.length > 60) continue;
+    if (!teamText || teamText.length > 50) continue;
 
-    const key = `${countrySlug}|${teamText}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-
-    results.push(countrySlug);
-    if (results.length >= 6) break;
+    links.push({
+      countrySlug,
+      teamText,
+      teamNorm: normalizeTeamNameForMatch(teamText || teamSlug.replace(/-/g, " ")),
+      pos: m.index,
+    });
   }
 
-  const unique: string[] = [];
-  for (const slug of results) {
-    if (!unique.includes(slug)) unique.push(slug);
-    if (unique.length >= 2) break;
+  if (links.length === 0) {
+    return { homeCountryEn: "", awayCountryEn: "" };
+  }
+
+  // 3) مطابقة اسم الفريق مع الرابط
+  const findCountryForTeam = (hint: string): string => {
+    if (!hint) return "";
+    // تطابق تام أو احتواء
+    let best: TeamLink | null = null;
+    let bestScore = -1;
+
+    for (const link of links) {
+      if (!link.teamNorm) continue;
+      let score = 0;
+      if (link.teamNorm === hint) score = 100;
+      else if (link.teamNorm.includes(hint) || hint.includes(link.teamNorm)) {
+        score = 60 + Math.min(link.teamNorm.length, hint.length);
+      } else {
+        // كلمات مشتركة
+        const hWords = new Set(hint.split(" ").filter((w) => w.length > 2));
+        const lWords = link.teamNorm.split(" ").filter((w) => w.length > 2);
+        const common = lWords.filter((w) => hWords.has(w)).length;
+        if (common > 0) score = 20 + common * 15;
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        best = link;
+      }
+    }
+    return best && bestScore >= 20 ? best.countrySlug : "";
+  };
+
+  let homeSlug = findCountryForTeam(homeHint);
+  let awaySlug = findCountryForTeam(awayHint);
+
+  // 4) إن فشلت المطابقة بالاسم: خذ أول رابطين بعد عنوان المباراة (منطقة المحتوى)
+  //    وتجاهل روابط القائمة الجانبية الشائعة (england للفرق الإنجليزية الكبيرة)
+  if (!homeSlug || !awaySlug) {
+    // قصّ HTML حول منطقة المباراة (بعد h1 أو og:title تقريباً)
+    const h1Idx = html.search(/<h1[\s>]/i);
+    const contentHtml = h1Idx >= 0 ? html.slice(h1Idx, h1Idx + 8000) : html;
+    const contentLinks: TeamLink[] = [];
+    const re2 =
+      /<a[^>]*href=["']([^"']*\/teams\/([^\/"']+)\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    let m2: RegExpExecArray | null;
+    while ((m2 = re2.exec(contentHtml)) !== null) {
+      const countrySlug = (m2[2] || "").toLowerCase().trim();
+      const teamText = toLowerClean(m2[3].replace(/<[^>]+>/g, ""));
+      if (!countrySlug || !teamText || teamText.length > 50) continue;
+      contentLinks.push({
+        countrySlug,
+        teamText,
+        teamNorm: normalizeTeamNameForMatch(teamText),
+        pos: m2.index,
+      });
+    }
+
+    const uniqueSlugs: string[] = [];
+    const usedTeams = new Set<string>();
+    for (const link of contentLinks) {
+      if (usedTeams.has(link.teamNorm)) continue;
+      usedTeams.add(link.teamNorm);
+      if (!uniqueSlugs.includes(link.countrySlug) || uniqueSlugs.length < 2) {
+        // نسمح بنفس الدولة لفريقين (نادر) لكن نحتاج فريقين
+        if (uniqueSlugs.length === 0) {
+          uniqueSlugs.push(link.countrySlug);
+        } else if (uniqueSlugs.length === 1) {
+          uniqueSlugs.push(link.countrySlug);
+          break;
+        }
+      }
+    }
+
+    // منطق أدق: أول فريقين مختلفين بالاسم
+    const pair: string[] = [];
+    const seenTeam = new Set<string>();
+    for (const link of contentLinks) {
+      if (seenTeam.has(link.teamNorm)) continue;
+      seenTeam.add(link.teamNorm);
+      pair.push(link.countrySlug);
+      if (pair.length >= 2) break;
+    }
+
+    if (!homeSlug && pair[0]) homeSlug = pair[0];
+    if (!awaySlug && pair[1]) awaySlug = pair[1];
   }
 
   return {
-    homeCountryEn: countrySlugToEn(unique[0] || ""),
-    awayCountryEn: countrySlugToEn(unique[1] || ""),
+    homeCountryEn: countrySlugToEn(homeSlug),
+    awayCountryEn: countrySlugToEn(awaySlug),
   };
 }
 
@@ -1004,7 +1123,10 @@ function cleanChannelsAfterAllChannels(rawChannels: string[]): string[] {
   return result;
 }
 
-async function fetchMatchChannels(url: string): Promise<{
+async function fetchMatchChannels(
+  url: string,
+  matchNameHint = "",
+): Promise<{
   channels: string[];
   homeCountryEn: string;
   awayCountryEn: string;
@@ -1012,8 +1134,9 @@ async function fetchMatchChannels(url: string): Promise<{
   const cleanUrl = stripHash(url);
   const html = await fetchHtml(cleanUrl);
 
+  // استخراج الدول بمطابقة أسماء الفريقين (يتجنب روابط القائمة الجانبية)
   const { homeCountryEn, awayCountryEn } =
-    extractTeamCountriesFromMatchHtml(html);
+    extractTeamCountriesFromMatchHtml(html, matchNameHint);
 
   const fallbackChannels = extractChannelsFallbackHtml(html);
   const cleanedFallback = cleanChannelsAfterAllChannels(fallbackChannels);
@@ -1921,6 +2044,82 @@ function isMostlyArabic(text: string): boolean {
   return arabic > 0 && arabic >= latin;
 }
 
+/** تصنيف بسيط للنص: فريق / بطولة / دولة / عام */
+function classifyTranslationKind(text: string): "team" | "competition" | "country" | "generic" {
+  const t = (text || "").toLowerCase().trim();
+  if (!t) return "generic";
+
+  const countryHints = [
+    "saudi arabia", "united arab emirates", "uae", "egypt", "morocco", "tunisia",
+    "algeria", "iraq", "jordan", "syria", "qatar", "bahrain", "kuwait", "oman",
+    "iran", "uzbekistan", "england", "spain", "italy", "germany", "france",
+    "portugal", "netherlands", "brazil", "argentina", "turkey", "japan",
+    "south korea", "china", "australia", "united states", "mexico",
+  ];
+  if (countryHints.some((c) => t === c || t === c.replace(/\s+/g, "-"))) {
+    return "country";
+  }
+
+  const competitionHints = [
+    "league", "cup", "liga", "serie", "bundesliga", "ligue", "championship",
+    "premier", "primera", "division", "división", "taca", "taça", "copa",
+    "coppa", "pokal", "super cup", "nations", "champions", "europa",
+    "conference", "confederation", "friendly", "qualif", "afc", "caf",
+    "uefa", "concacaf", "conmebol", "world cup", "asian cup", "gold cup",
+    "botola", "pro league", "stars league",
+  ];
+  if (competitionHints.some((h) => t.includes(h)) || /\s+-\s+/.test(t)) {
+    return "competition";
+  }
+
+  return "team";
+}
+
+/** تنظيف وتحسين الناتج العربي بعد الترجمة */
+function polishArabicTranslation(ar: string, kind: "team" | "competition" | "country" | "generic"): string {
+  if (!ar) return "";
+  let result = cleanUnicodeTags(ar)
+    .replace(/پ/g, "ب")
+    .replace(/ڤ/g, "ف")
+    .replace(/گ/g, "ج")
+    .replace(/چ/g, "ج")
+    .replace(/[^\u0600-\u06FF\s0-9\/\-×]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  result = result.replace(/الإمارات\s+العربية\s+المتحدة/g, "الإمارات");
+  result = result.replace(/\bU\.?A\.?E\.?\b/gi, "الإمارات");
+
+  if (kind === "team") {
+    result = cleanArabicClubPrefixes(result);
+  }
+
+  // إزالة بادئات شائعة غير مرغوبة في أسماء الدوريات عند تكرارها
+  if (kind === "competition") {
+    result = result
+      .replace(/^(بطولة|دوري|كأس)\s+بطولة\s+/g, "$1 ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  return result;
+}
+
+/** هل الترجمة العربية ضعيفة (لاتينية غالباً أو مطابقة للمصدر الإنجليزي)؟ */
+function isWeakArabicTranslation(src: string, ar: string): boolean {
+  if (!ar) return true;
+  if (isMostlyArabic(src)) return false;
+  const arabicChars = (ar.match(/[\u0600-\u06FF]/g) || []).length;
+  const latinChars = (ar.match(/[a-zA-Z]/g) || []).length;
+  if (arabicChars === 0) return true;
+  if (latinChars > arabicChars) return true;
+  // إذا بقيت مطابقة تقريباً للمصدر الإنجليزي
+  const normSrc = cleanKeyForDict(src);
+  const normAr = cleanKeyForDict(ar);
+  if (normSrc && normSrc === normAr) return true;
+  return false;
+}
+
 async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
@@ -1930,47 +2129,148 @@ async function translateBatchWithAI(
     return {};
   }
 
-  const systemPrompt = `You are a professional football (soccer) translator specialized in Arabic ↔ English club and competition names.
+  const systemPrompt = `You are an expert football (soccer) translator for Arabic sports media (beIN, SSC, Abu Dhabi Sports style).
 
-TASK: Translate each name accurately into BOTH English and Arabic sports standard names.
+TASK: For each input name, return the STANDARD English name AND the STANDARD Arabic sports-commentary name used on Arab TV.
 
-STRICT RULES:
-1. Always return BOTH "en" and "ar" fields for every item.
-2. Arabic must be Modern Standard Arabic only (never use Persian letters پ or ڤ).
-3. Never put FC / SC / CF / نادي / إف سي / إس سي in the Arabic club name (exception: "St." → "سانت").
-4. UAE / United Arab Emirates → always use "الإمارات" only (never "الإمارات العربية المتحدة").
-5. Use common Arabic football commentary names:
-   - CSKA → سيسكا
-   - FCSB → ستيوا بوخاريست
-   - Real Madrid → ريال مدريد
-   - Manchester United → مانشستر يونايتد
-   - Bayern Munich → بايرن ميونخ
-6. League names examples:
-   - Serie A → الدوري الإيطالي الممتاز
-   - Serie B → الدوري الإيطالي الدرجة الثانية
-   - Premier League → الدوري الإنجليزي الممتاز
-   - La Liga → الدوري الإسباني
-7. Output MUST be valid JSON only in this exact shape:
-{"items":[{"id":0,"en":"...","ar":"..."},{"id":1,"en":"...","ar":"..."}]}
-Use the same id numbers given in the user list. No markdown, no explanation, no extra keys.`;
+OUTPUT FORMAT (JSON only):
+{"items":[{"id":0,"en":"...","ar":"...","kind":"team|competition|country"}, ...]}
+
+GLOBAL RULES:
+1. Always fill BOTH "en" and "ar". Never leave "ar" in Latin letters.
+2. Arabic = Modern Standard Arabic used in football commentary. NEVER use Persian letters: پ ڤ گ چ.
+3. For club names: strip FC / SC / CF / AFC / Club / نادي / إف سي / إس سي / سي إف from Arabic (exception: "St." → "سانت", "Sporting" may stay as "سبورتينغ").
+4. UAE / United Arab Emirates → Arabic MUST be "الإمارات" only (never "الإمارات العربية المتحدة").
+5. Keep official short forms when that is the common Arabic name (e.g. PSG → باريس سان جيرمان, not "باريس").
+6. Do NOT transliterate letter-by-letter when a well-known Arabic form exists.
+7. Competitions: prefer the form used in Arab broadcasts (الدوري الإنجليزي الممتاز, دوري أبطال أوروبا, ...).
+8. Countries: use the common Arabic country name (Saudi Arabia → السعودية, Egypt → مصر, ...).
+9. Match the same "id" from the input list. No markdown, no extra keys, no explanations.
+
+CANONICAL CLUB EXAMPLES (follow these exactly when they appear):
+- Real Madrid → ريال مدريد
+- Barcelona / FC Barcelona → برشلونة
+- Manchester United → مانشستر يونايتد
+- Manchester City → مانشستر سيتي
+- Liverpool → ليفربول
+- Arsenal → أرسنال
+- Chelsea → تشيلسي
+- Tottenham Hotspur / Tottenham → توتنهام
+- Bayern Munich / Bayern München → بايرن ميونخ
+- Borussia Dortmund → بوروسيا دورتموند
+- Juventus → يوفنتوس
+- Inter Milan / Internazionale → إنتر ميلان
+- AC Milan / Milan → ميلان
+- Napoli → نابولي
+- Roma / AS Roma → روما
+- Paris Saint-Germain / PSG → باريس سان جيرمان
+- Ajax → أياكس
+- Benfica → بنفيكا
+- Porto / FC Porto → بورتو
+- Sporting CP / Sporting Lisbon → سبورتينغ لشبونة
+- Al Hilal → الهلال
+- Al Nassr / Al Nasr → النصر
+- Al Ittihad → الاتحاد
+- Al Ahli (Saudi) → الأهلي
+- Al Ahly (Egypt) → الأهلي
+- Zamalek → الزمالك
+- Pyramids → بيراميدز
+- Al Wasl → الوصل
+- Al Ain → العين
+- Shabab Al Ahli → شباب الأهلي
+- Al Sadd → السد
+- Al Duhail → الدحيل
+- Al Rayyan → الريان
+- Persepolis → برسبوليس
+- Esteghlal → استقلال
+- Al Quwa Al Jawiya → القوة الجوية
+- Al Shorta → الشرطة
+- Raja Casablanca / Raja → الرجاء
+- Wydad → الوداد
+- Esperance / Espérance de Tunis → الترجي
+- CSKA → سيسكا
+- FCSB / Steaua → ستيوا بوخاريست
+- Galatasaray → غلطة سراي
+- Fenerbahçe / Fenerbahce → فنربخشة
+- Beşiktaş / Besiktas → بشكتاش
+
+COMPETITION EXAMPLES:
+- Premier League / England - Premier League → الدوري الإنجليزي الممتاز
+- Championship / England - Championship → دوري البطولة الإنجليزية
+- La Liga / Spain - Primera Division → الدوري الإسباني
+- Serie A → الدوري الإيطالي الممتاز
+- Serie B → الدوري الإيطالي الدرجة الثانية
+- Bundesliga → الدوري الألماني
+- Ligue 1 → الدوري الفرنسي
+- Primeira Liga / Liga Portugal → الدوري البرتغالي
+- Eredivisie → الدوري الهولندي
+- Saudi Pro League → دوري روشن السعودي
+- UAE Pro League → دوري أدنوك للمحترفين
+- Egyptian Premier League → الدوري المصري الممتاز
+- Botola Pro → البطولة الاحترافية المغربية
+- UEFA Champions League → دوري أبطال أوروبا
+- UEFA Europa League → الدوري الأوروبي
+- UEFA Conference League → دوري المؤتمر الأوروبي
+- AFC Champions League Elite → دوري أبطال آسيا للنخبة
+- AFC Champions League Two → دوري أبطال آسيا 2
+- CAF Champions League → دوري أبطال أفريقيا
+- CAF Confederation Cup → كأس الكونفدرالية الأفريقية
+- Copa Libertadores → كوبا ليبرتادوريس
+- Copa Sudamericana → كوبا سوداميريكانا
+- FIFA Club World Cup → كأس العالم للأندية
+- FA Cup → كأس الاتحاد الإنجليزي
+- EFL Cup / League Cup → كأس الرابطة الإنجليزية
+- Copa del Rey → كأس الملك الإسباني
+- Coppa Italia → كأس إيطاليا
+- King Cup (Saudi) → كأس الملك
+- President's Cup (UAE) → كأس رئيس الدولة
+
+COUNTRY EXAMPLES:
+- Saudi Arabia → السعودية
+- United Arab Emirates / UAE → الإمارات
+- Egypt → مصر
+- Morocco → المغرب
+- Tunisia → تونس
+- Algeria → الجزائر
+- Iraq → العراق
+- Jordan → الأردن
+- Syria → سوريا
+- Qatar → قطر
+- Bahrain → البحرين
+- Kuwait → الكويت
+- Iran → إيران
+- England → إنجلترا
+- Spain → إسبانيا
+- Italy → إيطاليا
+- Germany → ألمانيا
+- France → فرنسا
+- Portugal → البرتغال
+- Brazil → البرازيل
+- Argentina → الأرجنتين
+- Turkey → تركيا
+- Japan → اليابان
+- South Korea → كوريا الجنوبية`;
 
   console.log(
-    `🤖 جاري الترجمة عبر Groq من الإنجليزية→العربية (${texts.length} عنصر)...`,
+    `🤖 جاري الترجمة عبر Groq (${texts.length} عنصر) — prompt محسّن...`,
   );
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 5;
+  const batchSize = 4;
   for (let i = 0; i < texts.length; i += batchSize) {
-    if (i > 0) await sleep(1500);
+    if (i > 0) await sleep(1600);
     const batch = texts.slice(i, i + batchSize);
     const numbered = batch.map((t, idx) => ({
       id: idx,
       text: t,
-      hint: isMostlyArabic(t) ? "ar_to_en" : "en_to_ar",
+      kind: classifyTranslationKind(t),
+      direction: isMostlyArabic(t) ? "ar_to_en" : "en_to_ar",
     }));
 
     const userContent =
-      `Translate this list. Return JSON with "items" array matching each id.\n` +
+      `Translate each item to BOTH standard English and standard Arabic sports names.\n` +
+      `Respect the "kind" field (team / competition / country).\n` +
+      `Return JSON with "items" array matching each id exactly.\n` +
       JSON.stringify({ list: numbered }, null, 2);
 
     const result = await callGroqJson(systemPrompt, userContent, 0.0);
@@ -1988,19 +2288,13 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
         if (v && typeof v === "object" && (v.en || v.ar)) {
           const idNum = parseInt(k, 10);
           if (!isNaN(idNum) && batch[idNum] !== undefined) {
-            items.push({ id: idNum, en: v.en, ar: v.ar });
+            items.push({ id: idNum, en: v.en, ar: v.ar, kind: v.kind });
           } else {
             const src = batch.find((b) => b === k) || k;
+            const kind = classifyTranslationKind(src);
             finalMap[src] = {
-              en: cleanUnicodeTags(String(v.en || "")).trim(),
-              ar: cleanArabicClubPrefixes(
-                cleanUnicodeTags(String(v.ar || ""))
-                  .replace(/پ/g, "ب")
-                  .replace(/ڤ/g, "ف")
-                  .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
-                  .replace(/\s+/g, " ")
-                  .trim(),
-              ),
+              en: cleanUnicodeTags(String(v.en || "")).trim() || src,
+              ar: polishArabicTranslation(String(v.ar || ""), kind),
             };
           }
         }
@@ -2014,22 +2308,47 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
         : (item.text || item.src || item.original || "");
       if (!src) continue;
 
+      const kind = (item.kind as any) || classifyTranslationKind(src);
+
       let en = cleanUnicodeTags(String(item.en || item.english || "")).trim();
-      let ar = cleanUnicodeTags(String(item.ar || item.arabic || "")).trim()
-        .replace(/پ/g, "ب")
-        .replace(/ڤ/g, "ف")
-        .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
-        .replace(/\s+/g, " ")
-        .trim();
-      ar = cleanArabicClubPrefixes(ar);
+      let ar = polishArabicTranslation(
+        String(item.ar || item.arabic || ""),
+        kind,
+      );
 
       if (!en && isMostlyArabic(src)) {
-        en = "";
+        en = src;
       } else if (!en) {
         en = src;
       }
       if (!ar && isMostlyArabic(src)) {
-        ar = cleanArabicClubPrefixes(src);
+        ar = polishArabicTranslation(src, kind);
+      }
+
+      // إعادة محاولة سريعة إذا كانت الترجمة العربية ضعيفة
+      if (isWeakArabicTranslation(src, ar) && !isMostlyArabic(src)) {
+        try {
+          const retryPrompt =
+            `Translate this single football name to Arabic sports commentary style. ` +
+            `Return JSON: {"en":"...","ar":"..."}. ` +
+            `Source kind: ${kind}. Source text: ${JSON.stringify(src)}`;
+          const retry = await callGroqJson(
+            "You are a precise Arabic football name translator. Reply with JSON only.",
+            retryPrompt,
+            0.0,
+          );
+          const retryEn = cleanUnicodeTags(String(retry.en || en)).trim();
+          const retryAr = polishArabicTranslation(
+            String(retry.ar || ""),
+            kind,
+          );
+          if (retryAr && !isWeakArabicTranslation(src, retryAr)) {
+            en = retryEn || en;
+            ar = retryAr;
+          }
+        } catch (_) {
+          /* keep original */
+        }
       }
 
       if (en || ar) {
@@ -2039,8 +2358,12 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
 
     for (const t of batch) {
       if (!finalMap[t]) {
+        const kind = classifyTranslationKind(t);
         if (isMostlyArabic(t)) {
-          finalMap[t] = { en: t, ar: cleanArabicClubPrefixes(t) };
+          finalMap[t] = {
+            en: t,
+            ar: polishArabicTranslation(t, kind),
+          };
         } else {
           finalMap[t] = { en: t, ar: t };
         }
@@ -2049,10 +2372,10 @@ Use the same id numbers given in the user list. No markdown, no explanation, no 
   }
 
   const okCount = Object.values(finalMap).filter(
-    (v: any) => v && v.en && v.ar && v.en !== v.ar,
+    (v: any) => v && v.en && v.ar && v.en !== v.ar && !isWeakArabicTranslation(v.en, v.ar),
   ).length;
   console.log(
-    `✅ تمت الترجمة عبر Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات مفيدة تقريباً: ${okCount}`,
+    `✅ تمت الترجمة عبر Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات قوية تقريباً: ${okCount}`,
   );
   return finalMap;
 }
@@ -2165,7 +2488,7 @@ async function main() {
         try {
           await sleep(delayMs);
           const { channels, homeCountryEn, awayCountryEn } =
-            await fetchMatchChannels(cleanUrl);
+            await fetchMatchChannels(cleanUrl, m.match);
 
           if (channels.length > 0) {
             console.log(
