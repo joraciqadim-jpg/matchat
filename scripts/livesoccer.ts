@@ -1,3 +1,11 @@
+/**
+ * سكريبت مدمج: LiveSoccerTV → معالجة Matchat الكاملة
+ * - مصدر البيانات: livesoccertv.com (بدل WinWin)
+ * - جلب اسم الدولة من روابط الفرق في صفحة المباراة (بدل livecountries.json + AI)
+ * - باقي المعالجة: ترجمة Groq، ترددات، أولوية، تشفير، Cloudflare، GitHub، Workers
+ */
+
+// ===================== إعدادات LiveSoccerTV =====================
 interface ScheduleMatch {
   tournament: string;
   matchId: string;
@@ -32,6 +40,25 @@ const FILTER_BY_DATE =
   (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
 const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "100");
 const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
+/** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 4) */
+const FETCH_CONCURRENCY = Math.max(
+  1,
+  Number(Deno.env.get("FETCH_CONCURRENCY") || "4"),
+);
+/** تأخير خفيف بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 200) */
+const FETCH_DELAY_MS = Math.max(
+  0,
+  Number(Deno.env.get("FETCH_DELAY_MS") || "200"),
+);
+/** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 3) */
+const COMP_CONCURRENCY = Math.max(
+  1,
+  Number(Deno.env.get("COMP_CONCURRENCY") || "3"),
+);
+/** تخطي إعادة جلب الصفحة إن وُجدت قنوات في الكاش (أسرع؛ الدول قد تبقى فارغة للكاش) */
+const SKIP_CACHED_MATCH_FETCH =
+  (Deno.env.get("SKIP_CACHED_MATCH_FETCH") || "false").toLowerCase() ===
+    "true";
 
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
@@ -832,19 +859,62 @@ function extractKoDateYmd(koAttr: string, dvAttr?: string): string {
   return "";
 }
 
-async function fetchHtml(url: string, retries = 4): Promise<string> {
+async function fetchHtml(url: string, retries = 3): Promise<string> {
   const cleanUrl = stripHash(url);
   for (let i = 0; i < retries; i++) {
-    const res = await fetch(cleanUrl, { headers: HEADERS });
-    if (res.ok) return await res.text();
-    if (res.status === 429 || res.status === 403 || res.status >= 500) {
-      const backoff = 3500 * (i + 1) + Math.floor(Math.random() * 1000);
-      await sleep(backoff);
-      continue;
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 20000);
+    try {
+      const res = await fetch(cleanUrl, {
+        headers: HEADERS,
+        signal: controller.signal,
+      });
+      if (res.ok) return await res.text();
+      if (res.status === 429 || res.status === 403 || res.status >= 500) {
+        // backoff أقصر مع jitter — يزيد فقط عند الحظر
+        const backoff = (res.status === 429 ? 2500 : 1200) * (i + 1) +
+          Math.floor(Math.random() * 600);
+        console.warn(
+          `⏳ HTTP ${res.status} — انتظار ${backoff}ms ثم إعادة المحاولة (${i + 1}/${retries})`,
+        );
+        await sleep(backoff);
+        continue;
+      }
+      throw new Error(`HTTP ${res.status} for ${cleanUrl}`);
+    } catch (err: any) {
+      if (err?.name === "AbortError") {
+        console.warn(`⏳ timeout 20s لـ ${cleanUrl} — إعادة (${i + 1}/${retries})`);
+        await sleep(800 * (i + 1));
+        continue;
+      }
+      if (i === retries - 1) throw err;
+      await sleep(800 * (i + 1));
+    } finally {
+      clearTimeout(timeoutId);
     }
-    throw new Error(`HTTP ${res.status} for ${cleanUrl}`);
   }
   throw new Error(`Failed after ${retries} retries: ${cleanUrl}`);
+}
+
+/** تنفيذ مهام متوازية بعدد محدود (pool) */
+async function mapPool<T, R>(
+  items: T[],
+  limit: number,
+  fn: (item: T, index: number) => Promise<R>,
+): Promise<R[]> {
+  const results: R[] = new Array(items.length);
+  let next = 0;
+  const workers = Array.from(
+    { length: Math.min(limit, items.length) },
+    async () => {
+      while (next < items.length) {
+        const i = next++;
+        results[i] = await fn(items[i], i);
+      }
+    },
+  );
+  await Promise.all(workers);
+  return results;
 }
 
 async function fetchScheduleHtmlWithFallback(targetDateYmd: string): Promise<{
@@ -2425,7 +2495,7 @@ async function main() {
   // ===== 1. جلب البيانات من LiveSoccerTV =====
   const targetDate = getTargetDateYmd();
   console.log(
-    `🕒 targetDate=${targetDate} | TIME_OFFSET_HOURS=${TIME_OFFSET_HOURS} | ALLOW_ALL=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES}`,
+    `🕒 targetDate=${targetDate} | TIME_OFFSET_HOURS=${TIME_OFFSET_HOURS} | ALLOW_ALL=${ALLOW_ALL_TOURNAMENTS} | FILTER_BY_DATE=${FILTER_BY_DATE} | MAX_MATCHES=${MAX_MATCHES} | FETCH_CONCURRENCY=${FETCH_CONCURRENCY} | COMP_CONCURRENCY=${COMP_CONCURRENCY}`,
   );
 
   const prevChannelsMap = await loadPreviousChannelsMap(GITHUB_TOKEN);
@@ -2444,11 +2514,13 @@ async function main() {
   }
 
   const tournamentLinks = extractTournamentLinks(scheduleHtml);
-  console.log(`🏆 allowed tournament links found: ${tournamentLinks.length}`);
+  console.log(
+    `🏆 allowed tournament links found: ${tournamentLinks.length} | COMP_CONCURRENCY=${COMP_CONCURRENCY}`,
+  );
 
-  for (const comp of tournamentLinks) {
+  // جلب صفحات البطولات بشكل متوازٍ محدود
+  await mapPool(tournamentLinks, COMP_CONCURRENCY, async (comp) => {
     try {
-      await sleep(800);
       const compHtml = await fetchHtml(comp.url);
       const compMatches = parseMatchesFromHtml(
         compHtml,
@@ -2466,7 +2538,7 @@ async function main() {
         `⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`,
       );
     }
-  }
+  });
 
   let matches = Array.from(matchMap.values());
   console.log(`🎯 total matches before limit: ${matches.length}`);
@@ -2475,48 +2547,22 @@ async function main() {
     matches = matches.slice(0, MAX_MATCHES);
   }
 
-  // جلب القنوات + الدول من صفحة المباراة
-  const concurrency = 2;
-  const delayMs = 1500;
-  const results: MatchResult[] = [];
+  // جلب القنوات + الدول — متوازٍ أسرع
+  console.log(
+    `⚡ FETCH_CONCURRENCY=${FETCH_CONCURRENCY} | FETCH_DELAY_MS=${FETCH_DELAY_MS} | SKIP_CACHED=${SKIP_CACHED_MATCH_FETCH}`,
+  );
 
-  for (let i = 0; i < matches.length; i += concurrency) {
-    const batch = matches.slice(i, i + concurrency);
-    const batchRes = await Promise.all(
-      batch.map(async (m) => {
-        const cleanUrl = stripHash(m.url);
-        try {
-          await sleep(delayMs);
-          const { channels, homeCountryEn, awayCountryEn } =
-            await fetchMatchChannels(cleanUrl, m.match);
+  const results: MatchResult[] = await mapPool(
+    matches,
+    FETCH_CONCURRENCY,
+    async (m, index) => {
+      const cleanUrl = stripHash(m.url);
 
-          if (channels.length > 0) {
-            console.log(
-              `📺 ${m.match}: ${channels.length} | 🌍 ${homeCountryEn} vs ${awayCountryEn}`,
-            );
-            return {
-              ...m,
-              url: cleanUrl,
-              channels,
-              homeCountryEn,
-              awayCountryEn,
-            };
-          }
-
-          const cached = prevChannelsMap.get(cleanUrl) || [];
-          console.log(`💾 ${m.match}: 0 live -> fallback ${cached.length}`);
-          return {
-            ...m,
-            url: cleanUrl,
-            channels: cached,
-            homeCountryEn: "",
-            awayCountryEn: "",
-          };
-        } catch (err: any) {
-          const cached = prevChannelsMap.get(cleanUrl) || [];
-          console.warn(
-            `⚠️ ${m.match}: ${err?.message || err} -> fallback ${cached.length}`,
-          );
+      // تخطي الشبكة إن طُلب ذلك ووُجد كاش
+      if (SKIP_CACHED_MATCH_FETCH) {
+        const cached = prevChannelsMap.get(cleanUrl) || [];
+        if (cached.length > 0) {
+          console.log(`💾 ${m.match}: skip fetch (cache ${cached.length})`);
           return {
             ...m,
             url: cleanUrl,
@@ -2525,10 +2571,53 @@ async function main() {
             awayCountryEn: "",
           };
         }
-      }),
-    );
-    results.push(...batchRes);
-  }
+      }
+
+      try {
+        // تأخير خفيف متدرج لتقليل ضغط الـ burst
+        if (FETCH_DELAY_MS > 0) {
+          await sleep(FETCH_DELAY_MS * (index % FETCH_CONCURRENCY));
+        }
+        const { channels, homeCountryEn, awayCountryEn } =
+          await fetchMatchChannels(cleanUrl, m.match);
+
+        if (channels.length > 0) {
+          console.log(
+            `📺 ${m.match}: ${channels.length} | 🌍 ${homeCountryEn} vs ${awayCountryEn}`,
+          );
+          return {
+            ...m,
+            url: cleanUrl,
+            channels,
+            homeCountryEn,
+            awayCountryEn,
+          };
+        }
+
+        const cached = prevChannelsMap.get(cleanUrl) || [];
+        console.log(`💾 ${m.match}: 0 live -> fallback ${cached.length}`);
+        return {
+          ...m,
+          url: cleanUrl,
+          channels: cached,
+          homeCountryEn: homeCountryEn || "",
+          awayCountryEn: awayCountryEn || "",
+        };
+      } catch (err: any) {
+        const cached = prevChannelsMap.get(cleanUrl) || [];
+        console.warn(
+          `⚠️ ${m.match}: ${err?.message || err} -> fallback ${cached.length}`,
+        );
+        return {
+          ...m,
+          url: cleanUrl,
+          channels: cached,
+          homeCountryEn: "",
+          awayCountryEn: "",
+        };
+      }
+    },
+  );
 
   // حفظ نسخة خام اختيارية
   const rawOutput = JSON.stringify(
