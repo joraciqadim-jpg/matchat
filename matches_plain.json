@@ -367,20 +367,6 @@
       ]
     },
     {
-      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
-      "tournamentAr": "🇲🇦 البطولة المغربية",
-      "matchEn": "Difaâ El Jadida v RSB Berkane",
-      "matchAr": "الدفاع الجديد × بيركان",
-      "time": "20:00",
-      "channels": [
-        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
-        "📺 Arryadia [Nilesat 7W 11475 V 27500]",
-        "📺 Arryadia [Eshail 25.5E 11180 V 27500]",
-        "📺 Arryadia [Eshail 25.5E 11623 V 27500]",
-        "📺 Arryadia [Nilesat 7W 11514 V 27500]"
-      ]
-    },
-    {
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "ENPPI v National Bank of Egypt",
@@ -402,6 +388,48 @@
         "📺 On Sport 1 [Nilesat 7W 12015 V 27500]",
         "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
         "📺 On Sport Max [Nilesat 7W 12015 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 البطولة المغربية",
+      "matchEn": "Amal Tiznit v Raja Casablanca",
+      "matchAr": "أمل تزنيت × الرجاء",
+      "time": "16:00",
+      "channels": [
+        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11475 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11180 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11623 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11514 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 البطولة المغربية",
+      "matchEn": "Wydad Casablanca v Hassania Agadir",
+      "matchAr": "الوداد × حسنية أكادير",
+      "time": "18:00",
+      "channels": [
+        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11475 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11180 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11623 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11514 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇲🇦 Moroccan Botola Pro",
+      "tournamentAr": "🇲🇦 البطولة المغربية",
+      "matchEn": "Difaâ El Jadida v RSB Berkane",
+      "matchAr": "الدفاع الجديد × بيركان",
+      "time": "20:00",
+      "channels": [
+        "📺 Arryadia [Hotbird 13E 10873 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11475 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11180 V 27500]",
+        "📺 Arryadia [Eshail 25.5E 11623 V 27500]",
+        "📺 Arryadia [Nilesat 7W 11514 V 27500]"
       ]
     }
   ]
