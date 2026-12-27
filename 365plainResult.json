@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798390631243,
+  "timestamp": 1798390691968,
   "matches": [
     {
       "matchId": 4817278,
@@ -37,8 +37,8 @@
       "matchEn": "Manchester United v Nottingham Forest",
       "matchAr": "مانشستر يونايتد × نوتنغهام فورست",
       "rawIsoTime": "2026-12-27T16:30:00+00:00",
-      "time": "0 - 0 (27')",
-      "rawMinute": 27,
+      "time": "0 - 0 (28')",
+      "rawMinute": 28,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
@@ -65,9 +65,9 @@
       "matchEn": "Santa Clara v Estrela da Amadora",
       "matchAr": "سانتا كلارا × إستريلا أمادورا",
       "rawIsoTime": "2026-12-27T15:30:00+00:00",
-      "time": "2 - 0 (67')",
-      "rawMinute": 67,
-      "homeGoals": 2,
+      "time": "3 - 0 (68')",
+      "rawMinute": 68,
+      "homeGoals": 3,
       "awayGoals": 0,
       "isLive": true
     },
@@ -247,11 +247,11 @@
       "matchEn": "KRC Genk v Lommel United",
       "matchAr": "جينك × لوميل يونايتد",
       "rawIsoTime": "2026-12-27T15:00:00+00:00",
-      "time": "0 - 1 (90+5')",
-      "rawMinute": 95,
+      "time": "0 - 1 (done)",
+      "rawMinute": 90,
       "homeGoals": 0,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4850754,
@@ -261,8 +261,8 @@
       "matchEn": "Al Sailiya v Muaither",
       "matchAr": "السيلية × معيذر",
       "rawIsoTime": "2026-12-27T15:30:00+00:00",
-      "time": "1 - 2 (68')",
-      "rawMinute": 68,
+      "time": "1 - 2 (69')",
+      "rawMinute": 69,
       "homeGoals": 1,
       "awayGoals": 2,
       "isLive": true
@@ -275,8 +275,8 @@
       "matchEn": "Qatar v Umm Salal",
       "matchAr": "قطر × أم صلال",
       "rawIsoTime": "2026-12-27T15:30:00+00:00",
-      "time": "0 - 3 (65')",
-      "rawMinute": 65,
+      "time": "0 - 3 (66')",
+      "rawMinute": 66,
       "homeGoals": 0,
       "awayGoals": 3,
       "isLive": true
@@ -289,8 +289,8 @@
       "matchEn": "Muharraq v Al Hidd",
       "matchAr": "المحرق × الحد",
       "rawIsoTime": "2026-12-27T16:00:00+00:00",
-      "time": "1 - 1 (45+2')",
-      "rawMinute": 47,
+      "time": "1 - 1 (45+3')",
+      "rawMinute": 48,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
