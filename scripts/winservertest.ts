@@ -20,9 +20,10 @@ const blacklist = [
  * الترتيب: الأسرع/الأقل استهلاكاً للـ TPM أولاً لتفادي 429
  */
 const GROQ_MODELS = [
-  "openai/gpt-oss-120b", // أسرع + TPM أعلى نسبياً → الافتراضي
-  "openai/gpt-oss-20b",
   "qwen/qwen3.8-27b",
+  "openai/gpt-oss-120b", // أسرع + TPM أعلى نسبياً → الافتراضي
+  "openai/gpt-oss-20b"
+  
 ];
 const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
 
