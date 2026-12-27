@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798404431500,
+  "timestamp": 1798404492501,
   "matches": [
     {
       "matchId": 4817278,
@@ -51,8 +51,8 @@
       "matchEn": "Crystal Palace v Arsenal",
       "matchAr": "كريستال بالاس × أرسنال",
       "rawIsoTime": "2026-12-27T19:00:00+00:00",
-      "time": "1 - 1 (90')",
-      "rawMinute": 90,
+      "time": "1 - 1 (90+1')",
+      "rawMinute": 91,
       "homeGoals": 1,
       "awayGoals": 1,
       "isLive": true
@@ -387,8 +387,8 @@
       "matchEn": "El Jadida v RSB Berkane",
       "matchAr": "الجديدة × نهضة بركان",
       "rawIsoTime": "2026-12-27T20:00:00+00:00",
-      "time": "0 - 0 (45')",
-      "rawMinute": 45,
+      "time": "0 - 0 (45+1')",
+      "rawMinute": 46,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
