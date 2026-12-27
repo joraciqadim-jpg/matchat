@@ -966,7 +966,7 @@ async function waitGlobalCooldown() {
   if (globalCooldownUntil > now) {
     const wait = globalCooldownUntil - now;
     console.warn(`🛡️ تبريد عام: انتظار ${wait}ms بسبب 429 متكرر`);
-    await sleep(wait);
+    await sleep(4000);
   }
 }
 
