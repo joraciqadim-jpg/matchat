@@ -1,13 +1,13 @@
 {
-  "timestamp": 1798374611770,
+  "timestamp": 1798374672953,
   "matches": [
     {
       "matchId": 4817278,
       "competitionId": "623",
       "tournamentEn": "🛡️ AFC Champions League Elite",
       "tournamentAr": "🛡️ دوري أبطال آسيا للنخبة",
-      "matchEn": "Al Nassr v Al Wasl",
-      "matchAr": "النصر × الوصل",
+      "matchEn": "Al Nassr (Saudi Arabia) v Al Wasl (United Arab Emirates)",
+      "matchAr": "النصر (السعودية) × الوصل (الإمارات العربية المتحدة)",
       "rawIsoTime": "2026-12-27T16:00:00+00:00",
       "time": "16:00",
       "rawMinute": 1,
@@ -93,8 +93,8 @@
       "matchEn": "Hearts v Hibernian",
       "matchAr": "هارتس × هيبرنيان",
       "rawIsoTime": "2026-12-27T12:00:00+00:00",
-      "time": "0 - 0 (30')",
-      "rawMinute": 30,
+      "time": "0 - 0 (31')",
+      "rawMinute": 31,
       "homeGoals": 0,
       "awayGoals": 0,
       "isLive": true
