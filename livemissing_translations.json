@@ -1,299 +1,325 @@
 {
-  
-  "belgium - pro league": {
+  "martimo": {
+    "en": "Marítimo",
+    "ar": "مارايتيمو"
+  },
+  "sporting braga": {
+    "en": "Braga",
+    "ar": "براجا"
+  },
+  "gil vicente": {
+    "en": "Gil Vicente",
+    "ar": "جيل فيسنتي"
+  },
+  "arouca": {
+    "en": "Arouca",
+    "ar": "أروكا"
+  },
+  "porto": {
+    "en": "Porto",
+    "ar": "بورتو"
+  },
+  "nacional": {
+    "en": "Nacional",
+    "ar": "ناسيونال"
+  },
+  "al mokawloon": {
+    "en": "Al Mokawloon",
+    "ar": "المقاولون العرب"
+  },
+  "abu qair semad": {
+    "en": "Abu Qair Semad",
+    "ar": "أبو قير سمد"
+  },
+  "el gounah": {
+    "en": "Al Gouna",
+    "ar": "الغنوة"
+  },
+  "ghazl el mehalla": {
+    "en": "Ghazl El Mahalla",
+    "ar": "غزل المحلة"
+  },
+  "al ahly": {
+    "en": "Al Ahly",
+    "ar": "الأهلي"
+  },
+  "el qanah": {
+    "en": "Al Qanah",
+    "ar": "القنّة"
+  },
+  "petrojet": {
+    "en": "Petrojet",
+    "ar": "بتروجيت"
+  },
+  "belgium pro league": {
     "en": "Belgian Pro League",
     "ar": "الدوري البلجيكي الممتاز"
   },
-  
-  
-  
-  "bahrain - bahraini premier league": {
+  "bahrain bahraini premier league": {
     "en": "Bahraini Premier League",
     "ar": "الدوري البحريني الممتاز"
   },
-  
-  
-  "iraq - iraqi premier league": {
-    "en": "Iraqi Premier League",
-    "ar": "الدوري العراقي الممتاز"
+  "iraq iraqi premier league": {
+    "en": "Iraq Stars League",
+    "ar": "دوري نجوم العراق"
   },
-  
-  "qatar - qsl cup": {
+  "qatar qsl cup": {
     "en": "Qatar QSL Cup",
     "ar": "كأس نجوم قطر"
   },
-  "sudan - sudan premier league": {
+  "sudan sudan premier league": {
     "en": "Sudan Premier League",
     "ar": "الدوري السوداني الممتاز"
   },
-  "syria - syrian premier league": {
+  "syria syrian premier league": {
     "en": "Syrian Premier League",
     "ar": "الدوري السوري الممتاز"
   },
-  "tunisia - ligue professionnelle 1": {
-    "en": "Tunisian Ligue 1",
-    "ar": "الدوري التونسي الممتاز"
+  "tunisia ligue professionnelle 1": {
+    "en": "Tunisian Ligue Professionnelle 1",
+    "ar": "الدوري التونسي"
   },
-  
-  
-  "algeria - ligue 1 algérie": {
+  "algeria ligue 1 algrie": {
     "en": "Algerian Ligue 1",
-    "ar": "الدوري الجزائري الممتاز"
+    "ar": "االدوري الجزائري"
   },
-  "jordan - jordan league": {
+  "jordan jordan league": {
     "en": "Jordanian Pro League",
-    "ar": "الدوري الأردني للمحترفين"
+    "ar": "الدوري الأردني"
   },
-  "saudi arabia - division 1": {
+  "saudi arabia division 1": {
     "en": "Saudi First Division",
     "ar": "دوري الدرجة الأولى السعودي"
   },
-  "united arab emirates - uae pro league": {
+  "united arab emirates uae pro league": {
     "en": "UAE Pro League",
     "ar": "الدوري الإماراتي للمحترفين"
   },
-
-  "europe - uefa super cup": {
+  "europe uefa super cup": {
     "en": "UEFA Super Cup",
     "ar": "كأس السوبر الأوروبي"
   },
-  
-  "europe - uefa nations league": {
+  "europe uefa nations league": {
     "en": "UEFA Nations League",
     "ar": "دوري الأمم الأوروبية"
   },
-
-  
-  
-  "africa - caf confederation cup": {
+  "africa caf confederation cup": {
     "en": "CAF Confederation Cup",
     "ar": "كأس الكونفدرالية الأفريقية"
   },
-  "africa - caf super cup": {
+  "africa caf super cup": {
     "en": "CAF Super Cup",
     "ar": "كأس السوبر الأفريقي"
   },
-  "africa - africa cup of nations": {
+  "africa africa cup of nations": {
     "en": "Africa Cup of Nations",
     "ar": "كأس أمم أفريقيا"
   },
-  "africa - africa cup of nations qualification": {
+  "africa africa cup of nations qualification": {
     "en": "Africa Cup of Nations Qualification",
     "ar": "تصفيات كأس أمم أفريقيا"
   },
-  "africa - african nations championship": {
+  "africa african nations championship": {
     "en": "African Nations Championship",
     "ar": "بطولة أمم أفريقيا للمحليين"
   },
-  "africa - african nations championship qualification": {
+  "africa african nations championship qualification": {
     "en": "African Nations Championship Qualification",
     "ar": "تصفيات بطولة أمم أفريقيا للمحليين"
   },
-
-  
-  "asia - afc champions league two": {
+  "asia afc champions league two": {
     "en": "AFC Champions League Two",
     "ar": "دوري أبطال آسيا 2"
   },
-  "asia - afc challenge league": {
+  "asia afc challenge league": {
     "en": "AFC Challenge League",
     "ar": "دوري التحدي الآسيوي"
   },
-
-  "asia - asian cup qualification": {
+  "asia asian cup qualification": {
     "en": "Asian Cup Qualification",
     "ar": "تصفيات كأس آسيا"
   },
-  
-  "asia - asean championship": {
+  "asia asean championship": {
     "en": "ASEAN Championship",
     "ar": "بطولة آسيان"
   },
-  "asia - asean club championship": {
+  "asia asean club championship": {
     "en": "ASEAN Club Championship",
     "ar": "بطولة أندية آسيان"
   },
-  "asia - arab club champions cup": {
+  "asia arab club champions cup": {
     "en": "Arab Club Champions Cup",
     "ar": "كأس العرب للأندية الأبطال"
   },
-  "asia - arabian gulf cup": {
+  "asia arabian gulf cup": {
     "en": "Arabian Gulf Cup",
     "ar": "كأس الخليج العربي"
   },
-
-  
-  
-
-  "north america - leagues cup": {
+  "north america leagues cup": {
     "en": "Leagues Cup",
     "ar": "كأس الدوريات"
   },
-  "north america - campeones cup": {
+  "north america campeones cup": {
     "en": "Campeones Cup",
     "ar": "كأس الأبطال لأمريكا الشمالية"
   },
-  "north america - cfu club championship": {
+  "north america cfu club championship": {
     "en": "CFU Club Championship",
     "ar": "بطولة أندية الكاريبي"
   },
-  
-
-  "north america - copa centroamericana": {
+  "north america copa centroamericana": {
     "en": "Copa Centroamericana",
     "ar": "كأس أمريكا الوسطى"
   },
-
-  "south america - copa libertadores": {
+  "south america copa libertadores": {
     "en": "Copa Libertadores",
     "ar": "كأس ليبرتادوريس"
   },
-  "south america - copa sudamericana": {
+  "south america copa sudamericana": {
     "en": "Copa Sudamericana",
     "ar": "كأس سودأمريكانا"
   },
-  "south america - recopa sudamericana": {
+  "south america recopa sudamericana": {
     "en": "Recopa Sudamericana",
     "ar": "كأس السوبر لأمريكا الجنوبية"
   },
-  "south america - copa america": {
+  "south america copa america": {
     "en": "Copa America",
     "ar": "كوبا أمريكا"
   },
-
-  "belgium - belgian cup": {
+  "belgium belgian cup": {
     "en": "Belgian Cup",
     "ar": "كأس بلجيكا"
   },
-  "england - fa cup": {
+  "england fa cup": {
     "en": "English FA Cup",
     "ar": "كأس الاتحاد الإنجليزي"
   },
-  "england - league cup": {
+  "england league cup": {
     "en": "English League Cup",
     "ar": "كأس الرابطة الإنجليزية"
   },
-  "england - national league cup": {
+  "england national league cup": {
     "en": "English National League Cup",
     "ar": "كأس الدوري الوطني الإنجليزي"
   },
-  "england - fa trophy": {
+  "england fa trophy": {
     "en": "English FA Trophy",
     "ar": "كأس الاتحاد الإنجليزي للهواة"
   },
-  "england - fa vase": {
+  "england fa vase": {
     "en": "English FA Vase",
     "ar": "كأس فاز الإنجليزي"
   },
-  "england - efl trophy": {
+  "england efl trophy": {
     "en": "English EFL Trophy",
     "ar": "كأس رابطة الأندية الإنجليزية"
   },
-  "france - coupe de france": {
+  "france coupe de france": {
     "en": "Coupe de France",
     "ar": "كأس فرنسا"
   },
-  "italy - coppa italia": {
+  "italy coppa italia": {
     "en": "Coppa Italia",
     "ar": "كأس إيطاليا"
   },
-  "portugal - taca de portugal": {
+  "portugal taca de portugal": {
     "en": "Taça de Portugal",
     "ar": "كأس البرتغال"
   },
-  "portugal - taca da liga": {
+  "portugal taca da liga": {
     "en": "Taça da Liga",
     "ar": "كأس الرابطة البرتغالية"
   },
-  "scotland - scottish cup": {
+  "scotland scottish cup": {
     "en": "Scottish Cup",
     "ar": "كأس اسكتلندا"
   },
-  "scotland - scottish league cup": {
+  "scotland scottish league cup": {
     "en": "Scottish League Cup",
     "ar": "كأس الرابطة الاسكتلندية"
   },
-  "scotland - scottish challenge cup": {
+  "scotland scottish challenge cup": {
     "en": "Scottish Challenge Cup",
     "ar": "كأس التحدي الاسكتلندي"
   },
-  "scotland - scottish junior cup": {
+  "scotland scottish junior cup": {
     "en": "Scottish Junior Cup",
     "ar": "كأس اسكتلندا للناشئين"
   },
-  "spain - copa del rey": {
+  "spain copa del rey": {
     "en": "Spanish Copa del Rey",
     "ar": "كأس ملك إسبانيا"
   },
-  "spain - copa catalunya": {
+  "spain copa catalunya": {
     "en": "Spanish Copa Catalunya",
     "ar": "كأس كتالونيا"
   },
-  "switzerland - schweizer cup": {
+  "switzerland schweizer cup": {
     "en": "Swiss Cup",
     "ar": "كأس سويسرا"
   },
-  "turkey - turkish cup": {
+  "turkey turkish cup": {
     "en": "Turkish Cup",
     "ar": "كأس تركيا"
   },
-  "algeria - algeria cup": {
+  "algeria algeria cup": {
     "en": "Algerian Cup",
     "ar": "كأس الجزائر"
   },
-  "egypt - egypt cup": {
+  "egypt egypt cup": {
     "en": "Egypt Cup",
     "ar": "كأس مصر"
   },
-  "morocco - moroccan cup": {
+  "morocco moroccan cup": {
     "en": "Moroccan Throne Cup",
     "ar": "كأس العرش المغربي"
   },
-  "tunisia - tunisian cup": {
+  "tunisia tunisian cup": {
     "en": "Tunisian Cup",
     "ar": "كأس تونس"
   },
-  "bahrain - bahraini king's cup": {
+  "bahrain bahraini king cup": {
     "en": "Bahraini King's Cup",
     "ar": "كأس ملك البحرين"
   },
-  "bahrain - federation cup": {
+  "bahrain federation cup": {
     "en": "Bahrain Federation Cup",
     "ar": "كأس الاتحاد البحريني"
   },
-  "jordan - jordan cup": {
+  "jordan jordan cup": {
     "en": "Jordan Cup",
     "ar": "كأس الأردن"
   },
-  "qatar - qatar cup": {
+  "qatar qatar cup": {
     "en": "Qatar Cup",
     "ar": "كأس قطر"
   },
-  "qatar - emir of qatar cup": {
+  "qatar emir of qatar cup": {
     "en": "Emir of Qatar Cup",
     "ar": "كأس أمير قطر"
   },
-  "saudi arabia - king cup": {
+  "saudi arabia king cup": {
     "en": "Saudi King's Cup",
     "ar": "كأس خادم الحرمين الشريفين"
   },
-  "saudi arabia - prince faisal bin fahad cup": {
+  "saudi arabia prince faisal bin fahad cup": {
     "en": "Prince Faisal bin Fahad Cup",
     "ar": "كأس الأمير فيصل بن فهد"
   },
-  "united arab emirates - president's cup": {
+  "united arab emirates president cup": {
     "en": "UAE President's Cup",
     "ar": "كأس رئيس الإمارات"
   },
-  "united arab emirates - uae league cup": {
+  "united arab emirates uae league cup": {
     "en": "UAE League Cup",
     "ar": "كأس الرابطة الإماراتية"
   },
-  "argentina - copa argentina": {
+  "argentina copa argentina": {
     "en": "Copa Argentina",
     "ar": "كأس الأرجنتين"
   },
-  "brazil - copa do brasil": {
+  "brazil copa do brasil": {
     "en": "Copa do Brasil",
     "ar": "كأس البرازيل"
   },
@@ -401,7 +427,7 @@
     "en": "Estrela",
     "ar": "إستريلا"
   },
-    "italy serie a": {
+  "italy serie a": {
     "en": "Italian Serie A",
     "ar": "الدوري الإيطالي"
   },
@@ -476,10 +502,6 @@
   "portimonense": {
     "en": "Portimonense",
     "ar": "بورتيمونينسي"
-  },
-  "tunisia ligue professionnelle 1": {
-    "en": "Tunisian Ligue Professionnelle 1",
-    "ar": "الدوري التونسي"
   },
   "ben guerdane": {
     "en": "Ben Guerdane",
@@ -564,10 +586,6 @@
   "manchester city": {
     "en": "Manchester City",
     "ar": "مانشستر سيتي"
-  },
-  "belgium pro league": {
-    "en": "Belgian Pro League",
-    "ar": "الدوري البلجيكي الممتاز"
   },
   "club brugge": {
     "en": "Club Brugge",
@@ -737,10 +755,6 @@
     "en": "Maghreb Fès",
     "ar": "المغرب الفاسي"
   },
-  "united arab emirates uae pro league": {
-    "en": "UAE Pro League",
-    "ar": "الدوري الإماراتي للمحترفين"
-  },
   "al jazira": {
     "en": "Al Jazira",
     "ar": "الجزيرة"
@@ -757,10 +771,6 @@
     "en": "Al Wahda",
     "ar": "الوحدة"
   },
-  "algeria ligue 1 algrie": {
-    "en": "Algerian Ligue 1",
-    "ar": "االدوري الجزائري"
-  },
   "usm alger": {
     "en": "USM Alger",
     "ar": "اتحاد الجزائر"
@@ -768,10 +778,6 @@
   "mc alger": {
     "en": "MC Alger",
     "ar": "مولودية الجزائر"
-  },
-  "iraq iraqi premier league": {
-    "en": "Iraq Stars League",
-    "ar": "دوري نجوم العراق"
   },
   "al shorta": {
     "en": "Al-Shorta",
@@ -805,10 +811,6 @@
     "en": "Al-Golan",
     "ar": "الجولان"
   },
-  "jordan jordan league": {
-    "en": "Jordanian Pro League",
-    "ar": "الدوري الأردني"
-  },
   "al ramtha": {
     "en": "Al-Ramtha",
     "ar": "الرمثا"
@@ -828,10 +830,6 @@
   "fus rabat": {
     "en": "FUS Rabat",
     "ar": "الفتح الرياضي"
-  },
-  "syria syrian premier league": {
-    "en": "Syrian Premier League",
-    "ar": "الدوري السوري الممتاز"
   },
   "al ittihad": {
     "en": "Al-Ittihad Ahli Aleppo",
