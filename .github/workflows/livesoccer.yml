@@ -1,8 +1,7 @@
 name: livesoccer 
 
 on:
-  schedule:
-    - cron: "2 0,19 * * *"
+  
   workflow_dispatch:
     inputs:
       date:
