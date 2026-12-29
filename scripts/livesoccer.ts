@@ -2432,7 +2432,7 @@ COUNTRY EXAMPLES:
   );
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 4;
+  const batchSize = 30;
   for (let i = 0; i < texts.length; i += batchSize) {
     if (i > 0) await sleep(1600);
     const batch = texts.slice(i, i + batchSize);
