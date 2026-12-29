@@ -21,8 +21,8 @@ const blacklist = [
  */
 // ===== إعدادات Google Gemini =====
 const GEMINI_MODELS = [
-  "gemini-3.8-flash",
   "gemini-3.6-flash",
+  "gemini-3.8-flash",
 ];
 
 const GEMINI_MODEL =
