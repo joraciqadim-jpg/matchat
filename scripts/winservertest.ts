@@ -1011,11 +1011,6 @@ function safeParseJsonObject(content: string): Record<string, any> {
  * - تجربة عدة نماذج (إن فشل الأول)
  * - json_object أولاً ثم بدونها
  */
-async function callGeminiJson(
-  systemPrompt: string,
-  userContent: string,
-  temperature = 0.0,
-): Promise<Record<string, any>> {}
 
 /**
  * استدعاء Google Gemini API
