@@ -152,10 +152,7 @@
         "satellite": "Intelsat 68.5E",
         "frequency": "4184 H 22500"
       },
-      {
-        "satellite": "Amos 65E",
-        "frequency": "11289 V 45000"
-      },
+
       {
         "satellite": "Intelsat 62E",
         "frequency": "3725 V 30810"
@@ -797,10 +794,6 @@
     "satellites": [
       {
         "satellite": "stream"
-      },
-      {
-        "satellite": "Amos 4W",
-        "frequency": "11474 V 27500"
       }
     ]
   },
