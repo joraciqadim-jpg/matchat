@@ -2,8 +2,7 @@ name: Yesterday Matches
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "2 19 * * *"
+ 
 
 
 permissions:
