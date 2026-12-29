@@ -228,12 +228,13 @@ const blacklist = [
 ];
 
 /**
- * Gemini أولاً للترجمة السريعة، ثم Groq كخطة احتياطية.
- * gemini-3.5-flash-lite مناسب للمهام المتكررة وعالية العدد.
+ * Gemini أولاً: نماذج Lite الأسرع، ثم gemini-3.6-flash كخيار توافق أخير
+ * لأنه يعمل لدى المستخدم لكنه أبطأ. Groq لا يعمل إلا بعد فشل جميع نماذج Gemini.
  */
 const GEMINI_MODELS = [
   "gemini-3.5-flash-lite",
   "gemini-3.1-flash-lite",
+  "gemini-3.6-flash",
 ];
 const GEMINI_MODEL = Deno.env.get("GEMINI_MODEL") || GEMINI_MODELS[0];
 
