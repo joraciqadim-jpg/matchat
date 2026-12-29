@@ -97,7 +97,7 @@ function getTournamentPrefix(inputName) {
     "france ": "🇫🇷 ", "french ": "🇫🇷 ", "morocco ": "🇲🇦 ", "moroccan ": "🇲🇦 ",
     "egypt ": "🇪🇬 ", "egyptian ": "🇪🇬 ", "saudi ": "🇸🇦 ", "qatar ": "🇶🇦 ",
     "uae ": "🇦🇪 ", "tunisia ": "🇹🇳 ", "algeria ": "🇩🇿 ", "belarus": "🇧🇾 ",
-    "argentinean ": "🇦🇷 ", "argentine ": "🇦🇷 ", "brazilian ": "🇧🇷 ", "portugal ": "🇵🇹 ",
+    "argentinean ": "🇦🇷 ", "argentine ": "🇦🇷 ", "brazilian ": "🇧🇷 ", "portuguese ": "🇵🇹 ",
     "dutch ": "🇳🇱 ", "belgium ": "🇧🇪 ", "slovak ": "🇸🇰 ", "nwsl ": "🇺🇸 ",
     "colombian ": "🇨🇴 ", "croatian ": "🇭🇷 ", "uruguay ": "🇺🇾 ",
     "major league soccer (mls)": "🇺🇸 ", "national women's soccer league": "🇺🇸 ",
