@@ -2,7 +2,7 @@
  * سكريبت مدمج: LiveSoccerTV → معالجة Matchat الكاملة
  * - مصدر البيانات: livesoccertv.com (بدل WinWin)
  * - جلب اسم الدولة من روابط الفرق في صفحة المباراة (بدل livecountries.json + AI)
- * - باقي المعالجة: ترجمة Groq، ترددات، أولوية، تشفير، Cloudflare، GitHub، Workers
+ * - باقي المعالجة: ترجمة Gemini، ترددات، أولوية، تشفير، Cloudflare، GitHub، Workers
  */
 
 // ===================== إعدادات LiveSoccerTV =====================
@@ -228,8 +228,8 @@ const blacklist = [
 ];
 
 /**
- * Gemini أولاً: نماذج Lite الأسرع، ثم gemini-3.6-flash كخيار توافق أخير
- * لأنه يعمل لدى المستخدم لكنه أبطأ. Groq لا يعمل إلا بعد فشل جميع نماذج Gemini.
+ * Gemini فقط: نماذج Lite الأسرع، ثم gemini-3.6-flash كخيار توافق أخير.
+ * لا يوجد Groq أو أي مزود ترجمة احتياطي في هذا السكريبت.
  */
 const GEMINI_MODELS = [
   "gemini-3.5-flash-lite",
@@ -238,12 +238,6 @@ const GEMINI_MODELS = [
 ];
 const GEMINI_MODEL = Deno.env.get("GEMINI_MODEL") || GEMINI_MODELS[0];
 
-const GROQ_MODELS = [
-  "openai/gpt-oss-120b",
-  "qwen/qwen3.8-27b",
-  "openai/gpt-oss-20b",
-];
-const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
 
 // ===================== دوال مساعدة عامة =====================
 function sleep(ms: number): Promise<void> {
@@ -2203,79 +2197,21 @@ async function callGeminiJson(
   return {};
 }
 
-async function callGroqJson(
-  systemPrompt: string,
-  userContent: string,
-  temperature = 0.0,
-): Promise<Record<string, any>> {
-  const apiKey = Deno.env.get("GROQ_API_KEY");
-  if (!apiKey) return {};
-
-  const preferred = Deno.env.get("GROQ_MODEL") || GROQ_MODEL;
-  const modelsToTry = [preferred, ...GROQ_MODELS.filter((m) => m !== preferred)];
-
-  for (const model of modelsToTry) {
-    for (const forceJson of [true, false]) {
-      const sys = forceJson
-        ? systemPrompt
-        : systemPrompt + "\n\nCRITICAL: Reply with ONLY a valid JSON object. No markdown, no explanation.";
-      try {
-        const body: Record<string, any> = {
-          model,
-          messages: [
-            { role: "system", content: sys },
-            { role: "user", content: userContent },
-          ],
-          temperature,
-          max_tokens: 2048,
-        };
-        if (forceJson) body.response_format = { type: "json_object" };
-
-        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${apiKey}`,
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify(body),
-        });
-        const raw = await response.text();
-        if (!response.ok) {
-          console.warn(`⚠️ Groq [${model}] فشل (${response.status}): ${raw.slice(0, 180)}`);
-          if (response.status === 429) await sleep(1500);
-          break;
-        }
-        const data = JSON.parse(raw);
-        const content = data?.choices?.[0]?.message?.content || "";
-        const parsed = safeParseJsonObject(content);
-        if (Object.keys(parsed).length) {
-          console.log(`✅ تمت الاستجابة عبر Groq الاحتياطي: ${model}`);
-          return parsed;
-        }
-      } catch (error) {
-        console.warn(`⚠️ خطأ Groq [${model}]: ${String(error).slice(0, 180)}`);
-      }
-    }
-  }
-  return {};
-}
-
-/** Gemini هو الأساسي، وGroq يعمل تلقائياً عند فشل Gemini. */
+/** الترجمة عبر Gemini فقط؛ لا يوجد أي انتقال إلى مزود آخر. */
 async function callAIJson(
   systemPrompt: string,
   userContent: string,
   temperature = 0.0,
 ): Promise<Record<string, any>> {
-  if (Deno.env.get("GEMINI_API_KEY")) {
-    const result = await callGeminiJson(systemPrompt, userContent, temperature);
-    if (Object.keys(result).length) return result;
-    console.warn("⚠️ تعذر Gemini؛ الانتقال إلى Groq إن كان مفتاحه مضبوطاً...");
+  if (!Deno.env.get("GEMINI_API_KEY")) {
+    console.warn("⚠️ لا يمكن الترجمة: GEMINI_API_KEY غير مضبوط.");
+    return {};
   }
-  if (Deno.env.get("GROQ_API_KEY")) {
-    return await callGroqJson(systemPrompt, userContent, temperature);
+  const result = await callGeminiJson(systemPrompt, userContent, temperature);
+  if (!Object.keys(result).length) {
+    console.error("❌ فشلت جميع محاولات Gemini؛ لن يتم استخدام أي مزود بديل.");
   }
-  console.warn("⚠️ لم يتم ضبط GEMINI_API_KEY أو GROQ_API_KEY.");
-  return {};
+  return result;
 }
 
 function isMostlyArabic(text: string): boolean {
@@ -2364,8 +2300,8 @@ async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
-  if (!Deno.env.get("GEMINI_API_KEY") && !Deno.env.get("GROQ_API_KEY")) {
-    console.warn("⚠️ لا يمكن الترجمة: اضبط GEMINI_API_KEY أو GROQ_API_KEY");
+  if (!Deno.env.get("GEMINI_API_KEY")) {
+    console.warn("⚠️ لا يمكن الترجمة: اضبط GEMINI_API_KEY");
     return {};
   }
 
@@ -2492,7 +2428,7 @@ COUNTRY EXAMPLES:
 - South Korea → كوريا الجنوبية`;
 
   console.log(
-    `🤖 جاري الترجمة عبر Gemini / Groq (${texts.length} عنصر) — prompt محسّن...`,
+    `🤖 جاري الترجمة عبر Gemini فقط (${texts.length} عنصر) — prompt محسّن...`,
   );
   const finalMap: Record<string, any> = {};
 
@@ -2615,7 +2551,7 @@ COUNTRY EXAMPLES:
     (v: any) => v && v.en && v.ar && v.en !== v.ar && !isWeakArabicTranslation(v.en, v.ar),
   ).length;
   console.log(
-    `✅ اكتملت الترجمة عبر Gemini / Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات قوية تقريباً: ${okCount}`,
+    `✅ اكتملت الترجمة عبر Gemini فقط. عناصر: ${Object.keys(finalMap).length} | ترجمات قوية تقريباً: ${okCount}`,
   );
   return finalMap;
 }
