@@ -19,13 +19,14 @@ const blacklist = [
  * llama-3.3-70b-versatile و llama-3.1-8b-instant أُوقفا عن free/Developer منذ أغسطس 2026
  * الترتيب: الأسرع/الأقل استهلاكاً للـ TPM أولاً لتفادي 429
  */
-const GROQ_MODELS = [
-  "qwen/qwen3.8-27b",
-  "openai/gpt-oss-120b", // أسرع + TPM أعلى نسبياً → الافتراضي
-  "openai/gpt-oss-20b"
-  
+// ===== إعدادات Google Gemini =====
+const GEMINI_MODELS = [
+  "gemini-3.8-flash",
+  "gemini-3.6-flash",
 ];
-const GROQ_MODEL = Deno.env.get("GROQ_MODEL") || GROQ_MODELS[0];
+
+const GEMINI_MODEL =
+  Deno.env.get("GEMINI_MODEL") || GEMINI_MODELS[0];
 
 /** انتظار بالميلي ثانية */
 function sleep(ms: number): Promise<void> {
@@ -1010,59 +1011,88 @@ function safeParseJsonObject(content: string): Record<string, any> {
  * - تجربة عدة نماذج (إن فشل الأول)
  * - json_object أولاً ثم بدونها
  */
-async function callGroqJson(
+async function callGeminiJson(
+  systemPrompt: string,
+  userContent: string,
+  temperature = 0.0,
+): Promise<Record<string, any>> {}
+
+/**
+ * استدعاء Google Gemini API
+ * - دعم JSON
+ * - تجربة عدة نماذج عند فشل النموذج الأساسي
+ * - إعادة المحاولة عند 429 و 500 و 503
+ * - استخدام x-goog-api-key للمصادقة
+ */
+async function callGeminiJson(
   systemPrompt: string,
   userContent: string,
   temperature = 0.0,
 ): Promise<Record<string, any>> {
-  const apiKey = Deno.env.get("GROQ_API_KEY");
+  const apiKey = Deno.env.get("GEMINI_API_KEY");
+
   if (!apiKey) {
-    console.warn("⚠️ GROQ_API_KEY غير موجود.");
+    console.warn("⚠️ GEMINI_API_KEY غير موجود.");
     return {};
   }
 
-  // ابدأ بالنموذج المختار ثم الباقي
-  const preferred = Deno.env.get("GROQ_MODEL") || GROQ_MODEL;
+  const preferred = Deno.env.get("GEMINI_MODEL") || GEMINI_MODEL;
+
   const modelsToTry = [
     preferred,
-    ...GROQ_MODELS.filter((m) => m !== preferred),
+    ...GEMINI_MODELS.filter((m) => m !== preferred),
   ];
 
-  const fallbackSystem =
-    systemPrompt +
-    "\n\nIMPORTANT: Reply with ONLY a valid JSON object. No markdown, no explanation, no code fences.";
+  const completePrompt =
+    `${systemPrompt}\n\n` +
+    `IMPORTANT: Reply with ONLY a valid JSON object. ` +
+    `No markdown, no explanation, no code fences.`;
 
-  const doRequest = async (
-    model: string,
-    forceJson: boolean,
-    sys: string,
-  ) => {
-    const body: Record<string, any> = {
-      model,
-      messages: [
-        { role: "system", content: sys },
-        { role: "user", content: userContent },
-      ],
-      temperature,
-    };
-    if (forceJson) {
-      body.response_format = { type: "json_object" };
+  const parseRetryAfterSec = (errText: string): number => {
+    const m =
+      errText.match(/try again in\s+([\d.]+)s/i) ||
+      errText.match(/retry.after[^\d]*([\d.]+)/i);
+
+    if (m) {
+      return Math.min(Math.max(Math.ceil(parseFloat(m[1])), 2), 60);
     }
 
-    const response = await fetch(
-      "https://api.groq.com/openai/v1/chat/completions",
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${apiKey}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(body),
+    return 8;
+  };
+
+  const doRequest = async (model: string) => {
+    const url =
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+
+    const body = {
+      systemInstruction: {
+        parts: [{ text: completePrompt }],
       },
-    );
+      contents: [
+        {
+          role: "user",
+          parts: [{ text: userContent }],
+        },
+      ],
+      generationConfig: {
+        temperature,
+        responseMimeType: "application/json",
+        maxOutputTokens: 4096,
+      },
+    };
+
+    const response = await fetch(url, {
+      method: "POST",
+      headers: {
+        "x-goog-api-key": apiKey,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(body),
+    });
 
     if (!response.ok) {
       const errText = await response.text();
+
       return {
         ok: false as const,
         status: response.status,
@@ -1070,86 +1100,114 @@ async function callGroqJson(
         content: "",
       };
     }
-    const result = await response.json();
-    const content = result?.choices?.[0]?.message?.content || "";
-    return { ok: true as const, status: 200, errText: "", content };
-  };
 
-  /** استخراج ثواني الانتظار من رسالة 429 إن وُجدت */
-  const parseRetryAfterSec = (errText: string): number => {
-    const m =
-      errText.match(/try again in\s+([\d.]+)s/i) ||
-      errText.match(/Please try again in\s+([\d.]+)\s*s/i) ||
-      errText.match(/retry.after[^\d]*([\d.]+)/i);
-    if (m) {
-      const sec = Math.ceil(parseFloat(m[1]));
-      return Math.min(Math.max(sec, 2), 60);
-    }
-    return 8;
+    const result = await response.json();
+
+    const content =
+      result?.candidates?.[0]?.content?.parts
+        ?.map((p: any) => p.text || "")
+        .join("") || "";
+
+    return {
+      ok: true as const,
+      status: 200,
+      errText: "",
+      content,
+    };
   };
 
   for (const model of modelsToTry) {
-    for (const forceJson of [true, false]) {
-      const sys = forceJson ? systemPrompt : fallbackSystem;
-      let attempts = 0;
-      const maxAttempts = 3;
+    let attempts = 0;
+    const maxAttempts = 3;
 
-      while (attempts < maxAttempts) {
-        attempts++;
-        const res = await doRequest(model, forceJson, sys);
+    while (attempts < maxAttempts) {
+      attempts++;
+
+      try {
+        const res = await doRequest(model);
 
         if (res.ok && res.content) {
           const parsed = safeParseJsonObject(res.content);
+
           if (Object.keys(parsed).length > 0) {
             if (model !== preferred) {
-              console.log(`✅ نجح النموذج: ${model}`);
+              console.log(`✅ نجح نموذج Gemini البديل: ${model}`);
             }
+
             return parsed;
           }
-          // رد فارغ/غير JSON → لا تعِد كثيراً على نفس الوضع
-          if (!forceJson) {
-            console.warn(`⚠️ [${model}] رد بدون JSON قابل للتحليل.`);
-          }
+
+          console.warn(
+            `⚠️ Gemini [${model}] أعاد رداً غير قابل للتحليل كـ JSON.`,
+          );
+
           break;
         }
 
-        if (!res.ok) {
-          const isModelDead =
-            res.status === 404 ||
-            /decommissioned|not found|model_not_found|does not exist/i.test(
-              res.errText,
-            );
-          const isRateLimit = res.status === 429 ||
-            /rate limit|tokens per minute|TPM/i.test(res.errText);
+        const isModelUnavailable =
+          res.status === 404 ||
+          /model not found|not found|unsupported model|decommissioned/i.test(
+            res.errText,
+          );
 
-          if (isModelDead) {
-            console.warn(`⚠️ النموذج غير متاح: ${model}`);
-            break; // النموذج التالي
-          }
+        if (isModelUnavailable) {
+          console.warn(`⚠️ نموذج Gemini غير متاح: ${model}`);
+          break;
+        }
 
-          if (isRateLimit) {
-            const waitSec = parseRetryAfterSec(res.errText) * attempts;
-            console.warn(
-              `⏳ Rate limit على ${model} — انتظار ${waitSec}ث (محاولة ${attempts}/${maxAttempts})...`,
-            );
+        const isRateLimit =
+          res.status === 429 ||
+          /resource_exhausted|rate limit|quota/i.test(res.errText);
+
+        const isTemporaryError =
+          res.status === 500 ||
+          res.status === 502 ||
+          res.status === 503 ||
+          res.status === 504;
+
+        if (isRateLimit || isTemporaryError) {
+          const waitSec = isRateLimit
+            ? parseRetryAfterSec(res.errText) * attempts
+            : 3 * attempts;
+
+          console.warn(
+            `⏳ Gemini [${model}] - HTTP ${res.status}. ` +
+              `انتظار ${waitSec} ثانية (المحاولة ${attempts}/${maxAttempts})`,
+          );
+
+          if (attempts < maxAttempts) {
             await sleep(waitSec * 1000);
             continue;
           }
 
-          console.warn(
-            `⚠️ Groq [${model}] فشل (${res.status}): ${
-              res.errText.slice(0, 180)
-            }`,
-          );
           break;
         }
 
+        console.error(
+          `⚠️ Gemini [${model}] فشل (${res.status}): ` +
+            res.errText.slice(0, 250),
+        );
+
+        // أخطاء المصادقة أو الطلب لا تستفيد من إعادة المحاولة
+        if (res.status === 400 || res.status === 401 || res.status === 403) {
+          return {};
+        }
+
         break;
+      } catch (error: any) {
+        console.warn(
+          `⚠️ خطأ اتصال Gemini [${model}]:`,
+          error?.message || error,
+        );
+
+        if (attempts < maxAttempts) {
+          await sleep(2000 * attempts);
+        }
       }
     }
   }
 
-  console.error("❌ فشلت كل نماذج Groq المتاحة.");
+  console.error("❌ فشلت جميع محاولات الاتصال بـ Gemini.");
   return {};
 }
 
@@ -1165,12 +1223,19 @@ function isMostlyArabic(text: string): boolean {
  * الاتجاه الأساسي: العربية → الإنجليزية
  * الناتج: { [originalKey]: { en, ar } }
  */
+
+/**
+ * ترجمة دفعة عبر Gemini
+ * الاتجاه الأساسي: العربية → الإنجليزية
+ * الناتج: { [originalKey]: { en, ar } }
+ */
 async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
-  if (!Deno.env.get("GROQ_API_KEY")) {
-    console.warn("⚠️ لا يمكن الترجمة بدون GROQ_API_KEY");
+
+  if (!Deno.env.get("GEMINI_API_KEY")) {
+    console.warn("⚠️ لا يمكن الترجمة بدون GEMINI_API_KEY");
     return {};
   }
 
@@ -1178,28 +1243,34 @@ async function translateBatchWithAI(
 
 TASK: For each input name, produce English and Arabic standard sports names.
 
-DIRECTION (CRITICAL):
-- Input is often ARABIC (from WinWin). Translate Arabic → correct English sports name.
+DIRECTION:
+- Input is often ARABIC. Translate Arabic → correct English sports name.
 - If input is already English, keep/fix it and provide the standard Arabic name.
 - Always fill BOTH "en" and "ar".
 
 RULES:
 1. Arabic must use standard Arabic only (no Persian پ/ڤ).
-2. UAE / United Arab Emirates → countryAr = "الإمارات" (never "الإمارات العربية المتحدة").
+2. UAE / United Arab Emirates → countryAr = "الإمارات".
 3. Do NOT put FC/SC/CF/نادي/إف سي in Arabic club names. Exception: "St." → "سانت".
 4. Commentary style: CSKA → "سيسكا", FCSB → "ستيوا بوخاريست".
 5. League names: Serie A → ar "الممتاز", Serie B → "الدرجة 2", Primera/Liga 1 → "الممتاز"/"الدرجة 1".
-6. Output MUST be valid JSON only, shape:
-{"items":[{"id":0,"en":"English Name","ar":"الاسم العربي"},{"id":1,"en":"...","ar":"..."}]}
-Use the same id numbers given in the user list. No extra keys, no markdown.`;
+6. Return valid JSON only, shape:
+{"items":[{"id":0,"en":"English Name","ar":"الاسم العربي"}]}
+Use the same id numbers given in the user list. No extra keys.`;
 
-  console.log(`🤖 جاري الترجمة عبر Groq من العربية→الإنجليزية (${texts.length} عنصر)...`);
+  console.log(
+    `🤖 جاري الترجمة عبر Gemini (${texts.length} عنصر)...`,
+  );
+
   const finalMap: Record<string, any> = {};
 
-  const batchSize = 6; // صغير لتقليل استهلاك TPM وتفادي 429
+  const batchSize = 6;
+
   for (let i = 0; i < texts.length; i += batchSize) {
-    if (i > 0) await sleep(1500); // فاصل بين الدفعات
+    if (i > 0) await sleep(1500);
+
     const batch = texts.slice(i, i + batchSize);
+
     const numbered = batch.map((t, idx) => ({
       id: idx,
       text: t,
@@ -1210,10 +1281,14 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
       `Translate this list. Return JSON with "items" array matching each id.\n` +
       JSON.stringify({ list: numbered }, null, 2);
 
-    const result = await callGroqJson(systemPrompt, userContent, 0.0);
+    const result = await callGeminiJson(
+      systemPrompt,
+      userContent,
+      0.0,
+    );
 
-    // أشكال محتملة للرد
     let items: any[] = [];
+
     if (Array.isArray(result.items)) {
       items = result.items;
     } else if (Array.isArray(result.translations)) {
@@ -1221,17 +1296,20 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
     } else if (Array.isArray(result)) {
       items = result;
     } else {
-      // ربما أرجع خريطة id -> {en,ar} أو النص الأصلي كمفتاح
       for (const k of Object.keys(result)) {
         const v = result[k];
+
         if (v && typeof v === "object" && (v.en || v.ar)) {
           const idNum = parseInt(k, 10);
+
           if (!isNaN(idNum) && batch[idNum] !== undefined) {
-            items.push({ id: idNum, en: v.en, ar: v.ar });
+            items.push({
+              id: idNum,
+              en: v.en,
+              ar: v.ar,
+            });
           } else {
-            // مفتاح = النص الأصلي
-            const src = batch.find((b) => b === k) || k;
-            finalMap[src] = {
+            finalMap[k] = {
               en: cleanUnicodeTags(String(v.en || "")).trim(),
               ar: cleanArabicClubPrefixes(
                 cleanUnicodeTags(String(v.ar || ""))
@@ -1248,44 +1326,62 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
     }
 
     for (const item of items) {
-      const id = typeof item.id === "number" ? item.id : parseInt(item.id, 10);
+      const id = typeof item.id === "number"
+        ? item.id
+        : parseInt(item.id, 10);
+
       const src = !isNaN(id) && batch[id] !== undefined
         ? batch[id]
         : (item.text || item.src || item.original || "");
+
       if (!src) continue;
 
-      let en = cleanUnicodeTags(String(item.en || item.english || "")).trim();
-      let ar = cleanUnicodeTags(String(item.ar || item.arabic || "")).trim()
+      let en = cleanUnicodeTags(
+        String(item.en || item.english || ""),
+      ).trim();
+
+      let ar = cleanUnicodeTags(
+        String(item.ar || item.arabic || ""),
+      )
         .replace(/پ/g, "ب")
         .replace(/ڤ/g, "ف")
         .replace(/[^\u0600-\u06FF\s0-9\/\-]/g, "")
         .replace(/\s+/g, " ")
         .trim();
+
       ar = cleanArabicClubPrefixes(ar);
 
-      // إن فشل أحد الحقلين: احتفظ بالأصل في الاتجاه المناسب
       if (!en && isMostlyArabic(src)) {
-        // لم تُترجم — اترك en فارغاً مؤقتاً
         en = "";
       } else if (!en) {
         en = src;
       }
+
       if (!ar && isMostlyArabic(src)) {
         ar = cleanArabicClubPrefixes(src);
       }
 
       if (en || ar) {
-        finalMap[src] = { en: en || src, ar: ar || en || src };
+        finalMap[src] = {
+          en: en || src,
+          ar: ar || en || src,
+        };
       }
     }
 
-    // ضمان وجود مفتاح لكل عنصر في الدفعة حتى لو فشل الـ AI جزئياً
+    // ضمان وجود مفتاح لكل عنصر حتى عند فشل الترجمة
     for (const t of batch) {
       if (!finalMap[t]) {
         if (isMostlyArabic(t)) {
-          finalMap[t] = { en: t, ar: cleanArabicClubPrefixes(t) };
+          finalMap[t] = {
+            en: t,
+            ar: cleanArabicClubPrefixes(t),
+          };
         } else {
-          finalMap[t] = { en: t, ar: t };
+          finalMap[t] = {
+            en: t,
+            ar: t,
+          };
         }
       }
     }
@@ -1294,14 +1390,22 @@ Use the same id numbers given in the user list. No extra keys, no markdown.`;
   const okCount = Object.values(finalMap).filter(
     (v: any) => v && v.en && v.ar && v.en !== v.ar,
   ).length;
+
   console.log(
-    `✅ تمت الترجمة عبر Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات مفيدة تقريباً: ${okCount}`,
+    `✅ انتهت الترجمة عبر Gemini. ` +
+      `العناصر: ${Object.keys(finalMap).length} | ` +
+      `الترجمات المفيدة: ${okCount}`,
   );
+
   return finalMap;
 }
 
 /**
  * استخراج دول الأندية عبر Groq مع الحماية من إرجاع القارات (المفتاح = id)
+ */
+/**
+ * استخراج دول الأندية عبر Gemini
+ * المفتاح = teamId
  */
 async function fetchTeamCountriesWithAI(
   clubMatches: {
@@ -1313,7 +1417,7 @@ async function fetchTeamCountriesWithAI(
   }[],
 ): Promise<Record<string, { countryEn: string; countryAr: string }>> {
   if (!clubMatches || clubMatches.length === 0) return {};
-  if (!Deno.env.get("GROQ_API_KEY")) return {};
+  if (!Deno.env.get("GEMINI_API_KEY")) return {};
 
   const uniqueTeamsMap = new Map<
     string,
@@ -1325,23 +1429,34 @@ async function fetchTeamCountriesWithAI(
       countryHint?: string;
     }
   >();
+
   for (const item of clubMatches) {
     const idKey = (item.teamId || "").trim();
+
     if (!idKey) continue;
+
     if (!uniqueTeamsMap.has(idKey)) {
-      uniqueTeamsMap.set(idKey, { ...item, teamId: idKey });
+      uniqueTeamsMap.set(idKey, {
+        ...item,
+        teamId: idKey,
+      });
     }
   }
+
   const uniqueTeams = Array.from(uniqueTeamsMap.values());
+
   if (uniqueTeams.length === 0) return {};
 
   const systemPrompt =
-    "You are a specialized sports database assistant. Extract correct team countries into valid JSON format keyed by each team's exact id. Never return continent or region names.";
+    "You are a specialized sports database assistant. " +
+    "Extract correct team countries into valid JSON keyed by exact team id. " +
+    "Never return continent or region names.";
 
   const cleanedResult: Record<
     string,
     { countryEn: string; countryAr: string }
   > = {};
+
   const invalidCountries = [
     "africa",
     "asia",
@@ -1359,41 +1474,66 @@ async function fetchTeamCountriesWithAI(
   ];
 
   const batchSize = 6;
+
   for (let i = 0; i < uniqueTeams.length; i += batchSize) {
     if (i > 0) await sleep(1500);
+
     const chunk = uniqueTeams.slice(i, i + batchSize);
+
     const prompt = `You are a professional football database expert.
-Given the following list of teams with their id, English name, Arabic name, tournament context, and country hint, identify the correct home country for each team in both English and standard Arabic.
 
-CRITICAL RULES (MUST FOLLOW STRICTLY):
-1. COUNTRY ONLY — NEVER CONTINENTS OR REGIONS: You MUST return a specific sovereign country name only (e.g., "Egypt", "Libya", "Ethiopia", "Tanzania", "Rwanda"). 
-   FORBIDDEN answers: "Africa", "Asia", "Europe", "South America", "North America", "Oceania", "Middle East", "CAF", "AFC", or any continent/region.
-   If you cannot determine a specific country with high confidence, return empty strings "" for both countryEn and countryAr. Never guess a continent.
-2. DISAMBIGUATION: Use BOTH the English name AND Arabic name + tournament context to identify the exact country.
-   Examples: "ZED" / "زد" → Egypt, "Azam" / "عزام" → Tanzania, "APR" → Rwanda, "Zamalek" → Egypt, "Welwalo Adigrat" → Ethiopia, "Al-Ahli Tripoli" → Libya.
-3. Ignore countryHint if it is a continent or region name. Always prefer the real home country of the club.
-4. UAE RULE: For UAE / United Arab Emirates, ALWAYS use "الإمارات" as countryAr (NEVER "الإمارات العربية المتحدة").
-5. OUTPUT FORMAT: Return ONLY a valid JSON object. Each key MUST be the exact "teamId" string value, mapped to { "countryEn": "...", "countryAr": "..." }.
+Identify the correct HOME COUNTRY of each football team.
 
-Teams Input:
+CRITICAL RULES:
+1. Return a specific country only, never a continent or region.
+2. If uncertain, return empty strings for both fields.
+3. Use English and Arabic names and tournament context.
+4. Examples:
+   ZED → Egypt
+   Azam → Tanzania
+   APR → Rwanda
+   Zamalek → Egypt
+   Welwalo Adigrat → Ethiopia
+   Al-Ahli Tripoli → Libya
+5. UAE countryAr must be "الإمارات".
+6. Return ONLY valid JSON.
+7. Each key must be the exact teamId string.
+
+Expected format:
+{
+  "123": {
+    "countryEn": "Egypt",
+    "countryAr": "مصر"
+  }
+}
+
+Teams:
 ${JSON.stringify(chunk, null, 2)}
 `;
 
     try {
-      const parsed = await callGroqJson(systemPrompt, prompt, 0.2);
+      const parsed = await callGeminiJson(
+        systemPrompt,
+        prompt,
+        0.1,
+      );
+
       for (const item of chunk) {
         const idKey = item.teamId;
         const entry = parsed[idKey];
+
         if (entry && typeof entry === "object") {
           let countryEn = cleanUnicodeTags(
             entry.countryEn || entry.countryen || "",
           ).trim();
+
           let countryAr = cleanUnicodeTags(
             entry.countryAr || entry.countryar || "",
           ).trim();
 
           if (
-            invalidCountries.includes(countryEn.toLowerCase()) || !countryEn
+            invalidCountries.includes(countryEn.toLowerCase()) ||
+            !countryEn
           ) {
             countryEn = "";
             countryAr = "";
@@ -1404,13 +1544,16 @@ ${JSON.stringify(chunk, null, 2)}
             .trim();
 
           if (countryEn) {
-            cleanedResult[idKey] = { countryEn, countryAr };
+            cleanedResult[idKey] = {
+              countryEn,
+              countryAr,
+            };
           }
         }
       }
     } catch (err: any) {
       console.warn(
-        "⚠️ تعذر استخراج دول الأندية عبر Groq:",
+        "⚠️ تعذر استخراج دول الأندية عبر Gemini:",
         err?.message || err,
       );
     }
@@ -1418,7 +1561,6 @@ ${JSON.stringify(chunk, null, 2)}
 
   return cleanedResult;
 }
-
 async function uploadPlainDataToGitHub(
   filePath: string,
   data: any,
