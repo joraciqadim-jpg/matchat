@@ -1,4 +1,199 @@
 {
+  "IRIB Varzesh Irn": {
+    "satellites": [
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "11520 H 30000"
+      },
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "11680 H 30000"
+      },
+      {
+        "satellite": "Express 40E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "11881 H 27500"
+      }
+    ]
+  },
+  "SuperSport Grandstand": {
+    "satellites": [
+      {
+        "satellite": "Intelsat 68.5E",
+        "frequency": "11554 V 30000"
+      }
+    ]
+  },
+  "Sportitalia Ita": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12341 V 31400"
+      }
+    ]
+  },
+  "Canal 11 Por": {
+    "satellites": [
+      
+    
+      {
+        "satellite": "Ses 5E",
+        "frequency": "11900 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 3.1E",
+        "frequency": "4099 L 33900"
+      },
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12437 H 27500"
+      }
+    ]
+  },
+  "Arena Sport 7 HR": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11595 H 30000"
+      }
+    ]
+  },
+  "Pol Canal+ Extra 7": {
+    "satellites": [
+      {
+        "satellite": "stream"
+    
+      }
+    ]
+  },
+  "Sky Sports Tennis": {
+    "satellites": [
+      {
+        "satellite": "Astra 28.2E",
+        "frequency": "12188 H 27500"
+      }
+    ]
+  },
+  "Canal+ Sport 4 Afrique": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11512 H 30000"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "11611 V 45000"
+      }
+    ]
+  },
+  "Canal+ Sport 2 Afrique": {
+    "satellites": [
+      {
+        "satellite": "Express 36.1E",
+        "frequency": "11958 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11637 H 30000"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "11171 V 45000"
+      }
+    ]
+  },
+  "Novasports Extra 1": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "12169 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12399 H 27500"
+      }
+    ]
+  },
+  "Mexico +FOX": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+ Sport 5 Afrique": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11512 H 30000"
+      },
+      {
+        "satellite": "Ses 22W",
+        "frequency": "11611 V 45000"
+      }
+    ]
+  },
+  "Fast Sports 2 Arm": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Nova Sports News": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "11938 H 30000"
+      },
+      {
+        "satellite": "Eutelsat 9E",
+        "frequency": "12284 H 27500"
+      }
+    ]
+  },
+  "ESPN2 Colombia": {
+    "satellites": [
+      {
+        "satellite": "Intelsat 55.5W",
+        "frequency": "4015 H 30000"
+      },
+      {
+        "satellite": "Amazonas 61W",
+        "frequency": "12310 V 30000"
+      }
+    ]
+  },
+  "Sky Sport Uno Italie": {
+    "satellites": [
+      {
+        "satellite": "Hotbird 13E",
+        "frequency": "11958 V 27500"
+      }
+    ]
+  },
+  "Fox Sports Argentina": {
+    "satellites": [
+      {
+        "satellite": "Ses 40.5W",
+        "frequency": "3979 L 23300"
+      },
+      {
+        "satellite": "Arsat 71.8W",
+        "frequency": "11642 H 17140"
+      },
+      {
+        "satellite": "Arsat 81W",
+        "frequency": "11679 H 30000"
+      },
+      {
+        "satellite": "Intelsat 95W"
+      }
+    ]
+  },
   "Canal GOAT Bra": {
     "satellites": [
       {
