@@ -228,9 +228,15 @@ const blacklist = [
 ];
 
 /**
- * نماذج Groq المتاحة حالياً (ديسمبر 2026)
- * الترتيب حسب الجودة للترجمة العربية (الأفضل أولاً)
+ * Gemini أولاً للترجمة السريعة، ثم Groq كخطة احتياطية.
+ * gemini-3.5-flash-lite مناسب للمهام المتكررة وعالية العدد.
  */
+const GEMINI_MODELS = [
+  "gemini-3.5-flash-lite",
+  "gemini-3.1-flash-lite",
+];
+const GEMINI_MODEL = Deno.env.get("GEMINI_MODEL") || GEMINI_MODELS[0];
+
 const GROQ_MODELS = [
   "openai/gpt-oss-120b",
   "qwen/qwen3.8-27b",
@@ -2126,164 +2132,148 @@ function safeParseJsonObject(content: string): Record<string, any> {
   return {};
 }
 
+async function callGeminiJson(
+  systemPrompt: string,
+  userContent: string,
+  temperature = 0.0,
+): Promise<Record<string, any>> {
+  const apiKey = Deno.env.get("GEMINI_API_KEY");
+  if (!apiKey) return {};
+
+  const preferred = Deno.env.get("GEMINI_MODEL") || GEMINI_MODEL;
+  const modelsToTry = [preferred, ...GEMINI_MODELS.filter((m) => m !== preferred)];
+
+  for (const model of modelsToTry) {
+    for (const forceJson of [true, false]) {
+      const system = forceJson
+        ? systemPrompt
+        : systemPrompt + "\n\nReturn ONLY one valid JSON object. No markdown or explanation.";
+
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        try {
+          const response = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "x-goog-api-key": apiKey,
+              },
+              body: JSON.stringify({
+                systemInstruction: { parts: [{ text: system }] },
+                contents: [{ role: "user", parts: [{ text: userContent }] }],
+                generationConfig: {
+                  temperature,
+                  maxOutputTokens: 2048,
+                  ...(forceJson ? { responseMimeType: "application/json" } : {}),
+                },
+              }),
+            },
+          );
+
+          const raw = await response.text();
+          if (!response.ok) {
+            console.warn(`⚠️ Gemini [${model}] فشل (${response.status}): ${raw.slice(0, 220)}`);
+            if (response.status === 429 && attempt === 1) {
+              await sleep(1200);
+              continue;
+            }
+            break;
+          }
+
+          const data = JSON.parse(raw);
+          const content = (data?.candidates?.[0]?.content?.parts || [])
+            .map((part: any) => part.text || "")
+            .join("\n");
+          const parsed = safeParseJsonObject(content);
+          if (Object.keys(parsed).length) {
+            console.log(`✅ تمت الاستجابة عبر Gemini: ${model}`);
+            return parsed;
+          }
+          console.warn(`⚠️ Gemini [${model}] أعاد نصاً لا يحتوي JSON صالحاً.`);
+          break;
+        } catch (error) {
+          console.warn(`⚠️ خطأ اتصال Gemini [${model}]: ${String(error).slice(0, 180)}`);
+          break;
+        }
+      }
+    }
+  }
+  return {};
+}
+
 async function callGroqJson(
   systemPrompt: string,
   userContent: string,
   temperature = 0.0,
 ): Promise<Record<string, any>> {
   const apiKey = Deno.env.get("GROQ_API_KEY");
-  if (!apiKey) {
-    console.warn("⚠️ GROQ_API_KEY غير موجود.");
-    return {};
-  }
+  if (!apiKey) return {};
 
   const preferred = Deno.env.get("GROQ_MODEL") || GROQ_MODEL;
-  const modelsToTry = [
-    preferred,
-    ...GROQ_MODELS.filter((m) => m !== preferred),
-  ];
-
-  const doRequest = async (
-    model: string,
-    forceJson: boolean,
-    sys: string,
-  ) => {
-    const body: Record<string, any> = {
-      model,
-      messages: [
-        { role: "system", content: sys },
-        { role: "user", content: userContent },
-      ],
-      temperature,
-      max_tokens: 2048,
-    };
-    if (forceJson) {
-      body.response_format = { type: "json_object" };
-    }
-
-    const response = await fetch(
-      "https://api.groq.com/openai/v1/chat/completions",
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${apiKey}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(body),
-      },
-    );
-
-    const rawText = await response.text();
-    if (!response.ok) {
-      return {
-        ok: false as const,
-        status: response.status,
-        errText: rawText,
-        content: "",
-      };
-    }
-
-    try {
-      const result = JSON.parse(rawText);
-      const content = result?.choices?.[0]?.message?.content || "";
-      return { ok: true as const, status: 200, errText: "", content };
-    } catch {
-      return {
-        ok: false as const,
-        status: 500,
-        errText: "Failed to parse Groq response body",
-        content: "",
-      };
-    }
-  };
-
-  const parseRetryAfterSec = (errText: string): number => {
-    const m =
-      errText.match(/try again in\s+([\d.]+)s/i) ||
-      errText.match(/Please try again in\s+([\d.]+)\s*s/i) ||
-      errText.match(/retry.after[^\d]*([\d.]+)/i);
-    if (m) {
-      const sec = Math.ceil(parseFloat(m[1]));
-      return Math.min(Math.max(sec, 2), 45);
-    }
-    return 6;
-  };
+  const modelsToTry = [preferred, ...GROQ_MODELS.filter((m) => m !== preferred)];
 
   for (const model of modelsToTry) {
-    for (const forceJson of [false, true]) {
+    for (const forceJson of [true, false]) {
       const sys = forceJson
         ? systemPrompt
-        : systemPrompt +
-          "\n\nCRITICAL: Reply with ONLY a valid JSON object. No markdown, no explanation, no code fences, no extra text.";
+        : systemPrompt + "\n\nCRITICAL: Reply with ONLY a valid JSON object. No markdown, no explanation.";
+      try {
+        const body: Record<string, any> = {
+          model,
+          messages: [
+            { role: "system", content: sys },
+            { role: "user", content: userContent },
+          ],
+          temperature,
+          max_tokens: 2048,
+        };
+        if (forceJson) body.response_format = { type: "json_object" };
 
-      let attempts = 0;
-      const maxAttempts = 3;
-
-      while (attempts < maxAttempts) {
-        attempts++;
-        const res = await doRequest(model, forceJson, sys);
-
-        if (res.ok && res.content) {
-          const parsed = safeParseJsonObject(res.content);
-          if (Object.keys(parsed).length > 0) {
-            if (model !== preferred) {
-              console.log(`✅ نجح النموذج: ${model}`);
-            }
-            return parsed;
-          }
-          console.warn(
-            `⚠️ [${model}] رد بدون JSON صالح (forceJson=${forceJson})`,
-          );
-        }
-
-        if (!res.ok) {
-          const isModelDead =
-            res.status === 404 ||
-            /decommissioned|not found|model_not_found|does not exist/i.test(
-              res.errText,
-            );
-          const isRateLimit =
-            res.status === 429 ||
-            /rate limit|tokens per minute|TPM/i.test(res.errText);
-          const isJsonFail =
-            res.status === 400 &&
-            /json_validate_failed|Failed to validate JSON/i.test(res.errText);
-
-          if (isModelDead) {
-            console.warn(`⚠️ النموذج غير متاح: ${model}`);
-            break;
-          }
-
-          if (isJsonFail) {
-            console.warn(
-              `⚠️ [${model}] فشل التحقق من JSON (forceJson=${forceJson}) — نجرب الطريقة الأخرى...`,
-            );
-            break;
-          }
-
-          if (isRateLimit) {
-            const waitSec = parseRetryAfterSec(res.errText) * attempts;
-            console.warn(
-              `⏳ Rate limit على ${model} — انتظار ${waitSec}ث (محاولة ${attempts}/${maxAttempts})...`,
-            );
-            await sleep(waitSec * 1000);
-            continue;
-          }
-
-          console.warn(
-            `⚠️ Groq [${model}] فشل (${res.status}): ${
-              res.errText.slice(0, 200)
-            }`,
-          );
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${apiKey}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(body),
+        });
+        const raw = await response.text();
+        if (!response.ok) {
+          console.warn(`⚠️ Groq [${model}] فشل (${response.status}): ${raw.slice(0, 180)}`);
+          if (response.status === 429) await sleep(1500);
           break;
         }
-
-        break;
+        const data = JSON.parse(raw);
+        const content = data?.choices?.[0]?.message?.content || "";
+        const parsed = safeParseJsonObject(content);
+        if (Object.keys(parsed).length) {
+          console.log(`✅ تمت الاستجابة عبر Groq الاحتياطي: ${model}`);
+          return parsed;
+        }
+      } catch (error) {
+        console.warn(`⚠️ خطأ Groq [${model}]: ${String(error).slice(0, 180)}`);
       }
     }
   }
+  return {};
+}
 
-  console.error("❌ فشلت كل نماذج Groq المتاحة.");
+/** Gemini هو الأساسي، وGroq يعمل تلقائياً عند فشل Gemini. */
+async function callAIJson(
+  systemPrompt: string,
+  userContent: string,
+  temperature = 0.0,
+): Promise<Record<string, any>> {
+  if (Deno.env.get("GEMINI_API_KEY")) {
+    const result = await callGeminiJson(systemPrompt, userContent, temperature);
+    if (Object.keys(result).length) return result;
+    console.warn("⚠️ تعذر Gemini؛ الانتقال إلى Groq إن كان مفتاحه مضبوطاً...");
+  }
+  if (Deno.env.get("GROQ_API_KEY")) {
+    return await callGroqJson(systemPrompt, userContent, temperature);
+  }
+  console.warn("⚠️ لم يتم ضبط GEMINI_API_KEY أو GROQ_API_KEY.");
   return {};
 }
 
@@ -2373,8 +2363,8 @@ async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
-  if (!Deno.env.get("GROQ_API_KEY")) {
-    console.warn("⚠️ لا يمكن الترجمة بدون GROQ_API_KEY");
+  if (!Deno.env.get("GEMINI_API_KEY") && !Deno.env.get("GROQ_API_KEY")) {
+    console.warn("⚠️ لا يمكن الترجمة: اضبط GEMINI_API_KEY أو GROQ_API_KEY");
     return {};
   }
 
@@ -2501,7 +2491,7 @@ COUNTRY EXAMPLES:
 - South Korea → كوريا الجنوبية`;
 
   console.log(
-    `🤖 جاري الترجمة عبر Groq (${texts.length} عنصر) — prompt محسّن...`,
+    `🤖 جاري الترجمة عبر Gemini / Groq (${texts.length} عنصر) — prompt محسّن...`,
   );
   const finalMap: Record<string, any> = {};
 
@@ -2522,7 +2512,7 @@ COUNTRY EXAMPLES:
       `Return JSON with "items" array matching each id exactly.\n` +
       JSON.stringify({ list: numbered }, null, 2);
 
-    const result = await callGroqJson(systemPrompt, userContent, 0.0);
+    const result = await callAIJson(systemPrompt, userContent, 0.0);
 
     let items: any[] = [];
     if (Array.isArray(result.items)) {
@@ -2581,7 +2571,7 @@ COUNTRY EXAMPLES:
             `Translate this single football name to Arabic sports commentary style. ` +
             `Return JSON: {"en":"...","ar":"..."}. ` +
             `Source kind: ${kind}. Source text: ${JSON.stringify(src)}`;
-          const retry = await callGroqJson(
+          const retry = await callAIJson(
             "You are a precise Arabic football name translator. Reply with JSON only.",
             retryPrompt,
             0.0,
@@ -2624,7 +2614,7 @@ COUNTRY EXAMPLES:
     (v: any) => v && v.en && v.ar && v.en !== v.ar && !isWeakArabicTranslation(v.en, v.ar),
   ).length;
   console.log(
-    `✅ تمت الترجمة عبر Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات قوية تقريباً: ${okCount}`,
+    `✅ اكتملت الترجمة عبر Gemini / Groq. عناصر: ${Object.keys(finalMap).length} | ترجمات قوية تقريباً: ${okCount}`,
   );
   return finalMap;
 }
