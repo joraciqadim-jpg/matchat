@@ -225,7 +225,7 @@
       "tournamentEn": "🇵🇹 Portuguese Liga 1",
       "tournamentAr": "🇵🇹 الدوري البرتغالي",
       "matchEn": "Casa Pia v Famalicão",
-      "matchAr": "كاسا بيا × فاماليكان",
+      "matchAr": "كازا بيا × فاماليكاو",
       "time": "18:45",
       "channels": [
         "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]"
@@ -329,10 +329,11 @@
     {
       "tournamentEn": "🇬🇧 English Championship",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
-      "matchEn": "Norwich City v Charlton Athletic",
-      "matchAr": "نوروِتش سيتي × تشارلتون أثليتيك",
+      "matchEn": "Millwall v Portsmouth",
+      "matchAr": "ميلوال × بورتسموث",
       "time": "19:45",
       "channels": [
+        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
         "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
       ]
     },
@@ -372,11 +373,10 @@
     {
       "tournamentEn": "🇬🇧 English Championship",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
-      "matchEn": "Millwall v Portsmouth",
-      "matchAr": "ميلوال × بورتسموث",
+      "matchEn": "Norwich City v Charlton Athletic",
+      "matchAr": "نوروِتش سيتي × تشارلتون أثليتيك",
       "time": "19:45",
       "channels": [
-        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
         "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
       ]
     },
@@ -464,7 +464,6 @@
         "📺 V Sport 1 Norway [Thor 0.8W 10809 H 25000]",
         "📺 Sport Tv2 [Hispasat 30W 12360 H 27500]",
         "📺 Digi Sport 2 Romania [Thor 0.8W 11823 H 30000]",
-        "📺 Digi Sport 2 Romania [Intelsat 1W 12687 H]",
         "📺 Arena Sport 1x2 [Astra 23.5E 12402 V 30000]",
         "📺 Arena Sport 1x2 [Eutelsat 16E 11366 V 30000]",
         "📺 Arena Sport 7 Serbia [Astra 23.5E 12304 H 30000]",
@@ -479,7 +478,7 @@
       "tournamentEn": "🇵🇹 Portuguese Liga 2",
       "tournamentAr": "🇵🇹 الدوري البرتغالي الدرجة 2",
       "matchEn": "Penafiel v Amarante",
-      "matchAr": "بنفييل × أمارانتي",
+      "matchAr": "بينافييل × أمارانتي",
       "time": "18:00",
       "channels": [
         "📺 Sport Tv4 [Hispasat 30W 12360 H 27500]",
@@ -490,7 +489,7 @@
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
       "tournamentAr": "🇩🇿 االدوري الجزائري",
       "matchEn": "MC Témouchent v USM Alger",
-      "matchAr": "تموشنت × اتحاد الجزائر",
+      "matchAr": "مولودية تموشنت × اتحاد الجزائر",
       "time": "16:45",
       "channels": [
         "📺 Entv [Nilesat 7W 11680 H 27500]",
@@ -505,7 +504,7 @@
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
       "tournamentAr": "🇩🇿 االدوري الجزائري",
       "matchEn": "MC Alger v JS Saoura",
-      "matchAr": "مولودية الجزائر × الساورة",
+      "matchAr": "مولودية الجزائر × شبيبة الساورة",
       "time": "19:00",
       "channels": [
         "📺 Entv [Nilesat 7W 11680 H 27500]",
@@ -520,7 +519,7 @@
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Al-Jeish v Ceramica Cleopatra",
-      "matchAr": "الجيش × سيراميك كليوباترا",
+      "matchAr": "طلائع الجيش × سيراميكا كليوباترا",
       "time": "15:00",
       "channels": [
         "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
@@ -531,7 +530,7 @@
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Wadi Degla v Asyut Petroleum",
-      "matchAr": "وادي دجلة × أسيوط للبترول",
+      "matchAr": "وادي دجلة × بترول أسيوط",
       "time": "15:00",
       "channels": [
         "📺 On Sport 1 [Nilesat 7W 11977 V 27500]",
@@ -542,7 +541,7 @@
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "Future v Al Masry",
-      "matchAr": "المستقبل × المصري",
+      "matchAr": "مودرن سبورت × المصري البورسعيدي",
       "time": "18:00",
       "channels": [
         "📺 On Sport 1 [Nilesat 7W 11977 V 27500]",
@@ -553,7 +552,7 @@
       "tournamentEn": "🇪🇬 Egyptian Premier League",
       "tournamentAr": "🇪🇬 الدوري المصري",
       "matchEn": "ZED v Smouha",
-      "matchAr": "زيد × سموحة",
+      "matchAr": "زد × سموحة",
       "time": "18:00",
       "channels": [
         "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
@@ -564,7 +563,7 @@
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
       "matchEn": "Al Talaba v Al Mosul",
-      "matchAr": "الطلابة × الموصل",
+      "matchAr": "الطلبة × الموصل",
       "time": "15:00",
       "channels": [
         "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
