@@ -3,12 +3,7 @@ name: livesoccer
 on:
   
   workflow_dispatch:
-    inputs:
-      date:
-        description: "Optional date (YYYYMMDD or DD/MM/YYYY), defaults to today UTC"
-        required: false
-        default: ""
-
+   
 permissions:
   contents: write
 
