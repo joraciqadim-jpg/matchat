@@ -1,4 +1,4 @@
-name: Matches Pipeline
+name: Matches liveons
 
 on:
    
@@ -23,6 +23,7 @@ jobs:
       - run: npm ci || npm install
       - name: Run pipeline
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           scraperant1: ${{ secrets.SCRAPERANT1 }}
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
@@ -56,5 +57,5 @@ jobs:
           CF_ACCOUNT_ID3r: ${{ secrets.CF_ACCOUNT_ID3R }}
 
         
-        run: node scripts/run.mjs
+        run: node scripts/liveons.ts
 
