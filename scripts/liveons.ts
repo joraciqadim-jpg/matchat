@@ -1,3 +1,5 @@
+import { readFile, writeFile } from "node:fs/promises";
+
 /**
  * سكريبت مدمج: LiveSoccerTV → معالجة Matchat الكاملة
  * - مصدر البيانات: livesoccertv.com (بدل WinWin)
@@ -35,29 +37,29 @@ const REPO_OWNER = "joraciqadim-jpg";
 const REPO_NAME = "matchat";
 
 const ALLOW_ALL_TOURNAMENTS =
-  (Deno.env.get("ALLOW_ALL_TOURNAMENTS") || "false").toLowerCase() === "true";
+  (process.env["ALLOW_ALL_TOURNAMENTS"] || "false").toLowerCase() === "true";
 const FILTER_BY_DATE =
-  (Deno.env.get("FILTER_BY_DATE") || "true").toLowerCase() === "true";
-const MAX_MATCHES = Number(Deno.env.get("MAX_MATCHES") || "150");
-const TIME_OFFSET_HOURS = Number(Deno.env.get("TIME_OFFSET_HOURS") ?? "5");
+  (process.env["FILTER_BY_DATE"] || "true").toLowerCase() === "true";
+const MAX_MATCHES = Number(process.env["MAX_MATCHES"] || "150");
+const TIME_OFFSET_HOURS = Number(process.env["TIME_OFFSET_HOURS"] ?? "5");
 /** عدد الطلبات المتوازية لصفحات المباريات (افتراضي 2 — أقل 429) */
 const FETCH_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("FETCH_CONCURRENCY") || "1"),
+  Number(process.env["FETCH_CONCURRENCY"] || "1"),
 );
 /** تأخير بين بدء كل مهمة مباراة بالميلي ثانية (افتراضي 900) */
 const FETCH_DELAY_MS = Math.max(
   0,
-  Number(Deno.env.get("FETCH_DELAY_MS") || "2000"),
+  Number(process.env["FETCH_DELAY_MS"] || "2000"),
 );
 /** عدد الطلبات المتوازية لصفحات البطولات (افتراضي 2) */
 const COMP_CONCURRENCY = Math.max(
   1,
-  Number(Deno.env.get("COMP_CONCURRENCY") || "1"),
+  Number(process.env["COMP_CONCURRENCY"] || "1"),
 );
 /** تخطي إعادة جلب الصفحة إن وُجدت قنوات في الكاش (أسرع؛ الدول قد تبقى فارغة للكاش) */
 const SKIP_CACHED_MATCH_FETCH =
-  (Deno.env.get("SKIP_CACHED_MATCH_FETCH") || "false").toLowerCase() ===
+  (process.env["SKIP_CACHED_MATCH_FETCH"] || "false").toLowerCase() ===
     "true";
 
 const ALLOWED_TOURNAMENTS = [
@@ -974,7 +976,7 @@ function isAllowedTournament(tournamentName: string): boolean {
 }
 
 function getTargetDateYmd(overrideDate?: string): string {
-  const s = (overrideDate || Deno.env.get("TARGET_DATE") || "").trim();
+  const s = (overrideDate || process.env["TARGET_DATE"] || "").trim();
   if (/^\d{8}$/.test(s)) {
     return `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
   }
@@ -1138,7 +1140,7 @@ async function loadPreviousChannelsMap(
   };
 
   try {
-    const localText = await Deno.readTextFile(OUTPUT_FILE);
+    const localText = await readFile(OUTPUT_FILE, "utf8");
     ingest(localText);
   } catch (_) {}
 
@@ -2131,7 +2133,7 @@ async function callGeminiJson(
   userContent: string,
   temperature = 0.0,
 ): Promise<Record<string, any>> {
-  const apiKey = Deno.env.get("GEMINI_API_KEY");
+  const apiKey = process.env["GEMINI_API_KEY"];
   if (!apiKey) return {};
 
   // ترتيب ثابت: لا تسمح لمتغير GEMINI_MODEL بتغيير أولوية النماذج.
@@ -2202,7 +2204,7 @@ async function callAIJson(
   userContent: string,
   temperature = 0.0,
 ): Promise<Record<string, any>> {
-  if (!Deno.env.get("GEMINI_API_KEY")) {
+  if (!process.env["GEMINI_API_KEY"]) {
     console.warn("⚠️ لا يمكن الترجمة: GEMINI_API_KEY غير مضبوط.");
     return {};
   }
@@ -2299,7 +2301,7 @@ async function translateBatchWithAI(
   texts: string[],
 ): Promise<Record<string, any>> {
   if (texts.length === 0) return {};
-  if (!Deno.env.get("GEMINI_API_KEY")) {
+  if (!process.env["GEMINI_API_KEY"]) {
     console.warn("⚠️ لا يمكن الترجمة: اضبط GEMINI_API_KEY");
     return {};
   }
@@ -2560,31 +2562,31 @@ async function main() {
   console.log(
     "🚀 انطلاق السكريبت المدمج (LiveSoccerTV → Matchat Pipeline)...",
   );
-  const GITHUB_TOKEN = Deno.env.get("GITHUB_TOKEN") ||
-    Deno.env.get("GH_TOKEN") ||
-    Deno.env.get("GH_PAT");
-  const SECRET_KEY = Deno.env.get("SECRET_KEY");
+  const GITHUB_TOKEN = process.env["GITHUB_TOKEN"] ||
+    process.env["GH_TOKEN"] ||
+    process.env["GH_PAT"];
+  const SECRET_KEY = process.env["SECRET_KEY"];
 
   const cfConfigs = [
     {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID4"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID4"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN4"),
+      ACCOUNT_ID: process.env["CF_ACCOUNT_ID4"],
+      NAMESPACE_ID: process.env["CF_NAMESPACE_ID4"],
+      API_TOKEN: process.env["CF_API_TOKEN4"],
     },
     {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID5"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID5"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN5"),
+      ACCOUNT_ID: process.env["CF_ACCOUNT_ID5"],
+      NAMESPACE_ID: process.env["CF_NAMESPACE_ID5"],
+      API_TOKEN: process.env["CF_API_TOKEN5"],
     },
     {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID7"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID7"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN7"),
+      ACCOUNT_ID: process.env["CF_ACCOUNT_ID7"],
+      NAMESPACE_ID: process.env["CF_NAMESPACE_ID7"],
+      API_TOKEN: process.env["CF_API_TOKEN7"],
     },
     {
-      ACCOUNT_ID: Deno.env.get("CF_ACCOUNT_ID8"),
-      NAMESPACE_ID: Deno.env.get("CF_NAMESPACE_ID8"),
-      API_TOKEN: Deno.env.get("CF_API_TOKEN8"),
+      ACCOUNT_ID: process.env["CF_ACCOUNT_ID8"],
+      NAMESPACE_ID: process.env["CF_NAMESPACE_ID8"],
+      API_TOKEN: process.env["CF_API_TOKEN8"],
     },
   ];
 
@@ -2737,7 +2739,7 @@ async function main() {
     2,
   );
   try {
-    await Deno.writeTextFile(OUTPUT_FILE, rawOutput);
+    await writeFile(OUTPUT_FILE, rawOutput, "utf8");
     console.log(`✅ saved local raw: ${OUTPUT_FILE}`);
   } catch (_) {}
 
@@ -3092,13 +3094,13 @@ async function main() {
   }
 
   const WORKERS_LIST = [
-    Deno.env.get("MATCHAT4") || "",
-    Deno.env.get("MATCHAT5") || "",
-    Deno.env.get("MATCHAT7") || "",
-    Deno.env.get("MATCHAT8") || "",
+    process.env["MATCHAT4"] || "",
+    process.env["MATCHAT5"] || "",
+    process.env["MATCHAT7"] || "",
+    process.env["MATCHAT8"] || "",
   ].filter(Boolean);
 
-  const PURGE_SECRET = Deno.env.get("PURGE_SECRET") || "";
+  const PURGE_SECRET = process.env["PURGE_SECRET"] || "";
   if (WORKERS_LIST.length > 0 && PURGE_SECRET) {
     await purgeAndWarmAllWorkers(WORKERS_LIST, PURGE_SECRET);
   }
@@ -3106,6 +3108,4 @@ async function main() {
   console.log("🏆 اكتملت جميع العمليات بنجاح!");
 }
 
-if (import.meta.main) {
-  await main();
-}
+await main();
