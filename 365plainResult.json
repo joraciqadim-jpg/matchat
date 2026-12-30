@@ -1,12 +1,13 @@
 {
-  "timestamp": 1798583751384,
+  "timestamp": 1798589015979,
   "matches": [
     {
       "matchId": 4741922,
+      "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي",
-      "matchEn": "Tottenham Hotspur v Brighton & Hove Albion",
-      "matchAr": "توتنهام هوتسبير × برايتون وهوف ألبيون",
+      "matchEn": "Tottenham v Brighton",
+      "matchAr": "توتنهام × برايتون",
       "rawIsoTime": "2026-12-29T19:30:00+00:00",
       "time": "1 - 1 (done)",
       "rawMinute": 90,
@@ -16,6 +17,7 @@
     },
     {
       "matchId": 4741926,
+      "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي",
       "matchEn": "Hull City v Leeds United",
@@ -29,6 +31,7 @@
     },
     {
       "matchId": 4741928,
+      "competitionId": "7",
       "tournamentEn": "🇬🇧 English Premier League",
       "tournamentAr": "🇬🇧 الدوري الإنجليزي",
       "matchEn": "Everton v Manchester City",
@@ -42,6 +45,7 @@
     },
     {
       "matchId": 4757241,
+      "competitionId": "73",
       "tournamentEn": "🇵🇹 portuguese liga 1",
       "tournamentAr": "🇵🇹 الدوري البرتغالي",
       "matchEn": "Casa Pia v Famalicão",
@@ -55,22 +59,24 @@
     },
     {
       "matchId": 4757247,
+      "competitionId": "73",
       "tournamentEn": "🇵🇹 portuguese liga 1",
       "tournamentAr": "🇵🇹 الدوري البرتغالي",
-      "matchEn": "SL Benfica v Sporting Lisbon",
+      "matchEn": "Benfica v Sporting CP",
       "matchAr": "بنفيكا × سبورتينغ لشبونة",
       "rawIsoTime": "2026-12-29T20:45:00+00:00",
-      "time": "2 - 1 (85')",
-      "rawMinute": 85,
-      "homeGoals": 2,
+      "time": "3 - 1 (done)",
+      "rawMinute": 90,
+      "homeGoals": 3,
       "awayGoals": 1,
-      "isLive": true
+      "isLive": false
     },
     {
       "matchId": 4908534,
+      "competitionId": "5502",
       "tournamentEn": "🇸🇦 Saudi First Division",
       "tournamentAr": "🇸🇦 الدوري السعودي للدرجة الأولى",
-      "matchEn": "Al Bukayriyah v Al-Najma",
+      "matchEn": "Albukiryah v Al-Najma",
       "matchAr": "البكيرية × النجمة",
       "rawIsoTime": "2026-12-29T12:25:00+00:00",
       "time": "2 - 3 (done)",
@@ -81,9 +87,10 @@
     },
     {
       "matchId": 4908535,
+      "competitionId": "5502",
       "tournamentEn": "🇸🇦 Saudi First Division",
       "tournamentAr": "🇸🇦 الدوري السعودي للدرجة الأولى",
-      "matchEn": "Al-Okhdood v Al Oruba",
+      "matchEn": "Al-Akhdoud v Al Oruba",
       "matchAr": "الأخدود × العروبة",
       "rawIsoTime": "2026-12-29T12:45:00+00:00",
       "time": "0 - 3 (done)",
@@ -94,8 +101,9 @@
     },
     {
       "matchId": 4866916,
-      "tournamentEn": "🏁 Emirati Pro League",
-      "tournamentAr": "🏁 الدوري الإماراتي للمحترفين",
+      "competitionId": "549",
+      "tournamentEn": "🇦🇪 Emirati Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Sharjah v Al Nasr",
       "matchAr": "الشارقة × النصر",
       "rawIsoTime": "2026-12-29T12:55:00+00:00",
@@ -107,8 +115,9 @@
     },
     {
       "matchId": 4866921,
-      "tournamentEn": "🏁 Emirati Pro League",
-      "tournamentAr": "🏁 الدوري الإماراتي للمحترفين",
+      "competitionId": "549",
+      "tournamentEn": "🇦🇪 Emirati Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Dubai United v Khor Fakkan",
       "matchAr": "دبي يونايتد × خورفكان",
       "rawIsoTime": "2026-12-29T12:55:00+00:00",
@@ -120,10 +129,11 @@
     },
     {
       "matchId": 4892303,
+      "competitionId": "565",
       "tournamentEn": "🇯🇴 Jordanian Pro League",
       "tournamentAr": "🇯🇴 الدوري الأردني للمحترفين",
-      "matchEn": "Arabi Irbid v Al Hussein",
-      "matchAr": "العربي إربد × الحسين",
+      "matchEn": "Al Arabi v Al Hussein",
+      "matchAr": "العربي × الحسين",
       "rawIsoTime": "2026-12-29T13:00:00+00:00",
       "time": "2 - 3 (done)",
       "rawMinute": 90,
@@ -133,6 +143,7 @@
     },
     {
       "matchId": 4929490,
+      "competitionId": "5480",
       "tournamentEn": "🇴🇲 Omani Professional League",
       "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
       "matchEn": "Al-Nasr Salalah v Samail",
@@ -146,6 +157,7 @@
     },
     {
       "matchId": 4806924,
+      "competitionId": "6822",
       "tournamentEn": "🇮🇶 Iraqi League",
       "tournamentAr": "🇮🇶 الدوري العراقي",
       "matchEn": "Al Talaba v Al Mosoul",
@@ -159,6 +171,7 @@
     },
     {
       "matchId": 4908536,
+      "competitionId": "5502",
       "tournamentEn": "🇸🇦 Saudi First Division",
       "tournamentAr": "🇸🇦 الدوري السعودي للدرجة الأولى",
       "matchEn": "Al Wehda v Jeddah",
@@ -172,6 +185,7 @@
     },
     {
       "matchId": 4929491,
+      "competitionId": "5480",
       "tournamentEn": "🇴🇲 Omani Professional League",
       "tournamentAr": "🇴🇲 الدوري العُماني للمحترفين",
       "matchEn": "Bahla v Mussanah",
@@ -185,8 +199,9 @@
     },
     {
       "matchId": 4866922,
-      "tournamentEn": "🏁 Emirati Pro League",
-      "tournamentAr": "🏁 الدوري الإماراتي للمحترفين",
+      "competitionId": "549",
+      "tournamentEn": "🇦🇪 Emirati Pro League",
+      "tournamentAr": "🇦🇪 الدوري الإماراتي للمحترفين",
       "matchEn": "Al Ain v Ajman",
       "matchAr": "العين × عجمان",
       "rawIsoTime": "2026-12-29T15:45:00+00:00",
@@ -198,6 +213,7 @@
     },
     {
       "matchId": 4892301,
+      "competitionId": "565",
       "tournamentEn": "🇯🇴 Jordanian Pro League",
       "tournamentAr": "🇯🇴 الدوري الأردني للمحترفين",
       "matchEn": "Al Wehdat v Al Jazeera",
@@ -211,6 +227,7 @@
     },
     {
       "matchId": 4908464,
+      "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
       "tournamentAr": "🇩🇿 الدوري الجزائري",
       "matchEn": "Cr Temouchent v USM Alger",
@@ -224,6 +241,7 @@
     },
     {
       "matchId": 4908465,
+      "competitionId": "560",
       "tournamentEn": "🇩🇿 Algerian Ligue 1",
       "tournamentAr": "🇩🇿 الدوري الجزائري",
       "matchEn": "MC Alger v JS Saoura",
