@@ -228,8 +228,17 @@
   },
   "oman tv sport": {
     "satellites": [
+     {
+        "satellite": "Badr 26E",
+        "frequency": "12456 H 27500"
+      },
       {
-        "satellite": "stream"
+        "satellite": "Eutelsat 21.5E",
+        "frequency": "11627 V 14400"
+      },
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "12130 V 27500"
       }
     ]
   },
