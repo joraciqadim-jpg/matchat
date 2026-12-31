@@ -62,9 +62,9 @@ const SKIP_CACHED_MATCH_FETCH =
 
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
-  "World - Club Friendly",
-  "Oman - Omani League",
-  "Saudi Arabia - Pro League",
+  "world - club friendly",
+  "oman - omani league",
+  "saudi arabia - pro League",
   "england - premier league",
   "portugal - primeira liga",
   "belgium - pro league",
