@@ -111,6 +111,24 @@
       ]
     },
     {
+      "tournamentEn": "🏁 Taça de Portugal",
+      "tournamentAr": "🏁 كأس البرتغال",
+      "matchEn": "U.D. Leiria v Porto",
+      "matchAr": "ليليريا × بورتو",
+      "time": "18:00",
+      "channels": [
+        "📺 Espn2 [Abs 3W 4157 H 45000]",
+        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
+        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
+        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn2 [Echostar 119W 12414 L 21500]",
+        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
+        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
+        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
+        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
+      ]
+    },
+    {
       "tournamentEn": "🏆 Egypt Cup",
       "tournamentAr": "🏆 كأس مصر",
       "matchEn": "Pyramids v National Bank of Egypt",
@@ -288,24 +306,6 @@
       "matchEn": "Querétaro (Mexico) v Necaxa (Mexico)",
       "matchAr": "كيريتارو (المكسيك) × نيكاكسا (المكسيك)",
       "time": "21:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Taça de Portugal",
-      "tournamentAr": "🏁 كأس البرتغال",
-      "matchEn": "U.D. Leiria v Porto",
-      "matchAr": "ليليريا × بورتو",
-      "time": "18:00",
       "channels": [
         "📺 Espn2 [Abs 3W 4157 H 45000]",
         "📺 Espn2 [Amazonas 61W 4027 V 45000]",
