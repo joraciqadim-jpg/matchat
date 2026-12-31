@@ -2,7 +2,7 @@
   "matches": [
     {
       "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "tournamentAr": "🇸🇦 الدوري السعودي",
       "matchEn": "Al Ettifaq v Al Fayha",
       "matchAr": "الاتفاق × الفيحاء",
       "time": "13:10",
@@ -13,7 +13,7 @@
     },
     {
       "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "tournamentAr": "🇸🇦 الدوري السعودي",
       "matchEn": "Al Kholood v Al Hazem",
       "matchAr": "الخلود × الحزم",
       "time": "15:10",
@@ -24,7 +24,7 @@
     },
     {
       "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "tournamentAr": "🇸🇦 الدوري السعودي",
       "matchEn": "Al-Ittihad v Al Taawoun",
       "matchAr": "الاتحاد × التعاون",
       "time": "17:00",
@@ -34,6 +34,7 @@
         "📺 Sportklub 1 Croatia [Eutelsat 16E 11471 H 30000]",
         "📺 Spíler1 [Thor 0.8W 11766 V 28000]",
         "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
+        "📺 Sportklub 1 Slovenia [Eutelsat 16E 11471 H 30000]",
         "📺 Movistar+ [Astra 19.2E 10758 V 22000]",
         "📺 Movistar Liga De Campeones [Astra 19.2E 11259 V 22000]"
       ]
@@ -142,6 +143,7 @@
         "📺 Espn [Echostar 119W 12428 R 21500]",
         "📺 Espn [Galaxy 121W 4060 V 30000]",
         "📺 Espn [Galaxy 123W 4160 V 34286]",
+        "📺 Sharjah Sports [Badr 26E 12054 H 27500]",
         "📺 Inter [Astra 4.8E 12437 V 30000]"
       ]
     }
