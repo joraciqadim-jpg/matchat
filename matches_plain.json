@@ -1,6 +1,44 @@
 {
   "matches": [
     {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "matchEn": "Al Ettifaq v Al Fayha",
+      "matchAr": "الاتفاق × الفيحاء",
+      "time": "13:10",
+      "channels": [
+        "📺 Thmanyah [Badr 26E 11919 H 27500]",
+        "📺 Thmanyah [Badr 26E 12015 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "matchEn": "Al Kholood v Al Hazem",
+      "matchAr": "الخلود × الحزم",
+      "time": "15:10",
+      "channels": [
+        "📺 Thmanyah [Badr 26E 11919 H 27500]",
+        "📺 Thmanyah [Badr 26E 12015 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 دوري روشن السعودي",
+      "matchEn": "Al-Ittihad v Al Taawoun",
+      "matchAr": "الاتحاد × التعاون",
+      "time": "17:00",
+      "channels": [
+        "📺 Thmanyah [Badr 26E 11919 H 27500]",
+        "📺 Thmanyah [Badr 26E 12015 V 27500]",
+        "📺 Sportklub 1 Croatia [Eutelsat 16E 11471 H 30000]",
+        "📺 Spíler1 [Thor 0.8W 11766 V 28000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
+        "📺 Movistar+ [Astra 19.2E 10758 V 22000]",
+        "📺 Movistar Liga De Campeones [Astra 19.2E 11259 V 22000]"
+      ]
+    },
+    {
       "tournamentEn": "🏆 Egypt Cup",
       "tournamentAr": "🏆 كأس مصر",
       "matchEn": "Pyramids v National Bank of Egypt",
@@ -81,6 +119,30 @@
       "time": "13:00",
       "channels": [
         "📺 Ana Sooria [Nilesat 7W 11554 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "✨ Club Friendlies",
+      "tournamentAr": "✨ مباريات ودية للأندية",
+      "matchEn": "Liverpool (England) v Wrexham (Wales)",
+      "matchAr": "ليفربول (إنجلترا) × وكسهام (Wales)",
+      "time": "08:00",
+      "channels": [
+        "📺 Claro Sports [Starone 70W 11010 V 27900]",
+        "📺 Claro Sports [Starone 70W 11170 V 27900]",
+        "📺 On Sport Plus [Nilesat 7W 11977 V 27500]",
+        "📺 On Sport Plus [Nilesat 7W 12015 V 27500]",
+        "📺 Match4 [Thor 0.8W 11958 V 28000]",
+        "📺 Sport 2 [Thor 0.8W 12111 V 30000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
+        "📺 Espn [Amazonas 61W 4027 V 45000]",
+        "📺 Espn [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn [Echostar 61.5W 12384 L 21500]",
+        "📺 Espn [Echostar 119W 12414 L 21500]",
+        "📺 Espn [Echostar 119W 12428 R 21500]",
+        "📺 Espn [Galaxy 121W 4060 V 30000]",
+        "📺 Espn [Galaxy 123W 4160 V 34286]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
       ]
     }
   ]
