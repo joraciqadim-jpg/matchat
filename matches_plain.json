@@ -40,6 +40,25 @@
       ]
     },
     {
+      "tournamentEn": "✨ World Friendly",
+      "tournamentAr": "✨ مباريات ودية",
+      "matchEn": "Iraq v Iran",
+      "matchAr": "العراق × إيران",
+      "time": "12:00",
+      "channels": [
+        "📺 Fox Sports 1 [Galaxy 91W 4020 V 31250]",
+        "📺 Tudn Usa [Galaxy 123W 4100 H 30000]",
+        "📺 Tudn Usa [Echostar 61.5W 12399 R 21500]",
+        "📺 Tudn Usa [Echostar 110W 12224 R 21500]",
+        "📺 Tudn Usa [Echostar 110W 12486 R 21500]",
+        "📺 Univision [Galaxy 123W 4100 H 30000]",
+        "📺 Unimás [Galaxy 123W 4100 H 30000]",
+        "📺 Unimás [Echostar 61.5W 12355 L 21500]",
+        "📺 Tbs Usa [Galaxy 125W 4100 V 34284]",
+        "📺 Tnt Usa [Galaxy 125W 4100 V 34284]"
+      ]
+    },
+    {
       "tournamentEn": "🏆 Egypt Cup",
       "tournamentAr": "🏆 كأس مصر",
       "matchEn": "Pyramids v National Bank of Egypt",
@@ -74,21 +93,21 @@
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Al Gharafa v Al-Karma",
-      "matchAr": "الغرافة × الكرمة",
-      "time": "13:30",
+      "matchEn": "Duhok v Al Kahrabaa",
+      "matchAr": "دهوك × الكهرباء",
+      "time": "11:15",
       "channels": [
-        "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
+        "📺 Iraqia Syriac [Nilesat 7W 12562 H 27500]"
       ]
     },
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Duhok v Al Kahrabaa",
-      "matchAr": "دهوك × الكهرباء",
-      "time": "14:00",
+      "matchEn": "Al Gharafa v Al-Karma",
+      "matchAr": "الغرافة × الكرمة",
+      "time": "13:30",
       "channels": [
-        "📺 Iraqia Syriac [Nilesat 7W 12562 H 27500]"
+        "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
       ]
     },
     {
