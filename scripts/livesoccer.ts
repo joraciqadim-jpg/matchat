@@ -743,6 +743,7 @@ function countryEnToAr(countryEn: string): string {
 "vanuatu": "فانواتو",
 "venezuela": "فنزويلا",
 "vietnam": "فيتنام",
+    "wales":"ويلز",
 "zambia": "زامبيا",
   };
 
