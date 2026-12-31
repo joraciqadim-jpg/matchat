@@ -125,12 +125,26 @@
     {
       "tournamentEn": "✨ Club Friendlies",
       "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Slavia Prague v Sparta Prague",
-      "matchAr": "سلافيا براغ × سبارتا براغ",
-      "time": "10:00",
+      "matchEn": "Liverpool (England) v Wrexham (Wales)",
+      "matchAr": "ليفربول (إنجلترا) × وكسهام (ويلز)",
+      "time": "08:00",
       "channels": [
-        "📺 Čt Sport [Astra 23.5E 12344 H 29900]",
-        "📺 Čt Sport [Thor 0.8W 12456 V 30000]"
+        "📺 Claro Sports [Starone 70W 11010 V 27900]",
+        "📺 Claro Sports [Starone 70W 11170 V 27900]",
+        "📺 On Sport Plus [Nilesat 7W 11977 V 27500]",
+        "📺 On Sport Plus [Nilesat 7W 12015 V 27500]",
+        "📺 Match4 [Thor 0.8W 11958 V 28000]",
+        "📺 Sport 2 [Thor 0.8W 12111 V 30000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
+        "📺 Espn [Amazonas 61W 4027 V 45000]",
+        "📺 Espn [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn [Echostar 61.5W 12384 L 21500]",
+        "📺 Espn [Echostar 119W 12414 L 21500]",
+        "📺 Espn [Echostar 119W 12428 R 21500]",
+        "📺 Espn [Galaxy 121W 4060 V 30000]",
+        "📺 Espn [Galaxy 123W 4160 V 34286]",
+        "📺 Sharjah Sports [Badr 26E 12054 H 27500]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
       ]
     }
   ]
