@@ -26,7 +26,6 @@ interface MatchResult extends ScheduleMatch {
 interface TournamentLink {
   name: string;
   url: string;
-  pageId?: string;
 }
 
 const DEFAULT_SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
@@ -1171,94 +1170,55 @@ async function loadPreviousChannelsMap(
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
 
-  const addTournament = (nameRaw: string, urlRaw: string, pageId = "") => {
-    const name = toLowerClean(nameRaw.replace(/<[^>]+>/g, " "));
-    if (!name || !isAllowedTournament(name)) return;
-    const url = urlRaw ? toAbsoluteUrl(urlRaw) : `${BASE_ORIGIN}/`;
-    const key = normalizeTournamentKey(name);
-    const existing = byKey.get(key);
-    if (existing) {
-      if (pageId && !existing.pageId) existing.pageId = pageId;
-      if (urlRaw && (!existing.url || existing.url === `${BASE_ORIGIN}/`)) {
-        existing.url = url;
-      }
-    } else {
-      byKey.set(key, { name, url, pageId });
-    }
-  };
-
-  // 1) الطريقة القديمة: competition_row.
+  // 1) الطريقة القديمة: competition_row
   const divRegex =
-    /<div\b[^>]*class=["'][^"']*competition_row[^"']*["'][^>]*>[\s\S]*?<\/div>\s*<\/div>/gi;
+    /<div[^>]*class="[^"]*competition_row[^"]*"[^>]*>[\s\S]*?<\/div>\s*<\/div>/gi;
+
   for (const m of html.matchAll(divRegex)) {
     const block = m[0];
-    const nameMatch =
-      block.match(/class=["'][^"']*r_compname[^"'][^>]*>([\s\S]*?)<\//i) ||
-      block.match(/class=["'][^"']*r_complink[^"'][^>]*>([\s\S]*?)<\//i);
-    const href = block.match(/<a\b[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i)?.[1] || "";
-    const pageId = block.match(/(?:data-pageid|pageid)=["']?(\d+)/i)?.[1] || "";
-    if (nameMatch) addTournament(nameMatch[1], href, pageId);
-  }
 
-  // 2) كل صفوف sortable_comp. لا نعتمد على ترتيب attributes أو على وجود href.
-  // نقرأ opening tag أولاً ثم نأخذ محتوى الصف حتى إغلاقه.
-  const openingRegex = /<tr\b[^>]*\bclass\s*=\s*(["'])[^"']*\bsortable_comp\b[^"']*\1[^>]*>/gi;
-  for (const m of html.matchAll(openingRegex)) {
-    const opening = m[0];
-    const start = m.index ?? 0;
-    const closeIndex = html.indexOf("</tr>", start + opening.length);
-    const row = closeIndex >= 0
-      ? html.slice(start, closeIndex + 5)
-      : opening;
-    const pageId =
-      opening.match(/\bid\s*=\s*["']?(\d+)["']?/i)?.[1] ||
-      row.match(/\bdata-pageid\s*=\s*["']?(\d+)["']?/i)?.[1] ||
-      row.match(/\bpageid\s*=\s*["']?(\d+)["']?/i)?.[1] || "";
+    const compNameMatch =
+      block.match(/class="[^"]*r_compname[^"]*"[^>]*>([^<]+)</i) ||
+      block.match(/class="[^"]*r_complink[^"]*"[^>]*>[\s\S]*?>([^<]+)</i);
+    const name = toLowerClean(compNameMatch?.[1] || "");
+    if (!name || !isAllowedTournament(name)) continue;
 
-    const href = row.match(/<a\b[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i)?.[1] || "";
-    const candidates = [
-      row.match(/class=["'][^"']*\br_compname\b[^"']*["'][^>]*>([\s\S]*?)<\//i)?.[1],
-      row.match(/class=["'][^"']*\br_complink\b[^"']*["'][^>]*>([\s\S]*?)<\//i)?.[1],
-      row.match(/class=["'][^"']*\bflag\b[^"']*["'][^>]*>([\s\S]*?)<\//i)?.[1],
-      ...Array.from(row.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi), x => x[1]),
-    ].filter((x): x is string => Boolean(x));
+    const hrefMatch = block.match(
+      /<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i,
+    );
+    if (!hrefMatch) continue;
 
-    const accepted = candidates.find(candidate => {
-      const clean = toLowerClean(candidate.replace(/<[^>]+>/g, " "));
-      return clean && isAllowedTournament(clean);
-    });
-    if (accepted) {
-      addTournament(accepted, href, pageId);
-    } else if (pageId) {
-      // بعض الصفوف تضع الاسم في title أو data-label بدلاً من النص المرئي.
-      const fallbackName =
-        row.match(/\b(?:title|data-title|data-name)=["']([^"']+)["']/i)?.[1] || "";
-      if (fallbackName) addTournament(fallbackName, href, pageId);
+    const url = toAbsoluteUrl(hrefMatch[1]);
+    if (!url) continue;
+
+    const key = normalizeTournamentKey(name);
+    if (!byKey.has(key)) {
+      byKey.set(key, { name, url });
     }
   }
 
-  // 3) روابط البطولات المباشرة: احتفاظ بالتوافق مع تنسيقات الصفحة القديمة.
+  // 2) الطريقة الجديدة: روابط مباشرة لصفحات البطولات
+  // تلتقط حتى الدوريات المطوية مثل: ▾ Oman - Omani League
   const linkRegex =
-    /<a\b[^>]*href=["']([^"']*\/competitions\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    /<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+
   for (const m of html.matchAll(linkRegex)) {
-    const rawName = toLowerClean(m[2].replace(/<[^>]+>/g, " "));
+    const rawName = toLowerClean(m[2].replace(/<[^>]+>/g, ""));
     if (!rawName || !isAllowedTournament(rawName)) continue;
+
     const url = toAbsoluteUrl(m[1]);
-    if (!url || !/\/competitions\/[^/]+\/[^/]+/i.test(url)) continue;
-    addTournament(rawName, m[1]);
+    if (!url) continue;
+
+    // تجاهل روابط غير البطولات (مثل /competitions/ فقط أو روابط جانبية)
+    if (!/\/competitions\/[^/]+\/[^/]+/i.test(url)) continue;
+
+    const key = normalizeTournamentKey(rawName);
+    if (!byKey.has(key)) {
+      byKey.set(key, { name: rawName, url });
+    }
   }
 
   return Array.from(byKey.values());
-}
-
-async function fetchCompetitionSchedule(pageId: string, targetDate: string): Promise<string> {
-  const params = new URLSearchParams({
-    pagetype: "scompetition",
-    pageid: pageId,
-    date: targetDate,
-    tab: "Live",
-  });
-  return await fetchHtml(`${BASE_ORIGIN}/xschedule.php?${params.toString()}`);
 }
 
 function parseMatchesFromHtml(
@@ -2690,13 +2650,8 @@ async function main() {
     `🏆 allowed tournament links found: ${tournamentLinks.length} | COMP_CONCURRENCY=${COMP_CONCURRENCY}`,
   );
 
-  // جلب صفحات البطولات القديمة وxschedule بشكل مستقل؛ ففشل أحدهما لا يمنع الآخر.
+  // جلب صفحات البطولات بشكل متوازٍ محدود
   await mapPool(tournamentLinks, COMP_CONCURRENCY, async (comp) => {
-    let compMatchesCount = 0;
-    let ajaxParsedCount = 0;
-    let addedFromAjax = 0;
-
-    // الجلب القديم للبطولة يبقى كما هو.
     try {
       const compHtml = await fetchHtml(comp.url);
       const compMatches = parseMatchesFromHtml(
@@ -2705,43 +2660,16 @@ async function main() {
         FILTER_BY_DATE,
         comp.name,
       );
-      compMatchesCount = compMatches.length;
-      for (const match of compMatches) {
-        const key = stripHash(match.url);
-        if (!matchMap.has(key)) matchMap.set(key, match);
+      for (const m of compMatches) {
+        const key = stripHash(m.url);
+        if (!matchMap.has(key)) matchMap.set(key, m);
       }
+      console.log(`📂 ${comp.name}: ${compMatches.length} matches`);
     } catch (err: any) {
-      console.warn(`⚠️ competition page failed ${comp.name}: ${err?.message || err}`);
+      console.warn(
+        `⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`,
+      );
     }
-
-    // AJAX لا يعتمد على نجاح صفحة البطولة العادية.
-    if (comp.pageId) {
-      try {
-        const ajaxHtml = await fetchCompetitionSchedule(comp.pageId, targetDate);
-        const ajaxMatches = parseMatchesFromHtml(
-          ajaxHtml,
-          targetDate,
-          FILTER_BY_DATE,
-          comp.name,
-        );
-        ajaxParsedCount = ajaxMatches.length;
-        for (const match of ajaxMatches) {
-          const key = stripHash(match.url);
-          if (!matchMap.has(key)) {
-            matchMap.set(key, match);
-            addedFromAjax++;
-          }
-        }
-      } catch (ajaxErr: any) {
-        console.warn(`⚠️ xschedule failed ${comp.name} [pageid=${comp.pageId}]: ${ajaxErr?.message || ajaxErr}`);
-      }
-    } else {
-      console.warn(`⚠️ no pageId for ${comp.name}; xschedule skipped`);
-    }
-
-    console.log(
-      `📂 ${comp.name} [pageid=${comp.pageId || "MISSING"}]: ${compMatchesCount} page matches | AJAX parsed=${ajaxParsedCount} | AJAX new=+${addedFromAjax}`,
-    );
   });
 
   let matches = Array.from(matchMap.values());
