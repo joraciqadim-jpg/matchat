@@ -26,7 +26,7 @@ interface MatchResult extends ScheduleMatch {
 interface TournamentLink {
   name: string;
   url: string;
-  pageId: string;
+  pageId?: string;
 }
 
 const DEFAULT_SCHEDULE_URL = "https://www.livesoccertv.com/schedules/";
@@ -1170,10 +1170,44 @@ async function loadPreviousChannelsMap(
 
 function extractTournamentLinks(html: string): TournamentLink[] {
   const byKey = new Map<string, TournamentLink>();
-  // LiveSoccerTV يعطي معرّف البطولة في id لصف sortable_comp،
-  // وهو pageid المطلوب في xschedule.php.
-  const rowRegex = /<tr\b[^>]*class=["'][^"']*sortable_comp[^"']*["'][^>]*>[\s\S]*?<\/tr>/gi;
 
+  // 1) نحافظ على الاستخراج القديم: competition_row
+  const divRegex =
+    /<div[^>]*class=["'][^"']*competition_row[^"']*["'][^>]*>[\s\S]*?<\/div>\s*<\/div>/gi;
+
+  for (const m of html.matchAll(divRegex)) {
+    const block = m[0];
+    const compNameMatch =
+      block.match(/class=["'][^"']*r_compname[^"']*["'][^>]*>([^<]+)</i) ||
+      block.match(/class=["'][^"']*r_complink[^"']*["'][^>]*>[\s\S]*?>([^<]+)</i);
+    const name = toLowerClean(compNameMatch?.[1] || "");
+    if (!name || !isAllowedTournament(name)) continue;
+
+    const hrefMatch = block.match(
+      /<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i,
+    );
+    if (!hrefMatch) continue;
+    const url = toAbsoluteUrl(hrefMatch[1]);
+    if (!url) continue;
+
+    const key = normalizeTournamentKey(name);
+    if (!byKey.has(key)) byKey.set(key, { name, url });
+  }
+
+  // 2) روابط البطولات المباشرة (تشمل بعض تنسيقات الصفحة القديمة).
+  const linkRegex =
+    /<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  for (const m of html.matchAll(linkRegex)) {
+    const rawName = toLowerClean(m[2].replace(/<[^>]+>/g, ""));
+    if (!rawName || !isAllowedTournament(rawName)) continue;
+    const url = toAbsoluteUrl(m[1]);
+    if (!url || !/\/competitions\/[^/]+\/[^/]+/i.test(url)) continue;
+    const key = normalizeTournamentKey(rawName);
+    if (!byKey.has(key)) byKey.set(key, { name: rawName, url });
+  }
+
+  // 3) إضافة pageId من صفوف sortable_comp لاستخدام xschedule كجلب إضافي.
+  const rowRegex = /<tr\b[^>]*class=["'][^"']*sortable_comp[^"']*["'][^>]*>[\s\S]*?<\/tr>/gi;
   for (const m of html.matchAll(rowRegex)) {
     const row = m[0];
     const pageId = row.match(/<tr\b[^>]*\bid=["'](\d+)["']/i)?.[1] || "";
@@ -1184,24 +1218,11 @@ function extractTournamentLinks(html: string): TournamentLink[] {
       row.match(/class=["']r_complink["'][^>]*>[\s\S]*?>([^<]+)/i);
     const name = toLowerClean(nameMatch?.[1] || "");
     if (!pageId || !name || !isAllowedTournament(name)) continue;
-
     const url = href ? toAbsoluteUrl(href) : `${BASE_ORIGIN}/`;
     const key = normalizeTournamentKey(name);
-    if (!byKey.has(key)) byKey.set(key, { name, url, pageId });
-  }
-
-  // توافق احتياطي مع تنسيق competition_row القديم إذا لم توجد sortable_comp.
-  if (byKey.size === 0) {
-    const divRegex = /<div[^>]*class=["'][^"']*competition_row[^"']*["'][^>]*>[\s\S]*?<\/div>\s*<\/div>/gi;
-    for (const m of html.matchAll(divRegex)) {
-      const block = m[0];
-      const pageId = block.match(/(?:data-pageid|pageid|id)=["'](\d+)["']/i)?.[1] || "";
-      const nameMatch = block.match(/class=["'][^"']*r_compname[^"']*["'][^>]*>([^<]+)/i);
-      const href = block.match(/<a[^>]*href=["']([^"']*\/competitions\/[^"']*)["']/i)?.[1] || "";
-      const name = toLowerClean(nameMatch?.[1] || "");
-      if (!pageId || !name || !href || !isAllowedTournament(name)) continue;
-      byKey.set(normalizeTournamentKey(name), { name, url: toAbsoluteUrl(href), pageId });
-    }
+    const existing = byKey.get(key);
+    if (existing) existing.pageId = pageId;
+    else byKey.set(key, { name, url, pageId });
   }
 
   return Array.from(byKey.values());
@@ -2649,18 +2670,42 @@ async function main() {
   // جلب صفحات البطولات بشكل متوازٍ محدود
   await mapPool(tournamentLinks, COMP_CONCURRENCY, async (comp) => {
     try {
-      const compHtml = await fetchCompetitionSchedule(comp.pageId, targetDate);
+      // الجلب الأساسي يبقى بالطريقة القديمة التي كانت تجلب كامل مباريات البطولة.
+      const compHtml = await fetchHtml(comp.url);
       const compMatches = parseMatchesFromHtml(
         compHtml,
         targetDate,
         FILTER_BY_DATE,
         comp.name,
       );
+      let addedFromAjax = 0;
       for (const m of compMatches) {
         const key = stripHash(m.url);
         if (!matchMap.has(key)) matchMap.set(key, m);
       }
-      console.log(`📂 ${comp.name} [pageid=${comp.pageId}]: ${compMatches.length} matches`);
+
+      // xschedule جلب إضافي للبطولات التي لها pageId؛ لا يستبدل الجلب القديم.
+      if (comp.pageId) {
+        try {
+          const ajaxHtml = await fetchCompetitionSchedule(comp.pageId, targetDate);
+          const ajaxMatches = parseMatchesFromHtml(
+            ajaxHtml,
+            targetDate,
+            FILTER_BY_DATE,
+            comp.name,
+          );
+          for (const m of ajaxMatches) {
+            const key = stripHash(m.url);
+            if (!matchMap.has(key)) {
+              matchMap.set(key, m);
+              addedFromAjax++;
+            }
+          }
+        } catch (ajaxErr: any) {
+          console.warn(`⚠️ xschedule failed ${comp.name}: ${ajaxErr?.message || ajaxErr}`);
+        }
+      }
+      console.log(`📂 ${comp.name}: ${compMatches.length} matches | +${addedFromAjax} AJAX`);
     } catch (err: any) {
       console.warn(
         `⚠️ competition fetch failed ${comp.name}: ${err?.message || err}`,
