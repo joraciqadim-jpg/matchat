@@ -1,11 +1,103 @@
 {
   "matches": [
     {
+      "tournamentEn": "🇬🇧 English Premier League",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي الممتاز",
+      "matchEn": "Leeds United v Everton",
+      "matchAr": "ليدز يونايتد × إيفرتون",
+      "time": "20:00",
+      "channels": [
+        "📺 Supersport 2 Digitalb [Eutelsat 16E 10845 H 30000]",
+        "📺 Supersport 2 Digitalb [Hellasat 39E 10930 H 30000]",
+        "📺 Bein Sports HD 1 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports HD 1 [Eutelsat 8W 11013 H 27500]",
+        "📺 Bein Sports English [Eshail 25.5E 10850 V 27500]",
+        "📺 Canal+ Foot [Astra 19.2E 12012 V 29700]",
+        "📺 Canal+ Foot [Astra 19.2E 12207 V 29700]",
+        "📺 Canal+ Live 1 [Astra 19.2E 12402 V 29700]",
+        "📺 Supersport Maximo 1 [Intelsat 68.5E 11594 V 27500]",
+        "📺 Supersport Maximo 1 [Intelsat 68.5E 11674 V 30000]",
+        "📺 Supersport Maximo 1 [Express 36.1E 12169 H 27500]",
+        "📺 Supersport Maximo 2 [Intelsat 72.1E 3856 R 17590]",
+        "📺 Supersport Maximo 2 [Express 36.1E 12169 H 27500]",
+        "📺 Supersport Premier League Roa [Intelsat 68.5E 11554 H 30000]",
+        "📺 Supersport Premier League Roa [Belintersat 51.5E 10973 H 25000]",
+        "📺 Supersport Premier League Roa [Belintersat 51.5E 11130 H 30000]",
+        "📺 Supersport Premier League Roa [Express 36.1E 12322 H 27500]",
+        "📺 Supersport Premier League Roa [Ses 22W 10986 V 45000]",
+        "📺 Espn Argentina [Arsat 81W 11559 H 30000]",
+        "📺 Setanta Sports 1 [Monacosat 52E 10845 H 30000]",
+        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
+        "📺 Sky Sport Austria 1 [Astra 19.2E 12032 H 27500]",
+        "📺 Sky Sport Premier League [Astra 19.2E 12032 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Idman Tv [Azerspace 46E 11175 H 30000]",
+        "📺 Star Sports Select Hd1 [Gsat 83E 11470 V 32720]",
+        "📺 Espn Colombia [Amazonas 61W 12390 V 30000]",
+        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
+        "📺 Espn Brazil [Ses 40.5W 11764 V 22500]",
+        "📺 Espn Brazil [Skybrasil 43.1W 11130 H 30000]",
+        "📺 Espn Brazil [Skybrasil 43.1W 11222 H 30000]",
+        "📺 Espn Brazil [Starone 70W 12280 V 29892]",
+        "📺 Espn Brazil [Starone 70W 12500 H 29892]",
+        "📺 Astro Premier League [Measat 91.5E 10772 V 30000]",
+        "📺 Astro Grandstand [Measat 91.5E 10932 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12156 H 30000]",
+        "📺 Diema Sport 2 [Hotbird 13E 12673 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12137 V 30000]",
+        "📺 Espn Chile [Amazonas 61W 12270 H 30000]",
+        "📺 Arena Sport 1 Croatia [Eutelsat 16E 11678 H 30000]",
+        "📺 Canal+ Sport [Astra 19.2E 12012 V 29700]",
+        "📺 Tv3 Max [Thor 0.8W 11372 V 25000]",
+        "📺 Viaplay 2 Urheilu [Thor 0.8W 11278 V 25000]",
+        "📺 V Sport Premium [Thor 0.8W 11843 V 30000]",
+        "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
+        "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
+        "📺 Sky Sports Premier League [Astra 28.2E 12266 H 27500]",
+        "📺 Nova Sports Premier League [Hotbird 13E 11804 V 30000]",
+        "📺 Nova Sports Premier League [Eutelsat 9E 12284 H 27500]",
+        "📺 Match4 [Thor 0.8W 11958 V 28000]",
+        "📺 Star Sports Select 1 [Gsat 83E 11630 H 32720]",
+        "📺 Persiana Sports 2 [Monacosat 52E 10804 H 27500]",
+        "📺 Persiana Sports 2 [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports 2 [Monacosat 52E 11382 H 27500]",
+        "📺 Sport 1 [Dror 4W 11259 V 30000]",
+        "📺 Sky Sport Uno [Hotbird 13E 11958 V 27500]",
+        "📺 Sky Sport Calcio [Hotbird 13E 11958 V 27500]",
+        "📺 Sky Sport 4K [Hotbird 13E 11996 V 29900]",
+        "📺 Arena 1 Premium [Eutelsat 16E 11595 V 30000]",
+        "📺 Arena 1 Premium [Astra 23.5E 12402 V 30000]",
+        "📺 Tnt Sports [Astra 28.2E 11582 H 23000]",
+        "📺 Premier Sports 2 [Astra 28.2E 12188 H 27500]",
+        "📺 Canal+ Myanmar [Thaicom 78.5E 12521 V 30000]",
+        "📺 Canal + Sports 1 Myanmar [Thaicom 78.5E 12521 V 30000]",
+        "📺 Kantipur Max [Amos 65E 12660 V 45000]",
+        "📺 Supersport Premier League Nigeria [Intelsat 72.1E 4094 R 22000]",
+        "📺 Supersport Premier League Nigeria [Intelsat 72.1E 4154 R 16140]",
+        "📺 Supersport Premier League Nigeria [Intelsat 68.5E 11130 V 30000]",
+        "📺 Supersport Premier League Nigeria [Intelsat 68.5E 11554 V 30000]",
+        "📺 Supersport Premier League Nigeria [Express 36.1E 12169 H 27500]",
+        "📺 V Sport Premier League [Thor 0.8W 10809 H 25000]",
+        "📺 Setanta Sports Philippine [Ses 108.2E 11101 H 45000]",
+        "📺 Canal+ Extra 1 [Hotbird 13E 10719 V 27500]",
+        "📺 Dazn1 Portugal [Hispasat 30W 12399 H 27500]",
+        "📺 Supersport Premier League [Intelsat 72.1E 4094 R 22000]",
+        "📺 Supersport Premier League [Intelsat 72.1E 4154 R 16140]",
+        "📺 Supersport Premier League [Intelsat 68.5E 11130 V 30000]",
+        "📺 Supersport Premier League [Intelsat 68.5E 11554 V 30000]",
+        "📺 Supersport Premier League [Express 36.1E 12169 H 27500]",
+        "📺 Dazn1 Spain [Astra 19.2E 10788 V 22000]",
+        "📺 Movistar+ [Astra 19.2E 10758 V 22000]",
+        "📺 Bein Sports 3 Turkey [Turksat 42E 12073 V 27500]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
+      ]
+    },
+    {
       "tournamentEn": "🇸🇦 Saudi Pro League",
       "tournamentAr": "🇸🇦 الدوري السعودي",
-      "matchEn": "Al Ettifaq v Al Fayha",
-      "matchAr": "الاتفاق × الفيحاء",
-      "time": "13:10",
+      "matchEn": "Abha v Al Fateh",
+      "matchAr": "أبها × الفتح",
+      "time": "12:50",
       "channels": [
         "📺 Thmanyah [Badr 26E 11919 H 27500]",
         "📺 Thmanyah [Badr 26E 12015 V 27500]"
@@ -14,25 +106,32 @@
     {
       "tournamentEn": "🇸🇦 Saudi Pro League",
       "tournamentAr": "🇸🇦 الدوري السعودي",
-      "matchEn": "Al Kholood v Al Hazem",
-      "matchAr": "الخلود × الحزم",
-      "time": "15:10",
-      "channels": [
-        "📺 Thmanyah [Badr 26E 11919 H 27500]",
-        "📺 Thmanyah [Badr 26E 12015 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇦 Saudi Pro League",
-      "tournamentAr": "🇸🇦 الدوري السعودي",
-      "matchEn": "Al-Ittihad v Al Taawoun",
-      "matchAr": "الاتحاد × التعاون",
-      "time": "17:00",
+      "matchEn": "NEOM v Al Ahli",
+      "matchAr": "نيوم × الأهلي",
+      "time": "14:00",
       "channels": [
         "📺 Thmanyah [Badr 26E 11919 H 27500]",
         "📺 Thmanyah [Badr 26E 12015 V 27500]",
-        "📺 Sport.tv África [Eutelsat 36E 11346 V 30000]",
-        "📺 Sport.tv África [Eutelsat 36E 11304 V 30000]",
+        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
+        "📺 Sportklub 1 Croatia [Eutelsat 16E 11471 H 30000]",
+        "📺 Spíler1 [Thor 0.8W 11766 V 28000]",
+        "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
+        "📺 Sportklub 1 Slovenia [Eutelsat 16E 11471 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇦 Saudi Pro League",
+      "tournamentAr": "🇸🇦 الدوري السعودي",
+      "matchEn": "Al Nassr v Al Hilal",
+      "matchAr": "النصر × الهلال",
+      "time": "16:30",
+      "channels": [
+        "📺 Supersport 2 Digitalb [Eutelsat 16E 10845 H 30000]",
+        "📺 Supersport 2 Digitalb [Hellasat 39E 10930 H 30000]",
+        "📺 Thmanyah [Badr 26E 11919 H 27500]",
+        "📺 Thmanyah [Badr 26E 12015 V 27500]",
         "📺 Espn Africa [Intelsat 72.1E 4094 R 22000]",
         "📺 Espn Africa [Intelsat 68.5E 10970 H 30000]",
         "📺 Espn Africa [Intelsat 68.5E 11474 V 30000]",
@@ -46,18 +145,18 @@
         "📺 Espn Africa [Ses 5E 11938 V 27500]",
         "📺 Espn Africa [Eutelsat 3.1E 4099 L 33900]",
         "📺 Espn Africa [Eutelsat 8W 3925 R 30000]",
+        "📺 Zsport 1 [Eutelsat 35.9E 11263 V 30000]",
+        "📺 Setanta Sports 2 [Monacosat 52E 10845 H 30000]",
+        "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
+        "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
+        "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
         "📺 New World Sport1 [Eutelsat 16E 12562 H 30000]",
-        "📺 Sportv [Ses 40.5W 11520 V 30000]",
-        "📺 Sportv [Skybrasil 43.1W 10722 V 30000]",
-        "📺 Sportv [Skybrasil 43.1W 11382 H 30000]",
-        "📺 Sportv [Starone 70W 12220 H 29892]",
-        "📺 Sportv [Starone 70W 12280 V 29892]",
         "📺 Spotv Asia [Laosat 128.5E 10910 V 45000]",
         "📺 Spotv Asia [Ses 108.2E 11598 H 20000]",
         "📺 Spotv Asia [Thaicom 78.5E 11520 H 30000]",
-        "📺 Startimes Sports Life [Ses 5E 12073 H 27500]",
-        "📺 Startimes Sports Life [Eutelsat 3.1E 3918 R 19630]",
-        "📺 Startimes Sports Life [Eutelsat 3.1E 4099 L 33900]",
+        "📺 Startimes World Football [Ses 5E 12073 H 27500]",
+        "📺 Startimes World Football [Eutelsat 3.1E 3918 R 19630]",
+        "📺 Startimes World Football [Eutelsat 3.1E 4063 L 33900]",
         "📺 Sporty Tv [Intelsat 68.5E 10970 H 30000]",
         "📺 Sporty Tv [Intelsat 68.5E 11010 H 30000]",
         "📺 Sporty Tv [Intelsat 68.5E 11170 V 28750]",
@@ -68,6 +167,10 @@
         "📺 Sporty Tv [Eutelsat 3.1E 3918 R 19630]",
         "📺 Sportklub 1 Croatia [Eutelsat 16E 11471 H 30000]",
         "📺 Spíler1 [Thor 0.8W 11766 V 28000]",
+        "📺 Persiana Sports [Monacosat 52E 10762 V 27500]",
+        "📺 Persiana Sports [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports [Monacosat 52E 11382 H 27500]",
+        "📺 Polsat Sport 3 [Hotbird 13E 12284 H 27500]",
         "📺 Sport Tv1 [Hispasat 30W 12360 H 27500]",
         "📺 Prima Sport 1 [Hellasat 39E 12290 V 30000]",
         "📺 Prima Sport 1 [Hellasat 39E 12524 V 30000]",
@@ -81,52 +184,258 @@
       ]
     },
     {
-      "tournamentEn": "✨ World Friendly",
-      "tournamentAr": "✨ مباريات ودية",
-      "matchEn": "Iraq v Iran",
-      "matchAr": "العراق × إيران",
-      "time": "12:00",
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Millwall v Wolverhampton Wanderers",
+      "matchAr": "ميلوال × وولفرهامبتون",
+      "time": "12:30",
       "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]",
-        "📺 Fox Sports 1 [Galaxy 91W 4020 V 31250]",
-        "📺 Tudn Usa [Galaxy 123W 4100 H 30000]",
-        "📺 Tudn Usa [Echostar 61.5W 12399 R 21500]",
-        "📺 Tudn Usa [Echostar 110W 12224 R 21500]",
-        "📺 Tudn Usa [Echostar 110W 12486 R 21500]",
-        "📺 Univision [Galaxy 123W 4100 H 30000]",
-        "📺 Unimás [Galaxy 123W 4100 H 30000]",
-        "📺 Unimás [Echostar 61.5W 12355 L 21500]",
-        "📺 Unimás [Nimiq 72.7W 12311 R 21500]",
-        "📺 Unimás [Echostar 110W 12224 R 21500]",
-        "📺 Tbs Usa [Galaxy 125W 4100 V 34284]",
-        "📺 Tnt Usa [Galaxy 125W 4100 V 34284]"
+        "📺 Bein Sports HD 1 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports HD 1 [Eutelsat 8W 11013 H 27500]",
+        "📺 Bein Sports English [Eshail 25.5E 10850 V 27500]",
+        "📺 Espn Africa [Intelsat 72.1E 4094 R 22000]",
+        "📺 Espn Africa [Intelsat 68.5E 10970 H 30000]",
+        "📺 Espn Africa [Intelsat 68.5E 11474 V 30000]",
+        "📺 Espn Africa [Belintersat 51.5E 11042 H 16665]",
+        "📺 Espn Africa [Belintersat 51.5E 11170 H 30000]",
+        "📺 Espn Africa [Azerspace 46E 4180 V 16325]",
+        "📺 Espn Africa [Express 36.1E 11958 V 27500]",
+        "📺 Espn Africa [Eutelsat 35.9E 11263 V 30000]",
+        "📺 Espn Africa [Eutelsat 7E 11669 V 45000]",
+        "📺 Espn Africa [Ses 5E 11727 H 27500]",
+        "📺 Espn Africa [Ses 5E 11938 V 27500]",
+        "📺 Espn Africa [Eutelsat 3.1E 4099 L 33900]",
+        "📺 Espn Africa [Eutelsat 8W 3925 R 30000]",
+        "📺 Bein Sports 3 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports 3 [Eutelsat 8W 11013 H 27500]",
+        "📺 Sky Sport Premier League [Astra 19.2E 12032 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12156 H 30000]",
+        "📺 Diema Sport 2 [Hotbird 13E 12673 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12137 V 30000]",
+        "📺 Espn5 Chile [Intelsat 55.5W 3925 V 30000]",
+        "📺 Espn5 Chile [Intelsat 58W 3920 V 30000]",
+        "📺 Arena Sport 1 Croatia [Eutelsat 16E 11678 H 30000]",
+        "📺 Nova Sport 4 Cz [Astra 23.5E 11934 V 29900]",
+        "📺 Tv3 Max [Thor 0.8W 11372 V 25000]",
+        "📺 Viaplay 2 Urheilu [Thor 0.8W 11278 V 25000]",
+        "📺 V Sport Premium [Thor 0.8W 11843 V 30000]",
+        "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
+        "📺 Sky Sports Football [Astra 28.2E 12012 V 27500]",
+        "📺 Magentasport 1 [Eutelsat 9E 12284 H 27500]",
+        "📺 Persiana Sports [Monacosat 52E 10762 V 27500]",
+        "📺 Persiana Sports [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports [Monacosat 52E 11382 H 27500]",
+        "📺 Sport 1 [Dror 4W 11259 V 30000]",
+        "📺 Arena 1 Premium [Eutelsat 16E 11595 V 30000]",
+        "📺 Arena 1 Premium [Astra 23.5E 12402 V 30000]",
+        "📺 V Sport 2 Norway [Thor 0.6W 12437 H 30000]",
+        "📺 Tvp Sport [Hotbird 13E 11449 H 27500]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 11823 H 30000]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 12092 H 28000]",
+        "📺 Nova Sport 4 [Astra 23.5E 11934 V 29900]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Bristol City v West Ham United",
+      "matchAr": "بريستول سيتي × ويست هام يونايتد",
+      "time": "15:00",
+      "channels": [
+        "📺 Tv3 Max [Thor 0.8W 11372 V 25000]",
+        "📺 V Sport Premium [Thor 0.8W 11843 V 30000]",
+        "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Wrexham v Bolton Wanderers",
+      "matchAr": "وكسهام × بولتون واندررز",
+      "time": "15:00",
+      "channels": [
+        "📺 Bein Sports HD 1 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports HD 1 [Eutelsat 8W 11013 H 27500]",
+        "📺 Bein Sports English [Eshail 25.5E 10850 V 27500]",
+        "📺 Bein Sports 3 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports 3 [Eutelsat 8W 11013 H 27500]",
+        "📺 Sky Sport Premier League [Astra 19.2E 12032 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12156 H 30000]",
+        "📺 Diema Sport 2 [Hotbird 13E 12673 V 30000]",
+        "📺 Diema Sport 2 [Hellasat 39E 12137 V 30000]",
+        "📺 Arena Sport 1 Croatia [Eutelsat 16E 11678 H 30000]",
+        "📺 Nova Sport 3 Cz [Astra 23.5E 11934 V 29900]",
+        "📺 Viaplay 2 Urheilu [Thor 0.8W 11278 V 25000]",
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]",
+        "📺 Magentasport 1 [Eutelsat 9E 12284 H 27500]",
+        "📺 Match4 [Thor 0.8W 11958 V 28000]",
+        "📺 Persiana Sports 2 [Monacosat 52E 10804 H 27500]",
+        "📺 Persiana Sports 2 [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports 2 [Monacosat 52E 11382 H 27500]",
+        "📺 Sport 1 [Dror 4W 11259 V 30000]",
+        "📺 Arena 1 Premium [Eutelsat 16E 11595 V 30000]",
+        "📺 Arena 1 Premium [Astra 23.5E 12402 V 30000]",
+        "📺 V Sport 2 Norway [Thor 0.6W 12437 H 30000]",
+        "📺 Tvp Sport [Hotbird 13E 11449 H 27500]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 11823 H 30000]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 12092 H 28000]",
+        "📺 Nova Sport 3 [Astra 23.5E 11934 V 29900]",
+        "📺 Máximo 360 [Intelsat 72.1E 3856 R 17590]",
+        "📺 Máximo 360 [Express 36.1E 12130 H 27500]",
+        "📺 Máximo 360 [Express 36.1E 12380 V 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "West Bromwich Albion v Stoke City",
+      "matchAr": "وست بروميتش ألبيون × ستوك سيتي",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]",
+        "📺 V Sport 1 [Thor 0.8W 12437 H 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Watford v Queens Park Rangers",
+      "matchAr": "واتفورد × كوينز بارك رينجرز",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]",
+        "📺 V Sport Extra [Thor 0.8W 11843 V 30000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Swansea City v Charlton Athletic",
+      "matchAr": "سوانسي سيتي × تشارلتون أثليتيك",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Norwich City v Lincoln City",
+      "matchAr": "نوروِتش سيتي × لينكولن سيتي",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Birmingham City v Portsmouth",
+      "matchAr": "برمنغهام سيتي × بورتسموث",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Derby County v Blackburn Rovers",
+      "matchAr": "دربي كاونتي × بلاكبيرن روفرز",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]",
+        "📺 Persiana Sports 3 [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports 3 [Monacosat 52E 11382 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Middlesbrough v Preston North End",
+      "matchAr": "ميدلسبره × برستون نورث إند",
+      "time": "15:00",
+      "channels": [
+        "📺 V Sport Football [Thor 0.8W 12437 H 30000]",
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Southampton v Cardiff City",
+      "matchAr": "ساوثامبتون × كارديف سيتي",
+      "time": "15:00",
+      "channels": [
+        "📺 Sky Sports+ [Astra 28.2E 12226 H 27500]"
+      ]
+    },
+    {
+      "tournamentEn": "🇬🇧 English Championship",
+      "tournamentAr": "🇬🇧 الدوري الإنجليزي - تشامبيونشيب",
+      "matchEn": "Burnley v Sheffield United",
+      "matchAr": "بيرنلي × شيفيلد يونايتد",
+      "time": "17:30",
+      "channels": [
+        "📺 Supersport 3 Digitalb [Eutelsat 16E 10845 H 30000]",
+        "📺 Supersport 3 Digitalb [Hellasat 39E 10930 H 30000]",
+        "📺 Bein Sports HD 2 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports HD 2 [Eutelsat 8W 11013 H 27500]",
+        "📺 Bein Sports English 2 [Eshail 25.5E 11390 V 27500]",
+        "📺 Bein Sports 3 [Eshail 25.5E 10810 H 27500]",
+        "📺 Bein Sports 3 [Eutelsat 8W 11013 H 27500]",
+        "📺 Sky Sport Premier League [Astra 19.2E 12032 H 27500]",
+        "📺 Sky Sport Top Event [Astra 19.2E 11914 H 27500]",
+        "📺 Arena Sport 1 [Eutelsat 16E 11366 V 30000]",
+        "📺 Espn Brazil [Ses 40.5W 11764 V 22500]",
+        "📺 Espn Brazil [Skybrasil 43.1W 11130 H 30000]",
+        "📺 Espn Brazil [Skybrasil 43.1W 11222 H 30000]",
+        "📺 Espn Brazil [Starone 70W 12280 V 29892]",
+        "📺 Espn Brazil [Starone 70W 12500 H 29892]",
+        "📺 Diema Sport 3 [Hellasat 39E 12463 H 30000]",
+        "📺 Diema Sport 3 [Hotbird 13E 12673 V 30000]",
+        "📺 Diema Sport 3 [Hellasat 39E 12309 H 30000]",
+        "📺 Espn5 Chile [Intelsat 55.5W 3925 V 30000]",
+        "📺 Espn5 Chile [Intelsat 58W 3920 V 30000]",
+        "📺 Arena Sport 1 Croatia [Eutelsat 16E 11678 H 30000]",
+        "📺 Nova Sport 4 Cz [Astra 23.5E 11934 V 29900]",
+        "📺 Tv3 Max [Thor 0.8W 11372 V 25000]",
+        "📺 Viaplay 2 Urheilu [Thor 0.8W 11278 V 25000]",
+        "📺 V Sport Premium [Thor 0.8W 11843 V 30000]",
+        "📺 V Sport Premium [Thor 0.8W 10903 V 25000]",
+        "📺 Bein Sports Max 4 [Eshail 25.5E 10850 H 27500]",
+        "📺 Bein Sports Max 4 [Astra 19.2E 12324 V 29700]",
+        "📺 Sky Sports Main Event [Astra 28.2E 12012 V 27500]",
+        "📺 Sky Sports Football [Astra 28.2E 12012 V 27500]",
+        "📺 Magentasport 1 [Eutelsat 9E 12284 H 27500]",
+        "📺 Persiana Sports 3 [Monacosat 52E 11344 H 27500]",
+        "📺 Persiana Sports 3 [Monacosat 52E 11382 H 27500]",
+        "📺 Sport 1 [Dror 4W 11259 V 30000]",
+        "📺 Arena 1 Premium [Eutelsat 16E 11595 V 30000]",
+        "📺 Arena 1 Premium [Astra 23.5E 12402 V 30000]",
+        "📺 V Sport 2 Norway [Thor 0.6W 12437 H 30000]",
+        "📺 Sport Tv2 [Hispasat 30W 12360 H 27500]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 11823 H 30000]",
+        "📺 Digi Sport 1 Romania [Thor 0.8W 12092 H 28000]",
+        "📺 Nova Sport 4 [Astra 23.5E 11934 V 29900]",
+        "📺 Máximo 360 [Intelsat 72.1E 3856 R 17590]",
+        "📺 Máximo 360 [Express 36.1E 12130 H 27500]",
+        "📺 Máximo 360 [Express 36.1E 12380 V 27500]",
+        "📺 Inter [Astra 4.8E 12437 V 30000]"
       ]
     },
     {
       "tournamentEn": "🏆 Egypt Cup",
       "tournamentAr": "🏆 كأس مصر",
-      "matchEn": "Pyramids v National Bank of Egypt",
-      "matchAr": "بيراميدز × البنك الأهلي",
-      "time": "13:00",
-      "channels": [
-        "📺 On Sport Max [Nilesat 7W 11977 V 27500]",
-        "📺 On Sport Max [Nilesat 7W 12015 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏆 Egypt Cup",
-      "tournamentAr": "🏆 كأس مصر",
-      "matchEn": "Zamalek v ENPPI",
-      "matchAr": "الزمالك × إنبي",
-      "time": "13:00",
+      "matchEn": "Al Ahly v Petrojet",
+      "matchAr": "الأهلي × بتروجيت",
+      "time": "15:00",
       "channels": [
         "📺 On Sport 1 [Nilesat 7W 11977 V 27500]",
         "📺 On Sport 1 [Nilesat 7W 12015 V 27500]"
@@ -135,177 +444,83 @@
     {
       "tournamentEn": "🇮🇶 Iraq Stars League",
       "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Al Karkh v Zakho",
-      "matchAr": "الكرخ × زاخو",
-      "time": "11:15",
-      "channels": [
-        "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇮🇶 Iraq Stars League",
-      "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Duhok v Al Kahrabaa",
-      "matchAr": "دهوك × الكهرباء",
-      "time": "11:15",
-      "channels": [
-        "📺 Iraqia Syriac [Nilesat 7W 12562 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇮🇶 Iraq Stars League",
-      "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Al Gharafa v Al-Karma",
-      "matchAr": "الغرافة × الكرمة",
+      "matchEn": "Ghaz Al-Shamal v Diala",
+      "matchAr": "غاز الشمال × ديالى",
       "time": "13:30",
       "channels": [
         "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
       ]
     },
     {
-      "tournamentEn": "🇮🇶 Iraq Stars League",
-      "tournamentAr": "🇮🇶 دوري نجوم العراق",
-      "matchEn": "Naft Maysan v Karbala",
-      "matchAr": "نفط ميسان × كربلاء",
-      "time": "16:00",
-      "channels": [
-        "📺 Al Iraqiya Sports [Eutelsat 8W 12563 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🇯🇴 Jordanian Pro League",
-      "tournamentAr": "🇯🇴 الدوري الأردني",
-      "matchEn": "Doqarah v Al-Ramtha",
-      "matchAr": "دوقرة × الرمثا",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Teshrin v Al Wahda",
+      "matchAr": "تشرين × الوحدة",
       "time": "12:00",
       "channels": [
-        "📺 Jordan Tv Sport [Badr 26E 12054 V 27500]",
-        "📺 Jordan Tv Sport [Nilesat 7W 12034 H 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Oman Professional League",
-      "tournamentAr": "🏁 الدوري العماني",
-      "matchEn": "Sur SC v Dhufar SC",
-      "matchAr": "صور × ظفار",
-      "time": "12:45",
-      "channels": [
-        "📺 Oman Tv Sport [Badr 26E 12456 H 27500]",
-        "📺 Oman Tv Sport [Eutelsat 21.5E 11627 V 14400]",
-        "📺 Oman Tv Sport [Nilesat 7W 12130 V 27500]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Oman Professional League",
-      "tournamentAr": "🏁 الدوري العماني",
-      "matchEn": "Sohar SC v Saham SC",
-      "matchAr": "صحار × صحم",
-      "time": "15:20",
-      "channels": [
-        "📺 Oman Tv Sport [Badr 26E 12456 H 27500]",
-        "📺 Oman Tv Sport [Eutelsat 21.5E 11627 V 14400]",
-        "📺 Oman Tv Sport [Nilesat 7W 12130 V 27500]"
+        "📺 Espn2 [Abs 3W 4157 H 45000]",
+        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
+        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
+        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn2 [Echostar 119W 12414 L 21500]",
+        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
+        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
+        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
+        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
       ]
     },
     {
       "tournamentEn": "🇸🇾 Syrian Premier League",
       "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
-      "matchEn": "Al-Ahli Damascus v Hottin",
-      "matchAr": "الأهلي دمشق × حطين",
+      "matchEn": "Al Nawaeir v Qamishli",
+      "matchAr": "النواتير × القامشلي",
+      "time": "13:00",
+      "channels": [
+        "📺 Espn2 [Abs 3W 4157 H 45000]",
+        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
+        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
+        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn2 [Echostar 119W 12414 L 21500]",
+        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
+        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
+        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
+        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Al Foutoua v Al Taliya",
+      "matchAr": "الفتوة × الطليعة",
+      "time": "13:00",
+      "channels": [
+        "📺 Espn2 [Abs 3W 4157 H 45000]",
+        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
+        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
+        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn2 [Echostar 119W 12414 L 21500]",
+        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
+        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
+        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
+        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Al-Fidaa v Al Karama",
+      "matchAr": "الفداء × الكرامة",
       "time": "13:00",
       "channels": [
         "📺 Ana Sooria [Nilesat 7W 11554 V 27500]"
       ]
     },
     {
-      "tournamentEn": "✨ Club Friendlies",
-      "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Slavia Prague v Sparta Prague",
-      "matchAr": "سلافيا براغ × سبارتا براغ",
-      "time": "10:00",
-      "channels": [
-        "📺 Čt Sport [Astra 23.5E 12344 H 29900]",
-        "📺 Čt Sport [Thor 0.8W 12456 V 30000]"
-      ]
-    },
-    {
-      "tournamentEn": "✨ Club Friendlies",
-      "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Slavia Prague v Sparta Prague",
-      "matchAr": "سلافيا براغ × سبارتا براغ",
-      "time": "11:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "✨ Club Friendlies",
-      "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Atlante (Mexico) v Puebla (Mexico)",
-      "matchAr": "أتلانتي (المكسيك) × بويبلا (المكسيك)",
-      "time": "21:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "✨ Club Friendlies",
-      "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Atlético San Luis (Mexico) v Correcaminos UAT (Mexico)",
-      "matchAr": "أتلتيكو سان لويس (المكسيك) × كوريكامينوس (المكسيك)",
-      "time": "21:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "✨ Club Friendlies",
-      "tournamentAr": "✨ مباريات ودية للأندية",
-      "matchEn": "Querétaro (Mexico) v Necaxa (Mexico)",
-      "matchAr": "كيريتارو (المكسيك) × نيكاكسا (المكسيك)",
-      "time": "21:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "🏁 Taça de Portugal",
-      "tournamentAr": "🏁 كأس البرتغال",
-      "matchEn": "U.D. Leiria v Porto",
-      "matchAr": "ليليريا × بورتو",
-      "time": "18:00",
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Al Horriya v Al-Jaish",
+      "matchAr": "الحرية × الجيش",
+      "time": "13:00",
       "channels": [
         "📺 Espn2 [Abs 3W 4157 H 45000]",
         "📺 Espn2 [Amazonas 61W 4027 V 45000]",
