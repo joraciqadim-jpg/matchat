@@ -1,4 +1,220 @@
 {
+  "alkass one": {
+    "satellites": [
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "12245 V 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10770 H 27500"
+      }
+    ]
+  },
+  "arena m1 premium": {
+    "satellites": [
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11366 V 30000"
+      },
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12460 H 30000"
+      }
+    ]
+  },
+  "azam sports 5 hd": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bandsports": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports canada": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports connect u.s.a.": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "bein sports max 5": {
+    "satellites": [
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10810 H 27500"
+      },
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10850 H 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11054 H 27500"
+      }
+    ]
+  },
+  "bein sports xtra": {
+    "satellites": [
+      {
+        "satellite": "Eshail 25.5E",
+        "frequency": "10810 V 27500"
+      },
+      {
+        "satellite": "Eutelsat 8W",
+        "frequency": "11013 H 27500"
+      }
+    ]
+  },
+  "bein sports xtra en español": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "canal+ sport 3 afrique": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "espn2 africa": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "espn2 mexico": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "globoplay": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "ice plus": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "irib varzesh": {
+    "satellites": [
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "11520 H 30000"
+      },
+      {
+        "satellite": "Thaicom 78.5E",
+        "frequency": "11680 H 30000"
+      },
+      {
+        "satellite": "Badr 26E",
+        "frequency": "11881 H 27500"
+      }
+    ]
+  },
+  "max sport 1": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "qn-sports": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "solh sports 1": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "sport tv3": {
+    "satellites": [
+      {
+        "satellite": "Hispasat 30W",
+        "frequency": "12360 H 27500"
+      }
+    ]
+  },
+  "sportitalia": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "sportsnet plus": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "tln": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "tsn premium": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "vision+": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "viva": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "xsports": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "abu dhabi sports 2": {
     "satellites": [
       {
