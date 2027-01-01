@@ -1,4 +1,120 @@
 {
+  "MAX Sport 1": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Fast Sports 1 Arm": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Canal+LIVE 5": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11895 V 29700"
+      }
+    ]
+  },
+  "Canal+LIVE 9": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "11895 V 29700"
+      }
+    ]
+  },
+  "Movistar+ Vamos Bar 1 Esp": {
+    "satellites": [
+      {
+        "satellite": "Astra 19.2E",
+        "frequency": "10876 V 22000"
+      }
+    ]
+  },
+  "TV4 Sportkanalen Swe": {
+    "satellites": [
+      {
+        "satellite": "Thor 0.8W",
+        "frequency": "11843 V 30000"
+      }
+    ]
+  },
+  "Arena Sport 2 BIH": {
+    "satellites": [
+      {
+        "satellite": "Astra 23.5E",
+        "frequency": "12441 V 30000"
+      },
+      {
+        "satellite": "Eutelsat 16E",
+        "frequency": "11678 V 30000"
+      }
+    ]
+  },
+  "TNT Sports 2": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "LIGUE 1+": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Setanta Sports 3 Georgia": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "Viaplay SE": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "TV5 Monde Maghreb-Orient": {
+    "satellites": [
+      {
+        "satellite": "Nilesat 7W",
+        "frequency": "11900 V 27500"
+      }
+    ]
+  },
+  "beIN Sports 2 TR HD": {
+    "satellites": [
+      {
+        "satellite": "Türksat 42E",
+        "frequency": "12073 V 27500"
+      }
+    ]
+  },
+  "Falkirk TV": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
+  "MEGOGO Football 8": {
+    "satellites": [
+      {
+        "satellite": "stream"
+      }
+    ]
+  },
   "IRIB Varzesh Irn": {
     "satellites": [
       {
