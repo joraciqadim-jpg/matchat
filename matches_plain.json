@@ -88,6 +88,8 @@
         "📺 Supersport Premier League [Express 36.1E 12169 H 27500]",
         "📺 Dazn1 Spain [Astra 19.2E 10788 V 22000]",
         "📺 Movistar+ [Astra 19.2E 10758 V 22000]",
+        "📺 Varzish Sport [Nss 57E 11587 H 10750]",
+        "📺 Varzish Sport [Alyah 52.5E 11785 H 27500]",
         "📺 Bein Sports 3 Turkey [Turksat 42E 12073 V 27500]",
         "📺 Inter [Astra 4.8E 12437 V 30000]"
       ]
@@ -148,6 +150,7 @@
         "📺 Zsport 1 [Eutelsat 35.9E 11263 V 30000]",
         "📺 Setanta Sports 2 [Monacosat 52E 10845 H 30000]",
         "📺 Fast Sports [Eutelsat 70.5E 11050 H 17670]",
+        "📺 Dazn1 Germany [Astra 19.2E 12382 H 27500]",
         "📺 Sportdigital Fussball [Astra 19.2E 11186 V 22000]",
         "📺 Sportdigital+ [Astra 19.2E 11186 V 22000]",
         "📺 New World Sport1 [Eutelsat 16E 12562 H 30000]",
@@ -179,6 +182,8 @@
         "📺 Movistar+ [Astra 19.2E 10758 V 22000]",
         "📺 Movistar Liga De Campeones [Astra 19.2E 11259 V 22000]",
         "📺 Vamos [Astra 19.2E 10818 V 22000]",
+        "📺 Varzish Sport [Nss 57E 11587 H 10750]",
+        "📺 Varzish Sport [Alyah 52.5E 11785 H 27500]",
         "📺 Ht Spor [Turksat 42E 11845 V 10830]",
         "📺 Ht Spor [Turksat 42E 12303 V 27500]"
       ]
@@ -454,27 +459,9 @@
     {
       "tournamentEn": "🇸🇾 Syrian Premier League",
       "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
-      "matchEn": "Teshrin v Al Wahda",
-      "matchAr": "تشرين × الوحدة",
-      "time": "12:00",
-      "channels": [
-        "📺 Espn2 [Abs 3W 4157 H 45000]",
-        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
-        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
-        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
-        "📺 Espn2 [Echostar 119W 12414 L 21500]",
-        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
-        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
-        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
-        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
-      ]
-    },
-    {
-      "tournamentEn": "🇸🇾 Syrian Premier League",
-      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
       "matchEn": "Al Nawaeir v Qamishli",
       "matchAr": "النواتير × القامشلي",
-      "time": "13:00",
+      "time": "12:00",
       "channels": [
         "📺 Espn2 [Abs 3W 4157 H 45000]",
         "📺 Espn2 [Amazonas 61W 4027 V 45000]",
@@ -492,7 +479,7 @@
       "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
       "matchEn": "Al Foutoua v Al Taliya",
       "matchAr": "الفتوة × الطليعة",
-      "time": "13:00",
+      "time": "12:00",
       "channels": [
         "📺 Espn2 [Abs 3W 4157 H 45000]",
         "📺 Espn2 [Amazonas 61W 4027 V 45000]",
@@ -510,7 +497,7 @@
       "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
       "matchEn": "Al-Fidaa v Al Karama",
       "matchAr": "الفداء × الكرامة",
-      "time": "13:00",
+      "time": "12:00",
       "channels": [
         "📺 Ana Sooria [Nilesat 7W 11554 V 27500]"
       ]
@@ -520,7 +507,25 @@
       "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
       "matchEn": "Al Horriya v Al-Jaish",
       "matchAr": "الحرية × الجيش",
-      "time": "13:00",
+      "time": "12:00",
+      "channels": [
+        "📺 Espn2 [Abs 3W 4157 H 45000]",
+        "📺 Espn2 [Amazonas 61W 4027 V 45000]",
+        "📺 Espn2 [Echostar 61.5W 12253 R 21500]",
+        "📺 Espn2 [Echostar 61.5W 12326 L 21500]",
+        "📺 Espn2 [Echostar 119W 12414 L 21500]",
+        "📺 Espn2 [Galaxy 121W 4060 V 30000]",
+        "📺 Espn2 [Galaxy 125W 4140 V 34286]",
+        "📺 Ant1 Satellite [Nss 37.4W 4176 V 4411]",
+        "📺 Ant1 Satellite [Anik 118.8W 11715 R 20000]"
+      ]
+    },
+    {
+      "tournamentEn": "🇸🇾 Syrian Premier League",
+      "tournamentAr": "🇸🇾 الدوري السوري الممتاز",
+      "matchEn": "Teshrin v Al Wahda",
+      "matchAr": "تشرين × الوحدة",
+      "time": "12:00",
       "channels": [
         "📺 Espn2 [Abs 3W 4157 H 45000]",
         "📺 Espn2 [Amazonas 61W 4027 V 45000]",
