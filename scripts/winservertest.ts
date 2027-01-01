@@ -703,33 +703,7 @@ async function checkAndSetCooldown(
   const keyName = "last_run_timestamp";
   const cfUrl =
     `https://api.cloudflare.com/client/v4/accounts/${cfConfig.ACCOUNT_ID}/storage/kv/namespaces/${cfConfig.NAMESPACE_ID}/values/${keyName}`;
-  try {
-    const res = await fetch(cfUrl, {
-      headers: { Authorization: `Bearer ${cfConfig.API_TOKEN}` },
-    });
-    if (res.ok) {
-      const encryptedWrapper = await res.json();
-      if (encryptedWrapper.data) {
-        const decryptedStr = await decryptData(
-          encryptedWrapper.data,
-          secretKey,
-        );
-        const lastRunTime = parseInt(decryptedStr, 10);
-        const now = Date.now();
-        const diffMinutes = (now - lastRunTime) / (1000 * 60);
-        if (diffMinutes < cooldownMinutes) {
-          console.log(
-            `🛡️ [صمام الأمان] تم التشغيل مؤخراً قبل ${
-              diffMinutes.toFixed(1)
-            } دقيقة. يتطلب الانتظار ${cooldownMinutes} دقائق على الأقل.`,
-          );
-          return false;
-        }
-      }
-    }
-  } catch (e: any) {
-    console.warn("⚠️ تعذر القراءة من صمام الأمان، سيتم المتابعة:", e.message);
-  }
+ 
   try {
     const payload = JSON.stringify({
       data: await encryptData(Date.now().toString(), secretKey),
