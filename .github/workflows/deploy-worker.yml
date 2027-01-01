@@ -18,8 +18,10 @@ jobs:
           apiToken: ${{ secrets.CF_API_TOKEN99 }}
           accountId: ${{ secrets.CF_ACCOUNT_ID99 }}
           secrets: |
+            GEMINI_API_KEY
             GITHUB_TOKEN
             SECRET_KEY
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           SECRET_KEY: ${{ secrets.SECRET_KEY }}
