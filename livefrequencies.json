@@ -2079,13 +2079,10 @@
   "5sport": {
     "satellites": [
       {
-        "satellite": "Dror 4W",
-        "frequency": "11140 V 27500"
-      },
-      {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
+        "satellite": "stream"
+      
       }
+    
     ]
   },
   "625 now premier league 5": {
@@ -2660,8 +2657,8 @@
   "Sport 6": {
     "satellites": [
       {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
+        "satellite": "stream"
+      
       }
     ]
   },
@@ -2984,8 +2981,8 @@
   "Sport 1": {
     "satellites": [
       {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
+        "satellite": "stream"
+     
       }
     ]
   },
@@ -3186,8 +3183,8 @@
   "5 plus": {
     "satellites": [
       {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
+        "satellite": "stream"
+      
       }
     ]
   },
@@ -7909,8 +7906,8 @@
         "satellite": "stream"
       },
       {
-        "satellite": "Dror 4W",
-        "frequency": "11259 V 30000"
+        "satellite": "stream"
+      
       }
     ]
   },
