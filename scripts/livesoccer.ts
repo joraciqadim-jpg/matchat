@@ -60,19 +60,30 @@ const SKIP_CACHED_MATCH_FETCH =
   (Deno.env.get("SKIP_CACHED_MATCH_FETCH") || "false").toLowerCase() ===
     "true";
 
+
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
   "spain - la liga",
   "italy - serie a",
   "france - ligue 1",
   "spain - segunda division",
-  "France - Ligue 2",
+  "france - ligue 2",
   "netherlands - eredivisie",
+  "germany - bundesliga",
+  "germany - 2. bundesliga",
+  "united states - major league soccer",
+  "mexico - liga mx",
+  "brazil - serie a",
+  "brazil - brasileirao",
+  "argentina - liga profesional",
+  "argentina - primera division",
+  "turkey - super lig",
+  "russia - russian premier league",
+  "switzerland - super league",
 
-  
   "world - club friendly",
   "oman - omani league",
-  "saudi arabia - pro League",
+  "saudi arabia - pro league",
   "england - premier league",
   "portugal - primeira liga",
   "belgium - pro league",
@@ -94,6 +105,25 @@ const ALLOWED_TOURNAMENTS = [
   "jordan - jordan league",
   "saudi arabia - division 1",
   "united arab emirates - uae pro league",
+
+  // extra european leagues
+  "netherlands - eerste divisie",
+
+  "belgium - challenger pro league",
+  "scotland - scottish championship",
+ 
+  "austria - bundesliga",
+  "greece - super league",
+  "czech republic - first league",
+  "croatia - hnl",
+  "denmark - superliga",
+  "poland - ekstraklasa",
+  "ukraine - premier league",
+  "romania - liga 1",
+  "serbia - superliga",
+  "norway - eliteserien",
+  "sweden - allsvenskan",
+ 
   // europe
   "europe - uefa champions league",
   "europe - uefa europa league",
@@ -102,6 +132,7 @@ const ALLOWED_TOURNAMENTS = [
   "europe - uefa euro",
   "europe - uefa euro qualifying",
   "europe - uefa nations league",
+
   // africa
   "africa - caf champions league",
   "africa - caf confederation cup",
@@ -110,6 +141,8 @@ const ALLOWED_TOURNAMENTS = [
   "africa - africa cup of nations qualification",
   "africa - african nations championship",
   "africa - african nations championship qualification",
+  "africa - african football league",
+
   // asia
   "asia - afc champions league elite",
   "asia - afc champions league two",
@@ -121,6 +154,7 @@ const ALLOWED_TOURNAMENTS = [
   "asia - asean club championship",
   "asia - arab club champions cup",
   "asia - arabian gulf cup",
+
   // north america
   "north america - concacaf champions cup",
   "north america - concacaf central american cup",
@@ -135,31 +169,47 @@ const ALLOWED_TOURNAMENTS = [
   "north america - concacaf nations league qualifying",
   "north america - concacaf league",
   "north america - copa centroamericana",
+
   // south america
   "south america - copa libertadores",
   "south america - copa sudamericana",
   "south america - recopa sudamericana",
   "south america - copa america",
+
+  // world / fifa
+  "world - world cup",
+  "world - world cup qualifying",
+  "world - fifa club world cup",
+  "world - fifa intercontinental cup",
+  "world - olympic soccer - men",
+
   // domestic cups
   "belgium - belgian cup",
+  "belgium - super cup",
   "england - fa cup",
   "england - league cup",
   "england - national league cup",
   "england - fa trophy",
   "england - fa vase",
   "england - efl trophy",
+  "england - fa community shield",
   "france - coupe de france",
+  "france - trophee des champions",
   "italy - coppa italia",
+  "italy - supercoppa italiana",
   "portugal - taca de portugal",
   "portugal - taca da liga",
+  "portugal - super taca",
   "scotland - scottish cup",
   "scotland - scottish league cup",
   "scotland - scottish challenge cup",
   "scotland - scottish junior cup",
   "spain - copa del rey",
   "spain - copa catalunya",
+  "spain - supercopa de españa",
   "switzerland - schweizer cup",
   "turkey - turkish cup",
+  "turkey - super cup",
   "algeria - algeria cup",
   "egypt - egypt cup",
   "morocco - moroccan cup",
@@ -175,6 +225,19 @@ const ALLOWED_TOURNAMENTS = [
   "united arab emirates - uae league cup",
   "argentina - copa argentina",
   "brazil - copa do brasil",
+  "germany - dfb pokal",
+  "germany - dfl-supercup",
+  "netherlands - knvb beker",
+  "netherlands - dutch super cup",
+  "mexico - supercopa mx",
+  "mexico - campeon de campeones",
+  "united states - us open cup",
+  "canada - canadian championship",
+  "australia - a-league",
+  "australia - australia cup",
+  "india - indian super league",
+  "south africa - dstv premiership",
+  "south africa - nedbank cup",
 ];
 
 const NOISE_CHANNELS = new Set([
