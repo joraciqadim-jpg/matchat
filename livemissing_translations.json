@@ -1,4 +1,224 @@
 {
+  "spain la liga": {
+    "en": "La Liga",
+    "ar": "الدوري الإسباني"
+  },
+  "rayo vallecano": {
+    "en": "Rayo Vallecano",
+    "ar": "رايو فايكانو"
+  },
+  "atltico madrid": {
+    "en": "Atletico Madrid",
+    "ar": "أتلتيكو مدريد"
+  },
+  "levante": {
+    "en": "Levante",
+    "ar": "ليفانتي"
+  },
+  "valencia": {
+    "en": "Valencia",
+    "ar": "فالنسيا"
+  },
+  "real sociedad": {
+    "en": "Real Sociedad",
+    "ar": "ريال سوسيداد"
+  },
+  "osasuna": {
+    "en": "Osasuna",
+    "ar": "أوساسونا"
+  },
+  "espanyol": {
+    "en": "Espanyol",
+    "ar": "إسبانيول"
+  },
+  "barcelona": {
+    "en": "Barcelona",
+    "ar": "برشلونة"
+  },
+  "cagliari": {
+    "en": "Cagliari",
+    "ar": "كالياري"
+  },
+  "genoa": {
+    "en": "Genoa",
+    "ar": "جينوى"
+  },
+  "torino": {
+    "en": "Torino",
+    "ar": "تورينو"
+  },
+  "venezia": {
+    "en": "Venezia",
+    "ar": "فينيسيا"
+  },
+  "fiorentina": {
+    "en": "Fiorentina",
+    "ar": "فيورنتينا"
+  },
+  "lazio": {
+    "en": "Lazio",
+    "ar": "لاتسيو"
+  },
+  "roma": {
+    "en": "Roma",
+    "ar": "روما"
+  },
+  "frosinone": {
+    "en": "Frosinone",
+    "ar": "فروسينوني"
+  },
+  "monza": {
+    "en": "Monza",
+    "ar": "مونزا"
+  },
+  "milan": {
+    "en": "AC Milan",
+    "ar": "ميلان"
+  },
+  "france ligue 1": {
+    "en": "Ligue 1",
+    "ar": "الدوري الفرنسي"
+  },
+  "brest": {
+    "en": "Brest",
+    "ar": "بريست"
+  },
+  "olympique marseille": {
+    "en": "Marseille",
+    "ar": "مارسيليا"
+  },
+  "lorient": {
+    "en": "Lorient",
+    "ar": "لوريان"
+  },
+  "auxerre": {
+    "en": "Auxerre",
+    "ar": "أوكسير"
+  },
+  "monaco": {
+    "en": "Monaco",
+    "ar": "موناكو"
+  },
+  "nice": {
+    "en": "Nice",
+    "ar": "نيس"
+  },
+  "toulouse": {
+    "en": "Toulouse",
+    "ar": "تولوز"
+  },
+  "angers sco": {
+    "en": "Angers",
+    "ar": "أنجيه"
+  },
+  "troyes": {
+    "en": "Troyes",
+    "ar": "تروا"
+  },
+  "rennes": {
+    "en": "Rennes",
+    "ar": "رين"
+  },
+  "australia aleague": {
+    "en": "A-League",
+    "ar": "الدوري الأسترالي"
+  },
+  "sydney fc": {
+    "en": "Sydney FC",
+    "ar": "سيدني"
+  },
+  "brisbane roar": {
+    "en": "Brisbane Roar",
+    "ar": "بريسبان رور"
+  },
+  "spain segunda division": {
+    "en": "Segunda División",
+    "ar": "الدوري الإسباني الدرجة الثانية"
+  },
+  "eibar": {
+    "en": "Eibar",
+    "ar": "إيبار"
+  },
+  "real sociedad ii": {
+    "en": "Real Sociedad B",
+    "ar": "ريال سوسيداد ب"
+  },
+  "girona": {
+    "en": "Girona",
+    "ar": "جيرونا"
+  },
+  "sabadell": {
+    "en": "Sabadell",
+    "ar": "ساباديل"
+  },
+  "real valladolid": {
+    "en": "Real Valladolid",
+    "ar": "ريال بلد الوليد"
+  },
+  "burgos": {
+    "en": "Burgos",
+    "ar": "بورغوس"
+  },
+  "granada": {
+    "en": "Granada",
+    "ar": "غرناطة"
+  },
+  "almera": {
+    "en": "Almería",
+    "ar": "ألميريا"
+  },
+  "argentina primera divisin": {
+    "en": "Argentine Primera División",
+    "ar": "الدوري الأرجنتيني الممتاز"
+  },
+  "river plate": {
+    "en": "River Plate",
+    "ar": "ريفر بليت"
+  },
+  "rosario central": {
+    "en": "Rosario Central",
+    "ar": "روزاريو سنترال"
+  },
+  "france ligue 2": {
+    "en": "Ligue 2",
+    "ar": "الدوري الفرنسي الدرجة الثانية"
+  },
+  "montpellier": {
+    "en": "Montpellier",
+    "ar": "مونبلييه"
+  },
+  "guingamp": {
+    "en": "Guingamp",
+    "ar": "غانغاون"
+  },
+  "scotland scottish championship": {
+    "en": "Scottish Championship",
+    "ar": "دوري البطولة الاسكتلندية"
+  },
+  "greenock morton": {
+    "en": "Greenock Morton",
+    "ar": "غرينوك مورتون"
+  },
+  "livingston": {
+    "en": "Livingston",
+    "ar": "ليفينغستون"
+  },
+  "inverness ct": {
+    "en": "Inverness Caledonian Thistle",
+    "ar": "إيفرنيس كاليدونيان ثيسل"
+  },
+  "dunfermline athletic": {
+    "en": "Dunfermline Athletic",
+    "ar": "دونفرملين أثلتيك"
+  },
+  "queen park": {
+    "en": "Queen's Park",
+    "ar": "كوينز بارك"
+  },
+  "ayr united": {
+    "en": "Ayr United",
+    "ar": "آير يونايتد"
+  },
   "al riyadh": {
     "en": "Al Riyadh",
     "ar": "الرياض"
