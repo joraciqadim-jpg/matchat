@@ -62,6 +62,14 @@ const SKIP_CACHED_MATCH_FETCH =
 
 const ALLOWED_TOURNAMENTS = [
   // leagues & friendlies
+  "spain - la liga",
+  "italy - serie a",
+  "france - ligue 1",
+  "spain - segunda division",
+  "France - Ligue 2",
+  "netherlands - eredivisie",
+
+  
   "world - club friendly",
   "oman - omani league",
   "saudi arabia - pro League",
